@@ -52,6 +52,15 @@ prototype/           the v0.3 single-page prototype, kept for reference
 docs/roadmap.html    the 13-month roadmap
 ```
 
+## Navigation
+
+Five sections, the same on desktop (sidebar) and phone (tab bar): **Kezdőlap** (continue, today's review),
+**Tananyag** (library in five areas: Anatómia, Idegrendszer, Élettan, Ortopédia, Gyakorlatok), **Szótár**,
+**Kvíz** and **Haladás** (statistics and the KI course path). The sidebar expands only the current area.
+Module pages open on a compact datasheet list with tabs for lessons and quiz. Every datasheet has its own
+address, `#a-<id>` (e.g. `#a-m.deltoideus`), with a breadcrumb and previous/next. The search box finds
+datasheets, modules, cranial nerves and dictionary terms in Hungarian, Swedish and Latin.
+
 ## Content rules
 
 The build fails unless all of these hold:

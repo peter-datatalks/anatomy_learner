@@ -159,69 +159,186 @@ function fallbackSpeak(text,lang){
   try{const u=new SpeechSynthesisUtterance(text);u.lang=lang==='sv'?'sv-SE':'hu-HU';speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}
 }
 
-/* ============================== NAV ============================== */
-// [route, label hu, icon, group heading {hu,sv} or null, label sv]
-function navRoutes(){
-  const r=[
-    ['attekintes','Áttekintés',IC.home,{hu:'Tanulás',sv:'Lärande'},'Översikt'],
-    ['szotar','Szótár',IC.dict,null,'Ordlista'],
-    ['ki-utvonal','KI-útvonal',IC.path,null,'KI-studieväg']];
-  Object.entries(REGIONS).forEach(([rid,reg])=>{
-    const mods=Object.values(MODS).filter(m=>m.region===rid).sort((a,b)=>a.order-b.order);
-    const items=mods.map(m=>[moduleRoute(m.id),lang==='la'?m.latin:(m.navLabel||m.title).hu,rid==='nervous'?IC.plexus:IC.mod,null,lang==='la'?(m.navLabel||m.title).hu:(m.navLabel||m.title).sv]);
-    if(rid==='nervous')items.push(['agyidegek','Agyidegek',IC.brain,null,'Kranialnerver']);
-    if(items.length){items[0][3]=reg;r.push(...items)}
-  });
-  r.push(['kviz','Kvíz',IC.quiz,{hu:'Gyakorlás',sv:'Övning'},'Quiz'],['statisztika','Statisztika',IC.stats,null,'Statistik']);
-  return r;
+/* ============================== NAV (2026-11 redesign) ==============================
+   Five top-level sections; the learning library is grouped into five areas. */
+const AREAS=[
+  {id:'anatomia',hu:'Anatómia',sv:'Anatomi',regions:['upper-limb','lower-limb','trunk','head-neck'],topics:['term']},
+  {id:'ideg',hu:'Idegrendszer',sv:'Nervsystemet',regions:['nervous'],topics:['agyideg','neuro']},
+  {id:'elettan',hu:'Élettan',sv:'Fysiologi',regions:['physiology'],topics:[]},
+  {id:'klinikum',hu:'Ortopédia',sv:'Ortopedi',regions:['orthopaedics'],topics:[]},
+  {id:'gyakorlat',hu:'Gyakorlatok',sv:'Övningar',regions:['exercise'],topics:[]}];
+const areaOfRegion=r=>AREAS.find(a=>a.regions.includes(r));
+const areaOfModule=id=>MODS[id]?areaOfRegion(MODS[id].region):null;
+const modulesOfArea=a=>Object.values(MODS).filter(m=>a.regions.includes(m.region)).sort((x,y)=>a.regions.indexOf(x.region)-a.regions.indexOf(y.region)||x.order-y.order);
+const SECTIONS=[['attekintes','Kezdőlap','Startsida',IC.home],['tananyag','Tananyag','Kursinnehåll',IC.mod],['szotar','Szótár','Ordlista',IC.dict],['kviz','Kvíz','Quiz',IC.quiz],['haladas','Haladás','Framsteg',IC.stats]];
+// which section and area a route belongs to
+function routeContext(key){
+  if(key.startsWith('a-')){const m=STRUCT_MODULE[key.slice(2)];return {section:'tananyag',area:areaOfModule(m),module:m}}
+  if(key.startsWith('modul-')){const m=key.slice(6);return {section:'tananyag',area:areaOfModule(m),module:m}}
+  if(key==='plexus')return {section:'tananyag',area:AREAS[1],module:'plexus'};
+  if(key==='agyidegek')return {section:'tananyag',area:AREAS[1],module:'agyidegek'};
+  if(key==='tananyag'||key==='ki-utvonal')return {section:'tananyag'};
+  if(key==='statisztika'||key==='haladas')return {section:'haladas'};
+  return {section:key};
 }
-const TABBAR=[['attekintes','Áttekintés',IC.home,'Översikt'],['szotar','Szótár',IC.dict,'Ordlista'],['modulok','Modulok',IC.mod,'Moduler'],['kviz','Kvíz',IC.quiz,'Quiz'],['ki-utvonal','KI',IC.path,'KI']];
+let openArea=null;
+function navLabel(hu,sv){return esc(lang==='sv'?sv:hu)}
 function renderNav(cur){
-  const due=dueList().length;
+  const due=dueList().length,ctx=routeContext(cur);
+  if(ctx.area)openArea=ctx.area.id;
   $('#langRail').innerHTML=langSwitch();
-  $('#railFoot').textContent=u('Prototípus · oktatási célú tartalom, nem helyettesíti a klinikai döntést. A HU/SV fordítások szakmai ellenőrzésre várnak.','Prototyp · innehåll för utbildning, ersätter inte klinisk bedömning. HU/SV-översättningarna väntar på fackgranskning.');
-  $('#nav').innerHTML=navRoutes().map(([id,label,ic,grp,sv])=>(grp?`<div class="grp">${esc(u(grp.hu,grp.sv))}</div>`:'')+
-    `<a href="#${id}" ${cur===id?'aria-current="page"':''}>${ic}<span class="lbl">${lang==='sv'?sv:label}${(lang==='both'||lang==='la')&&sv!==label?`<span class="sv">${esc(sv)}</span>`:''}</span>${id==='kviz'&&due?`<span class="due-pill tnum">${due}</span>`:''}</a>`).join('');
-  const inModules=cur==='modulok'||cur==='agyidegek'||cur.startsWith('modul-')||Object.keys(CUSTOM_MODULE_VIEWS).includes(cur);
-  $('#tabbar').innerHTML=TABBAR.map(([id,label,ic,sv])=>
-    `<a href="#${id}" ${cur===id||(id==='modulok'&&inModules)?'aria-current="page"':''}>${ic}<span>${lang==='sv'?sv:label}</span>${id==='kviz'&&due?`<span class="due-pill tnum">${due}</span>`:''}</a>`).join('');
+  $('#railFoot').textContent=u('Oktatási célú vázlat, szakmai ellenőrzésre vár.','Utkast för utbildning, väntar på fackgranskning.');
+  const modLink=(href,title,latin,isCur)=>`<a class="sub" href="#${href}" ${isCur?'aria-current="page"':''}>${lang==='la'?`<span class="la">${esc(latin)}</span>`:navLabel(title.hu,title.sv)}</a>`;
+  const areas=AREAS.map(a=>{
+    const open=openArea===a.id;
+    let inner='';
+    if(open){
+      const mods=modulesOfArea(a);let lastReg=null;
+      inner=mods.map(m=>{const head=a.regions.length>1&&m.region!==lastReg?`<div class="subgrp">${esc(u(REGIONS[m.region].hu,REGIONS[m.region].sv))}</div>`:'';lastReg=m.region;
+        return head+modLink(moduleRoute(m.id),m.navLabel||m.title,m.latin,ctx.module===m.id)}).join('');
+      if(a.id==='ideg')inner+=modLink('agyidegek',{hu:'A 12 agyideg',sv:'De tolv kranialnerverna'},'nervi craniales',ctx.module==='agyidegek');
+    }
+    return `<button class="area${open?' open':''}" data-area="${a.id}" aria-expanded="${open}">${navLabel(a.hu,a.sv)}<span class="chev">${open?'−':'+'}</span></button>${open?`<div class="area-list">${inner}</div>`:''}`;
+  }).join('');
+  $('#nav').innerHTML=SECTIONS.map(([id,hu,sv,ic])=>`<a href="#${id}" ${ctx.section===id?'aria-current="page"':''}>${ic}<span class="lbl">${navLabel(hu,sv)}</span>${id==='kviz'&&due?`<span class="due-pill tnum">${due}</span>`:''}</a>`+
+    (id==='tananyag'?`<div class="areas">${areas}</div>`:'')).join('');
+  $('#nav').querySelectorAll('[data-area]').forEach(b=>b.onclick=()=>{openArea=openArea===b.dataset.area?null:b.dataset.area;renderNav(cur)});
+  $('#tabbar').innerHTML=SECTIONS.map(([id,hu,sv,ic])=>`<a href="#${id}" ${ctx.section===id?'aria-current="page"':''}>${ic}<span>${navLabel(hu,sv)}</span>${id==='kviz'&&due?`<span class="due-pill tnum">${due}</span>`:''}</a>`).join('');
+  const gs=$('#gsearch');if(gs)gs.placeholder=u('Keresés: izom, ideg, fogalom…','Sök: muskel, nerv, begrepp…');
 }
+function crumbs(parts){ // parts: [[label, href|null], ...]
+  return `<nav class="crumbs" aria-label="${u('Hely','Plats')}">${parts.map(([l,h],i)=>h&&i<parts.length-1?`<a href="#${h}">${l}</a>`:`<span>${l}</span>`).join('<span class="sep">›</span>')}</nav>`;
+}
+function moduleCrumbs(modId,extra){
+  const a=areaOfModule(modId)||(modId==='agyidegek'?AREAS[1]:null),m=MODS[modId];
+  const parts=[[esc(u('Tananyag','Kursinnehåll')),'tananyag']];
+  if(a)parts.push([esc(u(a.hu,a.sv)),'tananyag']);
+  if(m)parts.push([esc(lang==='la'?m.latin:u(m.title.hu,m.title.sv)),moduleRoute(modId)]);
+  else if(modId==='agyidegek')parts.push([esc(u('A 12 agyideg','De tolv kranialnerverna')),'agyidegek']);
+  if(extra)parts.push([extra,null]);
+  return crumbs(parts);
+}
+
+/* --- global search over datasheets, modules, cranial nerves and dictionary terms --- */
+let SEARCH=[];
+function buildSearch(){
+  SEARCH=[];
+  Object.entries(SHEETS).forEach(([id,s])=>SEARCH.push({t:'sheet',id,la:s.la,hu:s.hu,sv:s.sv,kind:s.kind,href:'#a-'+id}));
+  Object.values(MODS).forEach(m=>SEARCH.push({t:'module',id:m.id,la:m.latin,hu:m.title.hu,sv:m.title.sv,href:'#'+moduleRoute(m.id)}));
+  CN.forEach(c=>SEARCH.push({t:'cn',id:c.n,la:c.la,hu:c.hu,sv:c.sv,href:'#agyidegek'}));
+  TERMS.forEach(t=>SEARCH.push({t:'term',id:t.id,la:t[2],hu:t[0],sv:t[1],syn:t[4],href:'#szotar'}));
+  SEARCH.forEach(e=>{e.key=[e.la,e.hu,e.sv,e.syn||''].map(fold)});
+}
+function searchFor(q){
+  const f=fold(q.trim());if(f.length<2)return [];
+  const rank={sheet:0,module:1,cn:2,term:3},seen=new Set(),out=[];
+  SEARCH.map(e=>{let sc=99;e.key.forEach(k=>{if(!k)return;if(k===f)sc=Math.min(sc,0);else if(k.startsWith(f))sc=Math.min(sc,1);else if(k.split(/[\s.\-–(),]+/).some(w=>w.startsWith(f)))sc=Math.min(sc,2);else if(k.includes(f))sc=Math.min(sc,3)});return [sc*10+rank[e.t],e]})
+    .filter(([sc])=>sc<99*10).sort((a,b)=>a[0]-b[0]).forEach(([,e])=>{const k=e.t==='term'?'t:'+fold(e.la+e.hu):e.t+e.id;if(!seen.has(k)){seen.add(k);out.push(e)}});
+  return out.slice(0,14);
+}
+const SEARCH_KIND={module:['Modul','Modul'],cn:['Agyideg','Kranialnerv'],term:['Szótár','Ordlista']};
+function searchHtml(id){return `<div class="gsearch-wrap"><label class="search gsearch" for="${id}">${IC.search}<input id="${id}" type="search" autocomplete="off" placeholder="${u('Keresés: izom, ideg, fogalom…','Sök: muskel, nerv, begrepp…')}"></label><div class="gresults" hidden></div></div>`}
+function bindSearch(input){
+  if(!input||input.dataset.bound)return;input.dataset.bound='1';
+  const box=input.closest('.gsearch-wrap').querySelector('.gresults');
+  const show=()=>{const res=searchFor(input.value);
+    if(!input.value.trim()){box.hidden=true;return}
+    box.innerHTML=res.length?res.map((e,i)=>{const k=e.t==='sheet'?kindLabel(e.kind):u(...SEARCH_KIND[e.t]);
+      return `<a href="${e.href}" data-i="${i}"><span class="la">${esc(e.la&&e.la!=='—'?e.la:e.hu)}</span><span class="small muted">${esc(lang==='sv'?e.sv:e.hu)}${lang==='both'||lang==='la'?' · '+esc(e.sv):''}</span><span class="chip">${esc(k)}</span></a>`}).join('')
+      :`<p class="small muted" style="padding:10px 12px">${u('Nincs találat.','Inga träffar.')}</p>`;
+    box.hidden=false;
+    if(input.closest('.rail')){const r=input.closest('.gsearch').getBoundingClientRect();Object.assign(box.style,{position:'fixed',left:r.left+'px',top:(r.bottom+4)+'px',width:Math.min(440,innerWidth-r.left-16)+'px'})}
+    box.querySelectorAll('a').forEach(a=>a.onclick=()=>{const e=res[+a.dataset.i];if(e.t==='cn')cnSel=e.id;if(e.t==='term'){dictState.q=e.hu;dictState.cat='all'}input.value='';box.hidden=true;if(location.hash===e.href)render()})};
+  input.addEventListener('input',show);input.addEventListener('focus',show);
+  input.addEventListener('keydown',e=>{if(e.key==='Escape'){input.value='';box.hidden=true}if(e.key==='Enter'){const a=box.querySelector('a');if(a){a.click();location.hash=a.getAttribute('href')}}});
+  document.addEventListener('click',e=>{if(!e.target.closest('.gsearch-wrap'))box.hidden=true});
+}
+
+/* --- Tananyag (library) --- */
+function moduleProgress(m){const qs=Q.filter(q=>q.topic===m.id);return [qs.length,qs.filter(q=>srs[q.id]).length]}
+function moduleRow(href,title,latin,n,qn,seen){
+  return `<a class="mrow" href="#${href}"><span class="mrow-main"><span class="mrow-title">${esc(lang==='la'?latin:title)}</span><span class="small muted la">${esc(lang==='la'?title:latin)}</span></span>
+    <span class="small muted tnum mrow-meta">${n} ${u('adatlap','faktablad')} · ${qn} ${u('kérdés','frågor')}</span><span class="bar mrow-bar"><i style="width:${qn?Math.round(seen/qn*100):0}%"></i></span><span class="chev">›</span></a>`;
+}
+function viewLibrary(){
+  return `<header class="page-head">${H1('Tananyag','Kursinnehåll','materia studii')}<p class="muted">${u('Válassz területet és modult. Minden modulban adatlapok, három szintű tananyag és kvíz van.','Välj område och modul. Varje modul har faktablad, kursinnehåll på tre nivåer och quiz.')}</p>
+    <div class="only-mobile">${searchHtml('lsearch')}</div>
+    <p class="small"><a href="#ki-utvonal">${u('Vagy a KI-kurzusok szerint →','Eller efter KI-kurserna →')}</a></p></header>
+  ${AREAS.map(a=>{
+    const mods=modulesOfArea(a);let lastReg=null;
+    const rows=mods.map(m=>{const [qn,seen]=moduleProgress(m);const head=a.regions.length>1&&m.region!==lastReg?`<h3 class="eyebrow list-head">${esc(u(REGIONS[m.region].hu,REGIONS[m.region].sv))}</h3>`:'';lastReg=m.region;
+      return head+moduleRow(moduleRoute(m.id),u(m.title.hu,m.title.sv),m.latin,m.structures.length,qn,seen)}).join('');
+    const extra=a.id==='ideg'?(()=>{const qs=Q.filter(q=>q.topic==='agyideg');return moduleRow('agyidegek',u('A 12 agyideg','De tolv kranialnerverna'),'nervi craniales',CN.length,qs.length,qs.filter(q=>srs[q.id]).length)})():'';
+    return `<section class="card list-card" id="area-${a.id}"><h2>${lb(a.hu,a.sv)}</h2><div class="mlist">${rows}${extra}</div></section>`;
+  }).join('')}`;
+}
+function bindLibrary(){bindSearch($('#lsearch'))}
+
+/* --- Module page: tabs (datasheets / lessons / quiz) --- */
+const CUSTOM_MODULE_VIEWS={plexus:'plexus'};
+const moduleRoute=id=>CUSTOM_MODULE_VIEWS[id]||'modul-'+id;
+const genState={};
+function modStateFor(id){return genState[id]||(genState[id]={layer:'alap',tab:'list'})}
+const REGION_TINT={'upper-limb':'muscle','lower-limb':'bone','trunk':'joint','head-neck':'joint',nervous:'nerve',physiology:'accent',orthopaedics:'bone',exercise:'joint'};
+function sheetBtn(k,pressed){const s=SHEETS[k];return `<a class="srow" href="#a-${esc(k)}"><span class="dot" style="background:${CAT[s.kind].color}"></span><span class="srow-main"><span class="la">${esc(s.la)}</span><span class="small muted">${esc(s.hu)} · ${esc(s.sv)}</span></span><span class="chip">${esc(kindLabel(s.kind))}</span><span class="chev">›</span></a>`}
+function sheetList(groups){return `<div class="stack" id="genBtns">${groups.map(g=>`<div class="stack" style="gap:6px"><h3 class="eyebrow list-head">${lb(g.title.hu,g.title.sv)}</h3><div class="slist">${g.structures.map(k=>SHEETS[k]?sheetBtn(k):'').join('')}</div></div>`).join('')}</div>`}
+function viewModule(id){
+  const m=MODS[id],st=modStateFor(id);
+  const qn=Q.filter(q=>q.topic===id).length;
+  const groups=m.structureGroups&&m.structureGroups.length?m.structureGroups:[{title:{hu:'Adatlapok',sv:'Faktablad'},structures:m.structures}];
+  const tabs=[['list',u('Adatlapok','Faktablad')+` (${m.structures.length})`],['lesson',u('Tananyag','Kursinnehåll')],['quiz',u('Kvíz','Quiz')+` (${qn})`]];
+  let body='';
+  if(st.tab==='list')body=sheetList(groups);
+  if(st.tab==='lesson')body=`<div class="row"><div class="seg" id="genLayers">${[['alap',u('Kezdő','Grund')],['egyetem',u('Egyetemi','Universitet')],['klinika',u('Klinikai','Klinik')]].map(([k,l])=>`<button data-l="${k}" aria-pressed="${st.layer===k}">${l}</button>`).join('')}</div></div><div class="layer-body" id="genLayerBody">${layerHtml(id,st.layer)}</div>`;
+  if(st.tab==='quiz')body=`<p class="muted">${u(`${qn} kérdés ebből a modulból, magyarázattal.`,`${qn} frågor från den här modulen, med förklaringar.`)}</p><div class="row"><button class="btn primary" id="modQuiz" ${qn?'':'disabled'}>${u('Kvíz indítása','Starta quiz')}</button></div>`;
+  return `${moduleCrumbs(id)}<header class="page-head">${H1(m.title.hu,m.title.sv,m.latin)}<p class="small muted">${esc(m.kiCourses.join(' · '))} · ${esc(u(m.termName.hu,m.termName.sv))} · <span class="la">${esc(m.termName.la)}</span></p></header>
+  <div class="tabs" role="tablist" id="modTabs">${tabs.map(([k,l])=>`<button role="tab" data-tab="${k}" aria-selected="${st.tab===k}">${l}</button>`).join('')}</div>
+  <section class="card">${body}</section>`;
+}
+function bindModule(id){
+  const st=modStateFor(id);
+  store.set('last',{t:'module',id});
+  $('#modTabs').onclick=e=>{const b=e.target.closest('[data-tab]');if(!b)return;st.tab=b.dataset.tab;render()};
+  const gl=$('#genLayers');if(gl)gl.onclick=e=>{const b=e.target.closest('button');if(!b)return;st.layer=b.dataset.l;
+    document.querySelectorAll('#genLayers button').forEach(x=>x.setAttribute('aria-pressed',x===b));$('#genLayerBody').innerHTML=layerHtml(id,st.layer)};
+  const mq=$('#modQuiz');if(mq)mq.onclick=()=>{quizState=newQuiz(shuffle(Q.filter(q=>q.topic===id)).map(q=>q.id),'gyak');location.hash='kviz'};
+}
+function viewHub(){return viewLibrary()}
+
+/* --- Datasheet page --- */
+function viewSheet(id){
+  const s=SHEETS[id];if(!s)return `<p>${u('Nincs ilyen adatlap.','Faktabladet finns inte.')}</p>`;
+  const mid=STRUCT_MODULE[id],m=MODS[mid],list=m?m.structures.filter(k=>SHEETS[k]):[],i=list.indexOf(id);
+  const prev=i>0?list[i-1]:null,next=i>=0&&i<list.length-1?list[i+1]:null;
+  const nav=`<div class="pager">${prev?`<a class="btn" href="#a-${esc(prev)}">‹ <span class="la">${esc(SHEETS[prev].la)}</span></a>`:'<span></span>'}<span class="small muted tnum">${i+1} / ${list.length}</span>${next?`<a class="btn" href="#a-${esc(next)}"><span class="la">${esc(SHEETS[next].la)}</span> ›</a>`:'<span></span>'}</div>`;
+  return `${moduleCrumbs(mid,`<span class="la">${esc(s.la)}</span>`)}<header class="page-head"><span class="chip">${esc(kindLabel(s.kind))}</span>
+    <h1 class="la sheet-title">${esc(s.la)}</h1><p class="h1-sv">${esc(s.hu)} · <span lang="sv">${esc(s.sv)}</span></p></header>
+    ${nav}<section class="card" id="sheetPage"></section>${nav}`;
+}
+function bindSheet(id){if(!SHEETS[id])return;store.set('last',{t:'sheet',id});renderSheetInto($('#sheetPage'),id)}
 
 /* ============================== VIEWS ============================== */
 function viewHome(){
-  const due=dueList().length;
-  const answered=Object.values(srs).filter(r=>r&&r.ok!=null);
-  const ok=answered.reduce((a,r)=>a+r.ok,0),no=answered.reduce((a,r)=>a+r.no,0);
-  const acc=ok+no?Math.round(ok/(ok+no)*100):0;
-  const mastered=Q.filter(q=>srs[q.id]&&srs[q.id].box>=2).length;
-  return `
-  <section class="hero">
-    <div class="lead plate" data-wm="corpus humanum">
-      <span class="eyebrow">${u('Gyógytorna · konduktor · rehabilitáció','Fysioterapi · konduktiv pedagogik · rehabilitering')}</span>
-      ${H1('Az emberi test magyarul, svédül és latinul','Människokroppen på ungerska, svenska och latin')}
-      <div class="muted">${bi('Anatómia, élettan és mozgástudomány a Karolinska Institutet fizioterapeuta-programjához igazítva. Minden fogalom három nyelven, minden feladat után magyarázattal.','Anatomi, fysiologi och rörelsevetenskap anpassade till fysioterapeutprogrammet vid Karolinska Institutet. Varje begrepp på tre språk, varje uppgift med förklaring.')}</div>
-      <div class="row"><a class="btn primary" href="#plexus">${u('Új modul: Plexus brachialis','Ny modul: Plexus brachialis')}</a><a class="btn" href="#kviz">${u('Ismétlés','Repetition')} (${due})</a></div>
-    </div>
-    <div class="card stack dialcard-wrap">
-      <span class="eyebrow">${u('Haladás és mai ismétlés','Framsteg och dagens repetition')}</span>
-      ${heroDial(due)}
-      <p class="small muted">${u('Ismétlési ütemezés: helyes válasz után 1, 3, 7, 14, majd 30 nap múlva jön vissza a kérdés; hibás válasz után másnap.','Repetitionsschema: efter rätt svar kommer frågan tillbaka efter 1, 3, 7, 14 och sedan 30 dagar; efter fel svar nästa dag.')}${srs._example?u(' A számok példaadatok, az első válaszod után a sajátjaid látszanak.',' Siffrorna är exempeldata; efter ditt första svar visas dina egna.'):''}</p>
-    </div>
-  </section>
-  <section class="stack">
-    <h2>${lb('Az öt pillér','De fem pelarna')}</h2>
-    <div class="pillars">
-      <a class="pillar" href="#modulok"><span class="n">1</span><h3>${u('Anatómia és fiziológia','Anatomi och fysiologi')}</h3><p class="small muted">${(()=>{const ms=Object.values(MODS).filter(m=>m.region!=='nervous');const n=ms.reduce((a,m)=>a+m.structures.length,0);return u(`Elérhető: ${ms.length} modul, ${n} adatlap`,`Tillgängligt: ${ms.length} moduler, ${n} faktablad`)})()}</p><div class="bar"><i style="width:${Math.round(mastered/Q.length*100)}%"></i></div></a>
-      <a class="pillar" href="#agyidegek"><span class="n">2</span><h3>${u('Neuroanatómia és mozgástudomány','Neuroanatomi och rörelsevetenskap')}</h3><p class="small muted">${u('Elérhető: plexus brachialis, a 12 agyideg','Tillgängligt: plexus brachialis, de 12 kranialnerverna')}</p><div class="bar"><i style="width:${Math.round(Q.filter(q=>(q.topic==='agyideg'||q.topic==='plexus')&&srs[q.id]&&srs[q.id].box>=1).length/Q.filter(q=>q.topic==='agyideg'||q.topic==='plexus').length*100)}%"></i></div></a>
-      <a class="pillar" href="#ki-utvonal"><span class="n">3</span><h3>KI Fysioterapeutprogrammet</h3><p class="small muted">${u('6 félév, 22 kurzus, 180 hp','6 terminer, 22 kurser, 180 hp')}</p></a>
-      <div class="pillar soon"><span class="n">4</span><h3>${u('Konduktori és rehabilitációs tudás','Konduktiv pedagogik och rehabilitering')}</h3><p class="small muted">${u('Tervezett: CP, stroke, Parkinson-kór, MS','Planerat: CP, stroke, Parkinsons sjukdom, MS')}</p></div>
-      <a class="pillar" href="#kviz"><span class="n">5</span><h3>${u('Interaktív tanulás','Interaktivt lärande')}</h3><p class="small muted">${Q.length} ${u('kérdés','frågor')}, ${TERMS.length} ${u('szótári fogalom','begrepp i ordlistan')}, ${u('AI-tanár','AI-lärare')}</p></a>
-    </div>
-  </section>
-  <section class="grid g2">
-    <div class="card stack"><span class="eyebrow">${u('Pontosság','Träffsäkerhet')}</span><b style="font-family:var(--f-display);font-size:1.8rem" class="tnum">${acc}%</b><p class="small muted">${ok+no} ${u('megválaszolt kérdés alapján','besvarade frågor')}</p><a class="small" href="#statisztika" style="color:var(--accent);font-weight:600">${u('Részletes statisztika','Detaljerad statistik')}</a></div>
-    <div class="card stack"><span class="eyebrow">${u('Kedvenc és nehéz fogalmak','Favoriter och svåra begrepp')}</span><b style="font-family:var(--f-display);font-size:1.8rem" class="tnum">${favs.size}</b><p class="small muted">${u('Jelölj meg fogalmakat a szótárban a csillaggal.','Markera begrepp i ordlistan med stjärnan.')}</p><a class="small" href="#szotar" style="color:var(--accent);font-weight:600">${u('Szótár megnyitása','Öppna ordlistan')}</a></div>
-  </section>`;
+  const due=dueList().length,last=store.get('last',null);
+  let cont='';
+  if(last&&last.t==='sheet'&&SHEETS[last.id]){const sh=SHEETS[last.id];cont=`<a class="card home-card" href="#a-${esc(last.id)}"><span class="eyebrow">${u('Folytatás','Fortsätt')}</span><span class="la" style="font-size:1.25rem">${esc(sh.la)}</span><span class="small muted">${esc(sh.hu)} · ${esc(sh.sv)}</span></a>`}
+  else if(last&&last.t==='module'&&MODS[last.id]){const m=MODS[last.id];cont=`<a class="card home-card" href="#${moduleRoute(m.id)}"><span class="eyebrow">${u('Folytatás','Fortsätt')}</span><b style="font-size:1.15rem">${esc(u(m.title.hu,m.title.sv))}</b><span class="small muted la">${esc(m.latin)}</span></a>`}
+  else {const m=modulesOfArea(AREAS[0])[0];if(m)cont=`<a class="card home-card" href="#${moduleRoute(m.id)}"><span class="eyebrow">${u('Kezdd itt','Börja här')}</span><b style="font-size:1.15rem">${esc(u(m.title.hu,m.title.sv))}</b><span class="small muted la">${esc(m.latin)}</span></a>`}
+  const areaCard=a=>{const mods=modulesOfArea(a),qs=Q.filter(q=>mods.some(m=>m.id===q.topic)||a.topics.includes(q.topic)),seen=qs.filter(q=>srs[q.id]).length,n=mods.reduce((x,m)=>x+m.structures.length,0)+(a.id==='ideg'?CN.length:0);
+    return `<a class="card home-card" href="#tananyag" data-goarea="${a.id}"><b style="font-size:1.1rem">${esc(u(a.hu,a.sv))}</b><span class="small muted">${mods.length+(a.id==='ideg'?1:0)} ${u('modul','moduler')} · ${n} ${u('adatlap','faktablad')} · ${qs.length} ${u('kérdés','frågor')}</span><span class="bar"><i style="width:${qs.length?Math.round(seen/qs.length*100):0}%"></i></span></a>`};
+  return `<header class="page-head"><h1>Anatomia 360°</h1><p class="muted">${u('Anatómia, élettan, idegrendszer és gyógytorna magyarul, svédül és latinul, a KI fizioterapeuta-programjához igazítva.','Anatomi, fysiologi, nervsystem och fysioterapi på ungerska, svenska och latin, anpassat till fysioterapeutprogrammet vid KI.')}</p>
+    <div class="only-mobile">${searchHtml('hsearch')}</div></header>
+  <div class="home-grid">${cont}
+    <div class="card home-card"><span class="eyebrow">${u('Mai ismétlés','Dagens repetition')}</span><span class="big-num">${due}</span><span class="small muted">${u('esedékes kérdés','frågor att repetera')}</span><button class="btn primary" id="homeReview" ${due?'':'disabled'}>${u('Ismétlés indítása','Starta repetition')}</button></div>
+    <a class="card home-card" href="#kviz"><span class="eyebrow">3D</span><b>${u('Mi világít? 3D-felismerés','Vad lyser? 3D-igenkänning')}</b><span class="small muted">${u('Nevezd meg a kiemelt struktúrát a 3D-modellen.','Namnge den markerade strukturen i 3D-modellen.')}</span></a>
+  </div>
+  <section class="stack"><h2>${lb('Területek','Områden')}</h2><div class="area-cards">${AREAS.map(areaCard).join('')}</div></section>
+  <p class="small muted">${u('Minden tartalom oktatási célú vázlat, szakmai ellenőrzésre vár.','Allt innehåll är utkast för utbildning och väntar på fackgranskning.')} <a href="#szotar">${u('Szótár','Ordlista')}</a> · <a href="#ki-utvonal">${u('KI-kurzusok','KI-kurser')}</a> · <a href="#haladas">${u('Haladás','Framsteg')}</a></p>`;
+}
+function bindHome(){
+  bindSearch($('#hsearch'));
+  const r=$('#homeReview');if(r)r.onclick=()=>{quizState=newQuiz(dueList().map(q=>q.id),'ism');location.hash='kviz'};
+  document.querySelectorAll('[data-goarea]').forEach(a=>a.addEventListener('click',()=>{openArea=a.dataset.goarea;setTimeout(()=>{const el=document.getElementById('area-'+a.dataset.goarea);if(el)el.scrollIntoView({block:'start'})},60)}));
 }
 
 let dictState={q:'',cat:'all',fav:false};
@@ -321,18 +438,17 @@ function renderSheetInto(el,key){
       <dl class="fields">${rest.map(k=>`<dt>${L(k)}</dt><dd>${bi(s.fields[k].hu,s.fields[k].sv)}</dd>`).join('')}</dl>`;
     if(s.kind==='exercise'){
       const et=EXERCISE_TYPES[s.exerciseType];
-      body=`<div class="row">${et?`<span class="chip joint">${esc(u(et.hu,et.sv))}</span>`:''}<span class="small muted">${u('Célzott struktúrák:','Målstrukturer:')}</span>${s.targets.map(t=>SHEETS[t]?`<a class="chip ${CAT[SHEETS[t].kind].cls}" href="#${moduleRoute(STRUCT_MODULE[t])}" data-open-sheet="${esc(t)}"><span class="la">${esc(SHEETS[t].la)}</span></a>`:'').join('')}</div>`+body;
+      body=`<div class="row">${et?`<span class="chip joint">${esc(u(et.hu,et.sv))}</span>`:''}<span class="small muted">${u('Célzott struktúrák:','Målstrukturer:')}</span>${s.targets.map(t=>SHEETS[t]?`<a class="chip ${CAT[SHEETS[t].kind].cls}" href="#a-${esc(t)}"><span class="la">${esc(SHEETS[t].la)}</span></a>`:'').join('')}</div>`+body;
     }
   }
   const exs=(EXERCISES_FOR[key]||[]).filter(id=>SHEETS[id]);
-  if(exs.length)body+=`<section class="stack"><h3>${lb('Gyakorlatok ehhez','Övningar för detta')}</h3><div class="row">${exs.map(id=>{const e=SHEETS[id],et=EXERCISE_TYPES[e.exerciseType];return `<a class="chip joint" href="#${moduleRoute(STRUCT_MODULE[id])}" data-open-sheet="${esc(id)}">${esc(lang==='sv'?e.sv:e.hu)}${et?` · ${esc(u(et.hu,et.sv))}`:''}</a>`}).join('')}</div></section>`;
+  if(exs.length)body+=`<section class="stack"><h3>${lb('Gyakorlatok ehhez','Övningar för detta')}</h3><div class="row">${exs.map(id=>{const e=SHEETS[id],et=EXERCISE_TYPES[e.exerciseType];return `<a class="chip joint" href="#a-${esc(id)}">${esc(lang==='sv'?e.sv:e.hu)}${et?` · ${esc(u(et.hu,et.sv))}`:''}</a>`}).join('')}</div></section>`;
   const qs=Q.filter(q=>q.link&&q.link[1]===key);
   el.innerHTML=`<div class="sheet">${reviewBadge(key)}${tri(s.hu,s.sv,s.la)}${v3dHtml(key)}${body}
     ${qs.length?`<div class="row"><span class="small muted">${u('Kapcsolódó kérdések','Relaterade frågor')}: ${qs.length}</span><button class="btn" id="sheetQuiz">${u('Gyakorold ezt az adatlapot','Öva på detta faktablad')}</button></div>`:''}
     ${tutorHtml(s.la)}</div>`;
   if(qs.length)$('#sheetQuiz').onclick=()=>{quizState=newQuiz(qs.map(q=>q.id),'gyak');location.hash='kviz'};
   bindTutor(()=>`Adatlap: ${s.la} (${s.hu} / ${s.sv}). Tartalom: ${JSON.stringify(s)}`);
-  el.querySelectorAll('[data-open-sheet]').forEach(a=>a.addEventListener('click',()=>openSheet(a.dataset.openSheet)));
   mount3d(el,key);
 }
 function bindShoulder(){
@@ -341,55 +457,6 @@ function bindShoulder(){
     document.querySelectorAll('#layers button').forEach(x=>x.setAttribute('aria-pressed',x===b));$('#layerBody').innerHTML=layerHtml('vall',modState.layer)};
   $('#sheetBtns').onclick=e=>{const b=e.target.closest('button');if(!b)return;modState.sheet=b.dataset.s;
     document.querySelectorAll('#sheetBtns button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderSheet()};
-}
-
-/* --- Generic module page (any module without a custom view) --- */
-const CUSTOM_MODULE_VIEWS={vall:'vall',plexus:'plexus'};
-const moduleRoute=id=>CUSTOM_MODULE_VIEWS[id]||'modul-'+id;
-const genState={};
-function modStateFor(id){return genState[id]||(genState[id]={layer:'alap',sheet:MODS[id].structures[0]})}
-const REGION_TINT={'upper-limb':'muscle','lower-limb':'bone','trunk':'joint','head-neck':'joint',nervous:'nerve'};
-function sheetBtn(k,pressed){const s=SHEETS[k];return `<button class="sheet-btn" data-s="${k}" aria-pressed="${pressed}"><span class="chip ${CAT[s.kind].cls}"><span class="dot" style="background:${CAT[s.kind].color}"></span>${kindLabel(s.kind)}</span><span class="la">${esc(s.la)}</span><span class="small muted">${esc(s.hu)} · ${esc(s.sv)}</span></button>`}
-function viewModule(id){
-  const m=MODS[id],st=modStateFor(id),reg=REGIONS[m.region]||{hu:'',sv:''};
-  const qn=Q.filter(q=>q.topic===id).length;
-  const groups=m.structureGroups&&m.structureGroups.length?m.structureGroups:[{title:{hu:'Adatlapok',sv:'Faktablad'},structures:m.structures}];
-  return `
-  <div class="mod-head plate ${REGION_TINT[m.region]||''}" data-wm="${esc(m.latin)}"><span class="eyebrow">${esc(m.kiCourses.join(' · '))} · ${esc(u(reg.hu,reg.sv))}</span>
-    ${H1(m.title.hu,m.title.sv,m.latin)}${tri(m.termName.hu,m.termName.sv,m.termName.la)}</div>
-  <section class="card stack">
-    <div class="row" style="justify-content:space-between"><h2>${lb('Tananyag','Kursinnehåll')}</h2>
-      <div class="seg" id="genLayers">${[['alap',u('Kezdő','Grund')],['egyetem',u('Egyetemi','Universitet')],['klinika',u('Klinikai','Klinik')]].map(([k,l])=>`<button data-l="${k}" aria-pressed="${st.layer===k}">${l}</button>`).join('')}</div></div>
-    <div class="layer-body" id="genLayerBody">${layerHtml(id,st.layer)}</div>
-  </section>
-  <section class="stack">
-    <div class="row" style="justify-content:space-between"><h2>${lb('Adatlapok','Faktablad')}</h2>${qn?`<button class="btn" id="modQuiz">${u('A modul gyakorlása','Öva på modulen')} (${qn})</button>`:''}</div>
-    <div class="stack" id="genBtns">${groups.map(g=>`<div class="stack" style="gap:8px"><h3 class="eyebrow">${lb(g.title.hu,g.title.sv)}</h3><div class="sheets">${g.structures.map(k=>sheetBtn(k,st.sheet===k)).join('')}</div></div>`).join('')}</div>
-    <div class="card" id="genSheet"></div>
-  </section>`;
-}
-function bindModule(id){
-  const st=modStateFor(id);
-  renderSheetInto($('#genSheet'),st.sheet);
-  $('#genLayers').onclick=e=>{const b=e.target.closest('button');if(!b)return;st.layer=b.dataset.l;
-    document.querySelectorAll('#genLayers button').forEach(x=>x.setAttribute('aria-pressed',x===b));$('#genLayerBody').innerHTML=layerHtml(id,st.layer)};
-  $('#genBtns').onclick=e=>{const b=e.target.closest('[data-s]');if(!b)return;st.sheet=b.dataset.s;
-    document.querySelectorAll('#genBtns [data-s]').forEach(x=>x.setAttribute('aria-pressed',x===b));renderSheetInto($('#genSheet'),st.sheet);
-    if(window.innerWidth<820)$('#genSheet').scrollIntoView({behavior:'smooth',block:'start'})};
-  const mq=$('#modQuiz');if(mq)mq.onclick=()=>{quizState=newQuiz(shuffle(Q.filter(q=>q.topic===id)).map(q=>q.id),'gyak');location.hash='kviz'};
-}
-function viewHub(){
-  const card=(href,title,latin,nStruct,qs,tint)=>{const seen=qs.filter(q=>srs[q.id]).length;
-    return `<a class="pillar" href="#${href}" style="--pc:var(--${tint});--pcs:var(--${tint}-soft)"><span class="la muted">${esc(latin)}</span><h3>${esc(title)}</h3>
-      <p class="small muted">${nStruct} ${u('adatlap','faktablad')} · ${qs.length} ${u('kérdés','frågor')}</p><div class="bar"><i style="width:${qs.length?Math.round(seen/qs.length*100):0}%"></i></div></a>`};
-  return `<div class="mod-head plate" data-wm="corpus humanum"><span class="eyebrow">${u('Pillér 1–2 · Testtájak szerint','Pelare 1–2 · Efter kroppsregion')}</span>${H1('Modulok','Moduler')}
-    <p class="muted">${u('A sáv azt mutatja, a modul kérdéseiből mennyit láttál már.','Stapeln visar hur stor del av modulens frågor du redan har sett.')}</p></div>
-  ${Object.entries(REGIONS).map(([rid,reg])=>{
-    const mods=Object.values(MODS).filter(m=>m.region===rid).sort((a,b)=>a.order-b.order);
-    const cards=mods.map(m=>card(moduleRoute(m.id),u(m.title.hu,m.title.sv),m.latin,m.structures.length,Q.filter(q=>q.topic===m.id),REGION_TINT[rid]||'accent'));
-    if(rid==='nervous')cards.push(card('agyidegek',u('A 12 agyideg','De tolv kranialnerverna'),'nervi craniales',CN.length,Q.filter(q=>q.topic==='agyideg'),'nerve'));
-    return cards.length?`<section class="stack"><h2>${lb(reg.hu,reg.sv)}</h2><div class="hub-grid">${cards.join('')}</div></section>`:'';
-  }).join('')}`;
 }
 
 /* --- Plexus brachialis --- */
@@ -446,7 +513,7 @@ let PX_LAYERS;
 let plexLayer='alap';
 function viewPlexus(){
   return `
-  <div class="mod-head plate nerve" data-wm="plexus brachialis"><span class="eyebrow">1FY053 Anatomi · 1FY056 Undersökningsmetodik · ${u('Pillér','Pelare')} 2</span>
+  ${moduleCrumbs('plexus')}<div class="mod-head plate nerve" data-wm="plexus brachialis"><span class="eyebrow">1FY053 Anatomi · 1FY056 Undersökningsmetodik · ${u('Pillér','Pelare')} 2</span>
     ${H1('Plexus brachialis','Plexus brachialis · armplexus','plexus brachialis')}${tri('karfonat','armplexus','plexus brachialis')}</div>
   <section class="card stack">
     <div class="row" style="justify-content:space-between"><h2>${lb('Szerkezet','Struktur')}</h2>
@@ -527,7 +594,7 @@ function bindTutor(ctx){
 let cnSel='VII';
 function viewCN(){
   return `
-  <div class="mod-head plate nerve" data-wm="nervi craniales"><span class="eyebrow">${u('5.3 · Neuroanatómia','5.3 · Neuroanatomi')} · ${u('Pillér','Pelare')} 2</span>${H1('A 12 agyideg','De tolv kranialnerverna','nervi craniales')}
+  ${moduleCrumbs('agyidegek')}<div class="mod-head plate nerve" data-wm="nervi craniales"><span class="eyebrow">${u('5.3 · Neuroanatómia','5.3 · Neuroanatomi')} · ${u('Pillér','Pelare')} 2</span>${H1('A 12 agyideg','De tolv kranialnerverna','nervi craniales')}
   <p class="muted">${u('Minden agyideghez ugyanaz a sablon: név három nyelven, magok, eredés, kilépés, funkció, beidegzett struktúrák, vizsgálat és kiesési tünetek.','Samma mall för varje kranialnerv: namn på tre språk, kärnor, utgång, utträde, funktion, innerverade strukturer, undersökning och bortfallssymtom.')}</p>
   <div class="typekey">${Object.entries(CN_TYPE).map(([k,[l,c]])=>`<span class="chip ${c}">${cnType(k)}</span>`).join('')}</div></div>
   <div class="cn-list" id="cnList">${CN.map(c=>`<button class="cn" data-n="${c.n}" style="--c:var(--${CN_TYPE[c.type][1]});--cs:var(--${CN_TYPE[c.type][1]}-soft)" aria-pressed="${cnSel===c.n}"><span class="row" style="justify-content:space-between"><span class="num">${c.n}</span><span class="chip ${CN_TYPE[c.type][1]}">${cnType(c.type).split(' ')[0]}</span></span><span class="la">${esc(c.la)}</span><span class="small muted">${lang==='sv'?esc(c.sv):lang==='both'?esc(c.hu)+' · '+esc(c.sv):esc(c.hu)}</span></button>`).join('')}</div>
@@ -551,7 +618,7 @@ function bindCN(){
   renderCN();
   $('#cnList').onclick=e=>{const b=e.target.closest('button');if(!b)return;cnSel=b.dataset.n;
     document.querySelectorAll('#cnList button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderCN();
-    if(window.innerWidth<820)$('#cnSheet').scrollIntoView({behavior:'smooth',block:'start'})};
+    $('#cnSheet').scrollIntoView({behavior:'smooth',block:'start'})};
 }
 
 /* --- KI path --- */
@@ -586,21 +653,27 @@ function viewQuiz(){
 function quizStart(){
   const due=dueList();
   const cnt=t=>Q.filter(q=>q.topic===t).length;
-  return `<div class="mod-head plate bone" data-wm="examen"><span class="eyebrow">${u('9. fejezet · Munkafüzet és kvíz','Kapitel 9 · Arbetsbok och quiz')}</span>${H1('Kvíz','Quiz')}
-   <p class="muted">${u('Feleletválasztás, igaz–hamis, háromnyelvű párosítás és sorrendbe rendezés. Minden válasz után megtudod, miért helyes, miért hibásak a többi lehetőségek, és melyik adatlaphoz kapcsolódik.','Flerval, sant–falskt, trespråkig matchning och ordningsföljd. Efter varje svar får du veta varför det är rätt, varför de andra alternativen är fel och vilket faktablad frågan hör till.')}</p></div>
-   <div class="grid g3">
-    <div class="card stack"><span class="eyebrow">${u('Ismétlés','Repetition')}</span><h3>${u('Mai esedékes kérdések','Dagens frågor att repetera')}</h3><p class="small muted">${u('A hibázott és a lejárt kérdések, az ismétlési ütemezés szerint.','Felbesvarade och förfallna frågor enligt repetitionsschemat.')}</p><b style="font-family:var(--f-display);font-size:2rem" class="tnum">${due.length}</b><button class="btn primary" data-start="ism" ${due.length?'':'disabled'}>${u('Ismétlés indítása','Starta repetition')}</button></div>
-    <div class="card stack"><span class="eyebrow">${u('Gyakorlás','Övning')}</span><h3>${u('Témakör szerint','Per ämne')}</h3>
-      <div class="stack">${Object.entries(TOPICS).map(([k,l])=>`<button class="btn" data-start="gyak" data-topic="${k}">${topicName(k)} <span class="muted tnum" style="margin-left:auto">${cnt(k)}</span></button>`).join('')}</div></div>
-    <div class="card stack"><span class="eyebrow">3D</span><h3>${u('Mi világít? 3D-felismerés','Vad lyser? 3D-igenkänning')}</h3><p class="small muted">${u('10 kérdés: a 3D-modellen kiemelt izmot, ízületet vagy agyterületet kell megnevezni (latinul és magyarul).','10 frågor: namnge muskeln, leden eller hjärnområdet som är markerat i 3D-modellen (på latin och svenska).')}</p><button class="btn" data-start="v3d">${u('3D-kvíz indítása','Starta 3D-quiz')}</button></div>
-    <div class="card stack"><span class="eyebrow">${u('Vizsgaszimuláció','Tentasimulering')}</span><h3>${u('10 kérdés, időre','10 frågor på tid')}</h3><p class="small muted">${u('45 másodperc jut egy kérdésre. A magyarázatokat a végén látod.','45 sekunder per fråga. Förklaringarna visas i slutet.')}</p><button class="btn" data-start="vizsga">${u('Vizsga indítása','Starta tentan')}</button></div>
-   </div>`;
+  const topicArea=t=>MODS[t]?areaOfModule(t):AREAS.find(a=>a.topics.includes(t));
+  const areaBlocks=AREAS.map(a=>{
+    const ts=Object.keys(TOPICS).filter(t=>topicArea(t)===a&&cnt(t));
+    const n=ts.reduce((x,t)=>x+cnt(t),0);
+    return `<details class="qarea"><summary>${esc(u(a.hu,a.sv))} <span class="muted tnum">· ${n} ${u('kérdés','frågor')}</span></summary><div class="stack">
+      <button class="btn" data-start="area" data-area="${a.id}"><b>${u('Vegyes kérdések a területről','Blandade frågor från området')}</b><span class="muted tnum" style="margin-left:auto">${Math.min(15,n)}</span></button>
+      ${ts.map(t=>`<button class="btn" data-start="gyak" data-topic="${t}">${esc(topicName(t))}<span class="muted tnum" style="margin-left:auto">${cnt(t)}</span></button>`).join('')}</div></details>`}).join('');
+  return `<header class="page-head">${H1('Kvíz','Quiz','examen')}<p class="muted">${u('Minden válasz után megtudod, miért helyes, miért hibásak a többi lehetőségek, és melyik adatlaphoz kapcsolódik.','Efter varje svar får du veta varför det är rätt, varför de andra alternativen är fel och vilket faktablad frågan hör till.')}</p></header>
+   <div class="home-grid">
+    <div class="card stack"><span class="eyebrow">${u('Ismétlés','Repetition')}</span><span class="big-num">${due.length}</span><p class="small muted">${u('kérdés esedékes ma (hibázott és lejárt kérdések).','frågor att repetera idag (felbesvarade och förfallna).')}</p><button class="btn primary" data-start="ism" ${due.length?'':'disabled'}>${u('Ismétlés indítása','Starta repetition')}</button></div>
+    <div class="card stack"><span class="eyebrow">3D</span><h3>${u('Mi világít?','Vad lyser?')}</h3><p class="small muted">${u('10 kérdés: nevezd meg a 3D-modellen kiemelt struktúrát.','10 frågor: namnge strukturen som är markerad i 3D-modellen.')}</p><button class="btn" data-start="v3d">${u('3D-kvíz indítása','Starta 3D-quiz')}</button></div>
+    <div class="card stack"><span class="eyebrow">${u('Vizsgaszimuláció','Tentasimulering')}</span><h3>${u('10 kérdés, időre','10 frågor på tid')}</h3><p class="small muted">${u('45 másodperc kérdésenként; a magyarázatokat a végén látod.','45 sekunder per fråga; förklaringarna visas i slutet.')}</p><button class="btn" data-start="vizsga">${u('Vizsga indítása','Starta tentan')}</button></div>
+   </div>
+   <section class="card stack"><h2>${lb('Gyakorlás területenként','Övning per område')}</h2>${areaBlocks}</section>`;
 }
 function bindQuizStart(){
   document.querySelectorAll('[data-start]').forEach(b=>b.onclick=()=>{
     const m=b.dataset.start;let ids;
     if(m==='ism')ids=dueList().map(q=>q.id);
     else if(m==='v3d'){store.set('v3d',true);ids=makeV3dQuestions(10)}
+    else if(m==='area'){const a=AREAS.find(x=>x.id===b.dataset.area);ids=shuffle(Q.filter(q=>(MODS[q.topic]?areaOfModule(q.topic):AREAS.find(x=>x.topics.includes(q.topic)))===a)).slice(0,15).map(q=>q.id)}
     else if(m==='vizsga')ids=shuffle(Q).slice(0,10).map(q=>q.id);
     else ids=shuffle(Q.filter(q=>q.topic===b.dataset.topic)).map(q=>q.id);
     quizState=newQuiz(ids,m);render();
@@ -682,7 +755,7 @@ function renderQ(){
     const lk=q.link;
     $('#fb').innerHTML=`<div class="feedback ${ok?'ok':'no'}"><h3>${ok?lb('Helyes válasz','Rätt svar'):lb('Nem ez a helyes válasz','Inte rätt svar')}</h3><div>${bi(q.exp,svq.exp)}</div>
       <div class="row" style="justify-content:space-between"><span class="small muted">${ok?u('Következő ismétlés: ','Nästa repetition om ')+INTERVALS[Math.max(srs[q.id].box-1,0)]+u(' nap múlva',' dagar'):u('Holnap újra előkerül.','Kommer tillbaka i morgon.')}</span>
-      <div class="row">${lk?`<a class="btn ghost" href="${lk[0]}" data-open="${lk[1]}">${u('Tananyag megnyitása','Öppna kursinnehållet')}</a>`:''}<button class="btn primary" id="nextQ">${quizState.i+1<quizState.ids.length?u('Következő kérdés','Nästa fråga'):u('Eredmény','Resultat')}</button></div></div>
+      <div class="row">${lk?`<a class="btn ghost" href="${lk[1]&&SHEETS[lk[1]]?'#a-'+esc(lk[1]):lk[0]}" data-open="${lk[1]}">${u('Tananyag megnyitása','Öppna kursinnehållet')}</a>`:''}<button class="btn primary" id="nextQ">${quizState.i+1<quizState.ids.length?u('Következő kérdés','Nästa fråga'):u('Eredmény','Resultat')}</button></div></div>
       ${!ok?`<div data-needs-ai ${sampleFn?'':'hidden'}><button class="btn" id="explain">${u('Magyarázd el másképp (AI-tanár)','Förklara på ett annat sätt (AI-lärare)')}</button><div class="ans tutor" id="explainOut" hidden style="white-space:pre-wrap"></div></div>`:''}</div>`;
     $('#nextQ').onclick=next;$('#nextQ').focus();
     const op=document.querySelector('[data-open]');if(op)op.onclick=()=>{if(lk[0].startsWith('#modul-')&&SHEETS[lk[1]])modStateFor(lk[0].slice(7)).sheet=lk[1];if(lk[0]==='#vall'&&SHEETS[lk[1]])modState.sheet=lk[1];if(lk[0]==='#agyidegek'&&lk[1])cnSel=lk[1];if(lk[0]==='#plexus'&&SHEETS[lk[1]])plexSel=lk[1]};
@@ -729,7 +802,7 @@ function viewStats(){
   const ok=rs.reduce((a,[,r])=>a+r.ok,0),no=rs.reduce((a,[,r])=>a+r.no,0);
   const topic=Object.entries(TOPICS).map(([k,l])=>{const t=rs.filter(([q])=>q.topic===k);const o=t.reduce((a,[,r])=>a+r.ok,0),w=t.reduce((a,[,r])=>a+r.no,0);return [topicName(k),o+w?Math.round(o/(o+w)*100):null,t.length,Q.filter(q=>q.topic===k).length]});
   const ranked=topic.filter(t=>t[1]!=null).sort((a,b)=>a[1]-b[1]);
-  return `<div class="mod-head plate" data-wm="progressus"><span class="eyebrow">${u('11. fejezet · Személyre szabott tanulás','Kapitel 11 · Personligt lärande')}</span>${H1('Statisztika','Statistik')}
+  return `<div class="mod-head plate" data-wm="progressus">${H1('Haladás','Framsteg','progressus')}<p class="small"><a href="#ki-utvonal">${u('KI-kurzusútvonal (1FY26) →','KI-studieväg (1FY26) →')}</a></p>
    ${srs._example?`<p class="note">${u('Példaadatok láthatók. Az első megválaszolt kérdés után a saját eredményeid jelennek meg.','Exempeldata visas. Efter din första besvarade fråga visas dina egna resultat.')}</p>`:''}</div>
    <div class="kpis">
     <div class="kpi"><span class="eyebrow">${u('Pontosság','Träffsäkerhet')}</span><b>${ok+no?Math.round(ok/(ok+no)*100):0}%</b><span class="small muted">${ok} ${u('helyes','rätt')}, ${no} ${u('hibás','fel')}</span></div>
@@ -751,18 +824,20 @@ function bindStats(){
 }
 
 /* ============================== ROUTER ============================== */
-const VIEWS={modulok:[viewHub],attekintes:[viewHome],szotar:[viewDict,bindDict],vall:[viewShoulder,bindShoulder],plexus:[viewPlexus,bindPlexus],agyidegek:[viewCN,bindCN],'ki-utvonal':[viewKI],kviz:[viewQuiz,bindQuiz],statisztika:[viewStats,bindStats]};
+const VIEWS={tananyag:[viewLibrary,bindLibrary],haladas:[viewStats,bindStats],modulok:[viewHub,bindLibrary],attekintes:[viewHome,bindHome],szotar:[viewDict,bindDict],plexus:[viewPlexus,bindPlexus],agyidegek:[viewCN,bindCN],'ki-utvonal':[viewKI],kviz:[viewQuiz,bindQuiz],statisztika:[viewStats,bindStats]};
 function render(){
   const id=(location.hash||'').slice(1);
-  const modId=id.startsWith('modul-')?id.slice(6):null;
-  const key=VIEWS[id]?id:(modId&&MODS[modId]&&!CUSTOM_MODULE_VIEWS[modId]?id:'attekintes');
-  const view=VIEWS[key]||[()=>viewModule(modId),()=>bindModule(modId)];
+  const modId=id.startsWith('modul-')?id.slice(6):(id==='vall'?'vall':null);
+  const sheetId=id.startsWith('a-')?id.slice(2):null;
+  const key=VIEWS[id]?id:sheetId&&SHEETS[sheetId]?id:(modId&&MODS[modId]&&!CUSTOM_MODULE_VIEWS[modId]?'modul-'+modId:'attekintes');
+  const view=VIEWS[key]||(sheetId?[()=>viewSheet(sheetId),()=>bindSheet(sheetId)]:[()=>viewModule(modId),()=>bindModule(modId)]);
   if(key!=='kviz')clearInterval(timerInt);
   // an answered question is finished: move on instead of showing it locked
   if(key==='kviz'&&quizState&&quizState.answered){quizState.i++;quizState.answered=false;quizState.order=null;quizState.matchOpts=null}
   renderNav(key);
   $('#view').innerHTML=`<div class="lang-mobile"><div class="seg">${langSwitch()}</div></div>`+view[0]();
   if(view[1])view[1]();
+  bindSearch($('#gsearch'));
 }
 window.addEventListener('hashchange',()=>{if(TERMS){render();window.scrollTo(0,0)}});
 
@@ -868,6 +943,7 @@ async function boot(){
     const r=await fetch('content.json?v='+encodeURIComponent(v));
     if(!r.ok)throw new Error('HTTP '+r.status);
     hydrate(await r.json());
+    buildSearch();
     render();
   }catch(e){
     $('#view').innerHTML=`<div class="card stack"><h2>${u('A tananyag nem töltődött be','Kursinnehållet kunde inte läsas in')}</h2><p class="muted">${u('Ellenőrizd az internetkapcsolatot, majd töltsd újra az oldalt. Ha az alkalmazás már egyszer betöltődött, offline is működik.','Kontrollera internetanslutningen och ladda om sidan. Om appen har laddats en gång fungerar den även offline.')}</p><p class="small muted">${esc(String(e.message||e))}</p></div>`;
@@ -957,8 +1033,8 @@ async function mount3d(root,key){
     box.addEventListener('v3d-pick',e=>{
       const d=e.detail,out=panel.querySelector('.v3d-pick');
       if(!d){out.textContent=u('Nincs kijelölt rész.','Ingen del vald.');return}
-      if(d.kind==='muscle'&&SHEETS[d.key]){const t=SHEETS[d.key];out.innerHTML=`<b class="la">${esc(t.la)}</b> · ${esc(lang==='sv'?t.sv:t.hu)}${d.key!==key?` · <a href="#${moduleRoute(STRUCT_MODULE[d.key])}" data-open-sheet="${esc(d.key)}">${u('Adatlap','Faktablad')}</a>`:''}`;
-        const a=out.querySelector('[data-open-sheet]');if(a)a.onclick=()=>openSheet(d.key);}
+      if(d.kind==='muscle'&&SHEETS[d.key]){const t=SHEETS[d.key];out.innerHTML=`<b class="la">${esc(t.la)}</b> · ${esc(lang==='sv'?t.sv:t.hu)}${d.key!==key?` · <a href="#a-${esc(d.key)}">${u('Adatlap','Faktablad')}</a>`:''}`;
+}
       else out.innerHTML=`<b class="la">${esc(boneLatin(d.key))}</b>`;
     });
   }catch(err){
@@ -967,10 +1043,7 @@ async function mount3d(root,key){
   }
 }
 // open a structure's datasheet in whichever module page shows it
-function openSheet(id){
-  const mid=STRUCT_MODULE[id];
-  if(mid==='vall')modState.sheet=id;else if(mid==='plexus')plexSel=id;else modStateFor(mid).sheet=id;
-}
+function openSheet(id){location.hash='a-'+id}
 
 /* ============================== PROGRESS TRANSFER ==============================
    Moves quiz progress and favourites between devices as a JSON file until
