@@ -122,6 +122,27 @@
           }
         },
         {
+          "view": "modul-gerinc",
+          "label": {
+            "hu": "Gerinc és hát modul",
+            "sv": "Modul: ryggrad och rygg"
+          }
+        },
+        {
+          "view": "modul-torzs",
+          "label": {
+            "hu": "Mellkas, has és medence modul",
+            "sv": "Modul: bröstkorg, buk och bäcken"
+          }
+        },
+        {
+          "view": "modul-fej-nyak",
+          "label": {
+            "hu": "Fej és nyak modul",
+            "sv": "Modul: huvud och hals"
+          }
+        },
+        {
           "view": "szotar",
           "label": {
             "hu": "Szótár",

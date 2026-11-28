@@ -809,8 +809,18 @@ const BONE_LA={scapula:'scapula',clavicle:'clavicula',humerus:'humerus',radius:'
   mtfirst:'os metatarsi I',mtsecond:'os metatarsi II',mtthird:'os metatarsi III',mtfourth:'os metatarsi IV',mtfifth:'os metatarsi V'};
 const TOE_LA={big:'hallucis',second:'digiti II pedis',third:'digiti III pedis',fourth:'digiti IV pedis',little:'digiti minimi pedis'};
 const FINGER_LA={thumb:'pollicis',index:'indicis',middle:'digiti medii',ring:'digiti anularis',little:'digiti minimi'};
+const SKULL_LA={'occipital-bone':'os occipitale','temporal-bone':'os temporale','parietal-bone':'os parietale','frontal-bone':'os frontale','sphenoid-bone':'os sphenoidale',
+  maxilla:'maxilla','zygomatic-bone':'os zygomaticum','nasal-bone':'os nasale',mandible:'mandibula','hyoid-bone':'os hyoideum',atlas:'atlas (C1)',axis:'axis (C2)',
+  manubrium:'manubrium sterni','body-of-sternum':'corpus sterni'};
+const ORD={first:1,second:2,third:3,fourth:4,fifth:5,sixth:6,seventh:7,eighth:8,ninth:9,tenth:10,eleventh:11,twelfth:12};
+const ROMAN_N=['','I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'];
 function boneLatin(k){
   if(BONE_LA[k])return BONE_LA[k];
+  if(SKULL_LA[k])return SKULL_LA[k];
+  let m=k.match(/^([ctl])-(\w+)$/);
+  if(m)return `vertebra ${({c:'cervicalis',t:'thoracica',l:'lumbalis'})[m[1]]} ${ROMAN_N[ORD[m[2]]]} (${m[1].toUpperCase()}${ORD[m[2]]})`;
+  m=k.match(/^rib-(\w+)$/);if(m)return `costa ${ROMAN_N[ORD[m[1]]]}`;
+  m=k.match(/^disc-([ctl])-(\w+)$/);if(m)return `discus intervertebralis (${m[1].toUpperCase()}${ORD[m[2]]})`;
   const [ph,f,toe]=k.split('-');const pl=({proximal:'proximalis',middle:'media',distal:'distalis'})[ph];
   return `phalanx ${pl} ${toe==='toe'?TOE_LA[f]:FINGER_LA[f]||''}`;
 }
@@ -844,7 +854,7 @@ async function mount3d(root,key){
   }
   box.innerHTML=`<p class="muted small v3d-intro">${u('3D-modell betöltése…','Läser in 3D-modell…')}</p>`;
   try{
-    viewerMod=viewerMod||await import(new URL('js/viewer3d.js',document.baseURI).href);
+    viewerMod=viewerMod||await import(new URL('js/viewer3d.js?v='+encodeURIComponent((document.querySelector('meta[name=build]')||{}).content||'dev'),document.baseURI).href);
     if(token!==viewerToken||!document.body.contains(box))return;
     const v=await viewerMod.mountViewer(box,{modelId:m.id,structure:key});
     if(token!==viewerToken){v.dispose();return}

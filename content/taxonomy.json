@@ -73,6 +73,18 @@
     "labfej": {
       "hu": "Lábfej",
       "sv": "Fot"
+    },
+    "gerinc": {
+      "hu": "Gerinc és hát",
+      "sv": "Ryggrad och rygg"
+    },
+    "torzs": {
+      "hu": "Mellkas, has és medence",
+      "sv": "Bröstkorg, buk och bäcken"
+    },
+    "fej-nyak": {
+      "hu": "Fej és nyak",
+      "sv": "Huvud och hals"
     }
   },
   "regions": {

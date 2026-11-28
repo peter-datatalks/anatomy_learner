@@ -97,16 +97,26 @@ export async function mountViewer(el, { modelId = 'upper-limb', structure = null
     render();
   }
 
-  function frame(keys) {
+  const modelBox = new THREE.Box3();
+  Object.values(meshes).forEach(m => modelBox.union(m.geometry.boundingBox));
+
+  // auto: look from whichever body surface (front, -y / back, +y in BodyParts3D) is nearer to the
+  // selection, and keep the camera outside the whole model so it never ends up inside the ribs.
+  function frame(keys, auto = false) {
     const box = new THREE.Box3();
     (keys.length ? keys : Object.keys(meshes)).forEach(k => meshes[k] && box.union(meshes[k].geometry.boundingBox));
     const c = box.getCenter(new THREE.Vector3()), size = box.getSize(new THREE.Vector3()).length();
     const dist = Math.max(size, 60) / (2 * Math.tan((camera.fov * Math.PI) / 360)) * 1.45;
     controls.target.copy(c);
     const dir = camera.position.clone().sub(c);
-    if (dir.lengthSq() < 1) dir.set(0, -1, 0.15); // first view: from the front
-    camera.position.copy(c).add(dir.normalize().multiplyScalar(dist));
-    camera.near = dist / 100; camera.far = dist * 20;
+    let d = dist;
+    if (auto || dir.lengthSq() < 1) {
+      const back = keys.length > 0 && (modelBox.max.y - c.y) < (c.y - modelBox.min.y);
+      dir.set(0, back ? 1 : -1, 0.15);
+      d = Math.max(dist, (back ? modelBox.max.y - c.y : c.y - modelBox.min.y) + 60);
+    }
+    camera.position.copy(c).add(dir.normalize().multiplyScalar(d));
+    camera.near = Math.max(d / 200, 1); camera.far = d * 20;
     camera.updateProjectionMatrix();
     controls.update();
   }
@@ -146,11 +156,11 @@ export async function mountViewer(el, { modelId = 'upper-limb', structure = null
     highlight(structureId) {
       current = structureId && manifest.structures[structureId] ? structureId : null;
       apply();
-      frame(current ? manifest.structures[current] : []);
+      frame(current ? manifest.structures[current] : [], true);
       render();
     },
     setLayer(kind, visible) { layers[kind] = visible; apply(); },
-    resetView() { camera.position.set(0, 0, 0); frame(current ? manifest.structures[current] : []); render(); },
+    resetView() { frame(current ? manifest.structures[current] : [], true); render(); },
     has: id => !!manifest.structures[id],
     source: manifest.source,
     dispose() { ro.disconnect(); controls.dispose(); renderer.dispose(); el.replaceChildren(); }

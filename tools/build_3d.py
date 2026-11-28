@@ -37,6 +37,43 @@ def parse_obj(text):
     return verts, faces
 
 
+MAX_TRIANGLES_PER_PART = 6000  # denser parts are simplified (vertex clustering) to keep downloads small
+
+
+def simplify(verts, faces, target):
+    """Vertex clustering: snap vertices to a grid, merge each cell into its mean, drop collapsed
+    triangles. The grid grows until the part fits the triangle budget."""
+    if len(faces) <= target:
+        return verts, faces
+    xs, ys, zs = zip(*verts)
+    size = max(max(xs) - min(xs), max(ys) - min(ys), max(zs) - min(zs))
+    cell = size / 400
+    while True:
+        cells, remap, sums = {}, [], []
+        for x, y, z in verts:
+            k = (int(x // cell), int(y // cell), int(z // cell))
+            if k not in cells:
+                cells[k] = len(sums)
+                sums.append([0.0, 0.0, 0.0, 0])
+            i = cells[k]
+            sm = sums[i]
+            sm[0] += x; sm[1] += y; sm[2] += z; sm[3] += 1
+            remap.append(i)
+        seen, out = set(), []
+        for a, b, c in faces:
+            a, b, c = remap[a], remap[b], remap[c]
+            if a == b or b == c or a == c:
+                continue
+            key = tuple(sorted((a, b, c)))
+            if key in seen:
+                continue
+            seen.add(key)
+            out.append((a, b, c))
+        if len(out) <= target:
+            return [(sx / n, sy / n, sz / n) for sx, sy, sz, n in sums], out
+        cell *= 1.25
+
+
 def main():
     zpath = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else SRC / 'isa_BP3D_4.0_obj_99.zip'
     files_by_name = collections.defaultdict(list)
@@ -65,6 +102,7 @@ def main():
                     faces += [(a + base, b + base, c + base) for a, b, c in f]
             if not faces:
                 sys.exit(f'no geometry for {key}')
+            verts, faces = simplify(verts, faces, MAX_TRIANGLES_PER_PART)
             for x, y, z in verts:
                 lo = [min(lo[0], x), min(lo[1], y), min(lo[2], z)]
                 hi = [max(hi[0], x), max(hi[1], y), max(hi[2], z)]

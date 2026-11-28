@@ -9,7 +9,7 @@
  ],
  "bboxMax": [
   301.25,
-  5.26406,
+  4.915709333333334,
   1355.44
  ],
  "source": {
@@ -25,10 +25,10 @@
   {
    "key": "scapula",
    "kind": "bone",
-   "vertexCount": 13118,
-   "indexCount": 78516,
+   "vertexCount": 2068,
+   "indexCount": 13392,
    "positionOffset": 0,
-   "indexOffset": 78708,
+   "indexOffset": 12408,
    "indexType": "uint16"
   },
   {
@@ -36,8 +36,8 @@
    "kind": "bone",
    "vertexCount": 583,
    "indexCount": 3438,
-   "positionOffset": 235740,
-   "indexOffset": 239240,
+   "positionOffset": 39192,
+   "indexOffset": 42692,
    "indexType": "uint16"
   },
   {
@@ -45,8 +45,8 @@
    "kind": "bone",
    "vertexCount": 2233,
    "indexCount": 11352,
-   "positionOffset": 246116,
-   "indexOffset": 259516,
+   "positionOffset": 49568,
+   "indexOffset": 62968,
    "indexType": "uint16"
   },
   {
@@ -54,8 +54,8 @@
    "kind": "bone",
    "vertexCount": 388,
    "indexCount": 2016,
-   "positionOffset": 282220,
-   "indexOffset": 284548,
+   "positionOffset": 85672,
+   "indexOffset": 88000,
    "indexType": "uint16"
   },
   {
@@ -63,8 +63,8 @@
    "kind": "bone",
    "vertexCount": 500,
    "indexCount": 2502,
-   "positionOffset": 288580,
-   "indexOffset": 291580,
+   "positionOffset": 92032,
+   "indexOffset": 95032,
    "indexType": "uint16"
   },
   {
@@ -72,8 +72,8 @@
    "kind": "bone",
    "vertexCount": 195,
    "indexCount": 966,
-   "positionOffset": 296584,
-   "indexOffset": 297756,
+   "positionOffset": 100036,
+   "indexOffset": 101208,
    "indexType": "uint16"
   },
   {
@@ -81,8 +81,8 @@
    "kind": "bone",
    "vertexCount": 196,
    "indexCount": 996,
-   "positionOffset": 299688,
-   "indexOffset": 300864,
+   "positionOffset": 103140,
+   "indexOffset": 104316,
    "indexType": "uint16"
   },
   {
@@ -90,8 +90,8 @@
    "kind": "bone",
    "vertexCount": 139,
    "indexCount": 510,
-   "positionOffset": 302856,
-   "indexOffset": 303692,
+   "positionOffset": 106308,
+   "indexOffset": 107144,
    "indexType": "uint16"
   },
   {
@@ -99,8 +99,8 @@
    "kind": "bone",
    "vertexCount": 110,
    "indexCount": 570,
-   "positionOffset": 304712,
-   "indexOffset": 305372,
+   "positionOffset": 108164,
+   "indexOffset": 108824,
    "indexType": "uint16"
   },
   {
@@ -108,8 +108,8 @@
    "kind": "bone",
    "vertexCount": 277,
    "indexCount": 1302,
-   "positionOffset": 306512,
-   "indexOffset": 308176,
+   "positionOffset": 109964,
+   "indexOffset": 111628,
    "indexType": "uint16"
   },
   {
@@ -117,8 +117,8 @@
    "kind": "bone",
    "vertexCount": 271,
    "indexCount": 1080,
-   "positionOffset": 310780,
-   "indexOffset": 312408,
+   "positionOffset": 114232,
+   "indexOffset": 115860,
    "indexType": "uint16"
   },
   {
@@ -126,8 +126,8 @@
    "kind": "bone",
    "vertexCount": 256,
    "indexCount": 1284,
-   "positionOffset": 314568,
-   "indexOffset": 316104,
+   "positionOffset": 118020,
+   "indexOffset": 119556,
    "indexType": "uint16"
   },
   {
@@ -135,8 +135,8 @@
    "kind": "bone",
    "vertexCount": 335,
    "indexCount": 1566,
-   "positionOffset": 318672,
-   "indexOffset": 320684,
+   "positionOffset": 122124,
+   "indexOffset": 124136,
    "indexType": "uint16"
   },
   {
@@ -144,8 +144,8 @@
    "kind": "bone",
    "vertexCount": 307,
    "indexCount": 1698,
-   "positionOffset": 323816,
-   "indexOffset": 325660,
+   "positionOffset": 127268,
+   "indexOffset": 129112,
    "indexType": "uint16"
   },
   {
@@ -153,8 +153,8 @@
    "kind": "bone",
    "vertexCount": 418,
    "indexCount": 2244,
-   "positionOffset": 329056,
-   "indexOffset": 331564,
+   "positionOffset": 132508,
+   "indexOffset": 135016,
    "indexType": "uint16"
   },
   {
@@ -162,8 +162,8 @@
    "kind": "bone",
    "vertexCount": 404,
    "indexCount": 2106,
-   "positionOffset": 336052,
-   "indexOffset": 338476,
+   "positionOffset": 139504,
+   "indexOffset": 141928,
    "indexType": "uint16"
   },
   {
@@ -171,8 +171,8 @@
    "kind": "bone",
    "vertexCount": 340,
    "indexCount": 1608,
-   "positionOffset": 342688,
-   "indexOffset": 344728,
+   "positionOffset": 146140,
+   "indexOffset": 148180,
    "indexType": "uint16"
   },
   {
@@ -180,8 +180,8 @@
    "kind": "bone",
    "vertexCount": 279,
    "indexCount": 1518,
-   "positionOffset": 347944,
-   "indexOffset": 349620,
+   "positionOffset": 151396,
+   "indexOffset": 153072,
    "indexType": "uint16"
   },
   {
@@ -189,8 +189,8 @@
    "kind": "bone",
    "vertexCount": 197,
    "indexCount": 954,
-   "positionOffset": 352656,
-   "indexOffset": 353840,
+   "positionOffset": 156108,
+   "indexOffset": 157292,
    "indexType": "uint16"
   },
   {
@@ -198,8 +198,8 @@
    "kind": "bone",
    "vertexCount": 187,
    "indexCount": 720,
-   "positionOffset": 355748,
-   "indexOffset": 356872,
+   "positionOffset": 159200,
+   "indexOffset": 160324,
    "indexType": "uint16"
   },
   {
@@ -207,8 +207,8 @@
    "kind": "bone",
    "vertexCount": 226,
    "indexCount": 1158,
-   "positionOffset": 358312,
-   "indexOffset": 359668,
+   "positionOffset": 161764,
+   "indexOffset": 163120,
    "indexType": "uint16"
   },
   {
@@ -216,8 +216,8 @@
    "kind": "bone",
    "vertexCount": 190,
    "indexCount": 792,
-   "positionOffset": 361984,
-   "indexOffset": 363124,
+   "positionOffset": 165436,
+   "indexOffset": 166576,
    "indexType": "uint16"
   },
   {
@@ -225,8 +225,8 @@
    "kind": "bone",
    "vertexCount": 188,
    "indexCount": 630,
-   "positionOffset": 364708,
-   "indexOffset": 365836,
+   "positionOffset": 168160,
+   "indexOffset": 169288,
    "indexType": "uint16"
   },
   {
@@ -234,8 +234,8 @@
    "kind": "bone",
    "vertexCount": 271,
    "indexCount": 1374,
-   "positionOffset": 367096,
-   "indexOffset": 368724,
+   "positionOffset": 170548,
+   "indexOffset": 172176,
    "indexType": "uint16"
   },
   {
@@ -243,8 +243,8 @@
    "kind": "bone",
    "vertexCount": 227,
    "indexCount": 1026,
-   "positionOffset": 371472,
-   "indexOffset": 372836,
+   "positionOffset": 174924,
+   "indexOffset": 176288,
    "indexType": "uint16"
   },
   {
@@ -252,8 +252,8 @@
    "kind": "bone",
    "vertexCount": 143,
    "indexCount": 522,
-   "positionOffset": 374888,
-   "indexOffset": 375748,
+   "positionOffset": 178340,
+   "indexOffset": 179200,
    "indexType": "uint16"
   },
   {
@@ -261,8 +261,8 @@
    "kind": "bone",
    "vertexCount": 209,
    "indexCount": 1128,
-   "positionOffset": 376792,
-   "indexOffset": 378048,
+   "positionOffset": 180244,
+   "indexOffset": 181500,
    "indexType": "uint16"
   },
   {
@@ -270,8 +270,8 @@
    "kind": "bone",
    "vertexCount": 219,
    "indexCount": 948,
-   "positionOffset": 380304,
-   "indexOffset": 381620,
+   "positionOffset": 183756,
+   "indexOffset": 185072,
    "indexType": "uint16"
   },
   {
@@ -279,8 +279,8 @@
    "kind": "bone",
    "vertexCount": 114,
    "indexCount": 336,
-   "positionOffset": 383516,
-   "indexOffset": 384200,
+   "positionOffset": 186968,
+   "indexOffset": 187652,
    "indexType": "uint16"
   },
   {
@@ -288,8 +288,8 @@
    "kind": "bone",
    "vertexCount": 187,
    "indexCount": 942,
-   "positionOffset": 384872,
-   "indexOffset": 385996,
+   "positionOffset": 188324,
+   "indexOffset": 189448,
    "indexType": "uint16"
   },
   {
@@ -297,8 +297,8 @@
    "kind": "bone",
    "vertexCount": 169,
    "indexCount": 624,
-   "positionOffset": 387880,
-   "indexOffset": 388896,
+   "positionOffset": 191332,
+   "indexOffset": 192348,
    "indexType": "uint16"
   },
   {
@@ -306,8 +306,8 @@
    "kind": "bone",
    "vertexCount": 140,
    "indexCount": 564,
-   "positionOffset": 390144,
-   "indexOffset": 390984,
+   "positionOffset": 193596,
+   "indexOffset": 194436,
    "indexType": "uint16"
   },
   {
@@ -315,8 +315,8 @@
    "kind": "muscle",
    "vertexCount": 5173,
    "indexCount": 16218,
-   "positionOffset": 392112,
-   "indexOffset": 423152,
+   "positionOffset": 195564,
+   "indexOffset": 226604,
    "indexType": "uint16"
   },
   {
@@ -324,8 +324,8 @@
    "kind": "muscle",
    "vertexCount": 843,
    "indexCount": 2634,
-   "positionOffset": 455588,
-   "indexOffset": 460648,
+   "positionOffset": 259040,
+   "indexOffset": 264100,
    "indexType": "uint16"
   },
   {
@@ -333,8 +333,8 @@
    "kind": "muscle",
    "vertexCount": 743,
    "indexCount": 2598,
-   "positionOffset": 465916,
-   "indexOffset": 470376,
+   "positionOffset": 269368,
+   "indexOffset": 273828,
    "indexType": "uint16"
   },
   {
@@ -342,8 +342,8 @@
    "kind": "muscle",
    "vertexCount": 392,
    "indexCount": 1518,
-   "positionOffset": 475572,
-   "indexOffset": 477924,
+   "positionOffset": 279024,
+   "indexOffset": 281376,
    "indexType": "uint16"
   },
   {
@@ -351,17 +351,17 @@
    "kind": "muscle",
    "vertexCount": 2775,
    "indexCount": 6276,
-   "positionOffset": 480960,
-   "indexOffset": 497612,
+   "positionOffset": 284412,
+   "indexOffset": 301064,
    "indexType": "uint16"
   },
   {
    "key": "m.serratus-anterior",
    "kind": "muscle",
-   "vertexCount": 28465,
-   "indexCount": 147636,
-   "positionOffset": 510164,
-   "indexOffset": 680956,
+   "vertexCount": 1681,
+   "indexCount": 12813,
+   "positionOffset": 313616,
+   "indexOffset": 323704,
    "indexType": "uint16"
   },
   {
@@ -369,8 +369,8 @@
    "kind": "muscle",
    "vertexCount": 2792,
    "indexCount": 9846,
-   "positionOffset": 976228,
-   "indexOffset": 992980,
+   "positionOffset": 349332,
+   "indexOffset": 366084,
    "indexType": "uint16"
   },
   {
@@ -378,8 +378,8 @@
    "kind": "muscle",
    "vertexCount": 1266,
    "indexCount": 5238,
-   "positionOffset": 1012672,
-   "indexOffset": 1020268,
+   "positionOffset": 385776,
+   "indexOffset": 393372,
    "indexType": "uint16"
   },
   {
@@ -387,8 +387,8 @@
    "kind": "muscle",
    "vertexCount": 451,
    "indexCount": 1332,
-   "positionOffset": 1030744,
-   "indexOffset": 1033452,
+   "positionOffset": 403848,
+   "indexOffset": 406556,
    "indexType": "uint16"
   },
   {
@@ -396,8 +396,8 @@
    "kind": "muscle",
    "vertexCount": 3403,
    "indexCount": 15078,
-   "positionOffset": 1036116,
-   "indexOffset": 1056536,
+   "positionOffset": 409220,
+   "indexOffset": 429640,
    "indexType": "uint16"
   },
   {
@@ -405,8 +405,8 @@
    "kind": "muscle",
    "vertexCount": 1105,
    "indexCount": 3834,
-   "positionOffset": 1086692,
-   "indexOffset": 1093324,
+   "positionOffset": 459796,
+   "indexOffset": 466428,
    "indexType": "uint16"
   },
   {
@@ -414,8 +414,8 @@
    "kind": "muscle",
    "vertexCount": 2379,
    "indexCount": 8658,
-   "positionOffset": 1100992,
-   "indexOffset": 1115268,
+   "positionOffset": 474096,
+   "indexOffset": 488372,
    "indexType": "uint16"
   },
   {
@@ -423,8 +423,8 @@
    "kind": "muscle",
    "vertexCount": 819,
    "indexCount": 3444,
-   "positionOffset": 1132584,
-   "indexOffset": 1137500,
+   "positionOffset": 505688,
+   "indexOffset": 510604,
    "indexType": "uint16"
   },
   {
@@ -432,8 +432,8 @@
    "kind": "muscle",
    "vertexCount": 4471,
    "indexCount": 14904,
-   "positionOffset": 1144388,
-   "indexOffset": 1171216,
+   "positionOffset": 517492,
+   "indexOffset": 544320,
    "indexType": "uint16"
   },
   {
@@ -441,17 +441,17 @@
    "kind": "muscle",
    "vertexCount": 3602,
    "indexCount": 12582,
-   "positionOffset": 1201024,
-   "indexOffset": 1222636,
+   "positionOffset": 574128,
+   "indexOffset": 595740,
    "indexType": "uint16"
   },
   {
    "key": "m.flexor-digitorum-superficialis",
    "kind": "muscle",
-   "vertexCount": 6745,
-   "indexCount": 28692,
-   "positionOffset": 1247800,
-   "indexOffset": 1288272,
+   "vertexCount": 2676,
+   "indexCount": 16776,
+   "positionOffset": 620904,
+   "indexOffset": 636960,
    "indexType": "uint16"
   },
   {
@@ -459,8 +459,8 @@
    "kind": "muscle",
    "vertexCount": 3857,
    "indexCount": 14514,
-   "positionOffset": 1345656,
-   "indexOffset": 1368800,
+   "positionOffset": 670512,
+   "indexOffset": 693656,
    "indexType": "uint16"
   },
   {
@@ -468,8 +468,8 @@
    "kind": "muscle",
    "vertexCount": 1781,
    "indexCount": 4326,
-   "positionOffset": 1397828,
-   "indexOffset": 1408516,
+   "positionOffset": 722684,
+   "indexOffset": 733372,
    "indexType": "uint16"
   },
   {
@@ -477,8 +477,8 @@
    "kind": "muscle",
    "vertexCount": 2257,
    "indexCount": 5514,
-   "positionOffset": 1417168,
-   "indexOffset": 1430712,
+   "positionOffset": 742024,
+   "indexOffset": 755568,
    "indexType": "uint16"
   },
   {
@@ -486,8 +486,8 @@
    "kind": "muscle",
    "vertexCount": 3270,
    "indexCount": 14622,
-   "positionOffset": 1441740,
-   "indexOffset": 1461360,
+   "positionOffset": 766596,
+   "indexOffset": 786216,
    "indexType": "uint16"
   },
   {
@@ -495,8 +495,8 @@
    "kind": "muscle",
    "vertexCount": 1696,
    "indexCount": 7422,
-   "positionOffset": 1490604,
-   "indexOffset": 1500780,
+   "positionOffset": 815460,
+   "indexOffset": 825636,
    "indexType": "uint16"
   },
   {
@@ -504,8 +504,8 @@
    "kind": "muscle",
    "vertexCount": 1564,
    "indexCount": 6294,
-   "positionOffset": 1515624,
-   "indexOffset": 1525008,
+   "positionOffset": 840480,
+   "indexOffset": 849864,
    "indexType": "uint16"
   },
   {
@@ -513,8 +513,8 @@
    "kind": "muscle",
    "vertexCount": 3355,
    "indexCount": 12882,
-   "positionOffset": 1537596,
-   "indexOffset": 1557728,
+   "positionOffset": 862452,
+   "indexOffset": 882584,
    "indexType": "uint16"
   },
   {
@@ -522,8 +522,8 @@
    "kind": "muscle",
    "vertexCount": 1014,
    "indexCount": 4302,
-   "positionOffset": 1583492,
-   "indexOffset": 1589576,
+   "positionOffset": 908348,
+   "indexOffset": 914432,
    "indexType": "uint16"
   },
   {
@@ -531,8 +531,8 @@
    "kind": "muscle",
    "vertexCount": 4089,
    "indexCount": 10182,
-   "positionOffset": 1598180,
-   "indexOffset": 1622716,
+   "positionOffset": 923036,
+   "indexOffset": 947572,
    "indexType": "uint16"
   },
   {
@@ -540,8 +540,8 @@
    "kind": "muscle",
    "vertexCount": 2368,
    "indexCount": 9330,
-   "positionOffset": 1643080,
-   "indexOffset": 1657288,
+   "positionOffset": 967936,
+   "indexOffset": 982144,
    "indexType": "uint16"
   },
   {
@@ -549,8 +549,8 @@
    "kind": "muscle",
    "vertexCount": 1439,
    "indexCount": 5622,
-   "positionOffset": 1675948,
-   "indexOffset": 1684584,
+   "positionOffset": 1000804,
+   "indexOffset": 1009440,
    "indexType": "uint16"
   },
   {
@@ -558,8 +558,8 @@
    "kind": "muscle",
    "vertexCount": 846,
    "indexCount": 2994,
-   "positionOffset": 1695828,
-   "indexOffset": 1700904,
+   "positionOffset": 1020684,
+   "indexOffset": 1025760,
    "indexType": "uint16"
   },
   {
@@ -567,8 +567,8 @@
    "kind": "muscle",
    "vertexCount": 1177,
    "indexCount": 3978,
-   "positionOffset": 1706892,
-   "indexOffset": 1713956,
+   "positionOffset": 1031748,
+   "indexOffset": 1038812,
    "indexType": "uint16"
   },
   {
@@ -576,8 +576,8 @@
    "kind": "muscle",
    "vertexCount": 690,
    "indexCount": 2160,
-   "positionOffset": 1721912,
-   "indexOffset": 1726052,
+   "positionOffset": 1046768,
+   "indexOffset": 1050908,
    "indexType": "uint16"
   },
   {
@@ -585,8 +585,8 @@
    "kind": "muscle",
    "vertexCount": 713,
    "indexCount": 2232,
-   "positionOffset": 1730372,
-   "indexOffset": 1734652,
+   "positionOffset": 1055228,
+   "indexOffset": 1059508,
    "indexType": "uint16"
   },
   {
@@ -594,8 +594,8 @@
    "kind": "muscle",
    "vertexCount": 735,
    "indexCount": 2142,
-   "positionOffset": 1739116,
-   "indexOffset": 1743528,
+   "positionOffset": 1063972,
+   "indexOffset": 1068384,
    "indexType": "uint16"
   },
   {
@@ -603,8 +603,8 @@
    "kind": "muscle",
    "vertexCount": 1015,
    "indexCount": 2868,
-   "positionOffset": 1747812,
-   "indexOffset": 1753904,
+   "positionOffset": 1072668,
+   "indexOffset": 1078760,
    "indexType": "uint16"
   },
   {
@@ -612,8 +612,8 @@
    "kind": "muscle",
    "vertexCount": 1379,
    "indexCount": 4236,
-   "positionOffset": 1759640,
-   "indexOffset": 1767916,
+   "positionOffset": 1084496,
+   "indexOffset": 1092772,
    "indexType": "uint16"
   },
   {
@@ -621,8 +621,8 @@
    "kind": "muscle",
    "vertexCount": 625,
    "indexCount": 1524,
-   "positionOffset": 1776388,
-   "indexOffset": 1780140,
+   "positionOffset": 1101244,
+   "indexOffset": 1104996,
    "indexType": "uint16"
   },
   {
@@ -630,8 +630,8 @@
    "kind": "muscle",
    "vertexCount": 312,
    "indexCount": 984,
-   "positionOffset": 1783188,
-   "indexOffset": 1785060,
+   "positionOffset": 1108044,
+   "indexOffset": 1109916,
    "indexType": "uint16"
   },
   {
@@ -639,8 +639,8 @@
    "kind": "muscle",
    "vertexCount": 626,
    "indexCount": 1452,
-   "positionOffset": 1787028,
-   "indexOffset": 1790784,
+   "positionOffset": 1111884,
+   "indexOffset": 1115640,
    "indexType": "uint16"
   },
   {
@@ -648,8 +648,8 @@
    "kind": "muscle",
    "vertexCount": 3008,
    "indexCount": 8004,
-   "positionOffset": 1793688,
-   "indexOffset": 1811736,
+   "positionOffset": 1118544,
+   "indexOffset": 1136592,
    "indexType": "uint16"
   },
   {
@@ -657,8 +657,8 @@
    "kind": "muscle",
    "vertexCount": 3762,
    "indexCount": 7854,
-   "positionOffset": 1827744,
-   "indexOffset": 1850316,
+   "positionOffset": 1152600,
+   "indexOffset": 1175172,
    "indexType": "uint16"
   },
   {
@@ -666,8 +666,8 @@
    "kind": "muscle",
    "vertexCount": 1239,
    "indexCount": 2898,
-   "positionOffset": 1866024,
-   "indexOffset": 1873460,
+   "positionOffset": 1190880,
+   "indexOffset": 1198316,
    "indexType": "uint16"
   }
  ],

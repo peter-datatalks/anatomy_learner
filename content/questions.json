@@ -9007,6 +9007,3369 @@
         "by": null,
         "date": null
       }
+    },
+    {
+      "id": "gr1",
+      "topic": "gerinc",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy 40 éves betegnél MRI posterolateralis porckorong-sérvet mutat az L4/L5 szinten. Melyik ideggyök érintett a legvalószínűbben?",
+        "sv": "En 40-årig patient har enligt MR ett posterolateralt diskbråck i nivå L4/L5. Vilken nervrot påverkas mest sannolikt?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "L4",
+            "sv": "L4"
+          },
+          "whyWrong": {
+            "hu": "Az L4 gyök az L4/L5 szinten már a foramenben lép ki, a posterolateralis sérv alatta, a recessus lateralisban éri az áthaladó gyököt. L4-et inkább a ritkább foraminalis sérv nyomja.",
+            "sv": "Roten L4 går vid nivå L4/L5 redan ut genom foramen, och det posterolaterala bråcket träffar den passerande roten i recessus lateralis. L4 påverkas snarare av det ovanligare foraminala bråcket."
+          }
+        },
+        {
+          "text": {
+            "hu": "L5",
+            "sv": "L5"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "S1",
+            "sv": "S1"
+          },
+          "whyWrong": {
+            "hu": "Az S1 gyököt jellemzően az L5/S1 sérv nyomja.",
+            "sv": "Roten S1 påverkas typiskt av ett diskbråck i nivå L5/S1."
+          }
+        },
+        {
+          "text": {
+            "hu": "L3",
+            "sv": "L3"
+          },
+          "whyWrong": {
+            "hu": "Az L3 gyök két szinttel feljebb lép ki (L3/L4 foramen); az L4/L5 sérv nem éri el.",
+            "sv": "Roten L3 går ut två nivåer högre (foramen L3/L4); ett bråck i L4/L5 når den inte."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "Az ágyéki szakaszon a lig. longitudinale posterius keskeny, ezért a sérv többnyire posterolateralisan türemkedik, és az adott szinten lefelé áthaladó gyököt nyomja: L4/L5 → L5, L5/S1 → S1. Az L5 gyök érintettségére a nagylábujj-extensio (m. extensor hallucis longus) gyengesége és a lábhát zsibbadása utal.",
+        "sv": "I ländryggen är lig. longitudinale posterius smalt, därför buktar diskbråck oftast ut posterolateralt och trycker på den rot som passerar nedåt i nivån: L4/L5 → L5, L5/S1 → S1. Påverkan på roten L5 visar sig som svag extension av stortån (m. extensor hallucis longus) och domning på fotryggen."
+      },
+      "link": {
+        "view": "modul-gerinc",
+        "item": "art.columna-lumbalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "gr2",
+      "topic": "gerinc",
+      "type": "mc",
+      "prompt": {
+        "hu": "A beteg nem tud a jobb lábán lábujjhegyre állni, a jobb Achilles-reflex csökkent, és a talp laterális szélén zsibbadást érez. Melyik porckorong-szint sérve illik ehhez a leginkább?",
+        "sv": "Patienten kan inte stå på tå på höger ben, höger hälsenereflex är nedsatt och hen har domningar längs fotens laterala kant. Vilken disknivå stämmer bäst med detta?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "L3/L4",
+            "sv": "L3/L4"
+          },
+          "whyWrong": {
+            "hu": "Az L3/L4 sérv jellemzően az L4 gyököt nyomja: gyenge térdfeszítés, csökkent patellareflex, a lábszár mediális oldalának zsibbadása.",
+            "sv": "Ett bråck i L3/L4 påverkar typiskt roten L4: svag knäextension, nedsatt patellarreflex, domning på underbenets mediala sida."
+          }
+        },
+        {
+          "text": {
+            "hu": "L4/L5",
+            "sv": "L4/L5"
+          },
+          "whyWrong": {
+            "hu": "Az L4/L5 sérv az L5 gyököt nyomja: nagylábujj-extensio gyengesége, lábhát zsibbadása; az Achilles-reflex általában ép.",
+            "sv": "Ett bråck i L4/L5 påverkar roten L5: svag extension av stortån, domning på fotryggen; hälsenereflexen är oftast normal."
+          }
+        },
+        {
+          "text": {
+            "hu": "L5/S1",
+            "sv": "L5/S1"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "L2/L3",
+            "sv": "L2/L3"
+          },
+          "whyWrong": {
+            "hu": "Ez felső ágyéki szint (L3 gyök): csípőflexio és térdfeszítés, a comb elülső oldala – nem a talp és a plantarflexio.",
+            "sv": "Det är en övre lumbal nivå (roten L3): höftflexion och knäextension, lårets framsida – inte fotsulan och plantarflexionen."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "A plantarflexio (m. gastrocnemius–soleus), az Achilles-reflex és a talp laterális széle az S1 gyökhöz tartozik, amelyet a posterolateralis L5/S1 sérv nyom. Az egylábas lábujjhegyre állás ismételtetése érzékenyebb, mint a kézi izomtesztelés, mert a vádli nagyon erős.",
+        "sv": "Plantarflexion (m. gastrocnemius–soleus), hälsenereflexen och fotens laterala kant hör till roten S1, som påverkas av ett posterolateralt bråck i L5/S1. Upprepade tåhävningar på ett ben är känsligare än manuellt muskeltest, eftersom vaden är mycket stark."
+      },
+      "link": {
+        "view": "modul-gerinc",
+        "item": "art.columna-lumbalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "gr3",
+      "topic": "gerinc",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egyenes lábemelésnél (SLR) 50°-nál a comb hátsó oldalán és a lábszárban jelentkezik fájdalom. A boka dorsalflexiójának hozzáadása fokozza a tünetet. Mire utal ez leginkább?",
+        "sv": "Vid straight leg raise (SLR) uppstår smärta i lårets baksida och underbenet vid 50°. När fotleden dorsalflekteras ökar symtomen. Vad tyder detta främst på?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "A hamstringizmok rövidségére",
+            "sv": "Förkortade hamstringsmuskler"
+          },
+          "whyWrong": {
+            "hu": "A boka dorsalflexiója nem nyújtja a hamstringizmokat; ha ez fokozza a tünetet, az az idegrendszeri struktúrák érzékenységére utal (strukturális differenciálás).",
+            "sv": "Dorsalflexion i fotleden töjer inte hamstringsmusklerna; om den ökar symtomen tyder det på mekanosensitivitet i nervvävnad (strukturell differentiering)."
+          }
+        },
+        {
+          "text": {
+            "hu": "Az ideggyökök és a n. ischiadicus mechanoszenzitivitására (L4–S1)",
+            "sv": "Mekanosensitivitet i nervrötterna och n. ischiadicus (L4–S1)"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Csípőízületi artrózisra",
+            "sv": "Höftledsartros"
+          },
+          "whyWrong": {
+            "hu": "A csípőartrózis főleg lágyéki fájdalmat és a befelé forgatás beszűkülését okozza; a boka helyzete nem befolyásolja.",
+            "sv": "Höftartros ger främst ljumsksmärta och inskränkt inåtrotation; fotledens läge påverkar den inte."
+          }
+        },
+        {
+          "text": {
+            "hu": "Sacroiliacalis ízületi fájdalomra",
+            "sv": "Smärta från sakroiliakaleden"
+          },
+          "whyWrong": {
+            "hu": "Az SI-eredetű fájdalom ritkán sugárzik a térd alá, és a disztális idegfeszítő manőverek nem fokozzák.",
+            "sv": "SI-ledssmärta strålar sällan ut nedanför knät och förstärks inte av distala nervtänjande manövrer."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "Az SLR 30–70° között a lumbosacralis ideggyököket és a n. ischiadicust feszíti. Az idegre ható, de az izmot nem nyújtó kiegészítés (boka dorsalflexio, nyakflexio) segít elkülöníteni a neurális és a muszkuláris forrást – ez a strukturális differenciálás. Az ellenoldali (crossed) SLR pozitivitása porckorong-sérvre specifikus.",
+        "sv": "SLR mellan 30° och 70° spänner de lumbosakrala nervrötterna och n. ischiadicus. Ett tillägg som påverkar nerven men inte töjer muskeln (dorsalflexion i fotleden, nackflexion) hjälper att skilja neural från muskulär källa – strukturell differentiering. Ett positivt korsat SLR är specifikt för diskbråck."
+      },
+      "link": {
+        "view": "modul-gerinc",
+        "item": "art.columna-lumbalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "gr4",
+      "topic": "gerinc",
+      "type": "mc",
+      "prompt": {
+        "hu": "Melyik lelet indokolja a derékfájós beteg sürgős (aznapi) orvosi beutalását?",
+        "sv": "Vilket fynd motiverar akut remiss (samma dag) av en patient med ländryggssmärta?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Ülésre fokozódó, a térdig sugárzó egyoldali fájdalom",
+            "sv": "Ensidig smärta som strålar till knät och förvärras av sittande"
+          },
+          "whyWrong": {
+            "hu": "Ez gyakori, jóindulatú mintázat (pl. diszkogén fájdalom); konzervatív kezeléssel és követéssel kezelhető, ha nincs más vörös zászló.",
+            "sv": "Detta är ett vanligt, godartat mönster (t.ex. diskogen smärta); kan handläggas konservativt med uppföljning om inga andra röda flaggor finns."
+          }
+        },
+        {
+          "text": {
+            "hu": "10 perces reggeli merevség, amely mozgásra oldódik",
+            "sv": "Morgonstelhet i 10 minuter som släpper vid rörelse"
+          },
+          "whyWrong": {
+            "hu": "A rövid reggeli merevség nem vörös zászló; gyulladásos kórképre inkább a 30 percnél hosszabb merevség utal.",
+            "sv": "Kort morgonstelhet är ingen röd flagga; inflammatorisk sjukdom tyder snarare på stelhet längre än 30 minuter."
+          }
+        },
+        {
+          "text": {
+            "hu": "Paravertebralis izomfeszülés és fájdalmas előrehajlás",
+            "sv": "Paravertebral muskelspänning och smärtsam framåtböjning"
+          },
+          "whyWrong": {
+            "hu": "Az akut nem specifikus derékfájás tipikus jele, nem igényel sürgős beutalást.",
+            "sv": "Typiskt tecken på akut ospecifik ländryggssmärta, kräver inte akut remiss."
+          }
+        },
+        {
+          "text": {
+            "hu": "Nyeregérzéketlenség és újonnan kialakult vizeletretenció",
+            "sv": "Ridbyxeanestesi och nytillkommen urinretention"
+          },
+          "whyWrong": null
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "hu": "A nyeregérzéketlenség (gát, végbél környéke) és a hólyag- vagy bélműködési zavar cauda equina szindrómára utal, amely sürgős képalkotást és idegsebészeti ellátást igényel. Kétoldali isiász és gyorsan progrediáló gyengeség szintén figyelmeztető jel. A beteget előre tájékoztatni kell, hogy ilyen tünet esetén azonnal jelentkezzen.",
+        "sv": "Ridbyxeanestesi (perineum, kring anus) och blås- eller tarmrubbning tyder på cauda equina-syndrom, som kräver akut bilddiagnostik och neurokirurgisk bedömning. Bilateral ischias och snabbt progredierande svaghet är också varningstecken. Patienten bör i förväg informeras om att söka direkt vid sådana symtom."
+      },
+      "link": {
+        "view": "modul-gerinc",
+        "item": "art.columna-lumbalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "gr5",
+      "topic": "gerinc",
+      "type": "tf",
+      "prompt": {
+        "hu": "Porckorong-sérvnél a tünetek jellemzően enyhülnek üléskor és a derék előrehajlításakor.",
+        "sv": "Vid diskbråck lindras symtomen typiskt av sittande och framåtböjning av ländryggen."
+      },
+      "answer": false,
+      "explanation": {
+        "hu": "Hamis. Flexióban (ülés, előrehajlás) nő a porckorongon belüli nyomás és a nucleus hátrafelé tolódik, ezért a sérv tünetei gyakran rosszabbodnak; ismételt extensióra centralizálódhatnak. A flexióra enyhülő, járásra fokozódó lábtünet inkább spinalis stenosisra jellemző, mert a flexio tágítja a gerinccsatornát és a foramenokat.",
+        "sv": "Falskt. I flexion (sittande, framåtböjning) ökar trycket i disken och nucleus förskjuts bakåt, därför förvärras bråcksymtomen ofta; vid upprepad extension kan de centraliseras. Bensymtom som lindras av flexion och förvärras av gång är snarare typiska för spinal stenos, eftersom flexion vidgar spinalkanalen och foramina."
+      },
+      "link": {
+        "view": "modul-gerinc",
+        "item": "art.columna-lumbalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "gr6",
+      "topic": "gerinc",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy 72 éves betegnek kb. 200 m járás után mindkét farában és lábában fájdalom, zsibbadás jelentkezik, amely leüléskor vagy a bevásárlókocsira előredőlve néhány perc alatt elmúlik. A lábháti pulzusok tapinthatók, az SLR negatív. Mi a legvalószínűbb?",
+        "sv": "En 72-årig patient får efter ca 200 m gång smärta och domningar i båda skinkorna och benen, som går över inom några minuter när hen sätter sig eller lutar sig framåt mot kundvagnen. Fotryggspulsarna är palpabla, SLR är negativt. Vad är mest sannolikt?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Ágyéki porckorong-sérv",
+            "sv": "Lumbalt diskbråck"
+          },
+          "whyWrong": {
+            "hu": "A sérv inkább fiatalabb–középkorúaknál jellemző, ülésre és flexióra rosszabbodik, és az SLR gyakran pozitív.",
+            "sv": "Diskbråck är vanligare hos yngre–medelålders, förvärras av sittande och flexion, och SLR är ofta positivt."
+          }
+        },
+        {
+          "text": {
+            "hu": "Vaszkuláris claudicatio",
+            "sv": "Vaskulär claudicatio"
+          },
+          "whyWrong": {
+            "hu": "Érszűkületben a pulzusok gyengék, és a fájdalom megállásra testhelyzettől függetlenül szűnik; nem kell hozzá előrehajlás.",
+            "sv": "Vid perifer kärlsjukdom är pulsarna svaga och smärtan går över när man stannar oavsett kroppsställning; framåtböjning behövs inte."
+          }
+        },
+        {
+          "text": {
+            "hu": "Lumbalis spinalis stenosis (neurogén claudicatio)",
+            "sv": "Lumbal spinal stenos (neurogen claudicatio)"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Sacroiliacalis ízületi fájdalom",
+            "sv": "Smärta från sakroiliakaleden"
+          },
+          "whyWrong": {
+            "hu": "Az SI-fájdalom egyoldali, a SIPS körüli, nem okoz kétoldali, járásfüggő lábzsibbadást.",
+            "sv": "SI-ledssmärta är ensidig, kring SIPS, och ger inte bilaterala gångrelaterade domningar i benen."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "Neurogén claudicatióban extensióban (állás, járás) szűkül, flexióban (ülés, előredőlés) tágul a gerinccsatorna és a foramen intervertebrale. A „bevásárlókocsi-jel” és a kerékpározás jobb tűrése tipikus. A vaszkuláris claudicatiótól a pulzusok és a testhelyzet-függés különíti el.",
+        "sv": "Vid neurogen claudicatio blir spinalkanalen och foramen intervertebrale trängre i extension (stående, gång) och vidare i flexion (sittande, framåtlutning). ”Kundvagnstecknet” och att cykling tolereras bättre är typiskt. Pulsar och lägesberoende skiljer det från vaskulär claudicatio."
+      },
+      "link": {
+        "view": "modul-gerinc",
+        "item": "art.columna-lumbalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "gr7",
+      "topic": "gerinc",
+      "type": "mc",
+      "prompt": {
+        "hu": "Első akut derékfájási epizód után ultrahang a bal oldali m. multifidus csökkent keresztmetszetét mutatja az L5 szinten. Melyik állítás helyes?",
+        "sv": "Efter en första episod av akut ländryggssmärta visar ultraljud minskad tvärsnittsarea av vänster m. multifidus i nivå L5. Vilket påstående stämmer?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Az atrófia általános, az összes hátizmot egyformán érinti",
+            "sv": "Atrofin är generell och drabbar alla ryggmuskler lika"
+          },
+          "whyWrong": {
+            "hu": "A leírt atrófia jellemzően szegmentális és egyoldali, egy szintre korlátozódik, nem generalizált.",
+            "sv": "Den beskrivna atrofin är typiskt segmentell och ensidig, begränsad till en nivå, inte generell."
+          }
+        },
+        {
+          "text": {
+            "hu": "Csak hónapokig tartó inaktivitás után alakulhat ki",
+            "sv": "Den kan bara uppstå efter månader av inaktivitet"
+          },
+          "whyWrong": {
+            "hu": "Már napokkal–hetekkel a tünetek kezdete után kimutatható, ezért nem magyarázható pusztán inaktivitással; reflexes gátlás valószínű.",
+            "sv": "Den kan påvisas redan dagar–veckor efter symtomdebut och kan därför inte förklaras enbart av inaktivitet; reflexmässig hämning är trolig."
+          }
+        },
+        {
+          "text": {
+            "hu": "Szegmentális, azonos oldali, és spontán nem feltétlenül tér vissza; célzott edzés javíthatja",
+            "sv": "Den är segmentell, ipsilateral och återhämtar sig inte säkert spontant; specifik träning kan förbättra den"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Csak ideggyöki kompresszió mellett fordul elő",
+            "sv": "Den förekommer bara vid nervrotskompression"
+          },
+          "whyWrong": {
+            "hu": "Ideggyöki tünetek nélküli derékfájásban is leírták; a mechanizmus valószínűleg reflexes gátlás, nem denerváció.",
+            "sv": "Den har beskrivits även vid ländryggssmärta utan rotsymtom; mekanismen är sannolikt reflexmässig hämning, inte denervering."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "Hides és munkatársai kimutatták, hogy az első akut derékfájás után a multifidus a fájdalmas oldalon, a tünetes szinten gyorsan sorvad, és a fájdalom megszűnése után sem áll helyre magától. Célzott (szegmentális aktivációs) edzés után a keresztmetszet javult, és a követéses vizsgálatban kevesebb volt a kiújulás. Ez a mozgáskontroll-edzés egyik fontos érve.",
+        "sv": "Hides med kollegor visade att multifidus efter en första episod av akut ländryggssmärta snabbt atrofierar på den smärtande sidan och i den symtomgivande nivån, och inte återhämtar sig av sig själv när smärtan gått över. Efter specifik (segmentell aktiverings-) träning förbättrades tvärsnittsarean och färre återfall sågs vid uppföljning. Detta är ett viktigt argument för rörelsekontrollträning."
+      },
+      "link": {
+        "view": "modul-gerinc",
+        "item": "m.multifidus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "gr8",
+      "topic": "gerinc",
+      "type": "mc",
+      "prompt": {
+        "hu": "Miért lehet a m. multifidus atrófiája egyetlen szegmensre korlátozott?",
+        "sv": "Varför kan atrofi i m. multifidus vara begränsad till ett enda segment?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Mert minden köteget a saját szegmensének ramus posterior mediális ága idegzi be",
+            "sv": "Eftersom varje fascikel innerveras av mediala grenen av ramus posterior från sitt eget segment"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Mert a plexus lumbalis több szegmensből kevert ágat küld neki",
+            "sv": "Eftersom plexus lumbalis sänder en blandad gren från flera segment till den"
+          },
+          "whyWrong": {
+            "hu": "A multifidust nem a plexus lumbalis (rami anteriores) idegzi be, hanem a hátsó ágak; a plexusok a végtag- és hasfali izmokat látják el.",
+            "sv": "Multifidus innerveras inte av plexus lumbalis (rami anteriores) utan av de bakre grenarna; plexus försörjer extremitets- och bukväggsmuskler."
+          }
+        },
+        {
+          "text": {
+            "hu": "Mert a n. sinuvertebralis idegzi be",
+            "sv": "Eftersom den innerveras av n. sinuvertebralis"
+          },
+          "whyWrong": {
+            "hu": "A n. sinuvertebralis érző ideg a porckorong külső részéhez és a lig. longitudinale posteriushoz, nem motoros ideg.",
+            "sv": "N. sinuvertebralis är en sensorisk nerv till diskens yttre del och lig. longitudinale posterius, inte en motorisk nerv."
+          }
+        },
+        {
+          "text": {
+            "hu": "Mert vérellátása egyetlen artériából származik",
+            "sv": "Eftersom blodförsörjningen kommer från en enda artär"
+          },
+          "whyWrong": {
+            "hu": "A vérellátás szegmentális aa. lumbalesből jön, de az atrófia mintázatát a beidegzés magyarázza, nem az erek.",
+            "sv": "Blodförsörjningen kommer från segmentella aa. lumbales, men atrofimönstret förklaras av innervationen, inte kärlen."
+          }
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "hu": "A multifidus minden kötegét a saját szegmensének ramus posterior medialis ága látja el (monoszegmentális beidegzés). Ugyanez az ág idegzi be a kisízületet is, így egy szegmens fájdalma reflexesen gátolhatja éppen az adott szint izomkötegét. Az erector spinae hosszú, több szegmensen átnyúló izmai ezzel szemben poliszegmentális beidegzésűek.",
+        "sv": "Varje fascikel i multifidus försörjs av ramus medialis av ramus posterior från sitt eget segment (monosegmentell innervation). Samma gren innerverar även facettleden, så smärta i ett segment kan reflexmässigt hämma just den nivåns muskelfascikel. Erector spinaes långa, flersegmentella muskler har däremot polysegmentell innervation."
+      },
+      "link": {
+        "view": "modul-gerinc",
+        "item": "m.multifidus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "gr9",
+      "topic": "gerinc",
+      "type": "mc",
+      "prompt": {
+        "hu": "Nyaki nyirokcsomó-biopszia (a nyak hátsó háromszögében) után a beteg válla lecsüng, a kar 90° fölé emelése gyenge, a lapocka a gerinctől távolabb és lejjebb áll. Melyik ideg és izom érintett?",
+        "sv": "Efter lymfkörtelbiopsi (i halsens bakre triangel) hänger patientens axel, elevation av armen över 90° är svag och skulderbladet står längre från kotpelaren och lägre. Vilken nerv och muskel är påverkad?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "N. thoracicus longus – m. serratus anterior",
+            "sv": "N. thoracicus longus – m. serratus anterior"
+          },
+          "whyWrong": {
+            "hu": "A serratus-bénulás mediális szárnyasodást okoz: a lapocka belső széle elemelkedik, közelebb kerül a gerinchez, főleg falnak nyomáskor és előreemeléskor. Az ideg a mellkas oldalfalán fut, nem a hátsó háromszögben.",
+            "sv": "Serratuspares ger medial scapula alata: den mediala kanten lyfts och närmar sig kotpelaren, främst vid armhävning mot vägg och flexion. Nerven löper på bröstkorgens laterala vägg, inte i bakre triangeln."
+          }
+        },
+        {
+          "text": {
+            "hu": "N. accessorius – m. trapezius",
+            "sv": "N. accessorius – m. trapezius"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "N. dorsalis scapulae – mm. rhomboidei",
+            "sv": "N. dorsalis scapulae – mm. rhomboidei"
+          },
+          "whyWrong": {
+            "hu": "Rombuszgyengeségben enyhe elállás lehet, de lecsüngő váll és jelentős abductiós gyengeség nem jellemző; az ideg mélyen, a scalenus mediuson át fut.",
+            "sv": "Vid rombmuskelsvaghet kan lätt utstående skulderblad förekomma, men hängande axel och påtaglig abduktionssvaghet är inte typiskt; nerven löper djupt genom scalenus medius."
+          }
+        },
+        {
+          "text": {
+            "hu": "N. thoracodorsalis – m. latissimus dorsi",
+            "sv": "N. thoracodorsalis – m. latissimus dorsi"
+          },
+          "whyWrong": {
+            "hu": "A latissimus kiesése az extensiót, adductiót gyengíti; nem okoz lecsüngő vállat és nem gyengíti a 90° fölötti elevációt.",
+            "sv": "Bortfall av latissimus försvagar extension och adduktion; ger inte hängande axel och försvagar inte elevation över 90°."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "A n. accessorius felszínesen, közvetlenül a bőr alatt fut a nyak hátsó háromszögén, ezért műtét vagy biopszia során sérülékeny. A trapezius kiesésekor a lapocka lesüllyed, laterálisan elmozdul (laterális szárnyasodás), és a felfelé forgatás hiánya miatt a 90° fölötti abductio gyenge. Ezzel szemben a serratus anterior bénulása mediális szárnyasodást okoz.",
+        "sv": "N. accessorius löper ytligt, direkt under huden, genom halsens bakre triangel och är därför sårbar vid kirurgi eller biopsi. Vid trapeziusbortfall sjunker skulderbladet, förskjuts lateralt (lateral scapula alata), och på grund av utebliven uppåtrotation blir abduktion över 90° svag. Serratus anterior-pares ger däremot medial scapula alata."
+      },
+      "link": {
+        "view": "modul-gerinc",
+        "item": "m.trapezius"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "gr10",
+      "topic": "gerinc",
+      "type": "tf",
+      "prompt": {
+        "hu": "A lapocka mediális szárnyasodása, amely falnak nyomáskor (fali fekvőtámasz) a legkifejezettebb, a m. trapezius bénulására jellemző.",
+        "sv": "Medial scapula alata, som är tydligast vid armhävning mot vägg, är typisk för trapeziuspares."
+      },
+      "answer": false,
+      "explanation": {
+        "hu": "Hamis. A mediális szárnyasodás (a lapocka belső széle és alsó szöge elemelkedik, a lapocka a gerinchez közelít) a m. serratus anterior gyengeségére, többnyire n. thoracicus longus-sérülésre jellemző, és előrenyomáskor fokozódik. A trapezius-bénulás laterális szárnyasodást és lecsüngő vállat okoz, amely inkább abductióban látszik.",
+        "sv": "Falskt. Medial scapula alata (den mediala kanten och nedre vinkeln lyfts, skulderbladet närmar sig kotpelaren) är typisk för svaghet i m. serratus anterior, oftast skada på n. thoracicus longus, och förstärks vid tryck framåt. Trapeziuspares ger lateral scapula alata och hängande axel, som syns bäst vid abduktion."
+      },
+      "link": {
+        "view": "modul-gerinc",
+        "item": "m.trapezius"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "gr11",
+      "topic": "gerinc",
+      "type": "mc",
+      "prompt": {
+        "hu": "Melyik izommintázat jellemző Janda felső keresztezett szindrómájára?",
+        "sv": "Vilket muskelmönster är typiskt för Jandas övre korsade syndrom?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Feszes mély nyakflexorok és alsó trapezius; gyenge mellizmok",
+            "sv": "Strama djupa nackflexorer och nedre trapezius; svaga bröstmuskler"
+          },
+          "whyWrong": {
+            "hu": "Fordított mintázat: a mély nyakflexorok és az alsó trapezius jellemzően gyengék, a mellizmok feszesek.",
+            "sv": "Omvänt mönster: de djupa nackflexorerna och nedre trapezius är typiskt svaga, bröstmusklerna strama."
+          }
+        },
+        {
+          "text": {
+            "hu": "Feszes m. iliopsoas és hátfeszítők; gyenge hasizmok és farizmok",
+            "sv": "Strama m. iliopsoas och ryggextensorer; svaga buk- och sätesmuskler"
+          },
+          "whyWrong": {
+            "hu": "Ez az alsó keresztezett szindróma (medence–ágyék) mintázata.",
+            "sv": "Detta är mönstret vid nedre korsade syndromet (bäcken–ländrygg)."
+          }
+        },
+        {
+          "text": {
+            "hu": "Minden nyak- és vállizom egyformán gyenge",
+            "sv": "Alla nack- och skuldermuskler är lika svaga"
+          },
+          "whyWrong": {
+            "hu": "A szindróma lényege az egyensúlyzavar: egyes izmok feszesek és túlaktívak, mások gyengék – nem általános gyengeség.",
+            "sv": "Syndromets kärna är obalans: vissa muskler är strama och överaktiva, andra svaga – inte generell svaghet."
+          }
+        },
+        {
+          "text": {
+            "hu": "Feszes felső trapezius, levator scapulae és mellizmok; gyenge mély nyakflexorok, alsó-középső trapezius és serratus anterior",
+            "sv": "Strama övre trapezius, levator scapulae och bröstmuskler; svaga djupa nackflexorer, nedre-mellersta trapezius och serratus anterior"
+          },
+          "whyWrong": null
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "hu": "Janda leírása szerint a feszes és a gyenge izmok átlósan „keresztezik” egymást: hátul fent a felső trapezius és a levator scapulae, elöl a mm. pectorales feszes, míg elöl fent a mély nyakflexorok, hátul lent az alsó-középső trapezius és a serratus anterior gyenge. Következménye az előretolt fejtartás, a protrahált váll és a fokozott háti kifózis. A modell klinikai gondolkodási segédlet; az ok-okozati bizonyítékok korlátozottak.",
+        "sv": "Enligt Janda ”korsar” de strama och svaga musklerna varandra diagonalt: baktill uppe övre trapezius och levator scapulae, framtill mm. pectorales är strama, medan framtill uppe de djupa nackflexorerna och baktill nere nedre-mellersta trapezius och serratus anterior är svaga. Följden är framskjuten huvudhållning, protraherade axlar och ökad torakal kyfos. Modellen är ett stöd för kliniskt resonemang; evidensen för orsakssamband är begränsad."
+      },
+      "link": {
+        "view": "modul-gerinc",
+        "item": "m.levator-scapulae"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "gr12",
+      "topic": "gerinc",
+      "type": "mc",
+      "prompt": {
+        "hu": "Melyik vizsgálatcsoport a legmegfelelőbb a sacroiliacalis ízületből eredő fájdalom valószínűsítésére?",
+        "sv": "Vilken testgrupp är mest lämplig för att göra smärta från sakroiliakaleden sannolik?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "SLR, slump-teszt, femoralis feszítési teszt",
+            "sv": "SLR, slumptest, femoralis-tänjningstest"
+          },
+          "whyWrong": {
+            "hu": "Ezek neurodinámiás tesztek az ideggyökök és perifériás idegek érzékenységére, nem az SI-ízületre.",
+            "sv": "Detta är neurodynamiska tester för nervrötternas och de perifera nervernas känslighet, inte för SI-leden."
+          }
+        },
+        {
+          "text": {
+            "hu": "Fájdalomprovokációs klaszter: distractio, thigh thrust, kompresszió, sacral thrust, Gaenslen-teszt",
+            "sv": "Smärtprovokationskluster: distraktion, thigh thrust, kompression, sacral thrust, Gaenslens test"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "SIPS-ek tapintásos helyzetvizsgálata és mozgástesztek (pl. álló flexiós teszt)",
+            "sv": "Palpation av SIPS-läge och rörlighetstester (t.ex. stående flexionstest)"
+          },
+          "whyWrong": {
+            "hu": "Ezek a tesztek gyenge megbízhatóságúak, és az aszimmetria tünetmentes embereknél is gyakori.",
+            "sv": "Dessa tester har låg reliabilitet, och asymmetri är vanligt även hos symtomfria personer."
+          }
+        },
+        {
+          "text": {
+            "hu": "Spurling-teszt és distractiós teszt",
+            "sv": "Spurlings test och distraktionstest"
+          },
+          "whyWrong": {
+            "hu": "Ezek a nyaki radiculopathia vizsgálatai.",
+            "sv": "Dessa är tester för cervikal radikulopati."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "Az egyes SI-tesztek külön-külön keveset érnek, de a fájdalomprovokációs tesztek kombinációja (Laslett-klaszter) jobb diagnosztikai pontosságú: ha legalább három teszt kiváltja a beteg ismerős fájdalmát, és a porckorong-eredet (centralizáció) kizárható, az SI-eredet valószínű. Terhességi medenceövi fájdalomban a P4 teszt és az ASLR a leggyakoribb.",
+        "sv": "Enskilda SI-tester säger lite, men en kombination av smärtprovokationstester (Laslett-klustret) har bättre diagnostisk precision: om minst tre tester framkallar patientens igenkända smärta och diskogen smärta (centralisering) kan uteslutas, är SI-ledsursprung sannolikt. Vid graviditetsrelaterad bäckensmärta används oftast P4-test och ASLR."
+      },
+      "link": {
+        "view": "modul-gerinc",
+        "item": "art.sacroiliaca"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "gr13",
+      "topic": "gerinc",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy 15 éves tornász derékfájása hátrahajlásra és ugrások érkezésekor fokozódik; az alsó ágyéki processus spinosusok között lépcső tapintható. Mi a legvalószínűbb?",
+        "sv": "En 15-årig gymnast har ländryggssmärta som ökar vid bakåtböjning och vid landningar; ett trappsteg kan palperas mellan de nedre lumbala taggutskotten. Vad är mest sannolikt?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Isthmicus spondylolisthesis L5/S1 (pars interarticularis-defektus)",
+            "sv": "Istmisk spondylolistes L5/S1 (defekt i pars interarticularis)"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Scheuermann-kifózis",
+            "sv": "Scheuermanns kyfos"
+          },
+          "whyWrong": {
+            "hu": "A Scheuermann-betegség főleg a háti szakasz merev kifózisa ékcsigolyákkal; nem okoz tapintható ágyéki lépcsőt.",
+            "sv": "Scheuermanns sjukdom är främst en stel torakal kyfos med kilkotor; ger inget palpabelt lumbalt trappsteg."
+          }
+        },
+        {
+          "text": {
+            "hu": "L3/L4 porckorong-sérv",
+            "sv": "Diskbråck L3/L4"
+          },
+          "whyWrong": {
+            "hu": "A sérv inkább flexióra rosszabbodik, ideggyöki jelekkel jár, és nem okoz csontos lépcsőt.",
+            "sv": "Diskbråck förvärras snarare av flexion, ger rotsymtom och orsakar inget benigt trappsteg."
+          }
+        },
+        {
+          "text": {
+            "hu": "Degeneratív spondylolisthesis L4/L5",
+            "sv": "Degenerativ spondylolistes L4/L5"
+          },
+          "whyWrong": {
+            "hu": "A degeneratív forma idősebb (főleg női) betegeknél, a kisízületek kopása miatt alakul ki, nem serdülőkorban.",
+            "sv": "Den degenerativa formen uppstår hos äldre (främst kvinnor) på grund av facettledsförslitning, inte i tonåren."
+          }
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "hu": "Ismételt extensiós és forgató terhelés (torna, dobás, súlyemelés) stressztörést okozhat a pars interarticularisban (spondylolysis); kétoldali defektusnál a csigolyatest előrecsúszhat (isthmicus spondylolisthesis), leggyakrabban L5 az S1-en. Jellemző az extensióra, különösen az egylábas hátrahajlásra provokálható fájdalom. A tapintható lépcső a kicsúszott csigolya feletti processus spinosusnál érezhető.",
+        "sv": "Upprepad extensions- och rotationsbelastning (gymnastik, kast, tyngdlyftning) kan ge en stressfraktur i pars interarticularis (spondylolys); vid bilateral defekt kan kotkroppen glida framåt (istmisk spondylolistes), oftast L5 på S1. Typiskt är smärta som provoceras av extension, särskilt bakåtböjning på ett ben. Trappsteget känns vid taggutskottet ovanför den framglidna kotan."
+      },
+      "link": {
+        "view": "modul-gerinc",
+        "item": "art.columna-lumbalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "gr14",
+      "topic": "gerinc",
+      "type": "mc",
+      "prompt": {
+        "hu": "Módosított Schober-tesztnél a Vénusz-gödröcskék szintjén és 10 cm-rel felette jelölt távolság teljes előrehajláskor 13 cm lesz. Hogyan értelmezed?",
+        "sv": "Vid modifierat Schobers test blir avståndet mellan markeringen vid Venusgroparna och markeringen 10 cm ovanför 13 cm vid full framåtböjning. Hur tolkar du detta?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Normális ágyéki flexio",
+            "sv": "Normal flexion i ländryggen"
+          },
+          "whyWrong": {
+            "hu": "Normálisan a távolság legalább 5 cm-rel (≥15 cm-re) nő; a 3 cm-es növekedés beszűkülést jelez.",
+            "sv": "Normalt ökar avståndet med minst 5 cm (till ≥15 cm); en ökning på 3 cm tyder på inskränkning."
+          }
+        },
+        {
+          "text": {
+            "hu": "Az ágyéki gerinc hipermobilitása",
+            "sv": "Hypermobilitet i ländryggen"
+          },
+          "whyWrong": {
+            "hu": "A hipermobilitás nagyobb, nem kisebb növekedést adna.",
+            "sv": "Hypermobilitet skulle ge en större, inte mindre, ökning."
+          }
+        },
+        {
+          "text": {
+            "hu": "Csökkent ágyéki flexio (pl. spondylitis ankylopoetica gyanújánál fontos lelet)",
+            "sv": "Nedsatt flexion i ländryggen (t.ex. ett viktigt fynd vid misstänkt ankyloserande spondylit)"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "A teszt a háti extensiót méri, ezért nem értelmezhető",
+            "sv": "Testet mäter torakal extension och kan därför inte tolkas"
+          },
+          "whyWrong": {
+            "hu": "A Schober-teszt az ágyéki szakasz flexióját méri a bőrfelszín megnyúlásán keresztül, nem a háti extensiót.",
+            "sv": "Schobers test mäter ländryggens flexion via hudens förlängning, inte torakal extension."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "A Schober-teszt azt használja ki, hogy ágyéki flexióban a bőr a processus spinosusok fölött megnyúlik; a csípőflexiót nem méri, így elkülöníti a valódi lumbális mozgást a „csípőből hajlástól”. Kevesebb mint 5 cm-es növekedés ágyéki merevségre utal, ami gyulladásos hátfájásnál (axiális spondyloarthritis) a klinikai követés része. Az ujjhegy–padló távolsággal ellentétben nem befolyásolja a hamstringizmok hossza.",
+        "sv": "Schobers test utnyttjar att huden över taggutskotten förlängs vid flexion i ländryggen; den mäter inte höftflexion och skiljer därmed verklig lumbal rörelse från att ”böja i höften”. En ökning under 5 cm tyder på lumbal stelhet, vilket följs kliniskt vid inflammatorisk ryggsmärta (axial spondylartrit). Till skillnad från fingertopp–golv-avståndet påverkas det inte av hamstringslängden."
+      },
+      "link": {
+        "view": "modul-gerinc",
+        "item": "art.columna-lumbalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "gr15",
+      "topic": "gerinc",
+      "type": "mc",
+      "prompt": {
+        "hu": "Melyik érték áll a legközelebb a nyaki gerinc egy oldalra mért tipikus aktív forgatásához (AAOS-típusú normaérték)?",
+        "sv": "Vilket värde ligger närmast typisk aktiv rotation åt ena sidan i halsryggen (normalvärde enligt AAOS-typ)?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Kb. 25°",
+            "sv": "Ca 25°"
+          },
+          "whyWrong": {
+            "hu": "Ez erősen beszűkült forgatás lenne; ilyen értéknél pl. a hátrapillantás autóvezetéskor nehéz.",
+            "sv": "Det vore kraftigt inskränkt rotation; vid sådant värde blir t.ex. att titta bakåt vid bilkörning svårt."
+          }
+        },
+        {
+          "text": {
+            "hu": "Kb. 110°",
+            "sv": "Ca 110°"
+          },
+          "whyWrong": {
+            "hu": "Ez meghaladja a fiziológiás terjedelmet; ekkora forgatás egy oldalra csak a törzs bevonásával érhető el.",
+            "sv": "Det överstiger det fysiologiska omfånget; så stor rotation åt ena sidan nås bara om bålen involveras."
+          }
+        },
+        {
+          "text": {
+            "hu": "Kb. 150°",
+            "sv": "Ca 150°"
+          },
+          "whyWrong": {
+            "hu": "Ez a teljes (két oldalra összegzett) forgatásnál is több; nem reális érték.",
+            "sv": "Det är mer än den totala rotationen (summerad åt båda sidor); inget realistiskt värde."
+          }
+        },
+        {
+          "text": {
+            "hu": "Kb. 60°",
+            "sv": "Ca 60°"
+          },
+          "whyWrong": null
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "hu": "Az AAOS-típusú normaértékek szerint a nyaki forgatás egy oldalra kb. 60°, a flexio, az extensio és az oldalhajlítás kb. 45°; CROM-eszközzel mérve egészséges fiatal felnőtteknél ennél nagyobb értékek is gyakoriak, és a mozgás az életkorral csökken. A normaértékek forrásonként eltérnek, ezért mindig az oldalak összehasonlítása és a tünetek reprodukálása a lényeg.",
+        "sv": "Enligt normalvärden av AAOS-typ är halsryggens rotation åt ena sidan ca 60°, flexion, extension och lateralflexion ca 45°; mätt med CROM-instrument är högre värden vanliga hos friska unga vuxna, och rörligheten minskar med åldern. Normalvärdena varierar mellan källor, därför är sidojämförelse och symtomreproduktion det viktiga."
+      },
+      "link": {
+        "view": "modul-gerinc",
+        "item": "art.columna-cervicalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "gr16",
+      "topic": "gerinc",
+      "type": "tf",
+      "prompt": {
+        "hu": "A nyaki forgatás körülbelül fele az atlas és az axis közötti ízületben (C1–C2) történik.",
+        "sv": "Ungefär hälften av halsryggens rotation sker i leden mellan atlas och axis (C1–C2)."
+      },
+      "answer": true,
+      "explanation": {
+        "hu": "Igaz. Az articulatio atlantoaxialis mediana körül az atlas a dens axis körül forog, ez adja a nyaki forgatás kb. felét. A cervicalis flexion-rotation tesztben a teljes flexio a C2 alatti szegmenseket „lezárja”, így a forgatás főleg a C1–C2 szinten zajlik; beszűkülése cervicogen fejfájásra utalhat.",
+        "sv": "Sant. I articulatio atlantoaxialis mediana roterar atlas kring dens axis, vilket står för ungefär hälften av halsryggens rotation. I det cervikala flexion-rotationstestet ”låser” full flexion segmenten nedanför C2, så att rotationen främst sker i C1–C2; inskränkning kan tala för cervikogen huvudvärk."
+      },
+      "link": {
+        "view": "modul-gerinc",
+        "item": "art.columna-cervicalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "gr17",
+      "topic": "gerinc",
+      "type": "mc",
+      "prompt": {
+        "hu": "Adams-előrehajlási tesztnél (scoliosisszűrés) mit keresel, és mit jelent a pozitív lelet?",
+        "sv": "Vad letar du efter vid Adams framåtböjningstest (skoliosscreening), och vad betyder ett positivt fynd?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "A görbület előrehajláskor eltűnik – ez strukturális scoliosis",
+            "sv": "Kurvan försvinner vid framåtböjning – det är strukturell skolios"
+          },
+          "whyWrong": {
+            "hu": "Fordítva: ha a görbület előrehajláskor eltűnik, az funkcionális (pl. lábhossz-különbség miatti) görbületre utal.",
+            "sv": "Tvärtom: om kurvan försvinner vid framåtböjning tyder det på en funktionell kurva (t.ex. på grund av benlängdsskillnad)."
+          }
+        },
+        {
+          "text": {
+            "hu": "Bordapúp a konkáv oldalon",
+            "sv": "Revbenspuckel på den konkava sidan"
+          },
+          "whyWrong": {
+            "hu": "A csigolyák rotációja miatt a bordák a konvex oldalon emelkednek ki hátrafelé, nem a konkáv oldalon.",
+            "sv": "På grund av kotornas rotation buktar revbenen ut bakåt på den konvexa sidan, inte på den konkava."
+          }
+        },
+        {
+          "text": {
+            "hu": "Bordapúp (vagy ágyéki kidomborodás) a konvex oldalon – a csigolyák rotációja strukturális scoliosisra utal",
+            "sv": "Revbenspuckel (eller lumbal utbuktning) på den konvexa sidan – kotornas rotation tyder på strukturell skolios"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "A teszt a Cobb-szöget méri",
+            "sv": "Testet mäter Cobbvinkeln"
+          },
+          "whyWrong": {
+            "hu": "A Cobb-szöget röntgenfelvételen mérik; az Adams-teszt klinikai szűrés, amelyet scoliométerrel (a törzs ferdeségi szöge) egészíthetünk ki.",
+            "sv": "Cobbvinkeln mäts på röntgenbild; Adams test är en klinisk screening som kan kompletteras med skoliometer (bålens rotationsvinkel)."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "Strukturális scoliosisban a görbület oldalirányú elhajlás és csigolyarotáció együttese; előrehajláskor a rotáció a konvex oldalon bordapúpként (gibbus) válik láthatóvá. Funkcionális görbületnél (pl. lábhossz-különbség, fájdalmi tartás) előrehajláskor nincs aszimmetria. Scoliométeren kb. 5–7° feletti érték esetén további vizsgálat (röntgen) javasolt.",
+        "sv": "Vid strukturell skolios är kurvan en kombination av lateral deviation och kotrotation; vid framåtböjning blir rotationen synlig som en revbenspuckel (gibbus) på den konvexa sidan. Vid funktionell kurva (t.ex. benlängdsskillnad, smärthållning) syns ingen asymmetri vid framåtböjning. Vid värden över ca 5–7° på skoliometer rekommenderas vidare utredning (röntgen)."
+      },
+      "link": {
+        "view": "modul-gerinc",
+        "item": "art.columna-thoracica"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "gr18",
+      "topic": "gerinc",
+      "type": "mc",
+      "prompt": {
+        "hu": "A beteg nyaki fájdalma a bal hüvelykujjba sugárzik, a könyökhajlítás és a csuklófeszítés gyenge, a brachioradialis-reflex csökkent. A Spurling-teszt balra pozitív. Melyik szint/gyök a legvalószínűbb?",
+        "sv": "Patientens nacksmärta strålar ut i vänster tumme, armbågsflexion och handledsextension är svaga och brachioradialisreflexen är nedsatt. Spurlings test är positivt åt vänster. Vilken nivå/rot är mest sannolik?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "C4/C5 – C5 gyök",
+            "sv": "C4/C5 – roten C5"
+          },
+          "whyWrong": {
+            "hu": "A C5 gyök inkább a váll abductióját (deltoideus) és a felkar laterális oldalát érinti, a hüvelykujjat nem.",
+            "sv": "Roten C5 påverkar snarare axelabduktion (deltoideus) och överarmens laterala sida, inte tummen."
+          }
+        },
+        {
+          "text": {
+            "hu": "C5/C6 – C6 gyök",
+            "sv": "C5/C6 – roten C6"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "C6/C7 – C7 gyök",
+            "sv": "C6/C7 – roten C7"
+          },
+          "whyWrong": {
+            "hu": "A C7 gyök a könyökfeszítést (triceps), a tricepsreflexet és a középső ujjat érinti.",
+            "sv": "Roten C7 påverkar armbågsextension (triceps), tricepsreflexen och långfingret."
+          }
+        },
+        {
+          "text": {
+            "hu": "C7/T1 – C8 gyök",
+            "sv": "C7/T1 – roten C8"
+          },
+          "whyWrong": {
+            "hu": "A C8 gyök az ujjhajlítókat és a kéz ulnaris oldalát (kis- és gyűrűsujj) érinti.",
+            "sv": "Roten C8 påverkar fingerflexorerna och handens ulnara sida (lill- och ringfinger)."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "A nyaki szakaszon az ideggyök a saját számú csigolya fölött lép ki, ezért a C5/C6 sérv vagy foraminalis szűkület a C6 gyököt nyomja. A C6-hoz tartozik a könyökhajlítás és csuklófeszítés, a biceps- és brachioradialis-reflex, valamint a hüvelykujj és az alkar radialis oldalának érzése. A Spurling-teszt (extensio, azonos oldali oldalhajlítás, axiális nyomás) a foramen szűkítésével provokálja a gyöki fájdalmat.",
+        "sv": "I halsryggen går nervroten ut ovanför kotan med samma nummer, därför trycker ett bråck eller en foraminal stenos i C5/C6 på roten C6. Till C6 hör armbågsflexion och handledsextension, biceps- och brachioradialisreflexen samt känseln i tummen och underarmens radiala sida. Spurlings test (extension, lateralflexion åt samma sida, axiellt tryck) provocerar rotsmärta genom att foramen blir trängre."
+      },
+      "link": {
+        "view": "modul-gerinc",
+        "item": "art.columna-cervicalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "gr19",
+      "topic": "gerinc",
+      "type": "match",
+      "prompt": {
+        "hu": "Párosítsd az izmot a beidegző idegével és a szegmensekkel!",
+        "sv": "Para ihop muskeln med dess nerv och segment!"
+      },
+      "heads": {
+        "hu": [
+          "IZOM",
+          "IDEG",
+          "SZEGMENSEK"
+        ],
+        "sv": [
+          "MUSKEL",
+          "NERV",
+          "SEGMENT"
+        ]
+      },
+      "rows": [
+        [
+          "m. trapezius",
+          "n. accessorius (+ plexus cervicalis)",
+          "CN XI; C3–C4"
+        ],
+        [
+          "m. latissimus dorsi",
+          "n. thoracodorsalis",
+          "C6–C8"
+        ],
+        [
+          "m. rhomboideus major",
+          "n. dorsalis scapulae",
+          "C4–C5"
+        ],
+        [
+          "m. quadratus lumborum",
+          "n. subcostalis + plexus lumbalis",
+          "T12–L4"
+        ]
+      ],
+      "explanation": {
+        "hu": "A felszíni hátizmok a felső végtaghoz tartoznak, ezért agyideg (n. accessorius) vagy a plexus brachialis, ill. annak gyökei idegzik be őket – nem a gerincvelői idegek hátsó ágai. A m. quadratus lumborum a hasüreg hátsó falának izma, a rami anteriores (T12–L4) látják el, míg a valódi hátizmok (erector spinae, multifidus) a rami posteriores felől kapnak beidegzést.",
+        "sv": "De ytliga ryggmusklerna hör till övre extremiteten och innerveras därför av en kranialnerv (n. accessorius) eller av plexus brachialis och dess rötter – inte av spinalnervernas bakre grenar. M. quadratus lumborum är en muskel i bukhålans bakre vägg och försörjs av rami anteriores (T12–L4), medan de äkta ryggmusklerna (erector spinae, multifidus) innerveras av rami posteriores."
+      },
+      "link": {
+        "view": "modul-gerinc",
+        "item": null
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "gr20",
+      "topic": "gerinc",
+      "type": "match",
+      "prompt": {
+        "hu": "Párosítsd a magyar kifejezést a svéd és a latin alakkal!",
+        "sv": "Para ihop den ungerska termen med den svenska och den latinska formen!"
+      },
+      "rows": [
+        [
+          "tövisnyúlvány",
+          "taggutskott",
+          "processus spinosus"
+        ],
+        [
+          "csigolyatest",
+          "kotkropp",
+          "corpus vertebrae"
+        ],
+        [
+          "rostos gyűrű",
+          "fiberring",
+          "anulus fibrosus"
+        ],
+        [
+          "sárga szalag",
+          "gula ligamentet",
+          "lig. flavum"
+        ]
+      ],
+      "explanation": {
+        "hu": "A porckorong két része a kocsonyás mag (nucleus pulposus) és az azt körülvevő rostos gyűrű (anulus fibrosus); sérvnél a mag a gyűrű hátsó-oldalsó részén türemkedik ki. A lig. flavum rugalmas rostjai miatt sárga; megvastagodása hozzájárul a spinalis stenosishoz.",
+        "sv": "Diskens två delar är gelékärnan (nucleus pulposus) och den omgivande fiberringen (anulus fibrosus); vid diskbråck buktar kärnan ut genom ringens bakre-laterala del. Lig. flavum är gult på grund av sina elastiska fibrer; förtjockning av det bidrar till spinal stenos."
+      },
+      "link": {
+        "view": "szotar",
+        "item": null
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "gr21",
+      "topic": "gerinc",
+      "type": "order",
+      "prompt": {
+        "hu": "Állítsd sorrendbe a slump-teszt lépéseit!",
+        "sv": "Ordna stegen i slumptestet!"
+      },
+      "items": [
+        {
+          "hu": "A beteg az asztal szélén ül, kezét a háta mögött összefogja",
+          "sv": "Patienten sitter på britsens kant med händerna knäppta bakom ryggen"
+        },
+        {
+          "hu": "A háti és ágyéki gerinc „összeroskad” (slump), a vizsgáló a vállakra enyhe nyomást ad",
+          "sv": "Bröst- och ländryggen ”sjunker ihop” (slump), undersökaren ger lätt tryck på axlarna"
+        },
+        {
+          "hu": "A beteg a nyakát flektálja (állát a mellkasához húzza)",
+          "sv": "Patienten flekterar nacken (drar hakan mot bröstet)"
+        },
+        {
+          "hu": "A vizsgált oldalon a térd extensiója",
+          "sv": "Extension av knät på den undersökta sidan"
+        },
+        {
+          "hu": "A boka dorsalflexiója",
+          "sv": "Dorsalflexion i fotleden"
+        },
+        {
+          "hu": "A nyakflexio feloldása: ha a tünet enyhül, neurális eredet valószínű (strukturális differenciálás)",
+          "sv": "Nackflexionen släpps: lindras symtomen är neuralt ursprung sannolikt (strukturell differentiering)"
+        }
+      ],
+      "explanation": {
+        "hu": "A slump-teszt lépésről lépésre növeli a neuraxis és a lumbosacralis idegek feszülését, és minden lépés után rögzítjük a tüneteket. A döntő lépés a disztálistól távoli komponens (nyakflexio) feloldása: ez a hamstringizmokat nem befolyásolja, ezért ha a lábtünet enyhül, az idegrendszeri mechanoszenzitivitásra utal. Az eredményt mindig az ellenoldallal vessük össze.",
+        "sv": "Slumptestet ökar steg för steg spänningen i neuraxis och de lumbosakrala nerverna, och symtomen registreras efter varje steg. Det avgörande steget är att släppa en komponent långt från symtomområdet (nackflexion): den påverkar inte hamstringsmusklerna, så om bensymtomen lindras tyder det på mekanosensitivitet i nervvävnad. Resultatet ska alltid jämföras med andra sidan."
+      },
+      "link": {
+        "view": "modul-gerinc",
+        "item": "art.columna-lumbalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "gr22",
+      "topic": "gerinc",
+      "type": "mc",
+      "prompt": {
+        "hu": "Peroneus-bénulás miatt gyenge dorsalflexorokkal járó beteg a lendítő láb oldalán megemeli a medencéjét, hogy a lábfej ne akadjon el. Melyik izom végzi elsősorban ezt a kompenzációt?",
+        "sv": "En patient med svaga dorsalflexorer efter peroneuspares lyfter bäckenet på svingbenets sida så att foten inte tar i marken. Vilken muskel står främst för denna kompensation?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Az azonos oldali m. gluteus medius",
+            "sv": "Ipsilaterala m. gluteus medius"
+          },
+          "whyWrong": {
+            "hu": "A lendítő oldali gluteus medius ilyenkor nem terhel; a medencét a támaszláb oldali gluteus medius tartja vízszintesen, nem emeli a lendítő oldalt.",
+            "sv": "Svingbenets gluteus medius är då obelastad; det är standbenets gluteus medius som håller bäckenet horisontellt, den lyfter inte svingsidan."
+          }
+        },
+        {
+          "text": {
+            "hu": "Az azonos oldali m. quadratus lumborum",
+            "sv": "Ipsilaterala m. quadratus lumborum"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "A m. iliopsoas",
+            "sv": "M. iliopsoas"
+          },
+          "whyWrong": {
+            "hu": "Az iliopsoas a csípőt flektálja (a lábat előre viszi), de a medencét oldalirányban nem emeli.",
+            "sv": "Iliopsoas flekterar höften (för benet framåt) men lyfter inte bäckenet i frontalplanet."
+          }
+        },
+        {
+          "text": {
+            "hu": "Az ellenoldali m. latissimus dorsi",
+            "sv": "Kontralaterala m. latissimus dorsi"
+          },
+          "whyWrong": {
+            "hu": "A latissimus rögzített karnál emelheti a medencét (pl. mankózás), de egyoldali, járás közbeni medenceemelést az azonos oldali quadratus lumborum végez.",
+            "sv": "Latissimus kan lyfta bäckenet med fixerad arm (t.ex. vid kryckgång), men ensidigt bäckenlyft under gång utförs av ipsilaterala quadratus lumborum."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "A m. quadratus lumborum a 12. borda és a crista iliaca között feszül; rögzített törzsnél az azonos oldali medencefelet emeli („hip hiking”). Járásban így kompenzálható a lábemelés hiánya (droppfot), a merev térd vagy a funkcionálisan hosszabb láb. A kompenzáció tartós használata a quadratus lumborum túlterheléséhez és oldalsó deréktáji fájdalomhoz vezethet.",
+        "sv": "M. quadratus lumborum spänner mellan revben 12 och crista iliaca; med fixerad bål lyfter den bäckenhalvan på samma sida (”hip hiking”). Vid gång kan detta kompensera för droppfot, stelt knä eller ett funktionellt längre ben. Långvarig användning av kompensationen kan leda till överbelastning av quadratus lumborum och lateral ländryggssmärta."
+      },
+      "link": {
+        "view": "modul-gerinc",
+        "item": "m.quadratus-lumborum"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "tz1",
+      "topic": "torzs",
+      "type": "mc",
+      "prompt": {
+        "hu": "Nyugodt, nyugalmi légzésben melyik izom végzi a belégzés munkájának legnagyobb részét?",
+        "sv": "Vilken muskel utför största delen av inandningsarbetet vid lugn vilo-andning?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "M. sternocleidomastoideus",
+            "sv": "M. sternocleidomastoideus"
+          },
+          "whyWrong": {
+            "hu": "Segédlégzőizom; csak erőltetett belégzésben, pl. légszomjnál aktiválódik jelentősen.",
+            "sv": "En accessorisk andningsmuskel; aktiveras påtagligt först vid forcerad inandning, t.ex. vid andnöd."
+          }
+        },
+        {
+          "text": {
+            "hu": "M. pectoralis minor",
+            "sv": "M. pectoralis minor"
+          },
+          "whyWrong": {
+            "hu": "Csak rögzített lapocka mellett emeli a bordákat, erőltetett belégzésben.",
+            "sv": "Lyfter revbenen bara med fixerat skulderblad, vid forcerad inandning."
+          }
+        },
+        {
+          "text": {
+            "hu": "Diaphragma",
+            "sv": "Diaphragma"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "M. rectus abdominis",
+            "sv": "M. rectus abdominis"
+          },
+          "whyWrong": {
+            "hu": "Kilégző izom: erőltetett kilégzésben és köhögésben aktív.",
+            "sv": "En utandningsmuskel: aktiv vid forcerad utandning och hosta."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "Nyugodt belégzésben a rekeszizom lesüllyedése adja a térfogatváltozás nagy részét, a külső és a parasternalis bordaközi izmok, valamint a mm. scaleni kiegészítik. A segédlégzőizmok csak fokozott légzési igénynél kapcsolódnak be – ha nyugalomban is aktívak, az kóros légzésmintára utal.",
+        "sv": "Vid lugn inandning står diafragmans nedåtrörelse för den största delen av volymförändringen, kompletterad av de yttre och parasternala interkostalmusklerna samt mm. scaleni. Accessoriska andningsmuskler kopplas in först vid ökat andningsbehov – är de aktiva i vila talar det för ett avvikande andningsmönster."
+      },
+      "link": {
+        "view": "modul-torzs",
+        "item": "m.diaphragma"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "tz2",
+      "topic": "torzs",
+      "type": "mc",
+      "prompt": {
+        "hu": "Mi felelős elsősorban a nyugodt kilégzésért egészséges felnőttben?",
+        "sv": "Vad står främst för lugn utandning hos en frisk vuxen?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "A belső bordaközi izmok aktív összehúzódása",
+            "sv": "Aktiv kontraktion av de inre interkostalmusklerna"
+          },
+          "whyWrong": {
+            "hu": "A belső bordaközi izmok interosseus része erőltetett kilégzésben aktív, nyugalomban alig.",
+            "sv": "Den interossösa delen av de inre interkostalmusklerna är aktiv vid forcerad utandning, knappast i vila."
+          }
+        },
+        {
+          "text": {
+            "hu": "A tüdő és a mellkasfal rugalmas visszarugózása, a rekeszizom ellazulásával",
+            "sv": "Lungornas och bröstkorgsväggens elastiska återfjädring när diafragman relaxerar"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "A hasizmok folyamatos tónusos összehúzódása",
+            "sv": "Kontinuerlig tonisk kontraktion av bukmusklerna"
+          },
+          "whyWrong": {
+            "hu": "A hasizmok csak erőltetett kilégzésben, köhögéskor vagy beszédnél dolgoznak aktívan.",
+            "sv": "Bukmusklerna arbetar aktivt först vid forcerad utandning, hosta eller tal."
+          }
+        },
+        {
+          "text": {
+            "hu": "A m. serratus posterior inferior összehúzódása",
+            "sv": "Kontraktion av m. serratus posterior inferior"
+          },
+          "whyWrong": {
+            "hu": "Légzési szerepe csekély és vitatott; nem ez adja a nyugodt kilégzést.",
+            "sv": "Dess andningsroll är liten och omdiskuterad; den står inte för lugn utandning."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "A nyugodt kilégzés passzív: a belégzéskor megnyújtott tüdő és mellkasfal rugalmas energiája visszahúzza a rendszert, amikor a rekeszizom ellazul. Obstruktív betegségben (pl. COPD) a kilégzés aktívvá válhat, ami látható hasizom-aktivitással jár.",
+        "sv": "Lugn utandning är passiv: den elastiska energi som lagrats i lungor och bröstkorgsvägg vid inandning drar tillbaka systemet när diafragman relaxerar. Vid obstruktiv sjukdom (t.ex. KOL) kan utandningen bli aktiv, med synlig bukmuskelaktivitet."
+      },
+      "link": {
+        "view": "modul-torzs",
+        "item": "m.diaphragma"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "tz3",
+      "topic": "torzs",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy beteg nem tud hatékonyan köhögni. Mely izmok gyengesége magyarázza ezt leginkább?",
+        "sv": "En patient kan inte hosta effektivt. Svaghet i vilka muskler förklarar detta bäst?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Mm. scaleni és m. sternocleidomastoideus",
+            "sv": "Mm. scaleni och m. sternocleidomastoideus"
+          },
+          "whyWrong": {
+            "hu": "Ezek segéd-belégzőizmok; a mély belégzést segítik, a köhögés kilégzési fázisát nem.",
+            "sv": "Dessa är accessoriska inandningsmuskler; de hjälper djup inandning men inte hostans utandningsfas."
+          }
+        },
+        {
+          "text": {
+            "hu": "Mm. intercostales externi",
+            "sv": "Mm. intercostales externi"
+          },
+          "whyWrong": {
+            "hu": "Belégző izmok; a köhögés előtti mély belégzésben segítenek, de a kilökő erőt nem adják.",
+            "sv": "Inandningsmuskler; de bidrar till det djupa andetaget före hostan men inte till den utdrivande kraften."
+          }
+        },
+        {
+          "text": {
+            "hu": "M. pectoralis major",
+            "sv": "M. pectoralis major"
+          },
+          "whyWrong": {
+            "hu": "Rögzített karral a belégzést segítheti; a köhögés fő motorja nem ez.",
+            "sv": "Kan med fixerad arm hjälpa inandningen; den är inte hostans huvudmotor."
+          }
+        },
+        {
+          "text": {
+            "hu": "A hasizmok és a mm. intercostales interni",
+            "sv": "Bukmusklerna och mm. intercostales interni"
+          },
+          "whyWrong": null
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "hu": "A köhögéshez mély belégzés, a glottis zárása, majd a hasizmok és a belső bordaközi izmok gyors, erős összehúzódása kell, ami nagy intrathoracalis nyomást hoz létre. Th-szakaszi vagy alsó nyaki gerincvelősérülésnél ezek kiesnek, ezért asszisztált köhögésre (kézi hasi kompresszió) lehet szükség.",
+        "sv": "Hosta kräver ett djupt andetag, stängning av glottis och därefter en snabb, kraftig kontraktion av bukmusklerna och de inre interkostalmusklerna som ger högt intratorakalt tryck. Vid torakal eller nedre cervikal ryggmärgsskada faller dessa bort, och assisterad hosta (manuell bukkompression) kan behövas."
+      },
+      "link": {
+        "view": "modul-torzs",
+        "item": "m.intercostales-interni"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "tz4",
+      "topic": "torzs",
+      "type": "mc",
+      "prompt": {
+        "hu": "Mely gerincvelői szegmentumok adják a n. phrenicust?",
+        "sv": "Från vilka ryggmärgssegment kommer n. phrenicus?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "C1–C2",
+            "sv": "C1–C2"
+          },
+          "whyWrong": {
+            "hu": "Túl magas; ezek a szegmentumok főleg a mély nyakizmokat látják el (plexus cervicalis felső része).",
+            "sv": "För högt; dessa segment försörjer främst djupa halsmuskler (övre delen av plexus cervicalis)."
+          }
+        },
+        {
+          "text": {
+            "hu": "C5–C7",
+            "sv": "C5–C7"
+          },
+          "whyWrong": {
+            "hu": "Ezek főleg a plexus brachialis felső részét adják (pl. n. thoracicus longus C5–C7); a n. phrenicushoz C5 csak kiegészítő rostokat ad.",
+            "sv": "Dessa bildar främst övre delen av plexus brachialis (t.ex. n. thoracicus longus C5–C7); C5 ger endast kompletterande fibrer till n. phrenicus."
+          }
+        },
+        {
+          "text": {
+            "hu": "C3–C5",
+            "sv": "C3–C5"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Th1–Th6",
+            "sv": "Th1–Th6"
+          },
+          "whyWrong": {
+            "hu": "Ezek a bordaközi idegek szegmentumai; a rekeszizom fejlődéstanilag a nyaki régióból vándorol le.",
+            "sv": "Detta är interkostalnervernas segment; diafragman vandrar embryologiskt ned från halsregionen."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "A n. phrenicus a C3–C5 (főleg C4) szegmentumokból ered: \"C3, 4, 5 keeps the diaphragm alive\". A rekeszizom a nyaki régióban fejlődik, és leszállása közben magával viszi az idegét – ezért fut a n. phrenicus a m. scalenus anterioron át a mellkasba.",
+        "sv": "N. phrenicus kommer från segmenten C3–C5 (främst C4): \"C3, 4, 5 keeps the diaphragm alive\". Diafragman anläggs i halsregionen och tar med sig sin nerv när den vandrar nedåt – därför löper n. phrenicus över m. scalenus anterior ned i brösthålan."
+      },
+      "link": {
+        "view": "modul-torzs",
+        "item": "m.diaphragma"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "tz5",
+      "topic": "torzs",
+      "type": "tf",
+      "prompt": {
+        "hu": "Egy C6 szintű komplett gerincvelősérült beteg rekeszizma működik, ezért általában lélegeztetés nélkül is képes spontán légzésre.",
+        "sv": "En patient med komplett ryggmärgsskada på C6-nivå har fungerande diafragma och kan därför oftast andas spontant utan ventilator."
+      },
+      "answer": true,
+      "explanation": {
+        "hu": "Igaz. A sérülés a C3–C5 szegmentumok alatt van, így a n. phrenicus ép. A bordaközi izmok és a hasizmok azonban bénultak, ezért a vitálkapacitás és a köhögés ereje jelentősen csökken – a fizioterápiában a légzőizom-tréning és az asszisztált köhögés kulcsfontosságú.",
+        "sv": "Sant. Skadan ligger nedanför segmenten C3–C5, så n. phrenicus är intakt. Interkostal- och bukmusklerna är dock förlamade, varför vitalkapacitet och hostkraft minskar kraftigt – andningsmuskelträning och assisterad hosta är centrala i fysioterapin."
+      },
+      "link": {
+        "view": "modul-torzs",
+        "item": "m.diaphragma"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "tz6",
+      "topic": "torzs",
+      "type": "mc",
+      "prompt": {
+        "hu": "Szülés után 8 héttel egy anyánál curl-up közben a köldök felett hosszanti kidudorodás látható. Melyik képlet kiszélesedése okozza?",
+        "sv": "Åtta veckor efter förlossning syns en längsgående utbuktning ovanför naveln när mamman gör en curl-up. Breddning av vilken struktur orsakar detta?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Lig. inguinale",
+            "sv": "Lig. inguinale"
+          },
+          "whyWrong": {
+            "hu": "A lágyékszalag a has alsó-oldalsó határán fut; gyengesége lágyéksérvhez, nem középvonali kidudorodáshoz társul.",
+            "sv": "Ljumskligamentet ligger i bukens nedre laterala gräns; svaghet där hör ihop med ljumskbråck, inte med en utbuktning i medellinjen."
+          }
+        },
+        {
+          "text": {
+            "hu": "Linea alba",
+            "sv": "Linea alba"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Linea arcuata",
+            "sv": "Linea arcuata"
+          },
+          "whyWrong": {
+            "hu": "A rectushüvely hátsó lemezének alsó határa; nem a két rectus közti középvonali kötőszövet.",
+            "sv": "Den nedre gränsen för rektusskidans bakre blad; inte bindvävsbandet i medellinjen mellan rektusbukarna."
+          }
+        },
+        {
+          "text": {
+            "hu": "Intersectiones tendineae",
+            "sv": "Intersectiones tendineae"
+          },
+          "whyWrong": {
+            "hu": "Ezek a rectus harántirányú inas betétei; nem a két izomhas közötti távolságot határozzák meg.",
+            "sv": "Dessa är rektusmuskelns tvärgående seninskott; de bestämmer inte avståndet mellan muskelbukarna."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "Diastasis recti esetén a linea alba megnyúlik és kiszélesedik, a két m. rectus abdominis eltávolodik egymástól. Terhesség végére szinte mindenkinél jelen van, és sokaknál a szülés után hónapokig fennáll. A kezelés célja a linea alba feszítése a mély hasizmok (m. transversus abdominis) aktiválásával és fokozatos terheléssel.",
+        "sv": "Vid diastasis recti töjs och breddas linea alba så att de två m. rectus abdominis glider isär. I slutet av graviditeten finns den hos nästan alla och kvarstår hos många i månader efter förlossningen. Behandlingen syftar till att spänna linea alba genom aktivering av de djupa bukmusklerna (m. transversus abdominis) och gradvis belastning."
+      },
+      "link": {
+        "view": "modul-torzs",
+        "item": "m.rectus-abdominis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "tz7",
+      "topic": "torzs",
+      "type": "mc",
+      "prompt": {
+        "hu": "Hogyan méri a fizioterapeuta a diastasis recti mértékét a gyakorlatban?",
+        "sv": "Hur mäter fysioterapeuten diastasis recti i praktiken?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Hason fekvésben a csípő extensiójával, a gerinc mentén tapintva",
+            "sv": "I magliggande med höftextension, genom palpation längs ryggraden"
+          },
+          "whyWrong": {
+            "hu": "A diastasis a hasfal középvonalában van; hason fekvésben nem vizsgálható.",
+            "sv": "Diastasen ligger i bukväggens medellinje; den kan inte undersökas i magliggande."
+          }
+        },
+        {
+          "text": {
+            "hu": "Állva, Valsalva-manőverrel, a lágyéktájon tapintva",
+            "sv": "Stående med Valsalvamanöver, genom palpation i ljumsken"
+          },
+          "whyWrong": {
+            "hu": "Ez a lágyéksérv vizsgálatára jellemző, nem a rectusok közti távolságra.",
+            "sv": "Detta är typiskt för undersökning av ljumskbråck, inte avståndet mellan rektusbukarna."
+          }
+        },
+        {
+          "text": {
+            "hu": "Mérőszalaggal a derék körfogatát mérve",
+            "sv": "Genom att mäta midjeomfånget med måttband"
+          },
+          "whyWrong": {
+            "hu": "A körfogat nem különíti el a linea alba szélességét a zsírszövettől és a hasüregi tartalomtól.",
+            "sv": "Omfånget skiljer inte linea albas bredd från fettvävnad och bukinnehåll."
+          }
+        },
+        {
+          "text": {
+            "hu": "Hanyatt fekvésben curl-up közben a két rectus közti távolság mérése ujjal, tolómérővel vagy ultrahanggal",
+            "sv": "I ryggliggande under curl-up, genom att mäta avståndet mellan rektusbukarna med fingrar, skjutmått eller ultraljud"
+          },
+          "whyWrong": null
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "hu": "A rectusok közti távolságot (IRD) a köldök felett és alatt mérik fejemelés közben, amikor a rectusszélek jól tapinthatók. Az ultrahang a legmegbízhatóbb; az ujjszélességes módszer egyszerű, de kevésbé pontos. A rés szélessége mellett a linea alba feszessége (besüllyed-e az ujj) is fontos információ.",
+        "sv": "Avståndet mellan rektusbukarna (IRD) mäts ovanför och nedanför naveln under huvudlyft, när rektuskanterna är lätta att palpera. Ultraljud är mest tillförlitligt; fingerbreddsmetoden är enkel men mindre exakt. Utöver bredden är även linea albas spänning (sjunker fingret ned?) viktig information."
+      },
+      "link": {
+        "view": "modul-torzs",
+        "item": "m.rectus-abdominis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "tz8",
+      "topic": "torzs",
+      "type": "mc",
+      "prompt": {
+        "hu": "Melyik állítás írja le legjobban a m. transversus abdominis szerepét a törzsstabilitásban?",
+        "sv": "Vilket påstående beskriver bäst m. transversus abdominis roll för bålstabiliteten?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "A diaphragmával és a medencefenékkel együtt növeli az intraabdominális nyomást és megfeszíti a fascia thoracolumbalist",
+            "sv": "Tillsammans med diafragman och bäckenbotten höjer den det intraabdominella trycket och spänner fascia thoracolumbalis"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Erős törzshajlítást végez, ezért a felülés a legjobb gyakorlata",
+            "sv": "Den ger kraftig bålflexion, därför är situps den bästa övningen för den"
+          },
+          "whyWrong": {
+            "hu": "Vízszintes rostjai miatt jelentős mozgást nem hoz létre; a törzshajlítás a m. rectus abdominis és a ferde izmok feladata.",
+            "sv": "Den horisontella fiberriktningen gör att den inte ger någon nämnvärd rörelse; bålflexion sköts av m. rectus abdominis och de sneda musklerna."
+          }
+        },
+        {
+          "text": {
+            "hu": "A lumbalis gerinc extensiójának fő izma",
+            "sv": "Den viktigaste muskeln för extension i ländryggen"
+          },
+          "whyWrong": {
+            "hu": "A lumbalis extensio a m. erector spinae és a m. multifidus feladata.",
+            "sv": "Extension i ländryggen sköts av m. erector spinae och m. multifidus."
+          }
+        },
+        {
+          "text": {
+            "hu": "Csak erőltetett belégzésben aktív",
+            "sv": "Den är bara aktiv vid forcerad inandning"
+          },
+          "whyWrong": {
+            "hu": "Kilégzésben és köhögésben aktív, és előrecsatolt módon a végtagmozgások előtt is bekapcsol.",
+            "sv": "Den är aktiv vid utandning och hosta och aktiveras också feedforward före extremitetsrörelser."
+          }
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "hu": "A haránt hasizom fűzőszerűen összenyomja a hasüreget; a rekeszizommal (tető), a medencefenékkel (alj) és a m. multifidusszal (hátsó fal) együtt nyomás alatti hengert képez. A fascia thoracolumbalis feszítésén keresztül a lumbalis szegmentumokat és az SI-ízületet is merevíti. Klinikailag fontos, hogy a specifikus TrA-edzés nem bizonyult egyértelműen jobbnak az általános edzésnél.",
+        "sv": "Den tvärgående bukmuskeln komprimerar bukhålan som en korsett; tillsammans med diafragman (tak), bäckenbotten (golv) och m. multifidus (bakvägg) bildar den en trycksatt cylinder. Via spänning av fascia thoracolumbalis styvar den också upp ländryggssegmenten och SI-leden. Kliniskt är det viktigt att specifik TrA-träning inte entydigt visats vara bättre än generell träning."
+      },
+      "link": {
+        "view": "modul-torzs",
+        "item": "m.transversus-abdominis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "tz9",
+      "topic": "torzs",
+      "type": "tf",
+      "prompt": {
+        "hu": "A m. transversus abdominis kétoldali összehúzódása jelentős törzshajlítást hoz létre.",
+        "sv": "Bilateral kontraktion av m. transversus abdominis ger en kraftig bålflexion."
+      },
+      "answer": false,
+      "explanation": {
+        "hu": "Hamis. Vízszintes rostjai miatt a haránt hasizom elsősorban a hasüreget nyomja össze és az intraabdominális nyomást növeli, ízületi mozgást alig okoz. A törzshajlítást a m. rectus abdominis és a ferde hasizmok végzik.",
+        "sv": "Falskt. På grund av de horisontella fibrerna komprimerar den tvärgående bukmuskeln främst bukhålan och höjer det intraabdominella trycket; den ger knappt någon ledrörelse. Bålflexion utförs av m. rectus abdominis och de sneda bukmusklerna."
+      },
+      "link": {
+        "view": "modul-torzs",
+        "item": "m.transversus-abdominis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "tz10",
+      "topic": "torzs",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy nő két évvel hüvelyi szülése után köhögéskor és ugráskor vizeletet veszít. Mi az első vonalbeli fizioterápiás kezelés?",
+        "sv": "En kvinna läcker urin vid hosta och hopp två år efter en vaginal förlossning. Vilken är förstahandsbehandlingen inom fysioterapi?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Hasprés-gyakorlatok (felülés) nagy ismétlésszámmal",
+            "sv": "Bukpressövningar (situps) med många repetitioner"
+          },
+          "whyWrong": {
+            "hu": "A felülés növeli az intraabdominális nyomást, és megfelelő medencefenék-kontroll nélkül fokozhatja a medencefenék terhelését.",
+            "sv": "Situps höjer det intraabdominella trycket och kan utan god bäckenbottenkontroll öka belastningen på bäckenbotten."
+          }
+        },
+        {
+          "text": {
+            "hu": "Felügyelt medencefenék-izomtréning legalább 3 hónapig",
+            "sv": "Handledd bäckenbottenträning i minst 3 månader"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Teljes pihenés és a fizikai aktivitás kerülése",
+            "sv": "Fullständig vila och undvikande av fysisk aktivitet"
+          },
+          "whyWrong": {
+            "hu": "A passzivitás nem javítja az izomerőt; az aktivitás fenntartása a cél, az edzés módosításával.",
+            "sv": "Passivitet förbättrar inte muskelstyrkan; målet är att behålla aktiviteten med anpassad träning."
+          }
+        },
+        {
+          "text": {
+            "hu": "Csak a csípő abductorainak erősítése",
+            "sv": "Enbart styrketräning av höftabduktorerna"
+          },
+          "whyWrong": {
+            "hu": "Kiegészítő lehet, de a stressz-inkontinencia kezelésének magja a medencefenék izmainak specifikus edzése.",
+            "sv": "Kan vara ett komplement, men kärnan i behandlingen av ansträngningsinkontinens är specifik träning av bäckenbottenmusklerna."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "Szülés során a m. levator ani (különösen a puborectalis és a pubococcygeus rész) sérülhet vagy leválhat, a n. pudendus megnyúlhat. A stressz-inkontinenciában a felügyelt medencefenék-izomtréning az irányelvek szerint első vonalbeli kezelés. Fontos ellenőrizni, hogy a beteg helyesen húzza össze (és lazítja el) az izmokat, mert sokan préselnek helyette.",
+        "sv": "Vid förlossning kan m. levator ani (särskilt pars puborectalis och pubococcygeus) skadas eller slitas loss och n. pudendus töjas. Vid ansträngningsinkontinens är handledd bäckenbottenträning förstahandsbehandling enligt riktlinjer. Det är viktigt att kontrollera att patienten kontraherar (och relaxerar) rätt, eftersom många krystar i stället."
+      },
+      "link": {
+        "view": "modul-torzs",
+        "item": "m.levator-ani"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "tz11",
+      "topic": "torzs",
+      "type": "mc",
+      "prompt": {
+        "hu": "A m. levator ani melyik része képez hurkot a végbél körül, fenntartva az anorectalis szöget?",
+        "sv": "Vilken del av m. levator ani bildar en slynga runt rektum och upprätthåller den anorektala vinkeln?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "M. iliococcygeus",
+            "sv": "M. iliococcygeus"
+          },
+          "whyWrong": {
+            "hu": "A legoldalsóbb, vékony rész; az arcus tendineustól a farkcsontig fut, platót képez, nem hurkot.",
+            "sv": "Den mest laterala, tunna delen; den löper från arcus tendineus till os coccygis och bildar en platta, inte en slynga."
+          }
+        },
+        {
+          "text": {
+            "hu": "M. coccygeus",
+            "sv": "M. coccygeus"
+          },
+          "whyWrong": {
+            "hu": "A diaphragma pelvis része, de nem a levator ani része; a spina ischiadicától a keresztcsonthoz és farkcsonthoz fut.",
+            "sv": "Ingår i diaphragma pelvis men inte i m. levator ani; löper från spina ischiadica till os sacrum och os coccygis."
+          }
+        },
+        {
+          "text": {
+            "hu": "M. puborectalis",
+            "sv": "M. puborectalis"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "M. sphincter ani internus",
+            "sv": "M. sphincter ani internus"
+          },
+          "whyWrong": {
+            "hu": "Simaizom a végbélcsatorna falában, vegetatív beidegzéssel; nem a levator ani része.",
+            "sv": "Glatt muskulatur i analkanalens vägg med autonom innervation; inte en del av m. levator ani."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "A m. puborectalis a szeméremcsonttól indul, és a végbél mögött U alakú hurkot képez; összehúzódva előre húzza az anorectalis átmenetet, kb. 90°-os szöget tartva fenn, ami a széklet-kontinencia egyik kulcsa. Székeléskor ellazul, a szög kiegyenesedik. Hüvelyi szülésnél ez a rész sérülhet leggyakrabban (levator avulsio).",
+        "sv": "M. puborectalis utgår från blygdbenet och bildar en U-formad slynga bakom rektum; vid kontraktion drar den den anorektala övergången framåt och håller en vinkel på ca 90°, vilket är centralt för fekal kontinens. Vid defekation relaxerar den och vinkeln rätas ut. Vid vaginal förlossning är det denna del som oftast skadas (levatoravulsion)."
+      },
+      "link": {
+        "view": "modul-torzs",
+        "item": "m.levator-ani"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "tz12",
+      "topic": "torzs",
+      "type": "mc",
+      "prompt": {
+        "hu": "Belégzéskor a felső bordák elülső vége és a sternum előre-felfelé mozdul. Hogyan nevezzük ezt, és melyik mellkasi méret nő?",
+        "sv": "Vid inandning rör sig de övre revbenens främre ändar och sternum framåt-uppåt. Vad kallas detta och vilket mått ökar?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Vödörfül-mozgás; harántméret",
+            "sv": "Hinkhandtagsrörelse; transversellt mått"
+          },
+          "whyWrong": {
+            "hu": "Ez az alsó bordákra jellemző, ahol a tengely inkább sagittalis, és a borda oldalsó része lendül fel.",
+            "sv": "Detta är typiskt för de nedre revbenen, där axeln är mer sagittal och revbenets laterala del svänger upp."
+          }
+        },
+        {
+          "text": {
+            "hu": "Pumpafogantyú-mozgás; elülső–hátsó (sagittalis) méret",
+            "sv": "Pumpskaftsrörelse; främre–bakre (sagittalt) mått"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Caliper-mozgás; függőleges méret",
+            "sv": "Caliperrörelse; vertikalt mått"
+          },
+          "whyWrong": {
+            "hu": "A caliper-mozgás a 11–12. bordára jellemző; a függőleges méretet a rekeszizom növeli.",
+            "sv": "Caliperrörelse är typisk för revben 11–12; det vertikala måttet ökas av diafragman."
+          }
+        },
+        {
+          "text": {
+            "hu": "Pumpafogantyú-mozgás; harántméret",
+            "sv": "Pumpskaftsrörelse; transversellt mått"
+          },
+          "whyWrong": {
+            "hu": "A név jó, de a pumpafogantyú-mozgás főleg az elülső–hátsó méretet növeli.",
+            "sv": "Namnet stämmer, men pumpskaftsrörelsen ökar främst det främre–bakre måttet."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "A felső bordák forgástengelye (a collum costae mentén) közel frontalis síkú, ezért a borda elülső vége a sternummal együtt előre-felfelé emelkedik, mint egy pumpa karja. Az alsó bordák tengelye sagittalisabb, ezért ott a borda közepe emelkedik oldalra-felfelé (vödörfül). A vizsgálatnál a felső mellkasra elölről, az alsóra oldalról tett kézzel érzékelhető a különbség.",
+        "sv": "De övre revbenens rotationsaxel (längs collum costae) ligger nära frontalplanet, så revbenets främre ände lyfts framåt-uppåt tillsammans med sternum, som armen på en pump. De nedre revbenens axel är mer sagittal, så där lyfts revbenets mitt utåt-uppåt (hinkhandtag). Vid undersökning känns skillnaden med händerna framifrån på övre bröstkorgen och från sidan på nedre."
+      },
+      "link": {
+        "view": "modul-torzs",
+        "item": "art.costovertebrales"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "tz13",
+      "topic": "torzs",
+      "type": "tf",
+      "prompt": {
+        "hu": "Az alsó bordák (kb. 7–10.) belégzéskori „vödörfül”-mozgása főleg a mellkas harántméretét növeli.",
+        "sv": "De nedre revbenens (ca 7–10) ”hinkhandtagsrörelse” vid inandning ökar främst bröstkorgens transversella mått."
+      },
+      "answer": true,
+      "explanation": {
+        "hu": "Igaz. Az alsó bordák tengelye inkább sagittalis lefutású, ezért a borda középső része felfelé-kifelé lendül, mint egy vödör füle, és a mellkas oldalirányban tágul. A rekeszizom összehúzódása rögzült centrum tendineum mellett éppen ezeket a bordákat emeli.",
+        "sv": "Sant. De nedre revbenens axel är mer sagittalt orienterad, så revbenets mittdel svänger uppåt-utåt som handtaget på en hink och bröstkorgen vidgas i sidled. Diafragmans kontraktion med fixerat centrum tendineum lyfter just dessa revben."
+      },
+      "link": {
+        "view": "modul-torzs",
+        "item": "art.costovertebrales"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "tz14",
+      "topic": "torzs",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy irodai dolgozó lapockája nyugalomban előre billent, és a kar hosszan tartó emelésekor a kéz zsibbad. Melyik izom rövidülése magyarázza mindkét jelet?",
+        "sv": "En kontorsarbetares skulderblad är framåttippat i vila och handen domnar vid långvarig armelevation. Förkortning av vilken muskel förklarar båda fynden?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "M. subclavius",
+            "sv": "M. subclavius"
+          },
+          "whyWrong": {
+            "hu": "A costoclavicularis térben okozhat kompressziót, de a lapocka előre billentését nem magyarázza.",
+            "sv": "Kan ge kompression i det kostoklavikulära utrymmet men förklarar inte den framåttippade scapulan."
+          }
+        },
+        {
+          "text": {
+            "hu": "M. serratus anterior",
+            "sv": "M. serratus anterior"
+          },
+          "whyWrong": {
+            "hu": "Hátrafelé billenti és felfelé forgatja a lapockát; gyengesége, nem rövidülése okoz lapockadiszkinézist.",
+            "sv": "Tippar skulderbladet bakåt och roterar det uppåt; svaghet, inte förkortning, ger skapulär dyskinesi."
+          }
+        },
+        {
+          "text": {
+            "hu": "M. trapezius pars ascendens",
+            "sv": "M. trapezius pars ascendens"
+          },
+          "whyWrong": {
+            "hu": "Ez a rész hátra billenti és süllyeszti a lapockát; a m. pectoralis minor antagonistája.",
+            "sv": "Denna del tippar skulderbladet bakåt och sänker det; den är antagonist till m. pectoralis minor."
+          }
+        },
+        {
+          "text": {
+            "hu": "M. pectoralis minor",
+            "sv": "M. pectoralis minor"
+          },
+          "whyWrong": null
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "hu": "A m. pectoralis minor a processus coracoideust előre-lefelé húzza, így rövidülése anterior tiltet és protractiót okoz. Alatta halad a plexus brachialis és az a. axillaris; kar-hiperabdukciókor itt összenyomódhatnak (a thoracic outlet egyik helye). Vizsgálat: az acromion–asztal távolság hanyatt fekvésben és a tünetek provokálása hiperabdukcióval.",
+        "sv": "M. pectoralis minor drar processus coracoideus framåt-nedåt, så förkortning ger anterior tilt och protraktion. Under muskeln passerar plexus brachialis och a. axillaris; vid hyperabduktion av armen kan de komprimeras här (en av platserna för thoracic outlet). Undersökning: avståndet acromion–brits i ryggliggande och symtomprovokation i hyperabduktion."
+      },
+      "link": {
+        "view": "modul-torzs",
+        "item": "m.pectoralis-minor"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "tz15",
+      "topic": "torzs",
+      "type": "mc",
+      "prompt": {
+        "hu": "Mi halad át nőkben a canalis inguinalison?",
+        "sv": "Vad passerar genom canalis inguinalis hos kvinnor?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "A. femoralis",
+            "sv": "A. femoralis"
+          },
+          "whyWrong": {
+            "hu": "A lig. inguinale alatt, a lacuna vasorumon át halad a combra, nem a csatornában.",
+            "sv": "Passerar under lig. inguinale genom lacuna vasorum till låret, inte genom kanalen."
+          }
+        },
+        {
+          "text": {
+            "hu": "N. femoralis",
+            "sv": "N. femoralis"
+          },
+          "whyWrong": {
+            "hu": "A lig. inguinale alatt, a lacuna musculorumon át lép a combra.",
+            "sv": "Passerar under lig. inguinale genom lacuna musculorum till låret."
+          }
+        },
+        {
+          "text": {
+            "hu": "Lig. teres uteri és n. ilioinguinalis",
+            "sv": "Lig. teres uteri och n. ilioinguinalis"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Ureter",
+            "sv": "Ureter"
+          },
+          "whyWrong": {
+            "hu": "A húgyvezeték retroperitonealisan, a kismedencébe száll le; nem halad át a hasfalon.",
+            "sv": "Uretären löper retroperitonealt ned i lilla bäckenet; den passerar inte genom bukväggen."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "A canalis inguinalis kb. 4 cm-es ferde csatorna a lig. inguinale medialis fele felett. Nőkben a lig. teres uteri halad benne a nagyajakig, férfiakban a funiculus spermaticus; mindkét nemben a n. ilioinguinalis is. Fala: elöl a m. obliquus externus aponeurosisa, alul a lig. inguinale, felül a m. obliquus internus és a m. transversus íves rostjai, hátul a fascia transversalis.",
+        "sv": "Canalis inguinalis är en ca 4 cm lång sned kanal ovanför mediala halvan av lig. inguinale. Hos kvinnor passerar lig. teres uteri till blygdläppen, hos män funiculus spermaticus; hos båda könen även n. ilioinguinalis. Väggar: framtill m. obliquus externus aponeuros, nedtill lig. inguinale, taket av de bågformade fibrerna från m. obliquus internus och m. transversus, baktill fascia transversalis."
+      },
+      "link": {
+        "view": "modul-torzs",
+        "item": "m.obliquus-externus-abdominis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "tz16",
+      "topic": "torzs",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy fiatal férfinál indirekt lágyéksérvet diagnosztizálnak. Hol lép be a sérvtömlő a hasfalba?",
+        "sv": "En ung man får diagnosen indirekt ljumskbråck. Var tränger bråcksäcken in i bukväggen?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Az anulus inguinalis profunduson, az a. epigastrica inferiortól lateralisan",
+            "sv": "Genom anulus inguinalis profundus, lateralt om a. epigastrica inferior"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "A Hesselbach-háromszögön, az a. epigastrica inferiortól medialisan",
+            "sv": "Genom Hesselbachs triangel, medialt om a. epigastrica inferior"
+          },
+          "whyWrong": {
+            "hu": "Ez a direkt lágyéksérv útja, amely a hátsó falon közvetlenül, a mély gyűrűt megkerülve tör előre.",
+            "sv": "Detta är vägen för direkt ljumskbråck, som buktar fram direkt genom bakväggen och kringgår den djupa ringen."
+          }
+        },
+        {
+          "text": {
+            "hu": "A lig. inguinale alatt, a canalis femoralison",
+            "sv": "Under lig. inguinale, genom canalis femoralis"
+          },
+          "whyWrong": {
+            "hu": "Ez a combsérv (hernia femoralis) útja, amely nőkben gyakoribb.",
+            "sv": "Detta är vägen för lårbråck (hernia femoralis), som är vanligare hos kvinnor."
+          }
+        },
+        {
+          "text": {
+            "hu": "A köldökgyűrűn",
+            "sv": "Genom navelringen"
+          },
+          "whyWrong": {
+            "hu": "Ez a köldöksérv; nem a lágyékcsatornán át halad.",
+            "sv": "Detta är navelbråck; det passerar inte genom ljumskkanalen."
+          }
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "hu": "Az indirekt sérv a mély gyűrűn lép be, és a canalis inguinalis teljes hosszán végighalad, gyakran a funiculus spermaticusszal együtt a herezacskóig. A mély gyűrű az a. epigastrica inferiortól lateralisan van, a direkt sérv ettől medialisan, a Hesselbach-háromszögben tör elő. Hasi műtét vagy sérvműtét után a fizioterapeuta a fokozatos terhelésről és a hasprés helyes használatáról ad tanácsot.",
+        "sv": "Indirekt bråck går in genom den djupa ringen och följer hela canalis inguinalis, ofta med funiculus spermaticus ned i skrotum. Den djupa ringen ligger lateralt om a. epigastrica inferior; direkt bråck buktar fram medialt om kärlet, i Hesselbachs triangel. Efter bråckoperation ger fysioterapeuten råd om gradvis belastning och hur bukpressen används på rätt sätt."
+      },
+      "link": {
+        "view": "modul-torzs",
+        "item": "m.transversus-abdominis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "tz17",
+      "topic": "torzs",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy beteg felső hasi műtét utáni első napján felületesen, gyorsan lélegzik. Mi a fekvőbeteg-fizioterápia elsődleges célja és eszköze?",
+        "sv": "En patient andas ytligt och snabbt första dagen efter övre bukkirurgi. Vad är det främsta målet och verktyget inom slutenvårdsfysioterapin?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "A hasizmok erősítése felüléssel a seb gyógyulásának gyorsítására",
+            "sv": "Styrketräning av bukmusklerna med situps för snabbare sårläkning"
+          },
+          "whyWrong": {
+            "hu": "A korai erős hasprés fájdalmas, és a seb terhelésével jár; az első napokban nem ez a cél.",
+            "sv": "Tidig kraftig bukpress är smärtsam och belastar såret; det är inte målet de första dagarna."
+          }
+        },
+        {
+          "text": {
+            "hu": "Szigorú ágynyugalom a seb védelmében",
+            "sv": "Strikt sängläge för att skydda såret"
+          },
+          "whyWrong": {
+            "hu": "Az immobilizáció tovább csökkenti a tüdőtérfogatot és növeli a szövődmények kockázatát.",
+            "sv": "Immobilisering minskar lungvolymen ytterligare och ökar risken för komplikationer."
+          }
+        },
+        {
+          "text": {
+            "hu": "Postoperatív tüdőszövődmények megelőzése korai mobilizálással, mélylégzési gyakorlatokkal és megtámasztott köhögéssel",
+            "sv": "Förebygga postoperativa lungkomplikationer med tidig mobilisering, djupandningsövningar och understödd hosta"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Csak a felső mellkasi légzés gyakoroltatása a seb tehermentesítésére",
+            "sv": "Enbart träning av övre bröstandning för att avlasta såret"
+          },
+          "whyWrong": {
+            "hu": "A felső mellkasi légzés a segédlégzőizmokat használja és kevésbé szellőzteti a bazális tüdőrészeket; a rekeszlégzés a cél.",
+            "sv": "Övre bröstandning använder accessoriska muskler och ventilerar de basala lungdelarna sämre; målet är diafragmaandning."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "Felhasi és mellkasi műtét után a fájdalom és a rekeszizom reflexes gátlása miatt csökken a funkcionális reziduális kapacitás, ami atelektáziához és pneumóniához vezethet. A korai mobilizálás, a mély (rekesz-) légzés, a PEP-légzés és a seb párnával megtámasztott köhögés ezt ellensúlyozza. A téma részletesen a fekvőbeteg-fizioterápia keretében (1FY061) folytatódik.",
+        "sv": "Efter övre buk- och thoraxkirurgi minskar den funktionella residualkapaciteten på grund av smärta och reflektorisk hämning av diafragman, vilket kan leda till atelektaser och pneumoni. Tidig mobilisering, djup (diafragma-)andning, PEP-andning och hosta med kudde som stöd över såret motverkar detta. Ämnet fördjupas inom slutenvårdsfysioterapin (1FY061)."
+      },
+      "link": {
+        "view": "modul-torzs",
+        "item": "m.diaphragma"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "tz18",
+      "topic": "torzs",
+      "type": "match",
+      "prompt": {
+        "hu": "Párosítsd az izmot a beidegzésével és a tapadásával!",
+        "sv": "Para ihop muskeln med dess innervation och fäste!"
+      },
+      "heads": {
+        "hu": [
+          "IZOM",
+          "BEIDEGZÉS",
+          "TAPADÁS"
+        ],
+        "sv": [
+          "MUSKEL",
+          "INNERVATION",
+          "FÄSTE"
+        ]
+      },
+      "rows": [
+        [
+          "diaphragma",
+          "n. phrenicus (C3–C5)",
+          "centrum tendineum"
+        ],
+        [
+          "m. rectus abdominis",
+          "nn. intercostales Th7–Th11, n. subcostalis",
+          "cartilagines costales V–VII, processus xiphoideus"
+        ],
+        [
+          "m. pectoralis minor",
+          "n. pectoralis medialis (C8–Th1)",
+          "processus coracoideus"
+        ],
+        [
+          "m. subclavius",
+          "n. subclavius (C5–C6)",
+          "clavicula (sulcus musculi subclavii)"
+        ]
+      ],
+      "explanation": {
+        "hu": "A törzs izmainak beidegzése a fejlődéstani eredetüket tükrözi: a rekeszizom a nyaki szegmentumokból (n. phrenicus), a hasfal a háti szegmentumokból (bordaközi idegek), a mellizmok és a m. subclavius pedig a végtagot ellátó plexus brachialisból kapják idegüket. Ezért okozhat egy plexussérülés mellizom-gyengeséget, de hasfalgyengeséget nem.",
+        "sv": "Bålmusklernas innervation speglar deras embryologiska ursprung: diafragman får sin nerv från cervikala segment (n. phrenicus), bukväggen från torakala segment (interkostalnerver), och bröstmusklerna samt m. subclavius från plexus brachialis som försörjer extremiteten. Därför kan en plexusskada ge svaghet i bröstmusklerna men inte i bukväggen."
+      },
+      "link": {
+        "view": "modul-torzs",
+        "item": "m.rectus-abdominis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "tz19",
+      "topic": "torzs",
+      "type": "order",
+      "prompt": {
+        "hu": "Állítsd sorrendbe az oldalsó hasfal rétegeit a felszíntől a mélység felé!",
+        "sv": "Ordna den laterala bukväggens lager från ytligt till djupt!"
+      },
+      "items": [
+        {
+          "hu": "M. obliquus externus abdominis",
+          "sv": "M. obliquus externus abdominis"
+        },
+        {
+          "hu": "M. obliquus internus abdominis",
+          "sv": "M. obliquus internus abdominis"
+        },
+        {
+          "hu": "M. transversus abdominis",
+          "sv": "M. transversus abdominis"
+        },
+        {
+          "hu": "Fascia transversalis",
+          "sv": "Fascia transversalis"
+        },
+        {
+          "hu": "Peritoneum parietale",
+          "sv": "Peritoneum parietale"
+        }
+      ],
+      "explanation": {
+        "hu": "A három lapos hasizom rostiránya rétegről rétegre változik (előre-lefelé, előre-felfelé, vízszintes), ami rétegelt lemezhez hasonlóan erős falat ad. A n. ilioinguinalis és iliohypogastricus a belső ferde és a haránt hasizom között fut. Ultrahangon (RUSI) a három izomréteg jól elkülöníthető.",
+        "sv": "De tre platta bukmusklernas fiberriktning skiftar från lager till lager (framåt-nedåt, framåt-uppåt, horisontellt), vilket ger en stark vägg som en plywoodskiva. N. ilioinguinalis och n. iliohypogastricus löper mellan den inre sneda och den tvärgående bukmuskeln. Med ultraljud (RUSI) kan de tre muskellagren tydligt särskiljas."
+      },
+      "link": {
+        "view": "modul-torzs",
+        "item": "m.transversus-abdominis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "tz20",
+      "topic": "torzs",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy 30. hetes terhes nő járáskor és lépcsőzéskor elöl, a szeméremcsont felett érez fájdalmat. Melyik vizsgálat-kombináció a legalkalmasabb a medenceöv-fájdalom felmérésére?",
+        "sv": "En kvinna i graviditetsvecka 30 har smärta framtill över blygdbenet vid gång och trappgång. Vilken kombination av test passar bäst för att bedöma bäckengördelsmärta?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Lachman-teszt és fiókteszt",
+            "sv": "Lachmans test och draglådstest"
+          },
+          "whyWrong": {
+            "hu": "Ezek a térd elülső keresztszalagjának vizsgálatai.",
+            "sv": "Dessa är test för knäts främre korsband."
+          }
+        },
+        {
+          "text": {
+            "hu": "Neer- és Hawkins–Kennedy-teszt",
+            "sv": "Neers test och Hawkins–Kennedys test"
+          },
+          "whyWrong": {
+            "hu": "Ezek a váll subacromialis fájdalmának provokációs tesztjei.",
+            "sv": "Dessa är provokationstest för subakromiell axelsmärta."
+          }
+        },
+        {
+          "text": {
+            "hu": "Spurling-teszt",
+            "sv": "Spurlings test"
+          },
+          "whyWrong": {
+            "hu": "A nyaki gyöki kompresszió provokációs tesztje.",
+            "sv": "Provokationstest för cervikal rotkompression."
+          }
+        },
+        {
+          "text": {
+            "hu": "A symphysis tapintása, aktív egyenes lábemelés (ASLR) és P4-teszt",
+            "sv": "Palpation av symfysen, aktiv rak benlyftning (ASLR) och P4-test"
+          },
+          "whyWrong": null
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "hu": "Terhességben a hormonális hatások és a megnövekedett terhelés miatt a medencegyűrű – köztük a symphysis pubica – fájdalmassá válhat. A symphysis tapintásos érzékenysége az elülső, a P4-teszt a hátsó medencei fájdalmat provokálja, az ASLR pedig a medencegyűrűn át történő terhelésátadást méri. A kezelés tájékoztatásból, terheléskontrollból és stabilizáló gyakorlatokból áll.",
+        "sv": "Under graviditet kan bäckenringen – däribland symphysis pubica – bli smärtsam på grund av hormonella effekter och ökad belastning. Palpationsömhet över symfysen provocerar främre, P4-testet bakre bäckensmärta, och ASLR bedömer kraftöverföringen genom bäckenringen. Behandlingen består av information, belastningsanpassning och stabiliserande övningar."
+      },
+      "link": {
+        "view": "modul-torzs",
+        "item": "art.symphysis-pubica"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "fn1",
+      "topic": "fej-nyak",
+      "type": "mc",
+      "prompt": {
+        "hu": "A craniocervicalis flexiós teszt (CCFT) elsősorban melyik izmok működését vizsgálja?",
+        "sv": "Vilka muskler undersöker det kraniocervikala flexionstestet (CCFT) i första hand?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "M. sternocleidomastoideus és mm. scaleni",
+            "sv": "M. sternocleidomastoideus och mm. scaleni"
+          },
+          "whyWrong": {
+            "hu": "Ezek felszíni, globális flexorok; a tesztben éppen a bevonásukat kell elkerülni, mert kompenzációt jeleznek.",
+            "sv": "Dessa är ytliga, globala flexorer; i testet ska deras aktivering just undvikas eftersom den tyder på kompensation."
+          }
+        },
+        {
+          "text": {
+            "hu": "M. splenius capitis és m. semispinalis capitis",
+            "sv": "M. splenius capitis och m. semispinalis capitis"
+          },
+          "whyWrong": {
+            "hu": "Ezek extensorok; a CCFT flexiós (bólintó) mozgást vizsgál.",
+            "sv": "Dessa är extensorer; CCFT undersöker en flexionsrörelse (nickning)."
+          }
+        },
+        {
+          "text": {
+            "hu": "M. longus capitis és m. longus colli",
+            "sv": "M. longus capitis och m. longus colli"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "A nyakszirt alatti izmok",
+            "sv": "De suboccipitala musklerna"
+          },
+          "whyWrong": {
+            "hu": "A nyakszirt alatti izmok a felső fejízület extensorai, tehát a bólintás antagonistái; a teszt során nyúlnak.",
+            "sv": "De suboccipitala musklerna är extensorer i övre huvudleden, alltså antagonister till nickningen; de töjs under testet."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "A CCFT a mély nyakhajlítók (m. longus capitis és colli) motoros kontrollját méri: a beteg hanyatt fekve a nyak alatti nyomás-biofeedbacket 20 mmHg-ről lépcsőzetesen 30 mmHg-ig emeli bólintó mozgással. A helyes mozgás az állcsúcs behúzása, nem a fej felemelése. Nyaki fájdalomban a beteg gyakran csak alacsony szintet ér el, vagy az SCM-mel kompenzál.",
+        "sv": "CCFT mäter den motoriska kontrollen i de djupa nackflexorerna (m. longus capitis och colli): patienten ligger på rygg och höjer med en nickning trycket i biofeedbackenheten under nacken stegvis från 20 till 30 mmHg. Korrekt rörelse är att dra in hakan, inte att lyfta huvudet. Vid nacksmärta når patienten ofta bara låga nivåer eller kompenserar med SCM."
+      },
+      "link": {
+        "view": "modul-fej-nyak",
+        "item": "m.longus-colli"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "fn2",
+      "topic": "fej-nyak",
+      "type": "mc",
+      "prompt": {
+        "hu": "CCFT közben a terapeuta azt látja, hogy a beteg SCM-je már 24 mmHg-nél erősen megfeszül, és a fej emelkedni kezd. Mit jelez ez leginkább?",
+        "sv": "Under CCFT ser terapeuten att patientens SCM spänns kraftigt redan vid 24 mmHg och att huvudet börjar lyfta. Vad talar detta främst för?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "A nyakszirt alatti izmok gyengeségét",
+            "sv": "Svaghet i de suboccipitala musklerna"
+          },
+          "whyWrong": {
+            "hu": "A nyakszirt alatti izmok extensorok; gyengeségük nem okoz SCM-kompenzációt a flexiós tesztben.",
+            "sv": "De suboccipitala musklerna är extensorer; deras svaghet ger inte SCM-kompensation i flexionstestet."
+          }
+        },
+        {
+          "text": {
+            "hu": "Normális, elvárt mintát",
+            "sv": "Ett normalt, förväntat mönster"
+          },
+          "whyWrong": {
+            "hu": "A teszt célja, hogy a mély flexorok a felszíni izmok bevonása nélkül érjék el a nyomásszinteket; az SCM korai bevonása kóros jel.",
+            "sv": "Testets syfte är att de djupa flexorerna når trycknivåerna utan att de ytliga musklerna aktiveras; tidig SCM-aktivering är ett avvikande fynd."
+          }
+        },
+        {
+          "text": {
+            "hu": "A n. accessorius sérülését",
+            "sv": "Skada på n. accessorius"
+          },
+          "whyWrong": {
+            "hu": "N. accessorius-sérülésben az SCM gyengülne, nem túlműködne.",
+            "sv": "Vid skada på n. accessorius skulle SCM försvagas, inte överaktiveras."
+          }
+        },
+        {
+          "text": {
+            "hu": "A mély nyakhajlítók csökkent motoros kontrollját, amelyet felszíni flexorok kompenzálnak",
+            "sv": "Nedsatt motorisk kontroll i de djupa nackflexorerna som kompenseras av ytliga flexorer"
+          },
+          "whyWrong": null
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "hu": "A felszíni flexorok (SCM, mm. scaleni) bevonása és a fej emelkedése azt jelzi, hogy a mély flexorok nem tudják egyedül tartani a craniocervicalis flexiót. A kezelés ilyenkor az alacsonyabb, még tisztán kivitelezhető szinten kezdett, fokozatosan nehezített specifikus edzés.",
+        "sv": "Aktivering av de ytliga flexorerna (SCM, mm. scaleni) och att huvudet lyfts visar att de djupa flexorerna inte ensamma klarar att hålla den kraniocervikala flexionen. Behandlingen startar då på den lägre nivå som kan utföras korrekt och stegras gradvis."
+      },
+      "link": {
+        "view": "modul-fej-nyak",
+        "item": "m.sternocleidomastoideus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "fn3",
+      "topic": "fej-nyak",
+      "type": "tf",
+      "prompt": {
+        "hu": "Előretolt fejtartásban a felső fejízület (C0–C1) extensióban, az alsó nyaki gerinc flexióban van.",
+        "sv": "Vid framskjuten huvudhållning står övre huvudleden (C0–C1) i extension och nedre halsryggen i flexion."
+      },
+      "answer": true,
+      "explanation": {
+        "hu": "Igaz. Ha a fej a törzs elé kerül, a tekintet vízszintben tartásához a beteg a felső fejízületben extendál. Ennek következtében a nyakszirt alatti izmok tartósan rövidült, a mély nyakhajlítók megnyúlt, gyenge helyzetbe kerülnek – ezért a kezelés a craniocervicalis flexio edzésével kezdődik.",
+        "sv": "Sant. När huvudet hamnar framför bålen extenderar patienten i övre huvudleden för att hålla blicken horisontell. Därmed hamnar de suboccipitala musklerna i ett långvarigt förkortat och de djupa nackflexorerna i ett förlängt, svagt läge – därför börjar behandlingen med träning av kraniocervikal flexion."
+      },
+      "link": {
+        "view": "modul-fej-nyak",
+        "item": "m.longus-capitis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "fn4",
+      "topic": "fej-nyak",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy 70 éves nőt hátulról ért ráfutásos baleset; nyakfájdalomra panaszkodik, neurológiai tünete nincs. A Canadian C-spine szabály szerint mi a teendő?",
+        "sv": "En 70-årig kvinna har blivit påkörd bakifrån; hon har nacksmärta men inga neurologiska symtom. Vad gäller enligt Canadian C-spine rule?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Képalkotó vizsgálat szükséges, mert a 65 év feletti kor magas kockázati tényező",
+            "sv": "Bilddiagnostik behövs eftersom ålder över 65 är en högriskfaktor"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Azonnal aktív rotációs vizsgálat végezhető",
+            "sv": "Aktiv rotationsundersökning kan göras direkt"
+          },
+          "whyWrong": {
+            "hu": "Az aktív rotatio vizsgálata csak akkor engedett, ha nincs magas kockázati tényező és van alacsony kockázati tényező; itt a kor miatt ez nem teljesül.",
+            "sv": "Aktiv rotation får undersökas först om det inte finns någon högriskfaktor och det finns en lågriskfaktor; här uppfylls det inte på grund av åldern."
+          }
+        },
+        {
+          "text": {
+            "hu": "Mivel neurológiai tünet nincs, képalkotás nem kell",
+            "sv": "Eftersom neurologiska symtom saknas behövs ingen bilddiagnostik"
+          },
+          "whyWrong": {
+            "hu": "A szabályban a kor önmagában is magas kockázati tényező, neurológiai tünetektől függetlenül.",
+            "sv": "Enligt regeln är åldern i sig en högriskfaktor, oberoende av neurologiska symtom."
+          }
+        },
+        {
+          "text": {
+            "hu": "Nyaki manipulációval kell kezdeni a kezelést",
+            "sv": "Behandlingen ska inledas med nackmanipulation"
+          },
+          "whyWrong": {
+            "hu": "Trauma utáni, nem tisztázott állapotban a manipuláció ellenjavallt; előbb a törést ki kell zárni.",
+            "sv": "Vid ett oklart tillstånd efter trauma är manipulation kontraindicerad; fraktur måste först uteslutas."
+          }
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "hu": "A Canadian C-spine szabály magas kockázati tényezői: 65 év feletti kor, veszélyes mechanizmus és végtagi paraesthesia; bármelyik esetén képalkotás javasolt. Csak alacsony kockázatú esetben, ha a beteg aktívan 45°-ot fordul mindkét irányba, zárható ki a képalkotás. Az idős csont és a degeneratív gerinc miatt kisebb erő is törést okozhat.",
+        "sv": "Högriskfaktorerna i Canadian C-spine rule är ålder över 65, farlig skademekanism och parestesier i extremiteterna; vid någon av dem rekommenderas bilddiagnostik. Först i lågriskfall, när patienten aktivt kan rotera 45° åt båda håll, kan bilddiagnostik avstås. Åldrat ben och degenererad rygg gör att även mindre våld kan ge fraktur."
+      },
+      "link": {
+        "view": "modul-fej-nyak",
+        "item": "art.atlantooccipitalis-atlantoaxialis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "fn5",
+      "topic": "fej-nyak",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy beteg egyoldali, a tarkóból a fejtető felé sugárzó fejfájásra panaszkodik, amelyet tartós képernyőmunka provokál. A nyakszirt alatti izmok érzékenyek. Melyik ideg érintettsége magyarázhatja legjobban a kisugárzást?",
+        "sv": "En patient har ensidig huvudvärk som strålar från nacken mot hjässan och provoceras av långvarigt skärmarbete. De suboccipitala musklerna är ömma. Vilken nervs påverkan förklarar bäst utstrålningen?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "N. suboccipitalis (C1)",
+            "sv": "N. suboccipitalis (C1)"
+          },
+          "whyWrong": {
+            "hu": "A n. suboccipitalis túlnyomórészt motoros (a nyakszirt alatti izmokat idegzi be), bőrágat rendszerint nem ad.",
+            "sv": "N. suboccipitalis är huvudsakligen motorisk (innerverar de suboccipitala musklerna) och har oftast ingen hudgren."
+          }
+        },
+        {
+          "text": {
+            "hu": "N. occipitalis major (C2)",
+            "sv": "N. occipitalis major (C2)"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "N. accessorius",
+            "sv": "N. accessorius"
+          },
+          "whyWrong": {
+            "hu": "Motoros agyideg (SCM, m. trapezius); a fejbőr érző beidegzésében nem vesz részt.",
+            "sv": "Motorisk kranialnerv (SCM, m. trapezius); deltar inte i hudens sensoriska innervation."
+          }
+        },
+        {
+          "text": {
+            "hu": "N. auriculotemporalis (V3)",
+            "sv": "N. auriculotemporalis (V3)"
+          },
+          "whyWrong": {
+            "hu": "A halántéktájat és az állkapocsízületet idegzi be, nem a tarkó–fejtető területet.",
+            "sv": "Innerverar tinningregionen och käkleden, inte området nacke–hjässa."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "A n. occipitalis major a C2 ramus posteriorja: az m. obliquus capitis inferior alsó szélét megkerülve felfelé fut, átfúrja a m. semispinalis capitist és a fejtetőig látja el a tarkó bőrét. A C1–C3 afferensei a trigeminocervicalis magban konvergálnak, ezért a felső nyaki eredetű fájdalom a homlok–szem tájékára is kisugározhat. Ez a cervicogen fejfájás anatómiai alapja.",
+        "sv": "N. occipitalis major är ramus posterior från C2: den slingrar sig runt nedre kanten av m. obliquus capitis inferior, perforerar m. semispinalis capitis och försörjer huden på bakhuvudet upp till hjässan. Afferenter från C1–C3 konvergerar i den trigeminocervikala kärnan, så smärta från övre halsryggen kan också stråla mot panna och öga. Detta är den anatomiska grunden för cervikogen huvudvärk."
+      },
+      "link": {
+        "view": "modul-fej-nyak",
+        "item": "m.obliquus-capitis-inferior"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "fn6",
+      "topic": "fej-nyak",
+      "type": "mc",
+      "prompt": {
+        "hu": "Thoracic outlet szindrómában melyik képletek szorulnak be az interscalenus résben (m. scalenus anterior és medius között)?",
+        "sv": "Vilka strukturer kläms i den interskalena spalten (mellan m. scalenus anterior och medius) vid thoracic outlet-syndrom?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "V. subclavia és n. phrenicus",
+            "sv": "V. subclavia och n. phrenicus"
+          },
+          "whyWrong": {
+            "hu": "A v. subclavia a m. scalenus anterior előtt halad, a n. phrenicus pedig annak elülső felszínén fut – egyik sem a résben.",
+            "sv": "V. subclavia passerar framför m. scalenus anterior och n. phrenicus löper på dess framsida – ingen av dem går genom spalten."
+          }
+        },
+        {
+          "text": {
+            "hu": "A. carotis communis és n. vagus",
+            "sv": "A. carotis communis och n. vagus"
+          },
+          "whyWrong": {
+            "hu": "Ezek a carotis-hüvelyben, a lépcsőizmoktól mediálisan futnak.",
+            "sv": "Dessa löper i karotisskidan, medialt om trappmusklerna."
+          }
+        },
+        {
+          "text": {
+            "hu": "N. accessorius és a. vertebralis",
+            "sv": "N. accessorius och a. vertebralis"
+          },
+          "whyWrong": {
+            "hu": "A n. accessorius a hátsó nyakháromszögben felszínesen, az a. vertebralis a harántnyúlványok nyílásain át fut.",
+            "sv": "N. accessorius löper ytligt i bakre halstriangeln och a. vertebralis genom tvärutskottens hål."
+          }
+        },
+        {
+          "text": {
+            "hu": "Plexus brachialis és a. subclavia",
+            "sv": "Plexus brachialis och a. subclavia"
+          },
+          "whyWrong": null
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "hu": "Az interscalenus rést elöl a m. scalenus anterior, hátul a m. scalenus medius, alul az első borda határolja; rajta halad át a plexus brachialis törzseivel és az a. subclavia. A neurogén forma a leggyakoribb (főként alsó törzs: C8–Th1, ulnaris oldali zsibbadás). Nyaki borda vagy hypertrophiás lépcsőizom szűkítheti a rést.",
+        "sv": "Den interskalena spalten avgränsas framtill av m. scalenus anterior, baktill av m. scalenus medius och nedtill av första revbenet; genom den passerar plexus brachialis med sina primärsträngar och a. subclavia. Den neurogena formen är vanligast (främst nedre primärsträngen: C8–Th1, domningar på ulnara sidan). Halsrevben eller hypertrofiska trappmuskler kan förtränga spalten."
+      },
+      "link": {
+        "view": "modul-fej-nyak",
+        "item": "m.scalenus-anterior"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "fn7",
+      "topic": "fej-nyak",
+      "type": "tf",
+      "prompt": {
+        "hu": "A v. subclavia az a. subclaviával együtt az elülső és a középső lépcsőizom között halad át.",
+        "sv": "V. subclavia passerar tillsammans med a. subclavia mellan främre och mellersta trappmuskeln."
+      },
+      "answer": false,
+      "explanation": {
+        "hu": "Hamis. A v. subclavia a m. scalenus anterior előtt, a clavicula és az első borda között fut; csak az a. subclavia és a plexus brachialis halad át az interscalenus résen. Ezért a vénás thoracic outlet szindróma inkább a costoclavicularis térben alakul ki (pl. ismételt karemeléssel járó sportoknál).",
+        "sv": "Falskt. V. subclavia löper framför m. scalenus anterior, mellan clavicula och första revbenet; bara a. subclavia och plexus brachialis passerar den interskalena spalten. Därför uppstår venöst thoracic outlet-syndrom snarare i det kostoklavikulära rummet (t.ex. vid idrotter med upprepade armlyft)."
+      },
+      "link": {
+        "view": "modul-fej-nyak",
+        "item": "m.scalenus-anterior"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "fn8",
+      "topic": "fej-nyak",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy 3 hónapos csecsemő feje tartósan jobbra dől, álla bal felé fordul. Melyik izom megrövidülése a legvalószínűbb?",
+        "sv": "Ett 3 månader gammalt spädbarn har huvudet konstant lutat åt höger med hakan vriden åt vänster. Vilken muskel är mest sannolikt förkortad?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Bal m. sternocleidomastoideus",
+            "sv": "Vänster m. sternocleidomastoideus"
+          },
+          "whyWrong": {
+            "hu": "A bal SCM rövidülése a fejet balra döntené és jobbra fordítaná – ez a fordított kép.",
+            "sv": "En förkortad vänster SCM skulle luta huvudet åt vänster och vrida det åt höger – den omvända bilden."
+          }
+        },
+        {
+          "text": {
+            "hu": "Jobb m. trapezius felső rész",
+            "sv": "Övre delen av höger m. trapezius"
+          },
+          "whyWrong": {
+            "hu": "A felső trapezius azonos oldalra dönt, de inkább azonos oldalra (vagy alig) rotál, és nem ez a veleszületett torticollis oka.",
+            "sv": "Övre trapezius lutar åt samma sida men roterar snarare åt samma sida (eller knappt) och är inte orsaken till kongenital torticollis."
+          }
+        },
+        {
+          "text": {
+            "hu": "Jobb m. sternocleidomastoideus",
+            "sv": "Höger m. sternocleidomastoideus"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Bal m. splenius capitis",
+            "sv": "Vänster m. splenius capitis"
+          },
+          "whyWrong": {
+            "hu": "A bal splenius balra rotál és balra dönt, ami nem illik a képhez.",
+            "sv": "Vänster splenius roterar och lutar åt vänster, vilket inte passar bilden."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "Az SCM egyoldali működéssel azonos oldalra dönti és ellenkező oldalra fordítja a fejet; a jobb SCM rövidülése tehát jobb oldali dőlést és bal felé forduló állat okoz. Veleszületett izmos torticollisban az SCM-ben gyakran tapintható csomó van. A kezelés alapja a szülők bevonásával végzett nyújtás és pozicionálás.",
+        "sv": "SCM lutar unilateralt huvudet åt samma sida och vrider det åt motsatt sida; en förkortad höger SCM ger alltså lutning åt höger och hakan vriden åt vänster. Vid kongenital muskulär torticollis kan man ofta palpera en knöl i SCM. Behandlingen bygger på töjning och positionering med föräldrarna delaktiga."
+      },
+      "link": {
+        "view": "modul-fej-nyak",
+        "item": "m.sternocleidomastoideus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "fn9",
+      "topic": "fej-nyak",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy beteg szájnyitása 28 mm, és nyitáskor a mandibula egyre inkább balra tér ki, középre nem tér vissza (deflexio). Kattanás korábban volt, most nincs. Mi a legvalószínűbb?",
+        "sv": "En patient har en gapförmåga på 28 mm, och vid öppning avviker mandibeln allt mer åt vänster utan att återvända till mitten (deflektion). Tidigare klickade det, nu inte. Vad är mest sannolikt?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Jobb oldali discus-elmozdulás repozícióval",
+            "sv": "Diskförskjutning med reponering på höger sida"
+          },
+          "whyWrong": {
+            "hu": "Repozíciós discus-elmozdulásban kattanás van, a szájnyitás nem beszűkült, és a kitérés S-alakú, középre visszatérő (deviatio).",
+            "sv": "Vid diskförskjutning med reponering finns klickning, gapförmågan är inte nedsatt och avvikelsen är S-formad och återvänder till mitten (deviation)."
+          }
+        },
+        {
+          "text": {
+            "hu": "Bal oldali discus-elmozdulás repozíció nélkül (zárt állkapocs)",
+            "sv": "Diskförskjutning utan reponering på vänster sida (closed lock)"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Jobb oldali állkapocsízület-ficam",
+            "sv": "Luxation av höger käkled"
+          },
+          "whyWrong": {
+            "hu": "Ficamnál a száj nyitva marad (open lock) és nem csukható be – ez nem illik a beszűkült nyitáshoz.",
+            "sv": "Vid luxation fastnar munnen i öppet läge (open lock) och kan inte stängas – det passar inte med nedsatt gapförmåga."
+          }
+        },
+        {
+          "text": {
+            "hu": "Bal oldali m. masseter-hypertrophia",
+            "sv": "Hypertrofi av vänster m. masseter"
+          },
+          "whyWrong": {
+            "hu": "A masseter-hypertrophia nem gátolja a condylus transzlációját és nem okoz ilyen deflexiót.",
+            "sv": "Massetershypertrofi hindrar inte kondylens translation och ger inte en sådan deflektion."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "Ha a bal condylus nem tud előre csúszni (az előre elmozdult discus elzárja az utat), a jobb condylus transzlációja a mandibulát az érintett, bal oldal felé húzza. A kattanás megszűnése és a hirtelen beszűkült nyitás a „closed lock” jellemzője. Ugyanezért egyoldali hypomobilitásnál az ellenoldali laterotrusio is korlátozott.",
+        "sv": "Om vänster kondyl inte kan glida framåt (den framåtförskjutna disken blockerar vägen) drar höger kondyls translation mandibeln mot den drabbade, vänstra sidan. Att klickningen upphört och att gapförmågan plötsligt minskat är typiskt för ”closed lock”. Av samma skäl är laterotrusionen åt motsatt sida begränsad vid ensidig hypomobilitet."
+      },
+      "link": {
+        "view": "modul-fej-nyak",
+        "item": "art.temporomandibularis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "fn10",
+      "topic": "fej-nyak",
+      "type": "mc",
+      "prompt": {
+        "hu": "Melyik izom húzza előre a condylust és a discus articularist a tuberculum articularéra szájnyitáskor, és melyik irányba mozdítja az állkapcsot egyoldali működéssel?",
+        "sv": "Vilken muskel drar kondylen och discus articularis framåt upp på tuberculum articulare vid munöppning, och åt vilket håll förskjuter den underkäken vid unilateral aktivitet?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "M. temporalis – azonos oldalra",
+            "sv": "M. temporalis – åt samma sida"
+          },
+          "whyWrong": {
+            "hu": "A m. temporalis emel és (hátsó rostjaival) hátrahúz; a condylust nem húzza előre.",
+            "sv": "M. temporalis höjer och (med sina bakre fibrer) drar bakåt; den drar inte kondylen framåt."
+          }
+        },
+        {
+          "text": {
+            "hu": "M. masseter – ellenkező oldalra",
+            "sv": "M. masseter – åt motsatt sida"
+          },
+          "whyWrong": {
+            "hu": "A masseter fő funkciója a szájzárás; a transzlációs nyitásban nem vesz részt.",
+            "sv": "Masseters huvudfunktion är att stänga munnen; den deltar inte i den translatoriska öppningen."
+          }
+        },
+        {
+          "text": {
+            "hu": "M. pterygoideus medialis – azonos oldalra",
+            "sv": "M. pterygoideus medialis – åt samma sida"
+          },
+          "whyWrong": {
+            "hu": "A mediális szárnyizom emeli az állkapcsot, és egyoldali működéssel az ellenkező oldalra mozdítja.",
+            "sv": "Mediala vingmuskeln höjer underkäken och förskjuter den unilateralt åt motsatt sida."
+          }
+        },
+        {
+          "text": {
+            "hu": "M. pterygoideus lateralis – ellenkező oldalra",
+            "sv": "M. pterygoideus lateralis – åt motsatt sida"
+          },
+          "whyWrong": null
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "hu": "A m. pterygoideus lateralis közel vízszintes rostjai a condylus nyakához és a discushoz tapadnak, ezért előre húzzák őket – ez a nyitás transzlációs fázisa és a protrusio. Egyoldali működéssel csak az egyik condylust húzza előre, így az állkapocs az ellenkező oldalra mozdul (őrlő rágás). A mediális szárnyizom szintén ellenoldali laterotrusiót végez, de emel, nem nyit.",
+        "sv": "M. pterygoideus lateralis nästan horisontella fibrer fäster på kondylens hals och på disken och drar dem därför framåt – det är öppningens translationsfas och protrusionen. Unilateralt drar den bara den ena kondylen framåt, så underkäken förskjuts åt motsatt sida (malande tuggning). Mediala vingmuskeln ger också laterotrusion åt motsatt sida, men den höjer i stället för att öppna."
+      },
+      "link": {
+        "view": "modul-fej-nyak",
+        "item": "m.pterygoideus-lateralis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "fn11",
+      "topic": "fej-nyak",
+      "type": "mc",
+      "prompt": {
+        "hu": "Mekkora a felnőttek maximális aktív szájnyitásának tájékoztató normál értéke (metszőfogak között mérve)?",
+        "sv": "Vilket är det ungefärliga normalvärdet för vuxnas maximala aktiva gapförmåga (mätt mellan framtänderna)?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Kb. 20–25 mm",
+            "sv": "Ca 20–25 mm"
+          },
+          "whyWrong": {
+            "hu": "Ez körülbelül a nyitás forgó (rotációs) fázisa; e felett a condylus transzlációja szükséges.",
+            "sv": "Detta motsvarar ungefär öppningens rotationsfas; därutöver krävs kondylens translation."
+          }
+        },
+        {
+          "text": {
+            "hu": "Kb. 40–50 mm",
+            "sv": "Ca 40–50 mm"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Kb. 60–70 mm",
+            "sv": "Ca 60–70 mm"
+          },
+          "whyWrong": {
+            "hu": "Ez meghaladja a szokásos normát; ilyen nagy nyitás hypermobilitásra utalhat.",
+            "sv": "Detta överskrider normalvärdet; så stor öppning kan tyda på hypermobilitet."
+          }
+        },
+        {
+          "text": {
+            "hu": "Az állkapocsízület mozgását fokban mérik, kb. 45°",
+            "sv": "Käkledens rörelse mäts i grader, ca 45°"
+          },
+          "whyWrong": {
+            "hu": "Az állkapocs mozgásait klinikailag milliméterben, vonalzóval mérik, nem goniométerrel.",
+            "sv": "Käkens rörelser mäts kliniskt i millimeter med linjal, inte med goniometer."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "A maximális szájnyitás felnőttben kb. 40–50 mm (forrásonként eltér); kb. 35–40 mm alatt beszűkültnek tekinthető. Gyors funkcionális szűrés: a beteg három ujja (behajlított középső ízületekkel) elfér a fogsorai között. A laterotrusio oldalanként kb. 8–12 mm, nagyjából a nyitás negyede.",
+        "sv": "Maximal gapförmåga hos vuxna är ca 40–50 mm (varierar mellan källor); under ca 35–40 mm räknas den som nedsatt. Snabb funktionell screening: tre av patientens fingrar (med böjda mellanleder) ryms mellan tandraderna. Laterotrusionen är ca 8–12 mm åt vardera sidan, ungefär en fjärdedel av öppningen."
+      },
+      "link": {
+        "view": "modul-fej-nyak",
+        "item": "art.temporomandibularis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "fn12",
+      "topic": "fej-nyak",
+      "type": "mc",
+      "prompt": {
+        "hu": "A hátsó nyakháromszögben végzett nyirokcsomó-biopszia után a beteg válla lecsüng, a vállvonogatás és a 90° feletti karemelés gyenge, de a fejforgatás ereje normális. Melyik ideg sérült?",
+        "sv": "Efter en lymfkörtelbiopsi i bakre halstriangeln hänger patientens axel, axelryckning och armlyft över 90° är svaga, men kraften i huvudvridning är normal. Vilken nerv är skadad?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "N. thoracicus longus",
+            "sv": "N. thoracicus longus"
+          },
+          "whyWrong": {
+            "hu": "Sérülése mediális scapula alatát okoz a m. serratus anterior bénulása miatt, de a vállvonogatás nem gyengül.",
+            "sv": "Skadan ger medial scapula alata på grund av förlamad m. serratus anterior, men axelryckningen försvagas inte."
+          }
+        },
+        {
+          "text": {
+            "hu": "N. dorsalis scapulae",
+            "sv": "N. dorsalis scapulae"
+          },
+          "whyWrong": {
+            "hu": "A rhomboideusokat és a m. levator scapulae-t idegzi be; sérülése nem okoz kifejezett lecsüngő vállat és karemelési gyengeséget.",
+            "sv": "Innerverar rhomboideerna och m. levator scapulae; skadan ger inte tydligt hängande axel och svagt armlyft."
+          }
+        },
+        {
+          "text": {
+            "hu": "N. accessorius (XI. agyideg)",
+            "sv": "N. accessorius (kranialnerv XI)"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "N. axillaris",
+            "sv": "N. axillaris"
+          },
+          "whyWrong": {
+            "hu": "A m. deltoideust idegzi be; sérülése a hátsó nyakháromszögben nem jellemző, és a vállvonogatás ép marad.",
+            "sv": "Innerverar m. deltoideus; den skadas inte typiskt i bakre halstriangeln och axelryckningen är intakt."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "A n. accessorius az SCM-et beidegző ágai leadása után, a hátsó nyakháromszögben felszínesen fut a m. trapeziushoz, ezért itt műtét közben könnyen sérül. A m. trapezius bénulása lecsüngő vállat, gyenge vállvonogatást és a scapula felfelé rotációjának hiánya miatt gyenge karemelést okoz, míg az SCM (fejforgatás) ép marad. Lásd a XI. agyideg adatlapját is.",
+        "sv": "N. accessorius löper, efter att ha gett grenar till SCM, ytligt genom bakre halstriangeln till m. trapezius och skadas därför lätt vid kirurgi här. Förlamad m. trapezius ger hängande axel, svag axelryckning och svagt armlyft eftersom skapulas uppåtrotation uteblir, medan SCM (huvudvridning) är intakt. Se även faktabladet för kranialnerv XI."
+      },
+      "link": {
+        "view": "agyidegek",
+        "item": "cn.XI"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "fn13",
+      "topic": "fej-nyak",
+      "type": "mc",
+      "prompt": {
+        "hu": "Miért végzik a flexiós–rotációs tesztet (FRT) teljes nyakflexióban?",
+        "sv": "Varför utförs flexions–rotationstestet (FRT) i full nackflexion?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Mert flexióban az a. vertebralis jobban megfeszül, így a vertebrobasilaris elégtelenség szűrhető",
+            "sv": "Eftersom a. vertebralis spänns mer i flexion, så att vertebrobasilär insufficiens kan screenas"
+          },
+          "whyWrong": {
+            "hu": "Az FRT nem érszűrő teszt; az a. vertebralis inkább rotatio–extensióban terhelődik.",
+            "sv": "FRT är inget kärltest; a. vertebralis belastas snarare i rotation–extension."
+          }
+        },
+        {
+          "text": {
+            "hu": "Mert a teljes flexio „bezárja” az alsó nyaki szegmentumokat, így a rotatio főként C1–C2-ben jön létre",
+            "sv": "Eftersom full flexion ”låser” de nedre cervikala segmenten så att rotationen främst sker i C1–C2"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Mert flexióban a m. sternocleidomastoideus ellazul",
+            "sv": "Eftersom m. sternocleidomastoideus slappnar av i flexion"
+          },
+          "whyWrong": {
+            "hu": "Az SCM ellazulása nem a teszt célja; a passzív teszt a szegmentális mozgást izolálja.",
+            "sv": "Att SCM slappnar av är inte testets syfte; det passiva testet isolerar segmentell rörelse."
+          }
+        },
+        {
+          "text": {
+            "hu": "Mert így a C0–C1 flexiója mérhető",
+            "sv": "Eftersom flexionen i C0–C1 då kan mätas"
+          },
+          "whyWrong": {
+            "hu": "A teszt a rotatiót méri, és a C0–C1 rotációs képessége csekély.",
+            "sv": "Testet mäter rotation, och C0–C1 har mycket liten rotationsförmåga."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "Teljes flexióban a középső és alsó nyaki facetízületek feszes helyzetbe kerülnek, így a passzív rotatio jórészt a C1–C2 szegmentumban történik. Normális érték kb. 40–45° oldalanként; kb. 32° alatti érték vagy kb. 10°-ot meghaladó oldalkülönbség C1–C2 diszfunkcióra utal, ami gyakori cervicogen fejfájásban. A rotatio fő izma itt az azonos oldali m. obliquus capitis inferior.",
+        "sv": "I full flexion hamnar de mellersta och nedre cervikala facettlederna i ett spänt läge, så den passiva rotationen sker till största delen i segmentet C1–C2. Normalvärdet är ca 40–45° åt vardera sidan; under ca 32° eller en sidoskillnad över ca 10° talar för C1–C2-dysfunktion, vilket är vanligt vid cervikogen huvudvärk. Huvudmuskeln för rotationen här är m. obliquus capitis inferior på samma sida."
+      },
+      "link": {
+        "view": "modul-fej-nyak",
+        "item": "art.atlantooccipitalis-atlantoaxialis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "fn14",
+      "topic": "fej-nyak",
+      "type": "tf",
+      "prompt": {
+        "hu": "Ha a flexiós–rotációs tesztben a jobbra rotatio 24°, a balra rotatio 43°, az a jobb oldali C1–C2 rotatio beszűkülésére utal.",
+        "sv": "Om rotationen i flexions–rotationstestet är 24° åt höger och 43° åt vänster talar det för inskränkt C1–C2-rotation åt höger."
+      },
+      "answer": true,
+      "explanation": {
+        "hu": "Igaz. A 43° normális tartományba esik, a 24° pedig jóval a kb. 32°-os határérték alatt van, és az oldalkülönbség is nagy. A pozitív FRT a cervicogen fejfájás egyik támogató lelete; a kezelés lehet a C1–C2 mobilizálása és saját gyakorlat (pl. önmobilizálás rotációban), a mély nyakhajlítók edzésével kiegészítve.",
+        "sv": "Sant. 43° ligger inom normalområdet, medan 24° ligger långt under gränsvärdet på ca 32°, och sidoskillnaden är stor. Ett positivt FRT är ett stödjande fynd vid cervikogen huvudvärk; behandlingen kan vara mobilisering av C1–C2 och egenövningar (t.ex. självmobilisering i rotation), kompletterat med träning av de djupa nackflexorerna."
+      },
+      "link": {
+        "view": "modul-fej-nyak",
+        "item": "art.atlantooccipitalis-atlantoaxialis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "fn15",
+      "topic": "fej-nyak",
+      "type": "mc",
+      "prompt": {
+        "hu": "Nyaki rotatio–extensio végállásában a beteg hirtelen szédülni kezd, kettőslátásról és zsibbadó arcról számol be. Mi a helyes teendő?",
+        "sv": "I ytterläge av nackrotation–extension blir patienten plötsligt yr och rapporterar dubbelseende och domningar i ansiktet. Vad är rätt åtgärd?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Folytatni, mert ez valószínűleg BPPV",
+            "sv": "Fortsätta, eftersom det sannolikt är BPPV"
+          },
+          "whyWrong": {
+            "hu": "A kettőslátás és az arczsibbadás nem illik a benignus helyzeti szédüléshez; központi idegrendszeri eredetre utal.",
+            "sv": "Dubbelseende och domningar i ansiktet passar inte med benign lägesyrsel; de talar för en central orsak."
+          }
+        },
+        {
+          "text": {
+            "hu": "Nyaki manipulációval oldani a felső nyaki blokkot",
+            "sv": "Lösa den övre cervikala låsningen med nackmanipulation"
+          },
+          "whyWrong": {
+            "hu": "Vertebrobasilaris tünetek mellett a manipuláció kifejezetten ellenjavallt.",
+            "sv": "Vid vertebrobasilära symtom är manipulation uttryckligen kontraindicerad."
+          }
+        },
+        {
+          "text": {
+            "hu": "Az ellenkező irányban megismételni a pozíciót",
+            "sv": "Upprepa positionen åt motsatt håll"
+          },
+          "whyWrong": {
+            "hu": "A provokáció megismétlése felesleges kockázat; a tünetek már indokolják a vizsgálat leállítását.",
+            "sv": "Att upprepa provokationen är en onödig risk; symtomen motiverar redan att undersökningen avbryts."
+          }
+        },
+        {
+          "text": {
+            "hu": "A vizsgálatot leállítani, a beteget semleges helyzetbe hozni és sürgős orvosi kivizsgálást kezdeményezni",
+            "sv": "Avbryta undersökningen, föra patienten till neutralläge och ordna akut medicinsk bedömning"
+          },
+          "whyWrong": null
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "hu": "Az a. vertebralis a harántnyúlványok nyílásain át, majd az atlas arcus posteriorján kanyarodva jut a koponyába, ezért végállású rotatio–extensióban terhelődhet; a carotis-rendszer is érintett lehet. A szédülés, kettőslátás, beszéd- és nyelési zavar, elesés, nystagmus és zsibbadás érrendszeri (pl. dissectio) vagy felső nyaki instabilitási okra utalhat. Ilyenkor a kezelés leáll, és orvosi kivizsgálás szükséges; az ilyen tünetek pozíciós tesztekkel nem zárhatók ki megbízhatóan.",
+        "sv": "A. vertebralis går genom tvärutskottens hål och slingrar sig sedan över atlas arcus posterior in i skallen, så den kan belastas i rotation–extension i ytterläge; även karotissystemet kan påverkas. Yrsel, dubbelseende, tal- och sväljsvårigheter, fallattacker, nystagmus och domningar kan tyda på en kärlorsak (t.ex. dissektion) eller övre cervikal instabilitet. Behandlingen avbryts då och medicinsk bedömning behövs; sådana symtom kan inte uteslutas tillförlitligt med positionstester."
+      },
+      "link": {
+        "view": "modul-fej-nyak",
+        "item": "art.atlantooccipitalis-atlantoaxialis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "fn16",
+      "topic": "fej-nyak",
+      "type": "match",
+      "prompt": {
+        "hu": "Párosítsd az izmot a beidegzésével és a tapadásával!",
+        "sv": "Para ihop muskeln med dess innervation och fäste!"
+      },
+      "rows": [
+        [
+          "m. sternocleidomastoideus",
+          "n. accessorius (XI)",
+          "processus mastoideus"
+        ],
+        [
+          "m. masseter",
+          "n. mandibularis (V3)",
+          "tuberositas masseterica (angulus mandibulae)"
+        ],
+        [
+          "m. obliquus capitis inferior",
+          "n. suboccipitalis (C1)",
+          "processus transversus atlantis"
+        ],
+        [
+          "m. longus capitis",
+          "rami anteriores C1–C3",
+          "pars basilaris ossis occipitalis"
+        ]
+      ],
+      "heads": {
+        "hu": [
+          "IZOM",
+          "BEIDEGZÉS",
+          "TAPADÁS"
+        ],
+        "sv": [
+          "MUSKEL",
+          "INNERVATION",
+          "FÄSTE"
+        ]
+      },
+      "explanation": {
+        "hu": "A fej–nyak izmok beidegzése a fejlődéstani eredetet és a réteget követi: a rágóizmok az első garatívből erednek (V3), az SCM és a trapezius a n. accessoriust kapja, a nyakszirt alatti izmok a C1 hátsó ágát, a prevertebralis izmok a nyaki idegek elülső ágait. Az m. obliquus capitis inferior az egyetlen „capitis” izom, amely nem a koponyán tapad – ezért a C1–C2 rotatio izma.",
+        "sv": "Innervationen av huvudets och halsens muskler följer det embryologiska ursprunget och lagret: tuggmusklerna kommer från första svalgbågen (V3), SCM och trapezius får n. accessorius, de suboccipitala musklerna ramus posterior från C1 och de prevertebrala musklerna halsnervernas rami anteriores. M. obliquus capitis inferior är den enda ”capitis”-muskeln som inte fäster på skallen – därför är den muskeln för C1–C2-rotation."
+      },
+      "link": {
+        "view": "modul-fej-nyak",
+        "item": null
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "fn17",
+      "topic": "fej-nyak",
+      "type": "match",
+      "prompt": {
+        "hu": "Párosítsd a magyar kifejezést a svéd és a latin alakkal!",
+        "sv": "Para ihop den ungerska termen med den svenska och den latinska formen!"
+      },
+      "rows": [
+        [
+          "nyakszirtcsont",
+          "nackbenet",
+          "os occipitale"
+        ],
+        [
+          "állkapocs",
+          "underkäken",
+          "mandibula"
+        ],
+        [
+          "nyelvcsont",
+          "tungbenet",
+          "os hyoideum"
+        ],
+        [
+          "csecsnyúlvány",
+          "mastoidutskottet",
+          "processus mastoideus"
+        ]
+      ],
+      "explanation": {
+        "hu": "A processus mastoideus az os temporale része, rajta tapad az SCM és a m. splenius capitis. Az os hyoideum az egyetlen csont, amely nem ízesül más csonttal; a supra- és infrahyoid izmok tapadása, és szerepe van a szájnyitásban és a nyelésben. A mandibula az egyetlen mozgatható koponyacsont.",
+        "sv": "Processus mastoideus är en del av os temporale; där fäster SCM och m. splenius capitis. Os hyoideum är det enda ben som inte ledar mot något annat ben; det är fäste för de supra- och infrahyoidala musklerna och har betydelse för munöppning och sväljning. Mandibula är skallens enda rörliga ben."
+      },
+      "link": {
+        "view": "modul-fej-nyak",
+        "item": null
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "fn18",
+      "topic": "fej-nyak",
+      "type": "order",
+      "prompt": {
+        "hu": "Állítsd sorrendbe a képleteket a nyak tövén elölről hátrafelé (az első borda felett)!",
+        "sv": "Ordna strukturerna vid halsens bas framifrån och bakåt (ovanför första revbenet)!"
+      },
+      "items": [
+        {
+          "hu": "V. subclavia",
+          "sv": "V. subclavia"
+        },
+        {
+          "hu": "M. scalenus anterior",
+          "sv": "M. scalenus anterior"
+        },
+        {
+          "hu": "A. subclavia és plexus brachialis",
+          "sv": "A. subclavia och plexus brachialis"
+        },
+        {
+          "hu": "M. scalenus medius",
+          "sv": "M. scalenus medius"
+        }
+      ],
+      "explanation": {
+        "hu": "Az első borda felső felszínén elölről hátrafelé: a v. subclavia barázdája, a tuberculum musculi scaleni anterioris, majd a sulcus arteriae subclaviae, és mögötte a m. scalenus medius tapadása. Ez a sorrend magyarázza, hogy miért csak az artéria és a plexus szorulhat be az interscalenus résben, a véna nem. Az interscalenus plexusblokkot ugyanezen tájékozódási pontok alapján végzik.",
+        "sv": "På första revbenets ovansida framifrån och bakåt: fåran för v. subclavia, tuberculum musculi scaleni anterioris, sedan sulcus arteriae subclaviae och bakom den fästet för m. scalenus medius. Ordningen förklarar varför bara artären och plexus, inte venen, kan klämmas i den interskalena spalten. Interskalen plexusblockad läggs utifrån samma landmärken."
+      },
+      "link": {
+        "view": "modul-fej-nyak",
+        "item": "m.scalenus-medius"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "fn19",
+      "topic": "fej-nyak",
+      "type": "order",
+      "prompt": {
+        "hu": "Állítsd sorrendbe a normál szájnyitás eseményeit!",
+        "sv": "Ordna händelserna vid normal munöppning!"
+      },
+      "items": [
+        {
+          "hu": "Forgás a condylus körül az alsó (discomandibularis) kamrában",
+          "sv": "Rotation kring kondylen i det nedre (diskomandibulära) ledrummet"
+        },
+        {
+          "hu": "A m. pterygoideus lateralis előre húzza a condylus–discus komplexumot",
+          "sv": "M. pterygoideus lateralis drar kondyl–diskkomplexet framåt"
+        },
+        {
+          "hu": "Transzláció a felső (discotemporalis) kamrában a tuberculum articulare felé",
+          "sv": "Translation i det övre (diskotemporala) ledrummet mot tuberculum articulare"
+        },
+        {
+          "hu": "Maximális nyitásnál a condylus a tuberculum articulare csúcsán vagy kissé előtte áll",
+          "sv": "Vid maximal öppning står kondylen på eller strax framför tuberculum articulares topp"
+        }
+      ],
+      "explanation": {
+        "hu": "A szájnyitás elején (kb. 20–25 mm-ig) a condylus a discus alatt forog, mint egy csukló. Ezután a m. pterygoideus lateralis a discusszal együtt előre húzza a condylust, és transzláció következik a felső kamrában. Ha a discus előre elmozdult, a condylus nyitáskor „ráugrik” – ez a kattanás; ha nem tud ráugrani, a nyitás a forgási fázisnál megáll (zárt állkapocs).",
+        "sv": "I början av munöppningen (upp till ca 20–25 mm) roterar kondylen under disken som ett gångjärn. Därefter drar m. pterygoideus lateralis kondylen tillsammans med disken framåt, och translation sker i det övre ledrummet. Om disken är framåtförskjuten ”hoppar” kondylen upp på den vid öppning – det är klickningen; om den inte kommer upp på disken stannar öppningen vid rotationsfasen (closed lock)."
+      },
+      "link": {
+        "view": "modul-fej-nyak",
+        "item": "art.temporomandibularis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "fn20",
+      "topic": "fej-nyak",
+      "type": "mc",
+      "prompt": {
+        "hu": "Melyik izompár fordítja a fejet jobbra?",
+        "sv": "Vilket muskelpar vrider huvudet åt höger?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Jobb SCM és bal m. splenius capitis",
+            "sv": "Höger SCM och vänster m. splenius capitis"
+          },
+          "whyWrong": {
+            "hu": "Mindkettő balra fordít: az SCM ellenoldalra, a splenius azonos oldalra rotál.",
+            "sv": "Båda vrider åt vänster: SCM roterar åt motsatt sida, splenius åt samma sida."
+          }
+        },
+        {
+          "text": {
+            "hu": "Bal SCM és jobb m. splenius capitis",
+            "sv": "Vänster SCM och höger m. splenius capitis"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Jobb SCM és jobb m. splenius capitis",
+            "sv": "Höger SCM och höger m. splenius capitis"
+          },
+          "whyWrong": {
+            "hu": "Rotatióban ezek antagonisták: a jobb SCM balra, a jobb splenius jobbra fordít (lateralflexióban viszont szinergisták).",
+            "sv": "I rotation är de antagonister: höger SCM vrider åt vänster, höger splenius åt höger (i lateralflexion är de däremot synergister)."
+          }
+        },
+        {
+          "text": {
+            "hu": "Bal SCM és bal m. obliquus capitis inferior",
+            "sv": "Vänster SCM och vänster m. obliquus capitis inferior"
+          },
+          "whyWrong": {
+            "hu": "A bal m. obliquus capitis inferior balra rotál, így a bal SCM antagonistája.",
+            "sv": "Vänster m. obliquus capitis inferior roterar åt vänster och är därmed antagonist till vänster SCM."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "Az SCM ellenoldali, a m. splenius capitis és a nyakszirt alatti rotátorok (m. obliquus capitis inferior, m. rectus capitis posterior major) azonos oldali rotátorok. Jobbra fordításhoz tehát a bal SCM és a jobb oldali splenius, valamint a jobb oldali m. obliquus capitis inferior működik együtt. Ugyanezek az izmok lateralflexióban azonos oldalon dolgoznak – ezért fontos a mozgásirány szerinti izomvizsgálat.",
+        "sv": "SCM roterar åt motsatt sida, medan m. splenius capitis och de suboccipitala rotatorerna (m. obliquus capitis inferior, m. rectus capitis posterior major) roterar åt samma sida. För att vrida åt höger samarbetar alltså vänster SCM med höger splenius och höger m. obliquus capitis inferior. I lateralflexion arbetar samma muskler på samma sida – därför är det viktigt att undersöka musklerna utifrån rörelseriktning."
+      },
+      "link": {
+        "view": "modul-fej-nyak",
+        "item": "m.splenius-capitis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
     }
   ]
 }

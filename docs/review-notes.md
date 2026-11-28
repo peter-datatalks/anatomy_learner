@@ -84,6 +84,39 @@ When a record is checked, set its `review` to `{"status": "reviewed", "by": "<na
   - interossei pedis kept as one record
 - **No 3D mesh** for extensor digitorum brevis, quadratus plantae or the interossei of the foot (not in BodyParts3D).
 
+## Trunk, spine, head and neck (modules gerinc, torzs, fej-nyak)
+- **Invented names to check first:** the drafting agent says it made these up, so they need checking before anything else:
+  - Swedish: "iliokostalmuskeln", "longissimusmuskeln", "spinalismuskeln", "semispinalismuskeln", "multifidusmuskeln", "rotatormusklerna (ryggens)", "ryggresarmuskeln"
+  - Hungarian: "tövisizom", "féltövisizom", "forgatóizmok", "csípő-bordaizom"
+- **Other uncertain names:**
+  - Swedish: "huvudets/halsens bältmuskel" (splenius), "senspegel" (centrum tendineum), "levator ani-muskeln (analhöjarmuskeln)"
+  - Hungarian: "fejszíjizom/nyakszíjizom" (splenius), "fejízületek" (C0–C2)
+- **Joint names are clinical shorthand,** not Terminologia Anatomica entries: "columna cervicalis/thoracica/lumbalis", "articulationes atlantooccipitales et atlantoaxiales".
+- **Spinal segments that vary by source:**
+  - rhomboids (n. dorsalis scapulae C4–C5); levator scapulae C5 + C3–C4
+  - scalenes: anterior C4–C6, medius C3–C8, posterior C6–C8
+  - longus colli C2–C6, longus capitis C1–C3; splenius capitis C2–C3, splenius cervicis C4–C6
+  - serratus posterior: superior Th2–Th5, inferior Th9–Th12
+  - levator ani: S3–S4 plus n. pudendus S2–S4; pectoralis minor C8–Th1
+- **ROM and reference values:**
+  - cervical spine 45/45/45/60 (AAOS); thoracic rotation 35°, lateral flexion 25°; lumbar rotation about 1–2° per segment
+  - C0–C1 flexion–extension 25°, C1–C2 rotation 40° per side (radiological averages)
+  - flexion-rotation test: normal 40–45°, positive below 32° or with a side difference over 10°
+  - craniocervical flexion test: 20 → 30 mmHg in 2 mmHg steps
+  - mouth opening 40–50 mm, closed lock 25–35 mm
+  - chest expansion over 5 cm at the 4th intercostal space
+  - scoliometer referral threshold 5–7°
+- **Clinical claims needing an evidence check:**
+  - Laslett cluster: worded as "≥3 of 5" (the original counts 6 tests)
+  - multifidus atrophy and recurrence (Hides)
+  - specific transversus abdominis training vs general exercise
+  - Canadian C-spine rule wording
+  - myodural bridge and cervicogenic headache
+  - trapezius palsy winging direction
+  - pump-handle ribs 1–6 vs bucket-handle ribs 7–10
+- **No 3D mesh** for latissimus dorsi, multifidus, quadratus lumborum, rectus abdominis, internal oblique, transversus abdominis, masseter, temporalis or the pterygoids (not in BodyParts3D).
+- **Simplified meshes:** the intercostal, oblique, diaphragm and other dense meshes were simplified to at most 6,000 triangles per part for download size.
+
 ## Fixed during drafting
 - The median nerve "benediction/oath hand" means **fingers 2–3** stay extended. Earlier text said 1–2.
 - The plexus roots C5–T1 include the first thoracic segment.

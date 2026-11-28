@@ -1,6 +1,124 @@
 {
   "modules": [
     {
+      "id": "fej-nyak",
+      "region": "head-neck",
+      "order": 1,
+      "title": {
+        "hu": "Fej és nyak",
+        "sv": "Huvud och hals"
+      },
+      "latin": "caput et collum",
+      "termName": {
+        "hu": "nyak",
+        "sv": "hals",
+        "la": "collum"
+      },
+      "kiCourses": [
+        "1FY053",
+        "1FY055"
+      ],
+      "lessons": {
+        "basic": {
+          "hu": "<p>A nyak köti össze a fejet a törzzsel. Gerince hét nyakcsigolyából áll; a két legfelső különleges: az <span class=\"la\">atlas</span> (C1) hordozza a koponyát, az <span class=\"la\">axis</span> (C2) fognyúlványa (<span class=\"la\">dens axis</span>) körül fordul el a fej.</p>\n<ul><li>A „bólintó” (igen) mozgás főként a koponya és az atlas között, a „fejrázó” (nem) mozgás főként az atlas és az axis között jön létre.</li><li>A nyak oldalán ferdén fut a jól látható fejbiccentő izom (<span class=\"la\">m. sternocleidomastoideus</span>); mögötte, mélyebben a lépcsőizmok (<span class=\"la\">mm. scaleni</span>) az első két bordához tartanak.</li><li>A nyakcsigolyák elülső felszínén fekvő mély nyakhajlítók (<span class=\"la\">m. longus colli</span>, <span class=\"la\">m. longus capitis</span>) a nyak „belső tartóizmai”; a tarkón a szíjizmok (<span class=\"la\">m. splenius</span>) és a koponyaalap alatti apró nyakszirt alatti izmok tartják és finoman állítják a fejet.</li><li>Az arcon a rágóizmok (<span class=\"la\">m. masseter</span>, <span class=\"la\">m. temporalis</span> és a két szárnyizom) mozgatják az állkapcsot (<span class=\"la\">mandibula</span>) az állkapocsízületben, közvetlenül a fül előtt.</li><li>A nyakon át fut a fej vérellátása (a. carotis communis elöl, a. vertebralis a csigolyák harántnyúlványain át) és a karba tartó idegfonat (plexus brachialis) is.</li></ul>",
+          "sv": "<p>Halsen förbinder huvudet med bålen. Halsryggen består av sju halskotor; de två översta är speciella: <span class=\"la\">atlas</span> (C1) bär skallen, och huvudet vrids runt tandutskottet (<span class=\"la\">dens axis</span>) på <span class=\"la\">axis</span> (C2).</p>\n<ul><li>”Ja”-nickningen sker främst mellan skallen och atlas, ”nej”-skakningen främst mellan atlas och axis.</li><li>På halsens sida löper den väl synliga nickmuskeln (<span class=\"la\">m. sternocleidomastoideus</span>) snett; bakom och djupare går trappmusklerna (<span class=\"la\">mm. scaleni</span>) till de två första revbenen.</li><li>De djupa nackflexorerna på halskotornas framsida (<span class=\"la\">m. longus colli</span>, <span class=\"la\">m. longus capitis</span>) är halsens ”inre hållningsmuskler”; i nacken håller bältmusklerna (<span class=\"la\">m. splenius</span>) och de små suboccipitala musklerna under skallbasen huvudet och finjusterar dess läge.</li><li>I ansiktet rör tuggmusklerna (<span class=\"la\">m. masseter</span>, <span class=\"la\">m. temporalis</span> och de två vingmusklerna) underkäken (<span class=\"la\">mandibula</span>) i käkleden, alldeles framför örat.</li><li>Genom halsen löper huvudets blodförsörjning (a. carotis communis framtill, a. vertebralis genom kotornas tvärutskott) och nervflätan till armen (plexus brachialis).</li></ul>"
+        },
+        "university": {
+          "hu": "<p>A nyak izmai rétegekben és funkcionális csoportokban tanulhatók; a beidegzés logikája a rétegeket követi: a prevertebralis és a lépcsőizmok a nyaki idegek <b>rami anteriores</b> ágait, a hátsó nyakizmok a <b>rami posteriores</b> ágait kapják, a nyakszirt alatti izmok a <span class=\"la\">n. suboccipitalis</span> (C1), az SCM és a m. trapezius a <span class=\"la\">n. accessorius</span> (XI.), a rágóizmok a <span class=\"la\">n. mandibularis</span> (V3) ágait.</p>\n<ul><li><b>SCM:</b> egyoldali működéssel azonos oldali lateralflexio és <b>ellenoldali</b> rotatio; kétoldali működéssel az alsó nyaki gerinc flexiója és a fej előretolása. Az elülső és a hátsó nyakháromszöget (<span class=\"la\">trigonum colli anterius / posterius</span>) választja el; a hátsó háromszögben felszínesen fut a <span class=\"la\">n. accessorius</span>.</li><li><b>Lépcsőizmok:</b> a harántnyúlványokról az I. (anterior, medius) és a II. bordára (posterior) futnak – járulékos belégzőizmok. Az <span class=\"la\">m. scalenus anterior</span> és <span class=\"la\">medius</span> közötti résen (hiatus scalenorum) halad a <span class=\"la\">plexus brachialis</span> és az <span class=\"la\">a. subclavia</span>; a <span class=\"la\">v. subclavia</span> a scalenus anterior <b>előtt</b>, a <span class=\"la\">n. phrenicus</span> annak elülső felszínén fut.</li><li><b>Mély nyakhajlítók</b> (<span class=\"la\">m. longus colli</span>, <span class=\"la\">m. longus capitis</span>): a nyaki lordosist kiegyenesítik és a szegmentumokat stabilizálják; a <span class=\"la\">m. longus capitis</span> a craniocervicalis flexio (bólintás) fő izma.</li><li><b>Hátsó nyakizmok:</b> a <span class=\"la\">m. splenius capitis</span> és <span class=\"la\">cervicis</span> kétoldalt extendál, egyoldalt <b>azonos</b> oldalra rotál – tehát a jobb splenius a bal SCM szinergistája.</li><li><b>Nyakszirt alatti izmok:</b> <span class=\"la\">m. rectus capitis posterior major et minor</span>, <span class=\"la\">m. obliquus capitis superior et inferior</span>. Három közülük határolja a <span class=\"la\">trigonum suboccipitale</span>-t, amelynek mélyén az atlas arcus posteriorján az <span class=\"la\">a. vertebralis</span> kanyarodik. A felső fejízület (C0–C1) extensióját és finom pozicionálását, az <span class=\"la\">m. obliquus capitis inferior</span> a C1–C2 rotatiót végzi. Izomorsó-sűrűségük kiemelkedő – a fej helyzetérzékelésének fontos forrásai.</li><li><b>Fejízületek:</b> a C0–C1 ellipszoid ízület főként flexio–extensiót, a C1–C2 (a dens körüli kerekízület) a teljes nyaki rotatio kb. felét adja. Porckorong nincs, a stabilitást szalagok adják (<span class=\"la\">lig. transversum atlantis</span>, <span class=\"la\">ligg. alaria</span>, <span class=\"la\">membrana tectoria</span>).</li><li><b>Rágóizmok és állkapocsízület:</b> a <span class=\"la\">m. masseter</span>, a <span class=\"la\">m. temporalis</span> és a <span class=\"la\">m. pterygoideus medialis</span> zárja, a <span class=\"la\">m. pterygoideus lateralis</span> (a suprahyoid izmokkal) nyitja és előretolja az állkapcsot. A <span class=\"la\">discus articularis</span> két kamrára osztja az ízületet: nyitáskor először forgás (alsó kamra), majd transzláció a tuberculum articularéra (felső kamra). Egyoldali laterális pterygoideus-működés az állkapcsot az <b>ellenkező</b> oldalra mozdítja.</li></ul>",
+          "sv": "<p>Halsens muskler lärs bäst i lager och funktionella grupper; innervationslogiken följer lagren: de prevertebrala musklerna och trappmusklerna får grenar från halsnervernas <b>rami anteriores</b>, de bakre nackmusklerna från <b>rami posteriores</b>, de suboccipitala musklerna från <span class=\"la\">n. suboccipitalis</span> (C1), SCM och m. trapezius från <span class=\"la\">n. accessorius</span> (XI) och tuggmusklerna från <span class=\"la\">n. mandibularis</span> (V3).</p>\n<ul><li><b>SCM:</b> unilateralt lateralflexion åt samma sida och rotation åt <b>motsatt</b> sida; bilateralt flexion av nedre halsryggen och framskjutning av huvudet. Den skiljer främre och bakre halstriangeln (<span class=\"la\">trigonum colli anterius / posterius</span>); i bakre triangeln löper <span class=\"la\">n. accessorius</span> ytligt.</li><li><b>Trappmusklerna:</b> löper från tvärutskotten till första (anterior, medius) och andra revbenet (posterior) – accessoriska inandningsmuskler. Genom spalten mellan <span class=\"la\">m. scalenus anterior</span> och <span class=\"la\">medius</span> (hiatus scalenorum) passerar <span class=\"la\">plexus brachialis</span> och <span class=\"la\">a. subclavia</span>; <span class=\"la\">v. subclavia</span> löper <b>framför</b> scalenus anterior och <span class=\"la\">n. phrenicus</span> på dess framsida.</li><li><b>Djupa nackflexorer</b> (<span class=\"la\">m. longus colli</span>, <span class=\"la\">m. longus capitis</span>): planar ut halslordosen och stabiliserar segmenten; <span class=\"la\">m. longus capitis</span> är huvudmuskeln för kraniocervikal flexion (nickning).</li><li><b>Bakre nackmuskler:</b> <span class=\"la\">m. splenius capitis</span> och <span class=\"la\">cervicis</span> extenderar bilateralt och roterar unilateralt åt <b>samma</b> sida – höger splenius är alltså synergist till vänster SCM.</li><li><b>Suboccipitala muskler:</b> <span class=\"la\">m. rectus capitis posterior major et minor</span>, <span class=\"la\">m. obliquus capitis superior et inferior</span>. Tre av dem avgränsar <span class=\"la\">trigonum suboccipitale</span>, i vars djup <span class=\"la\">a. vertebralis</span> slingrar sig över atlas arcus posterior. De ger extension och finjustering i övre huvudleden (C0–C1), och <span class=\"la\">m. obliquus capitis inferior</span> roterar i C1–C2. Deras muskelspoletäthet är mycket hög – en viktig källa till huvudets lägessinne.</li><li><b>Huvudlederna:</b> C0–C1 är en ellipsoidled för främst flexion–extension, C1–C2 (vridleden kring dens) står för ungefär hälften av halsryggens totala rotation. Diskus saknas; stabiliteten kommer från ligament (<span class=\"la\">lig. transversum atlantis</span>, <span class=\"la\">ligg. alaria</span>, <span class=\"la\">membrana tectoria</span>).</li><li><b>Tuggmuskler och käkled:</b> <span class=\"la\">m. masseter</span>, <span class=\"la\">m. temporalis</span> och <span class=\"la\">m. pterygoideus medialis</span> stänger, <span class=\"la\">m. pterygoideus lateralis</span> (med de suprahyoidala musklerna) öppnar och protruderar underkäken. <span class=\"la\">Discus articularis</span> delar leden i två ledrum: vid öppning sker först rotation (nedre ledrummet), sedan translation upp på tuberculum articulare (övre ledrummet). Unilateral aktivitet i laterala vingmuskeln förskjuter underkäken åt <b>motsatt</b> sida.</li></ul>"
+        },
+        "clinical": {
+          "hu": "<p>A nyak–fej régió fizioterápiás vizsgálata a biztonsági szűréssel kezdődik, majd a tartás, a mozgásminták, a motoros kontroll és az állkapocs vizsgálatával folytatódik.</p>\n<ul><li><b>Biztonság:</b> trauma után a Canadian C-spine szabály segít eldönteni a képalkotás szükségességét (pl. 65 év feletti kor, veszélyes mechanizmus, végtagi zsibbadás). Vertebrobasilaris és felső nyaki instabilitásra utaló tünetek (szédülés, kettőslátás, beszéd- és nyelési zavar, elesés, nystagmus, zsibbadás) esetén a vizsgálat leállítandó és orvosi kivizsgálás szükséges.</li><li><b>Előretolt fejtartás:</b> az alsó nyaki gerinc flexiója és a felső fejízület extensiója; a nyakszirt alatti izmok rövidülnek, a mély nyakhajlítók gyengülnek. Craniocervicalis flexiós teszt nyomás-biofeedbackkel (20 → 30 mmHg, SCM-kompenzáció nélkül).</li><li><b>Whiplash:</b> ráfutásos baleset után a nyak S-alakú görbülete (felső flexio, alsó extensio), majd hyperextensio; tünetei nyaki fájdalom, fejfájás, szédülés, csökkent mozgás. Korai aktív mozgás és tájékoztatás javasolt; a mély nyakhajlítók aktivációja gyakran zavart.</li><li><b>Cervicogen fejfájás:</b> egyoldali, a tarkóból előre sugárzó fájdalom, amelyet nyakmozgás vagy tartós helyzet provokál; gyakran pozitív a flexiós–rotációs teszt (C1–C2), érzékenyek a nyakszirt alatti izmok, és a n. occipitalis major mentén fájdalom jelentkezhet.</li><li><b>Thoracic outlet szindróma:</b> a plexus brachialis és az a. subclavia kompressziója az interscalenus résben (scalenus anterior és medius között), a costoclavicularis térben vagy a m. pectoralis minor alatt; zsibbadás a kar ulnaris oldalán, fáradékonyság, karemelésre fokozódó tünetek.</li><li><b>Torticollis:</b> a megrövidült SCM a fejet azonos oldalra dönti és ellenkező oldalra fordítja; csecsemőkori formájában nyújtás és pozicionálás a kezelés alapja.</li><li><b>N. accessorius-sérülés</b> (pl. nyirokcsomó-biopszia a hátsó nyakháromszögben): lecsüngő váll, gyenge vállvonogatás és karemelés, lapocka-diszkinézis.</li><li><b>TMD:</b> szájnyitás mérése mm-ben (normálisan kb. 40–50 mm), deviatio/deflexio, kattanás, rágóizmok palpációja; gyakran társul nyaki panaszokhoz és fejfájáshoz. Kezelés: tájékoztatás, önkezelés, állkapocs- és nyaki gyakorlatok, szükség esetén fogorvosi együttműködés.</li></ul>\n<p class=\"note\">Oktatási célú összefoglaló; nem helyettesíti a szakmai irányelveket és az egyéni klinikai döntést.</p>",
+          "sv": "<p>Fysioterapeutisk undersökning av nacke–huvud börjar med säkerhetsscreening och fortsätter med hållning, rörelsemönster, motorisk kontroll och undersökning av käken.</p>\n<ul><li><b>Säkerhet:</b> efter trauma hjälper Canadian C-spine rule att avgöra behovet av bilddiagnostik (t.ex. ålder över 65, farlig skademekanism, domningar i extremiteterna). Vid symtom som talar för vertebrobasilär påverkan eller övre cervikal instabilitet (yrsel, dubbelseende, tal- och sväljsvårigheter, fallattacker, nystagmus, domningar) ska undersökningen avbrytas och medicinsk bedömning ordnas.</li><li><b>Framskjuten huvudhållning:</b> flexion i nedre halsryggen och extension i övre huvudleden; de suboccipitala musklerna förkortas och de djupa nackflexorerna försvagas. Kraniocervikalt flexionstest med tryckbiofeedback (20 → 30 mmHg, utan SCM-kompensation).</li><li><b>Whiplash:</b> vid påkörning bakifrån bildar halsen först en S-kurva (övre flexion, nedre extension) och därefter hyperextension; symtom är nacksmärta, huvudvärk, yrsel och nedsatt rörlighet. Tidig aktiv rörelse och information rekommenderas; aktiveringen av de djupa nackflexorerna är ofta störd.</li><li><b>Cervikogen huvudvärk:</b> ensidig smärta som strålar från nacken framåt och provoceras av nackrörelser eller långvariga positioner; flexions–rotationstestet (C1–C2) är ofta positivt, de suboccipitala musklerna är ömma och smärta kan förekomma längs n. occipitalis major.</li><li><b>Thoracic outlet-syndrom:</b> kompression av plexus brachialis och a. subclavia i den interskalena spalten (mellan scalenus anterior och medius), i det kostoklavikulära rummet eller under m. pectoralis minor; domningar på armens ulnara sida, uttröttbarhet, symtom som ökar vid armlyft.</li><li><b>Torticollis:</b> en förkortad SCM lutar huvudet åt samma sida och vrider det åt motsatt sida; hos spädbarn är töjning och positionering grunden i behandlingen.</li><li><b>Skada på n. accessorius</b> (t.ex. lymfkörtelbiopsi i bakre halstriangeln): hängande axel, svag axelryckning och armlyft, skapulär dyskinesi.</li><li><b>TMD:</b> gapförmågan mäts i mm (normalt ca 40–50 mm), deviation/deflektion, klickning, palpation av tuggmusklerna; ofta kombinerat med nackbesvär och huvudvärk. Behandling: information, egenvård, käk- och nackövningar, vid behov samverkan med tandvården.</li></ul>\n<p class=\"note\">Sammanfattning för utbildningssyfte; ersätter inte professionella riktlinjer eller individuell klinisk bedömning.</p>"
+        }
+      },
+      "structureGroups": [
+        {
+          "title": {
+            "hu": "Elülső és oldalsó nyakizmok",
+            "sv": "Främre och laterala halsmuskler"
+          },
+          "structures": [
+            "m.sternocleidomastoideus",
+            "m.scalenus-anterior",
+            "m.scalenus-medius",
+            "m.scalenus-posterior",
+            "m.longus-colli",
+            "m.longus-capitis"
+          ]
+        },
+        {
+          "title": {
+            "hu": "Hátsó nyakizmok",
+            "sv": "Bakre halsmuskler"
+          },
+          "structures": [
+            "m.splenius-capitis",
+            "m.splenius-cervicis"
+          ]
+        },
+        {
+          "title": {
+            "hu": "Nyakszirt alatti izmok",
+            "sv": "Suboccipitala muskler"
+          },
+          "structures": [
+            "m.rectus-capitis-posterior-major",
+            "m.rectus-capitis-posterior-minor",
+            "m.obliquus-capitis-superior",
+            "m.obliquus-capitis-inferior"
+          ]
+        },
+        {
+          "title": {
+            "hu": "Rágóizmok",
+            "sv": "Tuggmuskler"
+          },
+          "structures": [
+            "m.masseter",
+            "m.temporalis",
+            "m.pterygoideus-lateralis",
+            "m.pterygoideus-medialis"
+          ]
+        },
+        {
+          "title": {
+            "hu": "Ízületek",
+            "sv": "Leder"
+          },
+          "structures": [
+            "art.temporomandibularis",
+            "art.atlantooccipitalis-atlantoaxialis"
+          ]
+        }
+      ],
+      "structures": [
+        "m.sternocleidomastoideus",
+        "m.scalenus-anterior",
+        "m.scalenus-medius",
+        "m.scalenus-posterior",
+        "m.longus-colli",
+        "m.longus-capitis",
+        "m.splenius-capitis",
+        "m.splenius-cervicis",
+        "m.rectus-capitis-posterior-major",
+        "m.rectus-capitis-posterior-minor",
+        "m.obliquus-capitis-superior",
+        "m.obliquus-capitis-inferior",
+        "m.masseter",
+        "m.temporalis",
+        "m.pterygoideus-lateralis",
+        "m.pterygoideus-medialis",
+        "art.temporomandibularis",
+        "art.atlantooccipitalis-atlantoaxialis"
+      ],
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
       "id": "csipo",
       "region": "lower-limb",
       "order": 1,
@@ -661,6 +779,232 @@
             "sv": "M. subscapularis, m. teres major; m. latissimus dorsi"
           }
         }
+      ],
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "gerinc",
+      "region": "trunk",
+      "order": 1,
+      "title": {
+        "hu": "Gerinc és hát",
+        "sv": "Ryggrad och rygg"
+      },
+      "latin": "columna vertebralis et dorsum",
+      "termName": {
+        "hu": "gerinc",
+        "sv": "ryggrad",
+        "la": "columna vertebralis"
+      },
+      "kiCourses": [
+        "1FY053",
+        "1FY055"
+      ],
+      "lessons": {
+        "basic": {
+          "hu": "<p>A gerinc (<span class=\"la\">columna vertebralis</span>) a törzs tartóoszlopa: 7 nyaki, 12 háti és 5 ágyéki csigolyából, a keresztcsontból (<span class=\"la\">os sacrum</span>) és a farokcsontból (<span class=\"la\">os coccygis</span>) áll. A csigolyák között porckorongok (<span class=\"la\">disci intervertebrales</span>) vannak, amelyek rugalmas „párnaként” működnek.</p>\n<ul><li>Oldalról nézve a gerinc S alakú: a nyaki és az ágyéki szakasz előre domború (<b>lordózis</b>), a háti és a keresztcsonti hátra domború (<b>kifózis</b>). Ez a forma jól osztja el a terhelést.</li><li>A csigolyák mögött, a gerinccsatornában fut a gerincvelő; a csigolyák között kilépő ideggyökök a végtagokat és a törzset látják el.</li><li>A hát felszíni izmai (csuklyásizom, széles hátizom, rombuszizmok, lapockaemelő) főleg a lapockát és a kart mozgatják.</li><li>Mélyebben a gerincfelállító izom (<span class=\"la\">m. erector spinae</span>) egyenesít, a legmélyebb kis izmok (pl. <span class=\"la\">m. multifidus</span>) pedig csigolyáról csigolyára finoman stabilizálnak.</li></ul>",
+          "sv": "<p>Ryggraden (<span class=\"la\">columna vertebralis</span>) är bålens bärande pelare: den består av 7 halskotor, 12 bröstkotor och 5 ländkotor, korsbenet (<span class=\"la\">os sacrum</span>) och svansbenet (<span class=\"la\">os coccygis</span>). Mellan kotorna finns mellankotskivor (<span class=\"la\">disci intervertebrales</span>) som fungerar som elastiska ”kuddar”.</p>\n<ul><li>Från sidan är ryggraden S-formad: hals- och ländryggen är framåt konvexa (<b>lordos</b>), bröstryggen och korsbenet bakåt konvexa (<b>kyfos</b>). Formen fördelar belastningen väl.</li><li>Bakom kotkropparna, i ryggmärgskanalen, löper ryggmärgen; nervrötterna som går ut mellan kotorna försörjer extremiteterna och bålen.</li><li>Ryggens ytliga muskler (kappmuskeln, breda ryggmuskeln, rombmusklerna, skulderbladslyftaren) rör främst skulderbladet och armen.</li><li>Djupare rätar ryggresaren (<span class=\"la\">m. erector spinae</span>) upp ryggen, och de djupaste små musklerna (t.ex. <span class=\"la\">m. multifidus</span>) stabiliserar finstämt kota för kota.</li></ul>"
+        },
+        "university": {
+          "hu": "<p>A gerinc funkcionális egysége a <b>mozgásszegmentum</b>: két szomszédos csigolya, a köztük lévő porckorong (<span class=\"la\">nucleus pulposus</span> és <span class=\"la\">anulus fibrosus</span>), a két kisízület (<span class=\"la\">articulationes zygapophysiales</span>) és a szalagok. A mozgás iránya a kisízületek állásától függ.</p>\n<ul><li><b>Nyaki szakasz:</b> kb. 45°-ban dőlő kisízületek – nagy mozgásterjedelem, az oldalhajlítás és a forgatás azonos oldalra csatolt. A forgatás kb. fele a C1–C2 szinten (<span class=\"la\">articulatio atlantoaxialis</span>) történik.</li><li><b>Háti szakasz:</b> frontális síkú kisízületek és a bordakosár – viszonylag szabad forgatás, korlátozott flexio–extensio.</li><li><b>Ágyéki szakasz:</b> sagittalis kisízületek – főleg flexio–extensio, nagyon kevés forgatás. A <span class=\"la\">lig. longitudinale posterius</span> itt keskeny, ezért a porckorong-sérv többnyire posterolateralis.</li><li><b>Beidegzési logika:</b> a felszíni hátizmok (trapezius, latissimus, rhomboidei, levator scapulae) a felső végtag izmai, amelyek a hátra vándoroltak, ezért agyideg (<span class=\"la\">n. accessorius</span>) vagy a <span class=\"la\">plexus brachialis</span> ágai idegzik be. A „valódi” (autochton) hátizmok – erector spinae, multifidus, semispinalis, rotatores – a gerincvelői idegek hátsó ágaiból (<span class=\"la\">rami posteriores</span>) kapnak szegmentális beidegzést.</li><li>Az erector spinae oszlopai laterálistól mediálisig: <span class=\"la\">iliocostalis</span>, <span class=\"la\">longissimus</span>, <span class=\"la\">spinalis</span>. A transversospinalis csoport felszíntől mélyig: <span class=\"la\">semispinalis</span>, <span class=\"la\">multifidus</span>, <span class=\"la\">rotatores</span>.</li><li>A <span class=\"la\">fascia thoracolumbalis</span> összeköti a latissimus dorsit, a gluteus maximust és a hasizmokat; feszülése a sacroiliacalis ízület erőzáródását segíti.</li></ul>",
+          "sv": "<p>Ryggradens funktionella enhet är <b>rörelsesegmentet</b>: två intilliggande kotor, disken mellan dem (<span class=\"la\">nucleus pulposus</span> och <span class=\"la\">anulus fibrosus</span>), de två facettlederna (<span class=\"la\">articulationes zygapophysiales</span>) och ligamenten. Rörelseriktningen bestäms av facettledernas orientering.</p>\n<ul><li><b>Halsryggen:</b> facettleder lutade ca 45° – stort rörelseomfång, lateralflexion och rotation är kopplade åt samma sida. Ungefär hälften av rotationen sker i C1–C2 (<span class=\"la\">articulatio atlantoaxialis</span>).</li><li><b>Bröstryggen:</b> frontalt ställda facettleder och revbenskorgen – relativt fri rotation, begränsad flexion–extension.</li><li><b>Ländryggen:</b> sagittala facettleder – främst flexion–extension, mycket lite rotation. <span class=\"la\">Lig. longitudinale posterius</span> är smalt här, därför är diskbråck oftast posterolaterala.</li><li><b>Innervationslogik:</b> de ytliga ryggmusklerna (trapezius, latissimus, rhomboidei, levator scapulae) är övre extremitetens muskler som vandrat bakåt och innerveras därför av en kranialnerv (<span class=\"la\">n. accessorius</span>) eller grenar från <span class=\"la\">plexus brachialis</span>. De ”äkta” (autoktona) ryggmusklerna – erector spinae, multifidus, semispinalis, rotatores – får segmentell innervation från spinalnervernas bakre grenar (<span class=\"la\">rami posteriores</span>).</li><li>Erector spinaes pelare från lateralt till medialt: <span class=\"la\">iliocostalis</span>, <span class=\"la\">longissimus</span>, <span class=\"la\">spinalis</span>. Transversospinala gruppen från ytligt till djupt: <span class=\"la\">semispinalis</span>, <span class=\"la\">multifidus</span>, <span class=\"la\">rotatores</span>.</li><li><span class=\"la\">Fascia thoracolumbalis</span> förbinder latissimus dorsi, gluteus maximus och bukmusklerna; när den spänns bidrar den till kraftslutningen i sakroiliakaleden.</li></ul>"
+        },
+        "clinical": {
+          "hu": "<p>A derék- és nyakfájás a fizioterápiás ellátás leggyakoribb okai közé tartozik. A vizsgálat első lépése a súlyos kórképek kiszűrése, majd a tünetek mintázata alapján az ideggyöki, szegmentális vagy nem specifikus fájdalom elkülönítése.</p>\n<ul><li><b>Vörös zászlók:</b> cauda equina szindróma (nyeregérzéketlenség, vizeletretenció vagy -inkontinencia, kétoldali vagy progresszív neurológiai tünetek) – sürgős beutalás. Továbbá: daganat az anamnézisben, láz, fogyás, trauma, osteoporosis.</li><li><b>Porckorong-sérv:</b> posterolateralis sérvnél L4/L5 → L5 gyök (nagylábujj-extensio gyengesége, lábhát zsibbadása), L5/S1 → S1 gyök (lábujjhegyállás gyengesége, csökkent Achilles-reflex). Egyenes lábemelés (SLR) és slump-teszt; ülésre és előrehajlásra rosszabbodhat, ismételt extensióra a tünetek centralizálódhatnak.</li><li><b>Spinalis stenosis:</b> idősebb kor, járásra jelentkező láb- és farfájdalom (neurogén claudicatio), amely üléssel vagy előrehajlással enyhül, extensióra rosszabbodik.</li><li><b>Spondylolisthesis:</b> extensióra fokozódó derékfájás, tapintható lépcső a processus spinosusok között; fiatal sportolóknál L5/S1.</li><li><b>Mozgáskontroll:</b> a m. multifidus szegmentális atrófiája már az első derékfájási epizód után kimutatható; célzott edzéssel javítható. A Schober-teszt az ágyéki flexiót, az Adams-teszt a strukturális scoliosist (bordapúp) szűri.</li><li><b>Nyak és lapocka:</b> felső keresztezett szindróma (feszes felső trapezius, levator scapulae és mellizmok; gyenge mély nyakflexorok és alsó trapezius). Lapockaszárnyasodásnál a m. serratus anterior (mediális) és a m. trapezius (laterális) gyengeségét kell elkülöníteni.</li><li><b>Sacroiliacalis ízület:</b> több fájdalomprovokációs teszt együttes értékelése (Laslett-klaszter); terhességi medenceövi fájdalomnál P4 és ASLR.</li></ul>\n<p class=\"note\">Oktatási célú összefoglaló; nem helyettesíti a szakmai irányelveket és az egyéni klinikai döntést.</p>",
+          "sv": "<p>Ländrygg- och nacksmärta hör till de vanligaste orsakerna till fysioterapeutisk behandling. Första steget i undersökningen är att utesluta allvarlig patologi, därefter att utifrån symtommönstret skilja nervrotspåverkan, segmentell smärta och ospecifik smärta åt.</p>\n<ul><li><b>Röda flaggor:</b> cauda equina-syndrom (ridbyxeanestesi, urinretention eller inkontinens, bilaterala eller progredierande neurologiska symtom) – akut remiss. Vidare: tidigare cancer, feber, viktnedgång, trauma, osteoporos.</li><li><b>Diskbråck:</b> vid posterolateralt diskbråck L4/L5 → roten L5 (svag extension av stortån, domning på fotryggen), L5/S1 → roten S1 (svag tåhävning, nedsatt hälsenereflex). Straight leg raise (SLR) och slumptest; kan förvärras av sittande och framåtböjning, och symtomen kan centraliseras vid upprepad extension.</li><li><b>Spinal stenos:</b> högre ålder, ben- och skinksmärta vid gång (neurogen claudicatio) som lindras av sittande eller framåtböjning och förvärras av extension.</li><li><b>Spondylolistes:</b> ländryggssmärta som ökar vid extension, palpabelt trappsteg mellan taggutskotten; hos unga idrottare L5/S1.</li><li><b>Rörelsekontroll:</b> segmentell atrofi av m. multifidus kan påvisas redan efter den första episoden av ländryggssmärta och kan förbättras med specifik träning. Schobers test screenar ländryggens flexion, Adams test strukturell skolios (revbenspuckel).</li><li><b>Nacke och skulderblad:</b> övre korsade syndromet (strama övre trapezius, levator scapulae och bröstmuskler; svaga djupa nackflexorer och nedre trapezius). Vid scapula alata ska svaghet i m. serratus anterior (medial) och m. trapezius (lateral) skiljas åt.</li><li><b>Sakroiliakaleden:</b> sammanvägning av flera smärtprovokationstester (Laslett-klustret); vid graviditetsrelaterad bäckensmärta P4 och ASLR.</li></ul>\n<p class=\"note\">Sammanfattning för utbildningssyfte; ersätter inte professionella riktlinjer eller individuell klinisk bedömning.</p>"
+        }
+      },
+      "structureGroups": [
+        {
+          "title": {
+            "hu": "Felszíni hátizmok",
+            "sv": "Ytliga ryggmuskler"
+          },
+          "structures": [
+            "m.trapezius",
+            "m.latissimus-dorsi",
+            "m.rhomboideus-major",
+            "m.rhomboideus-minor",
+            "m.levator-scapulae"
+          ]
+        },
+        {
+          "title": {
+            "hu": "Gerincfelállító izom",
+            "sv": "Erector spinae"
+          },
+          "structures": [
+            "m.iliocostalis",
+            "m.longissimus",
+            "m.spinalis"
+          ]
+        },
+        {
+          "title": {
+            "hu": "Mély hátizmok",
+            "sv": "Djupa ryggmuskler"
+          },
+          "structures": [
+            "m.multifidus",
+            "m.semispinalis",
+            "m.rotatores"
+          ]
+        },
+        {
+          "title": {
+            "hu": "Oldalsó törzsizom",
+            "sv": "Lateral bålmuskel"
+          },
+          "structures": [
+            "m.quadratus-lumborum"
+          ]
+        },
+        {
+          "title": {
+            "hu": "Ízületek",
+            "sv": "Leder"
+          },
+          "structures": [
+            "art.columna-cervicalis",
+            "art.columna-thoracica",
+            "art.columna-lumbalis",
+            "art.sacroiliaca"
+          ]
+        }
+      ],
+      "structures": [
+        "m.trapezius",
+        "m.latissimus-dorsi",
+        "m.rhomboideus-major",
+        "m.rhomboideus-minor",
+        "m.levator-scapulae",
+        "m.iliocostalis",
+        "m.longissimus",
+        "m.spinalis",
+        "m.multifidus",
+        "m.semispinalis",
+        "m.rotatores",
+        "m.quadratus-lumborum",
+        "art.columna-cervicalis",
+        "art.columna-thoracica",
+        "art.columna-lumbalis",
+        "art.sacroiliaca"
+      ],
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "torzs",
+      "region": "trunk",
+      "order": 2,
+      "title": {
+        "hu": "Mellkas, has és medence",
+        "sv": "Bröstkorg, buk och bäcken"
+      },
+      "latin": "thorax, abdomen et pelvis",
+      "termName": {
+        "hu": "törzs",
+        "sv": "bål",
+        "la": "truncus"
+      },
+      "kiCourses": [
+        "1FY053",
+        "1FY055"
+      ],
+      "lessons": {
+        "basic": {
+          "hu": "<p>A törzs elülső és oldalsó része három egymásra épülő „tartályból” áll: a <b>mellkasból</b> (<span class=\"la\">thorax</span>), a <b>hasból</b> (<span class=\"la\">abdomen</span>) és a <b>medencéből</b> (<span class=\"la\">pelvis</span>). A mellkast a szegycsont (<span class=\"la\">sternum</span>), 12 pár borda (<span class=\"la\">costae</span>) és a háti csigolyák alkotják; a hasat csont helyett izmos fal zárja; a medencét alul a medencefenék izmai zárják.</p><ul><li><b>Légzés:</b> a fő belégzőizom a rekeszizom (<span class=\"la\">diaphragma</span>). Nyugodt kilégzés főleg passzív, a tüdő és a mellkas rugalmas visszarugózása adja.</li><li><b>Mellkasfal:</b> a nagy és a kis mellizom a vállat és a kart mozgatja, de rögzített kar mellett segíthet a belégzésben.</li><li><b>Hasfal:</b> négy izom (egyenes, külső ferde, belső ferde és haránt hasizom) hajlítja és forgatja a törzset, és nyomást hoz létre a hasüregben.</li><li><b>Medencefenék:</b> a <span class=\"la\">m. levator ani</span> tartja a kismedencei szerveket és segíti a kontinenciát.</li></ul><p>A rekeszizom, a hasfal, a medencefenék és a mély hátizmok együtt egy nyomás alatt álló „hengert” alkotnak, amely stabilizálja a törzset.</p>",
+          "sv": "<p>Bålens främre och laterala del består av tre ”behållare” ovanpå varandra: <b>bröstkorgen</b> (<span class=\"la\">thorax</span>), <b>buken</b> (<span class=\"la\">abdomen</span>) och <b>bäckenet</b> (<span class=\"la\">pelvis</span>). Bröstkorgen bildas av bröstbenet (<span class=\"la\">sternum</span>), 12 par revben (<span class=\"la\">costae</span>) och bröstkotorna; buken sluts av en muskulär vägg i stället för skelett; bäckenet sluts nedåt av bäckenbottens muskler.</p><ul><li><b>Andning:</b> den viktigaste inandningsmuskeln är diafragman (<span class=\"la\">diaphragma</span>). Lugn utandning är främst passiv och sker genom lungornas och bröstkorgens elastiska återfjädring.</li><li><b>Bröstkorgsväggen:</b> stora och lilla bröstmuskeln rör axeln och armen, men kan hjälpa till vid inandning när armen är fixerad.</li><li><b>Bukväggen:</b> fyra muskler (raka, yttre sneda, inre sneda och tvärgående bukmuskeln) flekterar och roterar bålen och skapar tryck i bukhålan.</li><li><b>Bäckenbotten:</b> <span class=\"la\">m. levator ani</span> bär upp bäckenorganen och bidrar till kontinensen.</li></ul><p>Diafragman, bukväggen, bäckenbotten och de djupa ryggmusklerna bildar tillsammans en trycksatt ”cylinder” som stabiliserar bålen.</p>"
+        },
+        "university": {
+          "hu": "<p><b>Légzésmechanika.</b> Nyugodt belégzésben a <span class=\"la\">diaphragma</span> (<span class=\"la\">n. phrenicus</span>, C3–C5) a fő motor, a <span class=\"la\">mm. intercostales externi</span> és a belső bordaközi izmok parasternalis része segít. Nyugodt kilégzés passzív. Erőltetett belégzésben segédlégzőizmok lépnek be: <span class=\"la\">mm. scaleni</span>, <span class=\"la\">m. sternocleidomastoideus</span>, rögzített vállövnél a <span class=\"la\">m. pectoralis minor</span> és <span class=\"la\">major</span>. Erőltetett kilégzésben (köhögés) a hasizmok és a <span class=\"la\">mm. intercostales interni</span> interosseus része aktív.</p><ul><li><b>Bordamozgás:</b> a borda a <span class=\"la\">collum costae</span> mentén futó tengely körül forog (<span class=\"la\">articulatio capitis costae</span> + <span class=\"la\">costotransversaria</span>). Felső bordák: <b>pumpafogantyú</b>, a mellkas elülső–hátsó mérete nő. Alsó bordák: <b>vödörfül</b>, a harántméret nő.</li><li><b>Hasfal rétegei</b> felszínről mélyre: <span class=\"la\">m. obliquus externus</span> → <span class=\"la\">m. obliquus internus</span> → <span class=\"la\">m. transversus abdominis</span> → <span class=\"la\">fascia transversalis</span> → hashártya. Aponeurosisaik a <span class=\"la\">vagina musculi recti abdominis</span>-t és a <span class=\"la\">linea alba</span>-t képezik; a <span class=\"la\">linea arcuata</span> alatt minden aponeurosis a rectus előtt fut.</li><li><b>Beidegzés:</b> a hasfal szegmentális (Th7–Th12, L1), a bőr dermatomáival együtt (Th10 a köldök szintje). A mellizmok a plexus brachialisból (nn. pectorales), a medencefenék a sacralis szegmentumokból (S2–S4) kap beidegzést.</li><li><b><span class=\"la\">Canalis inguinalis</span>:</b> kb. 4 cm-es ferde csatorna az <span class=\"la\">anulus inguinalis profundus</span>tól a <span class=\"la\">superficialis</span>ig, a <span class=\"la\">lig. inguinale</span> medialis fele felett; férfiban a <span class=\"la\">funiculus spermaticus</span>, nőben a <span class=\"la\">lig. teres uteri</span> halad benne, mindkét nemben a <span class=\"la\">n. ilioinguinalis</span>.</li><li><b>Medencefenék:</b> a <span class=\"la\">m. levator ani</span> részei (<span class=\"la\">m. puborectalis, pubococcygeus, iliococcygeus</span>) a <span class=\"la\">m. coccygeus</span>-szal alkotják a <span class=\"la\">diaphragma pelvis</span>-t.</li></ul>",
+          "sv": "<p><b>Andningsmekanik.</b> Vid lugn inandning är <span class=\"la\">diaphragma</span> (<span class=\"la\">n. phrenicus</span>, C3–C5) huvudmotorn, med hjälp av <span class=\"la\">mm. intercostales externi</span> och den parasternala delen av de inre interkostalmusklerna. Lugn utandning är passiv. Vid forcerad inandning tillkommer accessoriska andningsmuskler: <span class=\"la\">mm. scaleni</span>, <span class=\"la\">m. sternocleidomastoideus</span> och, med fixerad skuldergördel, <span class=\"la\">m. pectoralis minor</span> och <span class=\"la\">major</span>. Vid forcerad utandning (hosta) är bukmusklerna och den interossösa delen av <span class=\"la\">mm. intercostales interni</span> aktiva.</p><ul><li><b>Revbensrörelse:</b> revbenet roterar kring en axel längs <span class=\"la\">collum costae</span> (<span class=\"la\">articulatio capitis costae</span> + <span class=\"la\">costotransversaria</span>). Övre revben: <b>pumpskaft</b>, bröstkorgens främre–bakre mått ökar. Nedre revben: <b>hinkhandtag</b>, det transversella måttet ökar.</li><li><b>Bukväggens lager</b> från ytligt till djupt: <span class=\"la\">m. obliquus externus</span> → <span class=\"la\">m. obliquus internus</span> → <span class=\"la\">m. transversus abdominis</span> → <span class=\"la\">fascia transversalis</span> → peritoneum. Aponeuroserna bildar <span class=\"la\">vagina musculi recti abdominis</span> och <span class=\"la\">linea alba</span>; nedanför <span class=\"la\">linea arcuata</span> passerar alla aponeuroser framför rektusmuskeln.</li><li><b>Innervation:</b> bukväggen är segmentellt innerverad (Th7–Th12, L1), parallellt med hudens dermatom (Th10 i navelns nivå). Bröstmusklerna får innervation från plexus brachialis (nn. pectorales), bäckenbotten från de sakrala segmenten (S2–S4).</li><li><b><span class=\"la\">Canalis inguinalis</span>:</b> en ca 4 cm lång sned kanal från <span class=\"la\">anulus inguinalis profundus</span> till <span class=\"la\">superficialis</span>, ovanför mediala halvan av <span class=\"la\">lig. inguinale</span>; hos män passerar <span class=\"la\">funiculus spermaticus</span>, hos kvinnor <span class=\"la\">lig. teres uteri</span>, hos båda könen <span class=\"la\">n. ilioinguinalis</span>.</li><li><b>Bäckenbotten:</b> delarna av <span class=\"la\">m. levator ani</span> (<span class=\"la\">m. puborectalis, pubococcygeus, iliococcygeus</span>) bildar tillsammans med <span class=\"la\">m. coccygeus</span> <span class=\"la\">diaphragma pelvis</span>.</li></ul>"
+        },
+        "clinical": {
+          "hu": "<p>Fizioterápiás szempontból a törzs vizsgálata a légzés, a törzsstabilitás és a medencefenék működése köré épül.</p><ul><li><b>Légzés és műtét után:</b> felhasi és mellkasi műtét után a rekeszizom működése és a mély belégzés csökken, nő az atelektázia és a pneumónia kockázata. Korai mobilizálás, mélylégzési gyakorlatok, PEP-légzés és a seb párnával való megtámasztása köhögéskor (fekvőbeteg-fizioterápia, lásd 1FY061). Vizsgálat: légzésminta, mellkaskitérés, köhögés ereje.</li><li><b>Gerincvelősérülés:</b> „C3, 4, 5 keeps the diaphragm alive” – C3 felett lélegeztetés szükséges; alacsonyabb nyaki sérülésnél a rekeszizom működik, de a hasizmok és a bordaközi izmok kiesése gyenge köhögést okoz (asszisztált köhögés).</li><li><b>Diastasis recti:</b> a <span class=\"la\">linea alba</span> kiszélesedése terhesség alatt és után. Mérés curl-up közben ujjal vagy ultrahanggal; a kezelésben a mély hasizmok aktiválása és fokozatos terhelés, nem csak a rés „bezárása” a cél.</li><li><b>Törzsstabilitás:</b> a <span class=\"la\">m. transversus abdominis</span> a rekeszizommal és a medencefenékkel növeli az intraabdominális nyomást. Derékfájásnál a motoros kontroll edzés az általános edzéshez hasonló hatású.</li><li><b>Medencefenék-diszfunkció szülés után:</b> stressz-inkontinencia, szervsüllyedés; a felügyelt medencefenék-izomtréning az első vonalbeli kezelés. A belső vizsgálatot erre képzett fizioterapeuta végzi.</li><li><b>Mellkasfal és váll:</b> rövid <span class=\"la\">m. pectoralis minor</span> előre billenti a lapockát; alatta a plexus brachialis összenyomódhat (thoracic outlet). <b>Lágyéksérv:</b> az indirekt sérv a mély gyűrűn, az <span class=\"la\">a. epigastrica inferior</span>tól lateralisan lép be.</li><li><b><span class=\"la\">Symphysis pubica</span>:</b> terhesség alatti medenceöv-fájdalom – P4, ASLR, tapintás.</li></ul><p class=\"note\">Oktatási célú összefoglaló; nem helyettesíti a szakmai irányelveket és az egyéni klinikai döntést.</p>",
+          "sv": "<p>Ur fysioterapeutiskt perspektiv byggs undersökningen av bålen kring andning, bålstabilitet och bäckenbottenfunktion.</p><ul><li><b>Andning och kirurgi:</b> efter övre buk- och thoraxkirurgi minskar diafragmafunktionen och djupandningen, vilket ökar risken för atelektaser och pneumoni. Tidig mobilisering, djupandningsövningar, PEP-andning och stöd över såret med en kudde vid hosta (slutenvårdsfysioterapi, se 1FY061). Undersökning: andningsmönster, bröstkorgsexpansion, hostkraft.</li><li><b>Ryggmärgsskada:</b> ”C3, 4, 5 keeps the diaphragm alive” – ovanför C3 krävs ventilator; vid lägre cervikal skada fungerar diafragman, men bortfall av buk- och interkostalmuskler ger svag hosta (assisterad hosta).</li><li><b>Diastasis recti:</b> breddning av <span class=\"la\">linea alba</span> under och efter graviditet. Mäts under curl-up med fingrar eller ultraljud; behandlingen syftar till aktivering av djupa bukmuskler och gradvis belastning, inte bara till att ”stänga” glipan.</li><li><b>Bålstabilitet:</b> <span class=\"la\">m. transversus abdominis</span> höjer tillsammans med diafragman och bäckenbotten det intraabdominella trycket. Vid ländryggssmärta har motorisk kontrollträning liknande effekt som generell träning.</li><li><b>Bäckenbottendysfunktion efter förlossning:</b> ansträngningsinkontinens, framfall; handledd bäckenbottenträning är förstahandsbehandling. Vaginal undersökning görs av fysioterapeut med specialutbildning.</li><li><b>Bröstkorgsväggen och axeln:</b> en kort <span class=\"la\">m. pectoralis minor</span> tippar skulderbladet framåt; plexus brachialis kan komprimeras under muskeln (thoracic outlet). <b>Ljumskbråck:</b> indirekt bråck går in genom den djupa ringen, lateralt om <span class=\"la\">a. epigastrica inferior</span>.</li><li><b><span class=\"la\">Symphysis pubica</span>:</b> bäckengördelsmärta under graviditet – P4, ASLR, palpation.</li></ul><p class=\"note\">Sammanfattning för utbildningssyfte; ersätter inte professionella riktlinjer eller individuell klinisk bedömning.</p>"
+        }
+      },
+      "structureGroups": [
+        {
+          "title": {
+            "hu": "Légzőizmok",
+            "sv": "Andningsmuskler"
+          },
+          "structures": [
+            "m.diaphragma",
+            "m.intercostales-externi",
+            "m.intercostales-interni",
+            "m.serratus-posterior-superior",
+            "m.serratus-posterior-inferior"
+          ]
+        },
+        {
+          "title": {
+            "hu": "Mellkasfal",
+            "sv": "Bröstkorgsväggen"
+          },
+          "structures": [
+            "m.pectoralis-major",
+            "m.pectoralis-minor",
+            "m.subclavius"
+          ]
+        },
+        {
+          "title": {
+            "hu": "Hasfal",
+            "sv": "Bukväggen"
+          },
+          "structures": [
+            "m.rectus-abdominis",
+            "m.obliquus-externus-abdominis",
+            "m.obliquus-internus-abdominis",
+            "m.transversus-abdominis"
+          ]
+        },
+        {
+          "title": {
+            "hu": "Medencefenék",
+            "sv": "Bäckenbotten"
+          },
+          "structures": [
+            "m.levator-ani"
+          ]
+        },
+        {
+          "title": {
+            "hu": "Ízületek",
+            "sv": "Leder"
+          },
+          "structures": [
+            "art.costovertebrales",
+            "art.symphysis-pubica"
+          ]
+        }
+      ],
+      "structures": [
+        "m.diaphragma",
+        "m.intercostales-externi",
+        "m.intercostales-interni",
+        "m.serratus-posterior-superior",
+        "m.serratus-posterior-inferior",
+        "m.pectoralis-major",
+        "m.pectoralis-minor",
+        "m.subclavius",
+        "m.rectus-abdominis",
+        "m.obliquus-externus-abdominis",
+        "m.obliquus-internus-abdominis",
+        "m.transversus-abdominis",
+        "m.levator-ani",
+        "art.costovertebrales",
+        "art.symphysis-pubica"
       ],
       "review": {
         "status": "draft",

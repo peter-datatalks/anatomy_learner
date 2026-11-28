@@ -611,6 +611,455 @@
         "labszar",
         "labfej"
       ]
+    },
+    {
+      "id": "trunk-head",
+      "title": {
+        "hu": "Törzs, fej és nyak",
+        "sv": "Bål, huvud och hals"
+      },
+      "source": {
+        "name": "BodyParts3D",
+        "version": "4.0 (isa, 99% reduction)",
+        "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "BodyParts3D, © The Database Center for Life Science, licensed under CC Attribution 4.0 International",
+        "changes": "Trunk, spine, head and neck parts (right-side muscles, both-side midline structures) selected, merged per structure and converted to a compact binary mesh format."
+      },
+      "bones": {
+        "occipital-bone": [
+          "occipital bone"
+        ],
+        "temporal-bone": [
+          "temporal bone"
+        ],
+        "parietal-bone": [
+          "parietal bone"
+        ],
+        "frontal-bone": [
+          "frontal bone"
+        ],
+        "sphenoid-bone": [
+          "sphenoid bone"
+        ],
+        "maxilla": [
+          "maxilla"
+        ],
+        "zygomatic-bone": [
+          "zygomatic bone"
+        ],
+        "nasal-bone": [
+          "nasal bone"
+        ],
+        "mandible": [
+          "mandible"
+        ],
+        "hyoid-bone": [
+          "hyoid bone"
+        ],
+        "atlas": [
+          "atlas"
+        ],
+        "axis": [
+          "axis"
+        ],
+        "sacrum": [
+          "sacrum"
+        ],
+        "manubrium": [
+          "manubrium"
+        ],
+        "body-of-sternum": [
+          "body of sternum"
+        ],
+        "hip-bone": [
+          "hip bone"
+        ],
+        "scapula": [
+          "right scapula"
+        ],
+        "clavicle": [
+          "right clavicle"
+        ],
+        "humerus": [
+          "right humerus"
+        ],
+        "c-third": [
+          "third cervical vertebra"
+        ],
+        "c-fourth": [
+          "fourth cervical vertebra"
+        ],
+        "c-fifth": [
+          "fifth cervical vertebra"
+        ],
+        "c-sixth": [
+          "sixth cervical vertebra"
+        ],
+        "c-seventh": [
+          "seventh cervical vertebra"
+        ],
+        "t-first": [
+          "first thoracic vertebra"
+        ],
+        "t-second": [
+          "second thoracic vertebra"
+        ],
+        "t-third": [
+          "third thoracic vertebra"
+        ],
+        "t-fourth": [
+          "fourth thoracic vertebra"
+        ],
+        "t-fifth": [
+          "fifth thoracic vertebra"
+        ],
+        "t-sixth": [
+          "sixth thoracic vertebra"
+        ],
+        "t-seventh": [
+          "seventh thoracic vertebra"
+        ],
+        "t-eighth": [
+          "eighth thoracic vertebra"
+        ],
+        "t-ninth": [
+          "ninth thoracic vertebra"
+        ],
+        "t-tenth": [
+          "tenth thoracic vertebra"
+        ],
+        "t-eleventh": [
+          "eleventh thoracic vertebra"
+        ],
+        "t-twelfth": [
+          "twelfth thoracic vertebra"
+        ],
+        "l-first": [
+          "first lumbar vertebra"
+        ],
+        "l-second": [
+          "second lumbar vertebra"
+        ],
+        "l-third": [
+          "third lumbar vertebra"
+        ],
+        "l-fourth": [
+          "fourth lumbar vertebra"
+        ],
+        "l-fifth": [
+          "fifth lumbar vertebra"
+        ],
+        "disc-t-first": [
+          "intervertebral disk of first thoracic vertebra"
+        ],
+        "disc-l-first": [
+          "intervertebral disk of first lumbar vertebra"
+        ],
+        "disc-t-second": [
+          "intervertebral disk of second thoracic vertebra"
+        ],
+        "disc-l-second": [
+          "intervertebral disk of second lumbar vertebra"
+        ],
+        "disc-c-third": [
+          "intervertebral disk of third cervical vertebra"
+        ],
+        "disc-t-third": [
+          "intervertebral disk of third thoracic vertebra"
+        ],
+        "disc-l-third": [
+          "intervertebral disk of third lumbar vertebra"
+        ],
+        "disc-c-fourth": [
+          "intervertebral disk of fourth cervical vertebra"
+        ],
+        "disc-t-fourth": [
+          "intervertebral disk of fourth thoracic vertebra"
+        ],
+        "disc-l-fourth": [
+          "intervertebral disk of fourth lumbar vertebra"
+        ],
+        "disc-c-fifth": [
+          "intervertebral disk of fifth cervical vertebra"
+        ],
+        "disc-t-fifth": [
+          "intervertebral disk of fifth thoracic vertebra"
+        ],
+        "disc-l-fifth": [
+          "intervertebral disk of fifth lumbar vertebra"
+        ],
+        "disc-c-sixth": [
+          "intervertebral disk of sixth cervical vertebra"
+        ],
+        "disc-t-sixth": [
+          "intervertebral disk of sixth thoracic vertebra"
+        ],
+        "disc-c-seventh": [
+          "intervertebral disk of seventh cervical vertebra"
+        ],
+        "disc-t-seventh": [
+          "intervertebral disk of seventh thoracic vertebra"
+        ],
+        "disc-t-eighth": [
+          "intervertebral disk of eighth thoracic vertebra"
+        ],
+        "disc-t-ninth": [
+          "intervertebral disk of ninth thoracic vertebra"
+        ],
+        "disc-t-tenth": [
+          "intervertebral disk of tenth thoracic vertebra"
+        ],
+        "disc-t-eleventh": [
+          "intervertebral disk of eleventh thoracic vertebra"
+        ],
+        "rib-first": [
+          "first rib"
+        ],
+        "rib-second": [
+          "second rib"
+        ],
+        "rib-third": [
+          "third rib"
+        ],
+        "rib-fourth": [
+          "fourth rib"
+        ],
+        "rib-fifth": [
+          "fifth rib"
+        ],
+        "rib-sixth": [
+          "sixth rib"
+        ],
+        "rib-seventh": [
+          "seventh rib"
+        ],
+        "rib-eighth": [
+          "eighth rib"
+        ],
+        "rib-ninth": [
+          "ninth rib"
+        ],
+        "rib-tenth": [
+          "tenth rib"
+        ],
+        "rib-eleventh": [
+          "eleventh rib"
+        ],
+        "rib-twelfth": [
+          "twelfth rib"
+        ]
+      },
+      "muscles": {
+        "m.trapezius": [
+          "descending part of right trapezius",
+          "transverse part of right trapezius",
+          "ascending part of right trapezius"
+        ],
+        "m.rhomboideus-major": [
+          "right rhomboid major"
+        ],
+        "m.rhomboideus-minor": [
+          "right rhomboid minor"
+        ],
+        "m.levator-scapulae": [
+          "right levator scapulae"
+        ],
+        "m.iliocostalis": [
+          "right iliocostalis cervicis",
+          "right iliocostalis thoracis",
+          "right iliocostalis lumborum"
+        ],
+        "m.longissimus": [
+          "right longissimus capitis",
+          "right longissimus cervicis",
+          "right longissimus thoracis"
+        ],
+        "m.spinalis": [
+          "right spinalis thoracis"
+        ],
+        "m.semispinalis": [
+          "right semispinalis capitis",
+          "right semispinalis cervicis",
+          "right semispinalis thoracis"
+        ],
+        "m.rotatores": [
+          "right cervical rotator",
+          "right lumbar rotator"
+        ],
+        "m.diaphragma": [
+          "diaphragm"
+        ],
+        "m.intercostales-externi": [
+          "external intercostal muscle"
+        ],
+        "m.intercostales-interni": [
+          "internal intercostal muscle"
+        ],
+        "m.serratus-posterior-superior": [
+          "right serratus posterior superior"
+        ],
+        "m.serratus-posterior-inferior": [
+          "right serratus posterior inferior"
+        ],
+        "m.pectoralis-major": [
+          "clavicular part of right pectoralis major",
+          "sternocostal part of right pectoralis major",
+          "abdominal part of right pectoralis major"
+        ],
+        "m.pectoralis-minor": [
+          "right pectoralis minor"
+        ],
+        "m.subclavius": [
+          "right subclavius"
+        ],
+        "m.obliquus-externus-abdominis": [
+          "right external oblique"
+        ],
+        "m.levator-ani": [
+          "right pubococcygeus",
+          "right iliococcygeus",
+          "right puborectalis"
+        ],
+        "m.sternocleidomastoideus": [
+          "right sternocleidomastoid"
+        ],
+        "m.scalenus-anterior": [
+          "right scalenus anterior"
+        ],
+        "m.scalenus-medius": [
+          "right scalenus medius"
+        ],
+        "m.scalenus-posterior": [
+          "right scalenus posterior"
+        ],
+        "m.longus-colli": [
+          "superior oblique part of longus colli",
+          "inferior oblique part of longus colli",
+          "vertical intermediate part of longus colli"
+        ],
+        "m.longus-capitis": [
+          "right longus capitis"
+        ],
+        "m.splenius-capitis": [
+          "right splenius capitis"
+        ],
+        "m.splenius-cervicis": [
+          "right splenius cervicis"
+        ],
+        "m.rectus-capitis-posterior-major": [
+          "right rectus capitis posterior major"
+        ],
+        "m.rectus-capitis-posterior-minor": [
+          "right rectus capitis posterior minor"
+        ],
+        "m.obliquus-capitis-superior": [
+          "right obliquus capitis superior"
+        ],
+        "m.obliquus-capitis-inferior": [
+          "right obliquus capitis inferior"
+        ]
+      },
+      "joints": {
+        "art.columna-cervicalis": [
+          "axis",
+          "c-third",
+          "c-fourth",
+          "c-fifth",
+          "c-sixth",
+          "c-seventh",
+          "disc-c-third",
+          "disc-c-fourth",
+          "disc-c-fifth",
+          "disc-c-sixth",
+          "disc-c-seventh"
+        ],
+        "art.columna-thoracica": [
+          "t-first",
+          "t-second",
+          "t-third",
+          "t-fourth",
+          "t-fifth",
+          "t-sixth",
+          "t-seventh",
+          "t-eighth",
+          "t-ninth",
+          "t-tenth",
+          "t-eleventh",
+          "t-twelfth",
+          "disc-t-first",
+          "disc-t-second",
+          "disc-t-third",
+          "disc-t-fourth",
+          "disc-t-fifth",
+          "disc-t-sixth",
+          "disc-t-seventh",
+          "disc-t-eighth",
+          "disc-t-ninth",
+          "disc-t-tenth",
+          "disc-t-eleventh"
+        ],
+        "art.columna-lumbalis": [
+          "l-first",
+          "l-second",
+          "l-third",
+          "l-fourth",
+          "l-fifth",
+          "disc-l-first",
+          "disc-l-second",
+          "disc-l-third",
+          "disc-l-fourth",
+          "disc-l-fifth"
+        ],
+        "art.sacroiliaca": [
+          "sacrum",
+          "hip-bone"
+        ],
+        "art.costovertebrales": [
+          "rib-first",
+          "rib-second",
+          "rib-third",
+          "rib-fourth",
+          "rib-fifth",
+          "rib-sixth",
+          "rib-seventh",
+          "rib-eighth",
+          "rib-ninth",
+          "rib-tenth",
+          "rib-eleventh",
+          "rib-twelfth",
+          "t-first",
+          "t-second",
+          "t-third",
+          "t-fourth",
+          "t-fifth",
+          "t-sixth",
+          "t-seventh",
+          "t-eighth",
+          "t-ninth",
+          "t-tenth",
+          "t-eleventh",
+          "t-twelfth"
+        ],
+        "art.symphysis-pubica": [
+          "hip-bone"
+        ],
+        "art.temporomandibularis": [
+          "mandible",
+          "temporal-bone"
+        ],
+        "art.atlantooccipitalis-atlantoaxialis": [
+          "occipital-bone",
+          "atlas",
+          "axis"
+        ]
+      },
+      "regions": [
+        "gerinc",
+        "torzs",
+        "fej-nyak"
+      ]
     }
   ]
 }

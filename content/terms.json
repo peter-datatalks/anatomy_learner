@@ -3453,6 +3453,1247 @@
         "by": null,
         "date": null
       }
+    },
+    {
+      "id": "t.rhomboideus-major",
+      "category": "muscles",
+      "name": {
+        "hu": "nagy rombuszizom",
+        "sv": "stora rombmuskeln",
+        "la": "m. rhomboideus major"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.rhomboideus-minor",
+      "category": "muscles",
+      "name": {
+        "hu": "kis rombuszizom",
+        "sv": "lilla rombmuskeln",
+        "la": "m. rhomboideus minor"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.levator-scapulae",
+      "category": "muscles",
+      "name": {
+        "hu": "lapockaemelő izom",
+        "sv": "skulderbladslyftaren",
+        "la": "m. levator scapulae"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.erector-spinae",
+      "category": "muscles",
+      "name": {
+        "hu": "gerincfelállító izom",
+        "sv": "ryggresarmuskeln",
+        "la": "m. erector spinae"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.iliocostalis",
+      "category": "muscles",
+      "name": {
+        "hu": "csípő-bordaizom",
+        "sv": "iliokostalmuskeln",
+        "la": "m. iliocostalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.longissimus",
+      "category": "muscles",
+      "name": {
+        "hu": "leghosszabb hátizom",
+        "sv": "longissimusmuskeln",
+        "la": "m. longissimus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.spinalis",
+      "category": "muscles",
+      "name": {
+        "hu": "tövisizom",
+        "sv": "spinalismuskeln",
+        "la": "m. spinalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.multifidus",
+      "category": "muscles",
+      "name": {
+        "hu": "sokhasadékú izom",
+        "sv": "multifidusmuskeln",
+        "la": "m. multifidus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.semispinalis",
+      "category": "muscles",
+      "name": {
+        "hu": "féltövisizom",
+        "sv": "semispinalismuskeln",
+        "la": "m. semispinalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.rotatores",
+      "category": "muscles",
+      "name": {
+        "hu": "forgatóizmok (hát)",
+        "sv": "rotatormusklerna (ryggens)",
+        "la": "mm. rotatores"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.quadratus-lumborum",
+      "category": "muscles",
+      "name": {
+        "hu": "négyszögletes ágyékizom",
+        "sv": "fyrkantiga ländmuskeln",
+        "la": "m. quadratus lumborum"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.fascia-thoracolumbalis",
+      "category": "muscles",
+      "name": {
+        "hu": "háti-ágyéki pólya",
+        "sv": "thorakolumbala fascian",
+        "la": "fascia thoracolumbalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.columna-cervicalis",
+      "category": "joints",
+      "name": {
+        "hu": "nyaki gerinc",
+        "sv": "halsryggen",
+        "la": "columna cervicalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.columna-thoracica",
+      "category": "joints",
+      "name": {
+        "hu": "háti gerinc",
+        "sv": "bröstryggen",
+        "la": "columna thoracica"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.columna-lumbalis",
+      "category": "joints",
+      "name": {
+        "hu": "ágyéki gerinc",
+        "sv": "ländryggen",
+        "la": "columna lumbalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.articulatio-sacroiliaca",
+      "category": "joints",
+      "name": {
+        "hu": "keresztcsont-csípőcsonti ízület",
+        "sv": "sakroiliakaleden",
+        "la": "articulatio sacroiliaca"
+      },
+      "synonymsHu": "SI-ízület",
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.atlas",
+      "category": "bones",
+      "name": {
+        "hu": "fejgyám (1. nyakcsigolya)",
+        "sv": "atlas (första halskotan)",
+        "la": "atlas"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.axis",
+      "category": "bones",
+      "name": {
+        "hu": "forgócsigolya (2. nyakcsigolya)",
+        "sv": "axis (andra halskotan)",
+        "la": "axis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.vertebra-prominens",
+      "category": "bones",
+      "name": {
+        "hu": "kiálló csigolya (7. nyakcsigolya)",
+        "sv": "sjunde halskotan",
+        "la": "vertebra prominens"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.corpus-vertebrae",
+      "category": "bones",
+      "name": {
+        "hu": "csigolyatest",
+        "sv": "kotkropp",
+        "la": "corpus vertebrae"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.arcus-vertebrae",
+      "category": "bones",
+      "name": {
+        "hu": "csigolyaív",
+        "sv": "kotbåge",
+        "la": "arcus vertebrae"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.processus-spinosus",
+      "category": "bones",
+      "name": {
+        "hu": "tövisnyúlvány",
+        "sv": "taggutskott",
+        "la": "processus spinosus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.processus-transversus",
+      "category": "bones",
+      "name": {
+        "hu": "harántnyúlvány",
+        "sv": "tvärutskott",
+        "la": "processus transversus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.foramen-intervertebrale",
+      "category": "bones",
+      "name": {
+        "hu": "csigolyaközti nyílás",
+        "sv": "intervertebralt foramen",
+        "la": "foramen intervertebrale"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.os-coccygis",
+      "category": "bones",
+      "name": {
+        "hu": "farokcsont",
+        "sv": "svansben",
+        "la": "os coccygis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.nucleus-pulposus",
+      "category": "joints",
+      "name": {
+        "hu": "kocsonyás mag",
+        "sv": "gelékärna",
+        "la": "nucleus pulposus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.anulus-fibrosus",
+      "category": "joints",
+      "name": {
+        "hu": "rostos gyűrű",
+        "sv": "fiberring",
+        "la": "anulus fibrosus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.lig-longitudinale-anterius",
+      "category": "joints",
+      "name": {
+        "hu": "elülső hosszanti szalag",
+        "sv": "främre longitudinella ligamentet",
+        "la": "lig. longitudinale anterius"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.lig-longitudinale-posterius",
+      "category": "joints",
+      "name": {
+        "hu": "hátsó hosszanti szalag",
+        "sv": "bakre longitudinella ligamentet",
+        "la": "lig. longitudinale posterius"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.lig-flavum",
+      "category": "joints",
+      "name": {
+        "hu": "sárga szalag",
+        "sv": "gula ligamentet",
+        "la": "lig. flavum"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.lordosis",
+      "category": "basics",
+      "name": {
+        "hu": "lordózis",
+        "sv": "lordos",
+        "la": "lordosis"
+      },
+      "synonymsHu": "előre domború gerincgörbület",
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.kyphosis",
+      "category": "basics",
+      "name": {
+        "hu": "kifózis",
+        "sv": "kyfos",
+        "la": "kyphosis"
+      },
+      "synonymsHu": "hátra domború gerincgörbület",
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.scoliosis",
+      "category": "basics",
+      "name": {
+        "hu": "szkoliózis",
+        "sv": "skolios",
+        "la": "scoliosis"
+      },
+      "synonymsHu": "gerincferdülés",
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.diaphragma",
+      "category": "muscles",
+      "name": {
+        "hu": "rekeszizom",
+        "sv": "diafragma (mellangärdet)",
+        "la": "diaphragma"
+      },
+      "synonymsHu": "rekesz",
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.intercostales-externi",
+      "category": "muscles",
+      "name": {
+        "hu": "külső bordaközi izmok",
+        "sv": "yttre interkostalmusklerna",
+        "la": "mm. intercostales externi"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.intercostales-interni",
+      "category": "muscles",
+      "name": {
+        "hu": "belső bordaközi izmok",
+        "sv": "inre interkostalmusklerna",
+        "la": "mm. intercostales interni"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.serratus-posterior-superior",
+      "category": "muscles",
+      "name": {
+        "hu": "felső hátsó fűrészizom",
+        "sv": "övre bakre sågmuskeln",
+        "la": "m. serratus posterior superior"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.serratus-posterior-inferior",
+      "category": "muscles",
+      "name": {
+        "hu": "alsó hátsó fűrészizom",
+        "sv": "nedre bakre sågmuskeln",
+        "la": "m. serratus posterior inferior"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.pectoralis-major",
+      "category": "muscles",
+      "name": {
+        "hu": "nagy mellizom",
+        "sv": "stora bröstmuskeln",
+        "la": "m. pectoralis major"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.pectoralis-minor",
+      "category": "muscles",
+      "name": {
+        "hu": "kis mellizom",
+        "sv": "lilla bröstmuskeln",
+        "la": "m. pectoralis minor"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.subclavius",
+      "category": "muscles",
+      "name": {
+        "hu": "kulcscsont alatti izom",
+        "sv": "nyckelbensmuskeln",
+        "la": "m. subclavius"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.rectus-abdominis",
+      "category": "muscles",
+      "name": {
+        "hu": "egyenes hasizom",
+        "sv": "raka bukmuskeln",
+        "la": "m. rectus abdominis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.obliquus-externus-abdominis",
+      "category": "muscles",
+      "name": {
+        "hu": "külső ferde hasizom",
+        "sv": "yttre sneda bukmuskeln",
+        "la": "m. obliquus externus abdominis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.obliquus-internus-abdominis",
+      "category": "muscles",
+      "name": {
+        "hu": "belső ferde hasizom",
+        "sv": "inre sneda bukmuskeln",
+        "la": "m. obliquus internus abdominis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.transversus-abdominis",
+      "category": "muscles",
+      "name": {
+        "hu": "haránt hasizom",
+        "sv": "tvärgående bukmuskeln",
+        "la": "m. transversus abdominis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.levator-ani",
+      "category": "muscles",
+      "name": {
+        "hu": "végbélemelő izom",
+        "sv": "levator ani-muskeln",
+        "la": "m. levator ani"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.articulationes-costovertebrales",
+      "category": "joints",
+      "name": {
+        "hu": "borda–csigolya ízületek",
+        "sv": "kostovertebrallederna",
+        "la": "articulationes costovertebrales"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.symphysis-pubica",
+      "category": "joints",
+      "name": {
+        "hu": "szeméremcsonti összeköttetés",
+        "sv": "blygdbensfogen (symfysen)",
+        "la": "symphysis pubica"
+      },
+      "synonymsHu": "szeméremcsont-ízület",
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.sternum",
+      "category": "bones",
+      "name": {
+        "hu": "szegycsont",
+        "sv": "bröstbenet",
+        "la": "sternum"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.costae",
+      "category": "bones",
+      "name": {
+        "hu": "bordák",
+        "sv": "revbenen",
+        "la": "costae"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.cartilago-costalis",
+      "category": "bones",
+      "name": {
+        "hu": "bordaporc",
+        "sv": "revbensbrosk",
+        "la": "cartilago costalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.manubrium-sterni",
+      "category": "bones",
+      "name": {
+        "hu": "a szegycsont markolata",
+        "sv": "bröstbenshandtaget",
+        "la": "manubrium sterni"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.processus-xiphoideus",
+      "category": "bones",
+      "name": {
+        "hu": "kardnyúlvány",
+        "sv": "svärdsutskottet",
+        "la": "processus xiphoideus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.linea-alba",
+      "category": "muscles",
+      "name": {
+        "hu": "fehér vonal (a has középvonalában)",
+        "sv": "linea alba (vita linjen)",
+        "la": "linea alba"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.vagina-musculi-recti-abdominis",
+      "category": "muscles",
+      "name": {
+        "hu": "az egyenes hasizom hüvelye",
+        "sv": "rektusskidan",
+        "la": "vagina musculi recti abdominis"
+      },
+      "synonymsHu": "rectushüvely",
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.canalis-inguinalis",
+      "category": "basics",
+      "name": {
+        "hu": "lágyékcsatorna",
+        "sv": "ljumskkanalen",
+        "la": "canalis inguinalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.lig-inguinale",
+      "category": "joints",
+      "name": {
+        "hu": "lágyékszalag",
+        "sv": "ljumskligamentet",
+        "la": "lig. inguinale"
+      },
+      "synonymsHu": "Poupart-szalag",
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.n-phrenicus",
+      "category": "nervous",
+      "name": {
+        "hu": "rekeszideg",
+        "sv": "phrenicusnerven (diafragmanerven)",
+        "la": "n. phrenicus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.diaphragma-pelvis",
+      "category": "muscles",
+      "name": {
+        "hu": "medencei rekesz (medencefenék)",
+        "sv": "bäckenbottens diafragma (bäckenbotten)",
+        "la": "diaphragma pelvis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.centrum-tendineum",
+      "category": "muscles",
+      "name": {
+        "hu": "a rekeszizom inas középpontja",
+        "sv": "diafragmans senspegel",
+        "la": "centrum tendineum"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.sternocleidomastoideus",
+      "category": "muscles",
+      "name": {
+        "hu": "fejbiccentő izom",
+        "sv": "nickmuskeln",
+        "la": "m. sternocleidomastoideus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.scalenus-anterior",
+      "category": "muscles",
+      "name": {
+        "hu": "elülső lépcsőizom",
+        "sv": "främre trappmuskeln",
+        "la": "m. scalenus anterior"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.scalenus-medius",
+      "category": "muscles",
+      "name": {
+        "hu": "középső lépcsőizom",
+        "sv": "mellersta trappmuskeln",
+        "la": "m. scalenus medius"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.scalenus-posterior",
+      "category": "muscles",
+      "name": {
+        "hu": "hátsó lépcsőizom",
+        "sv": "bakre trappmuskeln",
+        "la": "m. scalenus posterior"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.longus-colli",
+      "category": "muscles",
+      "name": {
+        "hu": "hosszú nyakizom",
+        "sv": "långa halsmuskeln",
+        "la": "m. longus colli"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.longus-capitis",
+      "category": "muscles",
+      "name": {
+        "hu": "hosszú fejizom",
+        "sv": "långa huvudmuskeln",
+        "la": "m. longus capitis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.splenius-capitis",
+      "category": "muscles",
+      "name": {
+        "hu": "fejszíjizom",
+        "sv": "huvudets bältmuskel",
+        "la": "m. splenius capitis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.splenius-cervicis",
+      "category": "muscles",
+      "name": {
+        "hu": "nyakszíjizom",
+        "sv": "halsens bältmuskel",
+        "la": "m. splenius cervicis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.rectus-capitis-posterior-major",
+      "category": "muscles",
+      "name": {
+        "hu": "nagy hátsó egyenes fejizom",
+        "sv": "stora bakre raka huvudmuskeln",
+        "la": "m. rectus capitis posterior major"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.rectus-capitis-posterior-minor",
+      "category": "muscles",
+      "name": {
+        "hu": "kis hátsó egyenes fejizom",
+        "sv": "lilla bakre raka huvudmuskeln",
+        "la": "m. rectus capitis posterior minor"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.obliquus-capitis-superior",
+      "category": "muscles",
+      "name": {
+        "hu": "felső ferde fejizom",
+        "sv": "övre sneda huvudmuskeln",
+        "la": "m. obliquus capitis superior"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.obliquus-capitis-inferior",
+      "category": "muscles",
+      "name": {
+        "hu": "alsó ferde fejizom",
+        "sv": "nedre sneda huvudmuskeln",
+        "la": "m. obliquus capitis inferior"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.masseter",
+      "category": "muscles",
+      "name": {
+        "hu": "rágóizom",
+        "sv": "tuggmuskeln",
+        "la": "m. masseter"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.temporalis",
+      "category": "muscles",
+      "name": {
+        "hu": "halántékizom",
+        "sv": "tinningmuskeln",
+        "la": "m. temporalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.pterygoideus-lateralis",
+      "category": "muscles",
+      "name": {
+        "hu": "oldalsó szárnyizom",
+        "sv": "laterala vingmuskeln",
+        "la": "m. pterygoideus lateralis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.pterygoideus-medialis",
+      "category": "muscles",
+      "name": {
+        "hu": "belső szárnyizom",
+        "sv": "mediala vingmuskeln",
+        "la": "m. pterygoideus medialis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.articulatio-temporomandibularis",
+      "category": "joints",
+      "name": {
+        "hu": "állkapocsízület",
+        "sv": "käkleden",
+        "la": "articulatio temporomandibularis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.articulationes-atlantooccipitales-et-atlantoaxiales",
+      "category": "joints",
+      "name": {
+        "hu": "fejízületek (felső és alsó fejízület)",
+        "sv": "huvudlederna (C0–C2)",
+        "la": "articulationes atlantooccipitales et atlantoaxiales"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.os-occipitale",
+      "category": "bones",
+      "name": {
+        "hu": "nyakszirtcsont",
+        "sv": "nackbenet",
+        "la": "os occipitale"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.mandibula",
+      "category": "bones",
+      "name": {
+        "hu": "állkapocs",
+        "sv": "underkäken",
+        "la": "mandibula"
+      },
+      "synonymsHu": "alsó állcsont",
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.maxilla",
+      "category": "bones",
+      "name": {
+        "hu": "felső állcsont",
+        "sv": "överkäken",
+        "la": "maxilla"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.os-temporale",
+      "category": "bones",
+      "name": {
+        "hu": "halántékcsont",
+        "sv": "tinningbenet",
+        "la": "os temporale"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.processus-mastoideus",
+      "category": "bones",
+      "name": {
+        "hu": "csecsnyúlvány",
+        "sv": "mastoidutskottet",
+        "la": "processus mastoideus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.os-hyoideum",
+      "category": "bones",
+      "name": {
+        "hu": "nyelvcsont",
+        "sv": "tungbenet",
+        "la": "os hyoideum"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.discus-articularis-articulationis-temporomandibularis",
+      "category": "joints",
+      "name": {
+        "hu": "az állkapocsízület porckorongja",
+        "sv": "käkledsdisken",
+        "la": "discus articularis articulationis temporomandibularis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.trigonum-colli-posterius",
+      "category": "basics",
+      "name": {
+        "hu": "hátsó nyakháromszög",
+        "sv": "bakre halstriangeln",
+        "la": "trigonum colli posterius"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.a-vertebralis",
+      "category": "basics",
+      "name": {
+        "hu": "csigolyaverőér",
+        "sv": "vertebralartären",
+        "la": "a. vertebralis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.a-carotis-communis",
+      "category": "basics",
+      "name": {
+        "hu": "közös fejverőér",
+        "sv": "gemensamma halsartären",
+        "la": "a. carotis communis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
     }
   ]
 }

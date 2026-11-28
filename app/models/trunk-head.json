@@ -1,0 +1,1158 @@
+{
+ "id": "trunk-head",
+ "units": "mm",
+ "up": "z",
+ "bboxMin": [
+  -240.841,
+  -219.353,
+  751.951
+ ],
+ "bboxMax": [
+  144.754,
+  24.3671,
+  1636.2
+ ],
+ "source": {
+  "name": "BodyParts3D",
+  "version": "4.0 (isa, 99% reduction)",
+  "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "BodyParts3D, © The Database Center for Life Science, licensed under CC Attribution 4.0 International",
+  "changes": "Trunk, spine, head and neck parts (right-side muscles, both-side midline structures) selected, merged per structure and converted to a compact binary mesh format."
+ },
+ "parts": [
+  {
+   "key": "occipital-bone",
+   "kind": "bone",
+   "vertexCount": 2534,
+   "indexCount": 15354,
+   "positionOffset": 0,
+   "indexOffset": 15204,
+   "indexType": "uint16"
+  },
+  {
+   "key": "temporal-bone",
+   "kind": "bone",
+   "vertexCount": 2908,
+   "indexCount": 17475,
+   "positionOffset": 45912,
+   "indexOffset": 63360,
+   "indexType": "uint16"
+  },
+  {
+   "key": "parietal-bone",
+   "kind": "bone",
+   "vertexCount": 2295,
+   "indexCount": 14859,
+   "positionOffset": 98312,
+   "indexOffset": 112084,
+   "indexType": "uint16"
+  },
+  {
+   "key": "frontal-bone",
+   "kind": "bone",
+   "vertexCount": 2784,
+   "indexCount": 16884,
+   "positionOffset": 141804,
+   "indexOffset": 158508,
+   "indexType": "uint16"
+  },
+  {
+   "key": "sphenoid-bone",
+   "kind": "bone",
+   "vertexCount": 2782,
+   "indexCount": 16803,
+   "positionOffset": 192276,
+   "indexOffset": 208968,
+   "indexType": "uint16"
+  },
+  {
+   "key": "maxilla",
+   "kind": "bone",
+   "vertexCount": 2589,
+   "indexCount": 16023,
+   "positionOffset": 242576,
+   "indexOffset": 258112,
+   "indexType": "uint16"
+  },
+  {
+   "key": "zygomatic-bone",
+   "kind": "bone",
+   "vertexCount": 1863,
+   "indexCount": 8970,
+   "positionOffset": 290160,
+   "indexOffset": 301340,
+   "indexType": "uint16"
+  },
+  {
+   "key": "nasal-bone",
+   "kind": "bone",
+   "vertexCount": 528,
+   "indexCount": 2562,
+   "positionOffset": 319280,
+   "indexOffset": 322448,
+   "indexType": "uint16"
+  },
+  {
+   "key": "mandible",
+   "kind": "bone",
+   "vertexCount": 2845,
+   "indexCount": 16728,
+   "positionOffset": 327572,
+   "indexOffset": 344644,
+   "indexType": "uint16"
+  },
+  {
+   "key": "hyoid-bone",
+   "kind": "bone",
+   "vertexCount": 1374,
+   "indexCount": 7176,
+   "positionOffset": 378100,
+   "indexOffset": 386344,
+   "indexType": "uint16"
+  },
+  {
+   "key": "atlas",
+   "kind": "bone",
+   "vertexCount": 1433,
+   "indexCount": 6282,
+   "positionOffset": 400696,
+   "indexOffset": 409296,
+   "indexType": "uint16"
+  },
+  {
+   "key": "axis",
+   "kind": "bone",
+   "vertexCount": 1540,
+   "indexCount": 6864,
+   "positionOffset": 421860,
+   "indexOffset": 431100,
+   "indexType": "uint16"
+  },
+  {
+   "key": "sacrum",
+   "kind": "bone",
+   "vertexCount": 2848,
+   "indexCount": 17259,
+   "positionOffset": 444828,
+   "indexOffset": 461916,
+   "indexType": "uint16"
+  },
+  {
+   "key": "manubrium",
+   "kind": "bone",
+   "vertexCount": 1446,
+   "indexCount": 7638,
+   "positionOffset": 496436,
+   "indexOffset": 505112,
+   "indexType": "uint16"
+  },
+  {
+   "key": "body-of-sternum",
+   "kind": "bone",
+   "vertexCount": 3691,
+   "indexCount": 13938,
+   "positionOffset": 520388,
+   "indexOffset": 542536,
+   "indexType": "uint16"
+  },
+  {
+   "key": "hip-bone",
+   "kind": "bone",
+   "vertexCount": 2539,
+   "indexCount": 14118,
+   "positionOffset": 570412,
+   "indexOffset": 585648,
+   "indexType": "uint16"
+  },
+  {
+   "key": "scapula",
+   "kind": "bone",
+   "vertexCount": 2068,
+   "indexCount": 13392,
+   "positionOffset": 613884,
+   "indexOffset": 626292,
+   "indexType": "uint16"
+  },
+  {
+   "key": "clavicle",
+   "kind": "bone",
+   "vertexCount": 583,
+   "indexCount": 3438,
+   "positionOffset": 653076,
+   "indexOffset": 656576,
+   "indexType": "uint16"
+  },
+  {
+   "key": "humerus",
+   "kind": "bone",
+   "vertexCount": 2233,
+   "indexCount": 11352,
+   "positionOffset": 663452,
+   "indexOffset": 676852,
+   "indexType": "uint16"
+  },
+  {
+   "key": "c-third",
+   "kind": "bone",
+   "vertexCount": 1323,
+   "indexCount": 6090,
+   "positionOffset": 699556,
+   "indexOffset": 707496,
+   "indexType": "uint16"
+  },
+  {
+   "key": "c-fourth",
+   "kind": "bone",
+   "vertexCount": 1469,
+   "indexCount": 7230,
+   "positionOffset": 719676,
+   "indexOffset": 728492,
+   "indexType": "uint16"
+  },
+  {
+   "key": "c-fifth",
+   "kind": "bone",
+   "vertexCount": 1539,
+   "indexCount": 6588,
+   "positionOffset": 742952,
+   "indexOffset": 752188,
+   "indexType": "uint16"
+  },
+  {
+   "key": "c-sixth",
+   "kind": "bone",
+   "vertexCount": 1498,
+   "indexCount": 7122,
+   "positionOffset": 765364,
+   "indexOffset": 774352,
+   "indexType": "uint16"
+  },
+  {
+   "key": "c-seventh",
+   "kind": "bone",
+   "vertexCount": 1324,
+   "indexCount": 5460,
+   "positionOffset": 788596,
+   "indexOffset": 796540,
+   "indexType": "uint16"
+  },
+  {
+   "key": "t-first",
+   "kind": "bone",
+   "vertexCount": 1078,
+   "indexCount": 5100,
+   "positionOffset": 807460,
+   "indexOffset": 813928,
+   "indexType": "uint16"
+  },
+  {
+   "key": "t-second",
+   "kind": "bone",
+   "vertexCount": 1161,
+   "indexCount": 5814,
+   "positionOffset": 824128,
+   "indexOffset": 831096,
+   "indexType": "uint16"
+  },
+  {
+   "key": "t-third",
+   "kind": "bone",
+   "vertexCount": 1175,
+   "indexCount": 6114,
+   "positionOffset": 842724,
+   "indexOffset": 849776,
+   "indexType": "uint16"
+  },
+  {
+   "key": "t-fourth",
+   "kind": "bone",
+   "vertexCount": 1210,
+   "indexCount": 6198,
+   "positionOffset": 862004,
+   "indexOffset": 869264,
+   "indexType": "uint16"
+  },
+  {
+   "key": "t-fifth",
+   "kind": "bone",
+   "vertexCount": 1321,
+   "indexCount": 6840,
+   "positionOffset": 881660,
+   "indexOffset": 889588,
+   "indexType": "uint16"
+  },
+  {
+   "key": "t-sixth",
+   "kind": "bone",
+   "vertexCount": 1353,
+   "indexCount": 6744,
+   "positionOffset": 903268,
+   "indexOffset": 911388,
+   "indexType": "uint16"
+  },
+  {
+   "key": "t-seventh",
+   "kind": "bone",
+   "vertexCount": 1478,
+   "indexCount": 7722,
+   "positionOffset": 924876,
+   "indexOffset": 933744,
+   "indexType": "uint16"
+  },
+  {
+   "key": "t-eighth",
+   "kind": "bone",
+   "vertexCount": 1392,
+   "indexCount": 7272,
+   "positionOffset": 949188,
+   "indexOffset": 957540,
+   "indexType": "uint16"
+  },
+  {
+   "key": "t-ninth",
+   "kind": "bone",
+   "vertexCount": 1443,
+   "indexCount": 7758,
+   "positionOffset": 972084,
+   "indexOffset": 980744,
+   "indexType": "uint16"
+  },
+  {
+   "key": "t-tenth",
+   "kind": "bone",
+   "vertexCount": 1584,
+   "indexCount": 8370,
+   "positionOffset": 996260,
+   "indexOffset": 1005764,
+   "indexType": "uint16"
+  },
+  {
+   "key": "t-eleventh",
+   "kind": "bone",
+   "vertexCount": 1593,
+   "indexCount": 8022,
+   "positionOffset": 1022504,
+   "indexOffset": 1032064,
+   "indexType": "uint16"
+  },
+  {
+   "key": "t-twelfth",
+   "kind": "bone",
+   "vertexCount": 1593,
+   "indexCount": 8316,
+   "positionOffset": 1048108,
+   "indexOffset": 1057668,
+   "indexType": "uint16"
+  },
+  {
+   "key": "l-first",
+   "kind": "bone",
+   "vertexCount": 1682,
+   "indexCount": 8916,
+   "positionOffset": 1074300,
+   "indexOffset": 1084392,
+   "indexType": "uint16"
+  },
+  {
+   "key": "l-second",
+   "kind": "bone",
+   "vertexCount": 1875,
+   "indexCount": 9642,
+   "positionOffset": 1102224,
+   "indexOffset": 1113476,
+   "indexType": "uint16"
+  },
+  {
+   "key": "l-third",
+   "kind": "bone",
+   "vertexCount": 1849,
+   "indexCount": 9816,
+   "positionOffset": 1132760,
+   "indexOffset": 1143856,
+   "indexType": "uint16"
+  },
+  {
+   "key": "l-fourth",
+   "kind": "bone",
+   "vertexCount": 1968,
+   "indexCount": 10536,
+   "positionOffset": 1163488,
+   "indexOffset": 1175296,
+   "indexType": "uint16"
+  },
+  {
+   "key": "l-fifth",
+   "kind": "bone",
+   "vertexCount": 2115,
+   "indexCount": 11676,
+   "positionOffset": 1196368,
+   "indexOffset": 1209060,
+   "indexType": "uint16"
+  },
+  {
+   "key": "disc-t-first",
+   "kind": "bone",
+   "vertexCount": 1049,
+   "indexCount": 3696,
+   "positionOffset": 1232412,
+   "indexOffset": 1238708,
+   "indexType": "uint16"
+  },
+  {
+   "key": "disc-l-first",
+   "kind": "bone",
+   "vertexCount": 3874,
+   "indexCount": 10494,
+   "positionOffset": 1246100,
+   "indexOffset": 1269344,
+   "indexType": "uint16"
+  },
+  {
+   "key": "disc-t-second",
+   "kind": "bone",
+   "vertexCount": 1237,
+   "indexCount": 4122,
+   "positionOffset": 1290332,
+   "indexOffset": 1297756,
+   "indexType": "uint16"
+  },
+  {
+   "key": "disc-l-second",
+   "kind": "bone",
+   "vertexCount": 3518,
+   "indexCount": 10218,
+   "positionOffset": 1306000,
+   "indexOffset": 1327108,
+   "indexType": "uint16"
+  },
+  {
+   "key": "disc-c-third",
+   "kind": "bone",
+   "vertexCount": 608,
+   "indexCount": 2310,
+   "positionOffset": 1347544,
+   "indexOffset": 1351192,
+   "indexType": "uint16"
+  },
+  {
+   "key": "disc-t-third",
+   "kind": "bone",
+   "vertexCount": 1495,
+   "indexCount": 4422,
+   "positionOffset": 1355812,
+   "indexOffset": 1364784,
+   "indexType": "uint16"
+  },
+  {
+   "key": "disc-l-third",
+   "kind": "bone",
+   "vertexCount": 4151,
+   "indexCount": 10362,
+   "positionOffset": 1373628,
+   "indexOffset": 1398536,
+   "indexType": "uint16"
+  },
+  {
+   "key": "disc-c-fourth",
+   "kind": "bone",
+   "vertexCount": 676,
+   "indexCount": 2778,
+   "positionOffset": 1419260,
+   "indexOffset": 1423316,
+   "indexType": "uint16"
+  },
+  {
+   "key": "disc-t-fourth",
+   "kind": "bone",
+   "vertexCount": 1164,
+   "indexCount": 4680,
+   "positionOffset": 1428872,
+   "indexOffset": 1435856,
+   "indexType": "uint16"
+  },
+  {
+   "key": "disc-l-fourth",
+   "kind": "bone",
+   "vertexCount": 3650,
+   "indexCount": 10536,
+   "positionOffset": 1445216,
+   "indexOffset": 1467116,
+   "indexType": "uint16"
+  },
+  {
+   "key": "disc-c-fifth",
+   "kind": "bone",
+   "vertexCount": 685,
+   "indexCount": 2868,
+   "positionOffset": 1488188,
+   "indexOffset": 1492300,
+   "indexType": "uint16"
+  },
+  {
+   "key": "disc-t-fifth",
+   "kind": "bone",
+   "vertexCount": 1470,
+   "indexCount": 5508,
+   "positionOffset": 1498036,
+   "indexOffset": 1506856,
+   "indexType": "uint16"
+  },
+  {
+   "key": "disc-l-fifth",
+   "kind": "bone",
+   "vertexCount": 2582,
+   "indexCount": 10494,
+   "positionOffset": 1517872,
+   "indexOffset": 1533364,
+   "indexType": "uint16"
+  },
+  {
+   "key": "disc-c-sixth",
+   "kind": "bone",
+   "vertexCount": 888,
+   "indexCount": 2676,
+   "positionOffset": 1554352,
+   "indexOffset": 1559680,
+   "indexType": "uint16"
+  },
+  {
+   "key": "disc-t-sixth",
+   "kind": "bone",
+   "vertexCount": 2106,
+   "indexCount": 7692,
+   "positionOffset": 1565032,
+   "indexOffset": 1577668,
+   "indexType": "uint16"
+  },
+  {
+   "key": "disc-c-seventh",
+   "kind": "bone",
+   "vertexCount": 949,
+   "indexCount": 3276,
+   "positionOffset": 1593052,
+   "indexOffset": 1598748,
+   "indexType": "uint16"
+  },
+  {
+   "key": "disc-t-seventh",
+   "kind": "bone",
+   "vertexCount": 2105,
+   "indexCount": 7890,
+   "positionOffset": 1605300,
+   "indexOffset": 1617932,
+   "indexType": "uint16"
+  },
+  {
+   "key": "disc-t-eighth",
+   "kind": "bone",
+   "vertexCount": 2919,
+   "indexCount": 8682,
+   "positionOffset": 1633712,
+   "indexOffset": 1651228,
+   "indexType": "uint16"
+  },
+  {
+   "key": "disc-t-ninth",
+   "kind": "bone",
+   "vertexCount": 2876,
+   "indexCount": 8820,
+   "positionOffset": 1668592,
+   "indexOffset": 1685848,
+   "indexType": "uint16"
+  },
+  {
+   "key": "disc-t-tenth",
+   "kind": "bone",
+   "vertexCount": 2963,
+   "indexCount": 9306,
+   "positionOffset": 1703488,
+   "indexOffset": 1721268,
+   "indexType": "uint16"
+  },
+  {
+   "key": "disc-t-eleventh",
+   "kind": "bone",
+   "vertexCount": 3353,
+   "indexCount": 10008,
+   "positionOffset": 1739880,
+   "indexOffset": 1760000,
+   "indexType": "uint16"
+  },
+  {
+   "key": "rib-first",
+   "kind": "bone",
+   "vertexCount": 2986,
+   "indexCount": 17895,
+   "positionOffset": 1780016,
+   "indexOffset": 1797932,
+   "indexType": "uint16"
+  },
+  {
+   "key": "rib-second",
+   "kind": "bone",
+   "vertexCount": 2597,
+   "indexCount": 15783,
+   "positionOffset": 1833724,
+   "indexOffset": 1849308,
+   "indexType": "uint16"
+  },
+  {
+   "key": "rib-third",
+   "kind": "bone",
+   "vertexCount": 2269,
+   "indexCount": 13986,
+   "positionOffset": 1880876,
+   "indexOffset": 1894492,
+   "indexType": "uint16"
+  },
+  {
+   "key": "rib-fourth",
+   "kind": "bone",
+   "vertexCount": 2570,
+   "indexCount": 15903,
+   "positionOffset": 1922464,
+   "indexOffset": 1937884,
+   "indexType": "uint16"
+  },
+  {
+   "key": "rib-fifth",
+   "kind": "bone",
+   "vertexCount": 2597,
+   "indexCount": 16143,
+   "positionOffset": 1969692,
+   "indexOffset": 1985276,
+   "indexType": "uint16"
+  },
+  {
+   "key": "rib-sixth",
+   "kind": "bone",
+   "vertexCount": 2479,
+   "indexCount": 15417,
+   "positionOffset": 2017564,
+   "indexOffset": 2032440,
+   "indexType": "uint16"
+  },
+  {
+   "key": "rib-seventh",
+   "kind": "bone",
+   "vertexCount": 2370,
+   "indexCount": 14778,
+   "positionOffset": 2063276,
+   "indexOffset": 2077496,
+   "indexType": "uint16"
+  },
+  {
+   "key": "rib-eighth",
+   "kind": "bone",
+   "vertexCount": 2766,
+   "indexCount": 16914,
+   "positionOffset": 2107052,
+   "indexOffset": 2123648,
+   "indexType": "uint16"
+  },
+  {
+   "key": "rib-ninth",
+   "kind": "bone",
+   "vertexCount": 2647,
+   "indexCount": 16308,
+   "positionOffset": 2157476,
+   "indexOffset": 2173360,
+   "indexType": "uint16"
+  },
+  {
+   "key": "rib-tenth",
+   "kind": "bone",
+   "vertexCount": 2391,
+   "indexCount": 14757,
+   "positionOffset": 2205976,
+   "indexOffset": 2220324,
+   "indexType": "uint16"
+  },
+  {
+   "key": "rib-eleventh",
+   "kind": "bone",
+   "vertexCount": 2551,
+   "indexCount": 15474,
+   "positionOffset": 2249840,
+   "indexOffset": 2265148,
+   "indexType": "uint16"
+  },
+  {
+   "key": "rib-twelfth",
+   "kind": "bone",
+   "vertexCount": 2823,
+   "indexCount": 16908,
+   "positionOffset": 2296096,
+   "indexOffset": 2313036,
+   "indexType": "uint16"
+  },
+  {
+   "key": "m.trapezius",
+   "kind": "muscle",
+   "vertexCount": 2396,
+   "indexCount": 17160,
+   "positionOffset": 2346852,
+   "indexOffset": 2361228,
+   "indexType": "uint16"
+  },
+  {
+   "key": "m.rhomboideus-major",
+   "kind": "muscle",
+   "vertexCount": 2807,
+   "indexCount": 16848,
+   "positionOffset": 2395548,
+   "indexOffset": 2412392,
+   "indexType": "uint16"
+  },
+  {
+   "key": "m.rhomboideus-minor",
+   "kind": "muscle",
+   "vertexCount": 1506,
+   "indexCount": 6618,
+   "positionOffset": 2446088,
+   "indexOffset": 2455124,
+   "indexType": "uint16"
+  },
+  {
+   "key": "m.levator-scapulae",
+   "kind": "muscle",
+   "vertexCount": 3311,
+   "indexCount": 14154,
+   "positionOffset": 2468360,
+   "indexOffset": 2488228,
+   "indexType": "uint16"
+  },
+  {
+   "key": "m.iliocostalis",
+   "kind": "muscle",
+   "vertexCount": 2101,
+   "indexCount": 16227,
+   "positionOffset": 2516536,
+   "indexOffset": 2529144,
+   "indexType": "uint16"
+  },
+  {
+   "key": "m.longissimus",
+   "kind": "muscle",
+   "vertexCount": 2207,
+   "indexCount": 14628,
+   "positionOffset": 2561600,
+   "indexOffset": 2574844,
+   "indexType": "uint16"
+  },
+  {
+   "key": "m.spinalis",
+   "kind": "muscle",
+   "vertexCount": 2513,
+   "indexCount": 15159,
+   "positionOffset": 2604100,
+   "indexOffset": 2619180,
+   "indexType": "uint16"
+  },
+  {
+   "key": "m.semispinalis",
+   "kind": "muscle",
+   "vertexCount": 2714,
+   "indexCount": 16701,
+   "positionOffset": 2649500,
+   "indexOffset": 2665784,
+   "indexType": "uint16"
+  },
+  {
+   "key": "m.rotatores",
+   "kind": "muscle",
+   "vertexCount": 1793,
+   "indexCount": 11112,
+   "positionOffset": 2699188,
+   "indexOffset": 2709948,
+   "indexType": "uint16"
+  },
+  {
+   "key": "m.diaphragma",
+   "kind": "muscle",
+   "vertexCount": 1407,
+   "indexCount": 11928,
+   "positionOffset": 2732172,
+   "indexOffset": 2740616,
+   "indexType": "uint16"
+  },
+  {
+   "key": "m.intercostales-externi",
+   "kind": "muscle",
+   "vertexCount": 1999,
+   "indexCount": 13302,
+   "positionOffset": 2764472,
+   "indexOffset": 2776468,
+   "indexType": "uint16"
+  },
+  {
+   "key": "m.intercostales-interni",
+   "kind": "muscle",
+   "vertexCount": 2418,
+   "indexCount": 15522,
+   "positionOffset": 2803072,
+   "indexOffset": 2817580,
+   "indexType": "uint16"
+  },
+  {
+   "key": "m.serratus-posterior-superior",
+   "kind": "muscle",
+   "vertexCount": 2641,
+   "indexCount": 16176,
+   "positionOffset": 2848624,
+   "indexOffset": 2864472,
+   "indexType": "uint16"
+  },
+  {
+   "key": "m.serratus-posterior-inferior",
+   "kind": "muscle",
+   "vertexCount": 2656,
+   "indexCount": 16845,
+   "positionOffset": 2896824,
+   "indexOffset": 2912760,
+   "indexType": "uint16"
+  },
+  {
+   "key": "m.pectoralis-major",
+   "kind": "muscle",
+   "vertexCount": 2411,
+   "indexCount": 15549,
+   "positionOffset": 2946452,
+   "indexOffset": 2960920,
+   "indexType": "uint16"
+  },
+  {
+   "key": "m.pectoralis-minor",
+   "kind": "muscle",
+   "vertexCount": 2637,
+   "indexCount": 16149,
+   "positionOffset": 2992020,
+   "indexOffset": 3007844,
+   "indexType": "uint16"
+  },
+  {
+   "key": "m.subclavius",
+   "kind": "muscle",
+   "vertexCount": 1155,
+   "indexCount": 4920,
+   "positionOffset": 3040144,
+   "indexOffset": 3047076,
+   "indexType": "uint16"
+  },
+  {
+   "key": "m.obliquus-externus-abdominis",
+   "kind": "muscle",
+   "vertexCount": 2251,
+   "indexCount": 17961,
+   "positionOffset": 3056916,
+   "indexOffset": 3070424,
+   "indexType": "uint16"
+  },
+  {
+   "key": "m.levator-ani",
+   "kind": "muscle",
+   "vertexCount": 2377,
+   "indexCount": 16299,
+   "positionOffset": 3106348,
+   "indexOffset": 3120612,
+   "indexType": "uint16"
+  },
+  {
+   "key": "m.sternocleidomastoideus",
+   "kind": "muscle",
+   "vertexCount": 2842,
+   "indexCount": 17583,
+   "positionOffset": 3153212,
+   "indexOffset": 3170264,
+   "indexType": "uint16"
+  },
+  {
+   "key": "m.scalenus-anterior",
+   "kind": "muscle",
+   "vertexCount": 1697,
+   "indexCount": 7896,
+   "positionOffset": 3205432,
+   "indexOffset": 3215616,
+   "indexType": "uint16"
+  },
+  {
+   "key": "m.scalenus-medius",
+   "kind": "muscle",
+   "vertexCount": 3015,
+   "indexCount": 12306,
+   "positionOffset": 3231408,
+   "indexOffset": 3249500,
+   "indexType": "uint16"
+  },
+  {
+   "key": "m.scalenus-posterior",
+   "kind": "muscle",
+   "vertexCount": 1979,
+   "indexCount": 8334,
+   "positionOffset": 3274112,
+   "indexOffset": 3285988,
+   "indexType": "uint16"
+  },
+  {
+   "key": "m.longus-colli",
+   "kind": "muscle",
+   "vertexCount": 2791,
+   "indexCount": 16899,
+   "positionOffset": 3302656,
+   "indexOffset": 3319404,
+   "indexType": "uint16"
+  },
+  {
+   "key": "m.longus-capitis",
+   "kind": "muscle",
+   "vertexCount": 2489,
+   "indexCount": 11868,
+   "positionOffset": 3353204,
+   "indexOffset": 3368140,
+   "indexType": "uint16"
+  },
+  {
+   "key": "m.splenius-capitis",
+   "kind": "muscle",
+   "vertexCount": 2957,
+   "indexCount": 17925,
+   "positionOffset": 3391876,
+   "indexOffset": 3409620,
+   "indexType": "uint16"
+  },
+  {
+   "key": "m.splenius-cervicis",
+   "kind": "muscle",
+   "vertexCount": 2693,
+   "indexCount": 16128,
+   "positionOffset": 3445472,
+   "indexOffset": 3461632,
+   "indexType": "uint16"
+  },
+  {
+   "key": "m.rectus-capitis-posterior-major",
+   "kind": "muscle",
+   "vertexCount": 1074,
+   "indexCount": 4716,
+   "positionOffset": 3493888,
+   "indexOffset": 3500332,
+   "indexType": "uint16"
+  },
+  {
+   "key": "m.rectus-capitis-posterior-minor",
+   "kind": "muscle",
+   "vertexCount": 744,
+   "indexCount": 2658,
+   "positionOffset": 3509764,
+   "indexOffset": 3514228,
+   "indexType": "uint16"
+  },
+  {
+   "key": "m.obliquus-capitis-superior",
+   "kind": "muscle",
+   "vertexCount": 1569,
+   "indexCount": 4230,
+   "positionOffset": 3519544,
+   "indexOffset": 3528960,
+   "indexType": "uint16"
+  },
+  {
+   "key": "m.obliquus-capitis-inferior",
+   "kind": "muscle",
+   "vertexCount": 692,
+   "indexCount": 3096,
+   "positionOffset": 3537420,
+   "indexOffset": 3541572,
+   "indexType": "uint16"
+  }
+ ],
+ "structures": {
+  "m.trapezius": [
+   "m.trapezius"
+  ],
+  "m.rhomboideus-major": [
+   "m.rhomboideus-major"
+  ],
+  "m.rhomboideus-minor": [
+   "m.rhomboideus-minor"
+  ],
+  "m.levator-scapulae": [
+   "m.levator-scapulae"
+  ],
+  "m.iliocostalis": [
+   "m.iliocostalis"
+  ],
+  "m.longissimus": [
+   "m.longissimus"
+  ],
+  "m.spinalis": [
+   "m.spinalis"
+  ],
+  "m.semispinalis": [
+   "m.semispinalis"
+  ],
+  "m.rotatores": [
+   "m.rotatores"
+  ],
+  "m.diaphragma": [
+   "m.diaphragma"
+  ],
+  "m.intercostales-externi": [
+   "m.intercostales-externi"
+  ],
+  "m.intercostales-interni": [
+   "m.intercostales-interni"
+  ],
+  "m.serratus-posterior-superior": [
+   "m.serratus-posterior-superior"
+  ],
+  "m.serratus-posterior-inferior": [
+   "m.serratus-posterior-inferior"
+  ],
+  "m.pectoralis-major": [
+   "m.pectoralis-major"
+  ],
+  "m.pectoralis-minor": [
+   "m.pectoralis-minor"
+  ],
+  "m.subclavius": [
+   "m.subclavius"
+  ],
+  "m.obliquus-externus-abdominis": [
+   "m.obliquus-externus-abdominis"
+  ],
+  "m.levator-ani": [
+   "m.levator-ani"
+  ],
+  "m.sternocleidomastoideus": [
+   "m.sternocleidomastoideus"
+  ],
+  "m.scalenus-anterior": [
+   "m.scalenus-anterior"
+  ],
+  "m.scalenus-medius": [
+   "m.scalenus-medius"
+  ],
+  "m.scalenus-posterior": [
+   "m.scalenus-posterior"
+  ],
+  "m.longus-colli": [
+   "m.longus-colli"
+  ],
+  "m.longus-capitis": [
+   "m.longus-capitis"
+  ],
+  "m.splenius-capitis": [
+   "m.splenius-capitis"
+  ],
+  "m.splenius-cervicis": [
+   "m.splenius-cervicis"
+  ],
+  "m.rectus-capitis-posterior-major": [
+   "m.rectus-capitis-posterior-major"
+  ],
+  "m.rectus-capitis-posterior-minor": [
+   "m.rectus-capitis-posterior-minor"
+  ],
+  "m.obliquus-capitis-superior": [
+   "m.obliquus-capitis-superior"
+  ],
+  "m.obliquus-capitis-inferior": [
+   "m.obliquus-capitis-inferior"
+  ],
+  "art.columna-cervicalis": [
+   "axis",
+   "c-third",
+   "c-fourth",
+   "c-fifth",
+   "c-sixth",
+   "c-seventh",
+   "disc-c-third",
+   "disc-c-fourth",
+   "disc-c-fifth",
+   "disc-c-sixth",
+   "disc-c-seventh"
+  ],
+  "art.columna-thoracica": [
+   "t-first",
+   "t-second",
+   "t-third",
+   "t-fourth",
+   "t-fifth",
+   "t-sixth",
+   "t-seventh",
+   "t-eighth",
+   "t-ninth",
+   "t-tenth",
+   "t-eleventh",
+   "t-twelfth",
+   "disc-t-first",
+   "disc-t-second",
+   "disc-t-third",
+   "disc-t-fourth",
+   "disc-t-fifth",
+   "disc-t-sixth",
+   "disc-t-seventh",
+   "disc-t-eighth",
+   "disc-t-ninth",
+   "disc-t-tenth",
+   "disc-t-eleventh"
+  ],
+  "art.columna-lumbalis": [
+   "l-first",
+   "l-second",
+   "l-third",
+   "l-fourth",
+   "l-fifth",
+   "disc-l-first",
+   "disc-l-second",
+   "disc-l-third",
+   "disc-l-fourth",
+   "disc-l-fifth"
+  ],
+  "art.sacroiliaca": [
+   "sacrum",
+   "hip-bone"
+  ],
+  "art.costovertebrales": [
+   "rib-first",
+   "rib-second",
+   "rib-third",
+   "rib-fourth",
+   "rib-fifth",
+   "rib-sixth",
+   "rib-seventh",
+   "rib-eighth",
+   "rib-ninth",
+   "rib-tenth",
+   "rib-eleventh",
+   "rib-twelfth",
+   "t-first",
+   "t-second",
+   "t-third",
+   "t-fourth",
+   "t-fifth",
+   "t-sixth",
+   "t-seventh",
+   "t-eighth",
+   "t-ninth",
+   "t-tenth",
+   "t-eleventh",
+   "t-twelfth"
+  ],
+  "art.symphysis-pubica": [
+   "hip-bone"
+  ],
+  "art.temporomandibularis": [
+   "mandible",
+   "temporal-bone"
+  ],
+  "art.atlantooccipitalis-atlantoaxialis": [
+   "occipital-bone",
+   "atlas",
+   "axis"
+  ]
+ }
+}
