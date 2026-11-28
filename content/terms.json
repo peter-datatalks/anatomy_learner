@@ -4694,6 +4694,4138 @@
         "by": null,
         "date": null
       }
+    },
+    {
+      "id": "t.lobus-frontalis",
+      "category": "nervous",
+      "name": {
+        "hu": "homloklebeny",
+        "sv": "pannlob",
+        "la": "lobus frontalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.lobus-parietalis",
+      "category": "nervous",
+      "name": {
+        "hu": "fali lebeny",
+        "sv": "hjässlob",
+        "la": "lobus parietalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "synonymsHu": "falcsonti lebeny"
+    },
+    {
+      "id": "t.lobus-temporalis",
+      "category": "nervous",
+      "name": {
+        "hu": "halántéklebeny",
+        "sv": "tinninglob",
+        "la": "lobus temporalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.lobus-occipitalis",
+      "category": "nervous",
+      "name": {
+        "hu": "nyakszirti lebeny",
+        "sv": "nacklob",
+        "la": "lobus occipitalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "synonymsHu": "tarkólebeny"
+    },
+    {
+      "id": "t.lobus-insularis",
+      "category": "nervous",
+      "name": {
+        "hu": "szigetlebeny",
+        "sv": "insula",
+        "la": "lobus insularis (insula)"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "synonymsHu": "Reil-sziget"
+    },
+    {
+      "id": "t.gyrus-precentralis",
+      "category": "nervous",
+      "name": {
+        "hu": "elülső központi tekervény",
+        "sv": "precentrala vindlingen",
+        "la": "gyrus precentralis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "synonymsHu": "primer motoros kéreg"
+    },
+    {
+      "id": "t.gyrus-postcentralis",
+      "category": "nervous",
+      "name": {
+        "hu": "hátsó központi tekervény",
+        "sv": "postcentrala vindlingen",
+        "la": "gyrus postcentralis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "synonymsHu": "primer érzőkéreg"
+    },
+    {
+      "id": "t.area-broca",
+      "category": "nervous",
+      "name": {
+        "hu": "Broca-terület",
+        "sv": "Brocas område",
+        "la": "area Broca"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "synonymsHu": "motoros beszédközpont"
+    },
+    {
+      "id": "t.area-wernicke",
+      "category": "nervous",
+      "name": {
+        "hu": "Wernicke-terület",
+        "sv": "Wernickes område",
+        "la": "area Wernicke"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "synonymsHu": "szenzoros beszédközpont"
+    },
+    {
+      "id": "t.nuclei-basales",
+      "category": "nervous",
+      "name": {
+        "hu": "törzsdúcok",
+        "sv": "basala ganglierna",
+        "la": "nuclei basales"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "synonymsHu": "bazális ganglionok"
+    },
+    {
+      "id": "t.thalamus",
+      "category": "nervous",
+      "name": {
+        "hu": "thalamus",
+        "sv": "talamus",
+        "la": "thalamus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "synonymsHu": "látótelep"
+    },
+    {
+      "id": "t.hypothalamus",
+      "category": "nervous",
+      "name": {
+        "hu": "hypothalamus",
+        "sv": "hypotalamus",
+        "la": "hypothalamus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.systema-limbicum",
+      "category": "nervous",
+      "name": {
+        "hu": "limbikus rendszer",
+        "sv": "limbiska systemet",
+        "la": "systema limbicum"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.corpus-callosum",
+      "category": "nervous",
+      "name": {
+        "hu": "kérgestest",
+        "sv": "hjärnbalken",
+        "la": "corpus callosum"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.capsula-interna",
+      "category": "nervous",
+      "name": {
+        "hu": "belső tok",
+        "sv": "inre kapseln",
+        "la": "capsula interna"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.dura-mater",
+      "category": "nervous",
+      "name": {
+        "hu": "kemény agyhártya",
+        "sv": "hårda hjärnhinnan",
+        "la": "dura mater"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.arachnoidea-mater",
+      "category": "nervous",
+      "name": {
+        "hu": "pókhálóhártya",
+        "sv": "spindelvävshinnan",
+        "la": "arachnoidea mater"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.pia-mater",
+      "category": "nervous",
+      "name": {
+        "hu": "lágy agyhártya",
+        "sv": "mjuka hjärnhinnan",
+        "la": "pia mater"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.ventriculi-laterales",
+      "category": "nervous",
+      "name": {
+        "hu": "oldalkamrák",
+        "sv": "sidoventriklarna",
+        "la": "ventriculi laterales"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.liquor-cerebrospinalis",
+      "category": "nervous",
+      "name": {
+        "hu": "agy-gerincvelői folyadék",
+        "sv": "cerebrospinalvätska",
+        "la": "liquor cerebrospinalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "synonymsHu": "liquor"
+    },
+    {
+      "id": "t.sulcus-centralis",
+      "category": "nervous",
+      "name": {
+        "hu": "központi barázda",
+        "sv": "centralfåran",
+        "la": "sulcus centralis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "synonymsHu": "Rolando-barázda"
+    },
+    {
+      "id": "t.sulcus-lateralis",
+      "category": "nervous",
+      "name": {
+        "hu": "oldalsó barázda",
+        "sv": "laterala fåran",
+        "la": "sulcus lateralis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "synonymsHu": "Sylvius-árok"
+    },
+    {
+      "id": "t.gyrus",
+      "category": "nervous",
+      "name": {
+        "hu": "agytekervény",
+        "sv": "vindling",
+        "la": "gyrus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.sulcus",
+      "category": "nervous",
+      "name": {
+        "hu": "barázda",
+        "sv": "fåra",
+        "la": "sulcus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.cortex-cerebri",
+      "category": "nervous",
+      "name": {
+        "hu": "nagyagykéreg",
+        "sv": "hjärnbarken",
+        "la": "cortex cerebri"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "synonymsHu": "agykéreg"
+    },
+    {
+      "id": "t.substantia-alba",
+      "category": "nervous",
+      "name": {
+        "hu": "fehérállomány",
+        "sv": "vit substans",
+        "la": "substantia alba"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.substantia-grisea",
+      "category": "nervous",
+      "name": {
+        "hu": "szürkeállomány",
+        "sv": "grå substans",
+        "la": "substantia grisea"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.a-cerebri-media",
+      "category": "nervous",
+      "name": {
+        "hu": "középső agyi verőér",
+        "sv": "mellersta hjärnartären",
+        "la": "a. cerebri media"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.circulus-arteriosus-cerebri",
+      "category": "nervous",
+      "name": {
+        "hu": "Willis-kör",
+        "sv": "Willis cirkel",
+        "la": "circulus arteriosus cerebri"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "synonymsHu": "agyalapi artériás gyűrű"
+    },
+    {
+      "id": "t.vermis-cerebelli",
+      "category": "nervous",
+      "name": {
+        "hu": "kisagyféreg",
+        "sv": "lillhjärnsmasken",
+        "la": "vermis cerebelli"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.hemispherium-cerebelli",
+      "category": "nervous",
+      "name": {
+        "hu": "kisagyfélteke",
+        "sv": "lillhjärnshemisfär",
+        "la": "hemispherium cerebelli"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.lobus-flocculonodularis",
+      "category": "nervous",
+      "name": {
+        "hu": "flocculonodularis lebeny",
+        "sv": "lobus flocculonodularis",
+        "la": "lobus flocculonodularis"
+      },
+      "synonymsHu": "vestibulocerebellum",
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.spinocerebellum",
+      "category": "nervous",
+      "name": {
+        "hu": "spinocerebellum",
+        "sv": "spinocerebellum",
+        "la": "spinocerebellum"
+      },
+      "synonymsHu": "gerincvelői kisagy",
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.cerebrocerebellum",
+      "category": "nervous",
+      "name": {
+        "hu": "cerebrocerebellum",
+        "sv": "cerebrocerebellum",
+        "la": "cerebrocerebellum"
+      },
+      "synonymsHu": "pontocerebellum",
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.pedunculi-cerebellares",
+      "category": "nervous",
+      "name": {
+        "hu": "kisagykarok",
+        "sv": "lillhjärnsskänklarna",
+        "la": "pedunculi cerebellares"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.mesencephalon",
+      "category": "nervous",
+      "name": {
+        "hu": "középagy",
+        "sv": "mitthjärnan",
+        "la": "mesencephalon"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.pons",
+      "category": "nervous",
+      "name": {
+        "hu": "híd",
+        "sv": "pons (hjärnbryggan)",
+        "la": "pons"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.medulla-oblongata",
+      "category": "nervous",
+      "name": {
+        "hu": "nyúltvelő",
+        "sv": "förlängda märgen",
+        "la": "medulla oblongata"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.formatio-reticularis",
+      "category": "nervous",
+      "name": {
+        "hu": "hálózatos állomány",
+        "sv": "retikulära formationen",
+        "la": "formatio reticularis"
+      },
+      "synonymsHu": "formatio reticularis",
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.nucleus-dentatus",
+      "category": "nervous",
+      "name": {
+        "hu": "fogazott mag",
+        "sv": "nucleus dentatus (den tandade kärnan)",
+        "la": "nucleus dentatus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.cornu-anterius-medullae-spinalis",
+      "category": "nervous",
+      "name": {
+        "hu": "a gerincvelő elülső szarva",
+        "sv": "ryggmärgens framhorn",
+        "la": "cornu anterius medullae spinalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.cornu-posterius-medullae-spinalis",
+      "category": "nervous",
+      "name": {
+        "hu": "a gerincvelő hátsó szarva",
+        "sv": "ryggmärgens bakhorn",
+        "la": "cornu posterius medullae spinalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.funiculus-posterior",
+      "category": "nervous",
+      "name": {
+        "hu": "hátsó kötél",
+        "sv": "baksträngen",
+        "la": "funiculus posterior"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.funiculus-lateralis",
+      "category": "nervous",
+      "name": {
+        "hu": "oldalsó kötél",
+        "sv": "sidosträngen",
+        "la": "funiculus lateralis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.funiculus-anterior",
+      "category": "nervous",
+      "name": {
+        "hu": "elülső kötél",
+        "sv": "framsträngen",
+        "la": "funiculus anterior"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.cauda-equina",
+      "category": "nervous",
+      "name": {
+        "hu": "lófarok",
+        "sv": "hästsvansen (cauda equina)",
+        "la": "cauda equina"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.conus-medullaris",
+      "category": "nervous",
+      "name": {
+        "hu": "velőkúp",
+        "sv": "conus medullaris",
+        "la": "conus medullaris"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.ventriculus-quartus",
+      "category": "nervous",
+      "name": {
+        "hu": "IV. agykamra",
+        "sv": "fjärde ventrikeln",
+        "la": "ventriculus quartus"
+      },
+      "synonymsHu": "negyedik agykamra",
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.aqueductus-mesencephali",
+      "category": "nervous",
+      "name": {
+        "hu": "középagyi vízvezeték",
+        "sv": "cerebrala akvedukten",
+        "la": "aqueductus mesencephali"
+      },
+      "synonymsHu": "Sylvius-csatorna",
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.tractus-corticospinalis-lateralis",
+      "category": "nervous",
+      "name": {
+        "hu": "oldalsó kéreg-gerincvelői pálya",
+        "sv": "laterala kortikospinala banan",
+        "la": "tractus corticospinalis lateralis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "synonymsHu": "oldalsó piramispálya"
+    },
+    {
+      "id": "t.tractus-corticospinalis-anterior",
+      "category": "nervous",
+      "name": {
+        "hu": "elülső kéreg-gerincvelői pálya",
+        "sv": "främre kortikospinala banan",
+        "la": "tractus corticospinalis anterior"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "synonymsHu": "elülső piramispálya"
+    },
+    {
+      "id": "t.tractus-corticonuclearis",
+      "category": "nervous",
+      "name": {
+        "hu": "kéreg-agyidegmagvi pálya",
+        "sv": "kortikonukleära banan",
+        "la": "tractus corticonuclearis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "synonymsHu": "corticobulbaris pálya"
+    },
+    {
+      "id": "t.fasciculus-gracilis-et-cuneatus",
+      "category": "nervous",
+      "name": {
+        "hu": "hátsó kötegi pálya",
+        "sv": "bakstrångsbanan",
+        "la": "fasciculus gracilis et cuneatus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "synonymsHu": "Goll- és Burdach-köteg"
+    },
+    {
+      "id": "t.tractus-spinothalamicus-lateralis",
+      "category": "nervous",
+      "name": {
+        "hu": "oldalsó gerincvelő-thalamicus pálya",
+        "sv": "laterala spinotalamiska banan",
+        "la": "tractus spinothalamicus lateralis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.tractus-spinothalamicus-anterior",
+      "category": "nervous",
+      "name": {
+        "hu": "elülső gerincvelő-thalamicus pálya",
+        "sv": "främre spinotalamiska banan",
+        "la": "tractus spinothalamicus anterior"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.tractus-spinocerebellaris-posterior",
+      "category": "nervous",
+      "name": {
+        "hu": "hátsó gerincvelő-kisagyi pálya",
+        "sv": "bakre spinocerebellära banan",
+        "la": "tractus spinocerebellaris posterior"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "synonymsHu": "Flechsig-pálya"
+    },
+    {
+      "id": "t.tractus-spinocerebellaris-anterior",
+      "category": "nervous",
+      "name": {
+        "hu": "elülső gerincvelő-kisagyi pálya",
+        "sv": "främre spinocerebellära banan",
+        "la": "tractus spinocerebellaris anterior"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "synonymsHu": "Gowers-pálya"
+    },
+    {
+      "id": "t.tractus-rubrospinalis",
+      "category": "nervous",
+      "name": {
+        "hu": "vörösmag-gerincvelői pálya",
+        "sv": "rubrospinala banan",
+        "la": "tractus rubrospinalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.tractus-reticulospinalis",
+      "category": "nervous",
+      "name": {
+        "hu": "reticulospinalis pálya",
+        "sv": "retikulospinala banan",
+        "la": "tractus reticulospinalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.tractus-vestibulospinalis",
+      "category": "nervous",
+      "name": {
+        "hu": "vestibulospinalis pálya",
+        "sv": "vestibulospinala banan",
+        "la": "tractus vestibulospinalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.tractus-tectospinalis",
+      "category": "nervous",
+      "name": {
+        "hu": "tető-gerincvelői pálya",
+        "sv": "tektospinala banan",
+        "la": "tractus tectospinalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.decussatio-pyramidum",
+      "category": "nervous",
+      "name": {
+        "hu": "piramiskereszteződés",
+        "sv": "pyramidbankorsningen",
+        "la": "decussatio pyramidum"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.lemniscus-medialis",
+      "category": "nervous",
+      "name": {
+        "hu": "mediális szalag",
+        "sv": "mediala lemniscus",
+        "la": "lemniscus medialis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.pyramis",
+      "category": "nervous",
+      "name": {
+        "hu": "piramis (nyúltvelői)",
+        "sv": "pyramiden (förlängda märgen)",
+        "la": "pyramis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.nucleus-gracilis",
+      "category": "nervous",
+      "name": {
+        "hu": "karcsú mag",
+        "sv": "graciliskärnan",
+        "la": "nucleus gracilis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "synonymsHu": "Goll-mag"
+    },
+    {
+      "id": "t.nucleus-cuneatus",
+      "category": "nervous",
+      "name": {
+        "hu": "ékalakú mag",
+        "sv": "kuneatuskärnan",
+        "la": "nucleus cuneatus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "synonymsHu": "Burdach-mag"
+    },
+    {
+      "id": "t.nucleus-ruber",
+      "category": "nervous",
+      "name": {
+        "hu": "vörösmag",
+        "sv": "röda kärnan",
+        "la": "nucleus ruber"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.neuron-motorium-superius",
+      "category": "nervous",
+      "name": {
+        "hu": "felső motoneuron",
+        "sv": "övre motorneuron",
+        "la": "neuron motorium superius"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.neuron-motorium-inferius",
+      "category": "nervous",
+      "name": {
+        "hu": "alsó motoneuron",
+        "sv": "nedre motorneuron",
+        "la": "neuron motorium inferius"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.signum-babinski",
+      "category": "nervous",
+      "name": {
+        "hu": "Babinski-jel",
+        "sv": "Babinskis tecken",
+        "la": "signum Babinski"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.n-spinalis",
+      "category": "nervous",
+      "name": {
+        "hu": "gerincvelői ideg",
+        "sv": "spinalnerv",
+        "la": "n. spinalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "synonymsHu": "spinalis ideg"
+    },
+    {
+      "id": "t.plexus-cervicalis",
+      "category": "nervous",
+      "name": {
+        "hu": "nyaki fonat",
+        "sv": "halsplexus",
+        "la": "plexus cervicalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.plexus-lumbalis",
+      "category": "nervous",
+      "name": {
+        "hu": "ágyéki fonat",
+        "sv": "ländplexus",
+        "la": "plexus lumbalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.n-obturatorius",
+      "category": "nervous",
+      "name": {
+        "hu": "záróideg",
+        "sv": "obturatoriusnerven",
+        "la": "n. obturatorius"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.n-cutaneus-femoris-lateralis",
+      "category": "nervous",
+      "name": {
+        "hu": "külső combbőrideg",
+        "sv": "laterala kutana lårnerven",
+        "la": "n. cutaneus femoris lateralis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "synonymsHu": "oldalsó combbőrideg"
+    },
+    {
+      "id": "t.plexus-sacralis",
+      "category": "nervous",
+      "name": {
+        "hu": "keresztcsonti fonat",
+        "sv": "sakralplexus",
+        "la": "plexus sacralis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "synonymsHu": "keresztcsonti idegfonat"
+    },
+    {
+      "id": "t.n-tibialis",
+      "category": "nervous",
+      "name": {
+        "hu": "sípcsonti ideg",
+        "sv": "tibialisnerven",
+        "la": "n. tibialis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.n-fibularis-communis",
+      "category": "nervous",
+      "name": {
+        "hu": "közös szárkapocsideg",
+        "sv": "gemensamma peroneusnerven",
+        "la": "n. fibularis communis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "synonymsHu": "közös peroneus ideg; n. peroneus communis"
+    },
+    {
+      "id": "t.n-gluteus-superior",
+      "category": "nervous",
+      "name": {
+        "hu": "felső farideg",
+        "sv": "övre glutealnerven",
+        "la": "n. gluteus superior"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.n-gluteus-inferior",
+      "category": "nervous",
+      "name": {
+        "hu": "alsó farideg",
+        "sv": "nedre glutealnerven",
+        "la": "n. gluteus inferior"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.n-pudendus",
+      "category": "nervous",
+      "name": {
+        "hu": "szeméremideg",
+        "sv": "pudendusnerven",
+        "la": "n. pudendus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.pars-sympathica",
+      "category": "nervous",
+      "name": {
+        "hu": "szimpatikus idegrendszer",
+        "sv": "sympatiska nervsystemet",
+        "la": "pars sympathica systematis nervosi autonomici"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.pars-parasympathica",
+      "category": "nervous",
+      "name": {
+        "hu": "paraszimpatikus idegrendszer",
+        "sv": "parasympatiska nervsystemet",
+        "la": "pars parasympathica systematis nervosi autonomici"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.ganglion-spinale",
+      "category": "nervous",
+      "name": {
+        "hu": "gerincvelői dúc",
+        "sv": "spinalganglion",
+        "la": "ganglion spinale"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "synonymsHu": "csigolyaközti dúc"
+    },
+    {
+      "id": "t.radix-anterior",
+      "category": "nervous",
+      "name": {
+        "hu": "elülső gyök",
+        "sv": "framrot (ventralrot)",
+        "la": "radix anterior"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.radix-posterior",
+      "category": "nervous",
+      "name": {
+        "hu": "hátsó gyök",
+        "sv": "bakrot (dorsalrot)",
+        "la": "radix posterior"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.ramus-ventralis",
+      "category": "nervous",
+      "name": {
+        "hu": "elülső ág (gerincvelői idegé)",
+        "sv": "främre gren (ventral gren)",
+        "la": "ramus ventralis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.ramus-dorsalis",
+      "category": "nervous",
+      "name": {
+        "hu": "hátsó ág (gerincvelői idegé)",
+        "sv": "bakre gren (dorsal gren)",
+        "la": "ramus dorsalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.truncus-sympathicus",
+      "category": "nervous",
+      "name": {
+        "hu": "határkötél",
+        "sv": "gränssträngen",
+        "la": "truncus sympathicus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "synonymsHu": "szimpatikus dúclánc"
+    },
+    {
+      "id": "t.n-vagus",
+      "category": "nervous",
+      "name": {
+        "hu": "bolygóideg",
+        "sv": "vagusnerven",
+        "la": "n. vagus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "synonymsHu": "X. agyideg"
+    },
+    {
+      "id": "t.n-saphenus",
+      "category": "nervous",
+      "name": {
+        "hu": "rejtett ideg",
+        "sv": "saphenusnerven",
+        "la": "n. saphenus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.n-suralis",
+      "category": "nervous",
+      "name": {
+        "hu": "vádliideg",
+        "sv": "suralisnerven",
+        "la": "n. suralis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.n-fibularis-profundus",
+      "category": "nervous",
+      "name": {
+        "hu": "mély szárkapocsideg",
+        "sv": "djupa peroneusnerven",
+        "la": "n. fibularis profundus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "synonymsHu": "n. peroneus profundus"
+    },
+    {
+      "id": "t.n-fibularis-superficialis",
+      "category": "nervous",
+      "name": {
+        "hu": "felületes szárkapocsideg",
+        "sv": "ytliga peroneusnerven",
+        "la": "n. fibularis superficialis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "synonymsHu": "n. peroneus superficialis"
+    },
+    {
+      "id": "t.systemata-energetica",
+      "category": "physiology",
+      "name": {
+        "hu": "energiaellátó rendszerek",
+        "sv": "energisystem",
+        "la": "systemata energetica"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.consumptio-oxygenii-maxima",
+      "category": "physiology",
+      "name": {
+        "hu": "maximális oxigénfelvétel (VO2max)",
+        "sv": "maximal syreupptagning (VO2max)",
+        "la": "consumptio oxygenii maxima"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.adaptatio-ad-exercitationem-enduranciae",
+      "category": "physiology",
+      "name": {
+        "hu": "alkalmazkodás az állóképességi edzéshez",
+        "sv": "anpassning till uthållighetsträning",
+        "la": "adaptatio ad exercitationem enduranciae"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.adaptatio-ad-exercitationem-virium",
+      "category": "physiology",
+      "name": {
+        "hu": "alkalmazkodás az erőedzéshez",
+        "sv": "anpassning till styrketräning",
+        "la": "adaptatio ad exercitationem virium"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.hypertrophia-musculi",
+      "category": "physiology",
+      "name": {
+        "hu": "izomhipertrófia",
+        "sv": "muskelhypertrofi",
+        "la": "hypertrophia musculi"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.recuperatio-et-supercompensatio",
+      "category": "physiology",
+      "name": {
+        "hu": "regeneráció és szuperkompenzáció",
+        "sv": "återhämtning och superkompensation",
+        "la": "recuperatio et supercompensatio"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.principia-exercitationis",
+      "category": "physiology",
+      "name": {
+        "hu": "edzéselvek",
+        "sv": "träningsprinciper",
+        "la": "principia exercitationis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.activitas-physica-et-sanitas",
+      "category": "physiology",
+      "name": {
+        "hu": "fizikai aktivitás és egészség",
+        "sv": "fysisk aktivitet och hälsa",
+        "la": "activitas physica et sanitas"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.senectus-et-exercitatio",
+      "category": "physiology",
+      "name": {
+        "hu": "időskor és edzés",
+        "sv": "åldrande och träning",
+        "la": "senectus et exercitatio"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.infantes-et-exercitatio",
+      "category": "physiology",
+      "name": {
+        "hu": "gyermekek és edzés",
+        "sv": "barn och träning",
+        "la": "infantes et exercitatio"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.adenosinum-triphosphatum",
+      "category": "physiology",
+      "name": {
+        "hu": "adenozin-trifoszfát (ATP)",
+        "sv": "adenosintrifosfat (ATP)",
+        "la": "adenosinum triphosphatum"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.lactatum",
+      "category": "physiology",
+      "name": {
+        "hu": "laktát",
+        "sv": "laktat",
+        "la": "lactatum"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "synonymsHu": "tejsav sója"
+    },
+    {
+      "id": "t.glycogenum",
+      "category": "physiology",
+      "name": {
+        "hu": "glikogén",
+        "sv": "glykogen",
+        "la": "glycogenum"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.mitochondrion",
+      "category": "physiology",
+      "name": {
+        "hu": "mitokondrium",
+        "sv": "mitokondrie",
+        "la": "mitochondrion"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.cellula",
+      "category": "physiology",
+      "name": {
+        "hu": "sejt",
+        "sv": "cell",
+        "la": "cellula"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.transportus-membranae",
+      "category": "physiology",
+      "name": {
+        "hu": "membrántranszport",
+        "sv": "membrantransport",
+        "la": "transportus per membranam cellularem"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.potentiale-membranae-quiescens",
+      "category": "physiology",
+      "name": {
+        "hu": "nyugalmi membránpotenciál",
+        "sv": "vilomembranpotential",
+        "la": "potentiale membranae quiescens"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.divisio-cellularis",
+      "category": "physiology",
+      "name": {
+        "hu": "sejtosztódás",
+        "sv": "celldelning",
+        "la": "divisio cellularis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.textus-epithelialis",
+      "category": "physiology",
+      "name": {
+        "hu": "hámszövet",
+        "sv": "epitelvävnad",
+        "la": "textus epithelialis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.textus-connectivus",
+      "category": "physiology",
+      "name": {
+        "hu": "kötőszövet",
+        "sv": "bindväv",
+        "la": "textus connectivus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.cartilago",
+      "category": "physiology",
+      "name": {
+        "hu": "porc",
+        "sv": "brosk",
+        "la": "cartilago"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.textus-osseus",
+      "category": "physiology",
+      "name": {
+        "hu": "csontszövet",
+        "sv": "benvävnad",
+        "la": "textus osseus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.textus-muscularis",
+      "category": "physiology",
+      "name": {
+        "hu": "izomszövet",
+        "sv": "muskelvävnad",
+        "la": "textus muscularis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.textus-nervosus",
+      "category": "nervous",
+      "name": {
+        "hu": "idegszövet",
+        "sv": "nervvävnad",
+        "la": "textus nervosus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.sanatio-vulneris",
+      "category": "physiology",
+      "name": {
+        "hu": "sebgyógyulás, szövetgyógyulás",
+        "sv": "sårläkning, vävnadsläkning",
+        "la": "sanatio vulneris"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.nucleus-cellulae",
+      "category": "physiology",
+      "name": {
+        "hu": "sejtmag",
+        "sv": "cellkärna",
+        "la": "nucleus cellulae"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.membrana-cellularis",
+      "category": "physiology",
+      "name": {
+        "hu": "sejthártya",
+        "sv": "cellmembran",
+        "la": "membrana cellularis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.collagenum",
+      "category": "physiology",
+      "name": {
+        "hu": "kollagén",
+        "sv": "kollagen",
+        "la": "collagenum"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.osteoblastus",
+      "category": "physiology",
+      "name": {
+        "hu": "csontépítő sejt (oszteoblaszt)",
+        "sv": "osteoblast",
+        "la": "osteoblastus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.osteoclastus",
+      "category": "physiology",
+      "name": {
+        "hu": "csontbontó sejt (oszteoklaszt)",
+        "sv": "osteoklast",
+        "la": "osteoclastus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.chondrocytus",
+      "category": "physiology",
+      "name": {
+        "hu": "porcsejt",
+        "sv": "broskcell (kondrocyt)",
+        "la": "chondrocytus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.myelinum",
+      "category": "nervous",
+      "name": {
+        "hu": "myelinhüvely",
+        "sv": "myelinskida",
+        "la": "myelinum"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.neuroglia",
+      "category": "nervous",
+      "name": {
+        "hu": "gliasejtek (neuroglia)",
+        "sv": "gliaceller (neuroglia)",
+        "la": "neuroglia"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.synapsis",
+      "category": "nervous",
+      "name": {
+        "hu": "szinapszis",
+        "sv": "synaps",
+        "la": "synapsis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.junctio-neuromuscularis",
+      "category": "physiology",
+      "name": {
+        "hu": "ideg-izom kapcsolat (motoros véglemez)",
+        "sv": "neuromuskulär synaps (motorisk ändplatta)",
+        "la": "junctio neuromuscularis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.excitatio-contractio",
+      "category": "physiology",
+      "name": {
+        "hu": "elektromechanikai csatolás",
+        "sv": "excitations–kontraktionskoppling",
+        "la": "excitatio–contractio"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.theoria-filamentorum-labentium",
+      "category": "physiology",
+      "name": {
+        "hu": "csúszófilamentum-elmélet",
+        "sv": "glidfilamentteorin",
+        "la": "theoria filamentorum labentium"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.typi-fibrarum-musculi",
+      "category": "physiology",
+      "name": {
+        "hu": "izomrosttípusok",
+        "sv": "muskelfibertyper",
+        "la": "typi fibrarum musculi"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.fatigatio-musculi",
+      "category": "physiology",
+      "name": {
+        "hu": "izomfáradás",
+        "sv": "muskeltrötthet",
+        "la": "fatigatio musculi"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.nociceptio",
+      "category": "nervous",
+      "name": {
+        "hu": "nocicepció",
+        "sv": "nociception",
+        "la": "nociceptio"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.actinum",
+      "category": "physiology",
+      "name": {
+        "hu": "aktin",
+        "sv": "aktin",
+        "la": "actinum"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.myosinum",
+      "category": "physiology",
+      "name": {
+        "hu": "miozin",
+        "sv": "myosin",
+        "la": "myosinum"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.sarcomerum",
+      "category": "physiology",
+      "name": {
+        "hu": "szarkomer",
+        "sv": "sarkomer",
+        "la": "sarcomerum"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.calcium",
+      "category": "physiology",
+      "name": {
+        "hu": "kalciumion",
+        "sv": "kalciumjon",
+        "la": "calcium (Ca²⁺)"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.acetylcholinum",
+      "category": "nervous",
+      "name": {
+        "hu": "acetilkolin",
+        "sv": "acetylkolin",
+        "la": "acetylcholinum"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.reflexus-myotaticus",
+      "category": "nervous",
+      "name": {
+        "hu": "nyújtási reflex (miotatikus reflex)",
+        "sv": "sträckreflex (myotatisk reflex)",
+        "la": "reflexus myotaticus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.evolutio-motoria",
+      "category": "basics",
+      "name": {
+        "hu": "mozgásfejlődés",
+        "sv": "motorisk utveckling",
+        "la": "evolutio motoria"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.reflexus-primitivus",
+      "category": "nervous",
+      "name": {
+        "hu": "primitív reflex",
+        "sv": "primitiv reflex",
+        "la": "reflexus primitivus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.reflexus-tonicus-cervicalis-asymmetricus",
+      "category": "nervous",
+      "name": {
+        "hu": "aszimmetrikus tónusos nyaki reflex",
+        "sv": "asymmetrisk tonisk nackreflex (ATNR)",
+        "la": "reflexus tonicus cervicalis asymmetricus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.reptatio",
+      "category": "basics",
+      "name": {
+        "hu": "kúszás",
+        "sv": "ålning, krypande",
+        "la": "reptatio"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.hypotonia",
+      "category": "nervous",
+      "name": {
+        "hu": "izomtónus-csökkenés (hypotonia)",
+        "sv": "hypotoni",
+        "la": "hypotonia"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.paralysis-cerebralis-infantilis",
+      "category": "nervous",
+      "name": {
+        "hu": "infantilis cerebrális parézis (CP)",
+        "sv": "cerebral pares (CP)",
+        "la": "paralysis cerebralis infantilis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.oculus",
+      "category": "physiology",
+      "name": {
+        "hu": "szem",
+        "sv": "öga",
+        "la": "oculus"
+      },
+      "synonymsHu": "szemgolyó",
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.accommodatio",
+      "category": "physiology",
+      "name": {
+        "hu": "alkalmazkodás (akkomodáció)",
+        "sv": "ackommodation",
+        "la": "accommodatio"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.photoreceptio",
+      "category": "physiology",
+      "name": {
+        "hu": "fényérzékelés",
+        "sv": "fotoreception",
+        "la": "photoreceptio"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.via-optica",
+      "category": "nervous",
+      "name": {
+        "hu": "látópálya",
+        "sv": "synbanan",
+        "la": "via optica"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.auris",
+      "category": "physiology",
+      "name": {
+        "hu": "fül",
+        "sv": "öra",
+        "la": "auris"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.auditus",
+      "category": "physiology",
+      "name": {
+        "hu": "hallás",
+        "sv": "hörsel",
+        "la": "auditus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.organum-vestibulare",
+      "category": "nervous",
+      "name": {
+        "hu": "egyensúlyszerv",
+        "sv": "balansorganet",
+        "la": "organum vestibulare"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.proprioceptio",
+      "category": "physiology",
+      "name": {
+        "hu": "mélyérzés (propriocepció)",
+        "sv": "proprioception",
+        "la": "proprioceptio"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.gustus",
+      "category": "physiology",
+      "name": {
+        "hu": "ízlelés",
+        "sv": "smaksinne",
+        "la": "gustus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.olfactus",
+      "category": "physiology",
+      "name": {
+        "hu": "szaglás",
+        "sv": "luktsinne",
+        "la": "olfactus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.cornea",
+      "category": "nervous",
+      "name": {
+        "hu": "szaruhártya",
+        "sv": "hornhinna",
+        "la": "cornea"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.lens",
+      "category": "nervous",
+      "name": {
+        "hu": "szemlencse",
+        "sv": "lins",
+        "la": "lens"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.retina",
+      "category": "nervous",
+      "name": {
+        "hu": "ideghártya",
+        "sv": "näthinna",
+        "la": "retina"
+      },
+      "synonymsHu": "recehártya",
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.cochlea",
+      "category": "nervous",
+      "name": {
+        "hu": "csiga",
+        "sv": "snäckan",
+        "la": "cochlea"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.canales-semicirculares",
+      "category": "nervous",
+      "name": {
+        "hu": "félkörös ívjáratok",
+        "sv": "båggångar",
+        "la": "canales semicirculares"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.utriculus",
+      "category": "nervous",
+      "name": {
+        "hu": "tömlőcske",
+        "sv": "utriculus",
+        "la": "utriculus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.sacculus",
+      "category": "nervous",
+      "name": {
+        "hu": "zsákocska",
+        "sv": "sacculus",
+        "la": "sacculus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.membrana-tympani",
+      "category": "nervous",
+      "name": {
+        "hu": "dobhártya",
+        "sv": "trumhinna",
+        "la": "membrana tympani"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.ossicula-auditus",
+      "category": "nervous",
+      "name": {
+        "hu": "hallócsontocskák",
+        "sv": "hörselben",
+        "la": "ossicula auditus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.ren",
+      "category": "physiology",
+      "name": {
+        "hu": "vese",
+        "sv": "njure",
+        "la": "ren"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.formatio-urinae",
+      "category": "physiology",
+      "name": {
+        "hu": "vizeletképzés",
+        "sv": "urinbildning",
+        "la": "formatio urinae"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.aequilibrium-aquae-et-electrolytorum",
+      "category": "physiology",
+      "name": {
+        "hu": "víz- és elektrolitháztartás",
+        "sv": "vätske- och elektrolytbalans",
+        "la": "aequilibrium aquae et electrolytorum"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.digestio",
+      "category": "physiology",
+      "name": {
+        "hu": "emésztés",
+        "sv": "matsmältning",
+        "la": "digestio"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.absorptio",
+      "category": "physiology",
+      "name": {
+        "hu": "felszívódás",
+        "sv": "absorption",
+        "la": "absorptio"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.hepar",
+      "category": "physiology",
+      "name": {
+        "hu": "máj",
+        "sv": "lever",
+        "la": "hepar"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.systema-endocrinum",
+      "category": "physiology",
+      "name": {
+        "hu": "belső elválasztású (endokrin) rendszer",
+        "sv": "endokrina systemet",
+        "la": "systema endocrinum"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.insulinum",
+      "category": "physiology",
+      "name": {
+        "hu": "inzulin",
+        "sv": "insulin",
+        "la": "insulinum"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.diabetes-mellitus",
+      "category": "physiology",
+      "name": {
+        "hu": "cukorbetegség",
+        "sv": "diabetes mellitus (sockersjuka)",
+        "la": "diabetes mellitus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.glandula-thyroidea",
+      "category": "physiology",
+      "name": {
+        "hu": "pajzsmirigy",
+        "sv": "sköldkörtel",
+        "la": "glandula thyroidea"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.glandula-suprarenalis",
+      "category": "physiology",
+      "name": {
+        "hu": "mellékvese",
+        "sv": "binjure",
+        "la": "glandula suprarenalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.thermoregulatio",
+      "category": "physiology",
+      "name": {
+        "hu": "hőszabályozás",
+        "sv": "temperaturreglering",
+        "la": "thermoregulatio"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.nephron",
+      "category": "physiology",
+      "name": {
+        "hu": "nefron",
+        "sv": "nefron",
+        "la": "nephron"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.glomerulus",
+      "category": "physiology",
+      "name": {
+        "hu": "érgomolyag (glomerulus)",
+        "sv": "kärlnystan (glomerulus)",
+        "la": "glomerulus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.ventriculus-gaster",
+      "category": "physiology",
+      "name": {
+        "hu": "gyomor",
+        "sv": "magsäck",
+        "la": "ventriculus (gaster)"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.intestinum-tenue",
+      "category": "physiology",
+      "name": {
+        "hu": "vékonybél",
+        "sv": "tunntarm",
+        "la": "intestinum tenue"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.pancreas",
+      "category": "physiology",
+      "name": {
+        "hu": "hasnyálmirigy",
+        "sv": "bukspottkörtel",
+        "la": "pancreas"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.hypophysis",
+      "category": "physiology",
+      "name": {
+        "hu": "agyalapi mirigy",
+        "sv": "hypofys",
+        "la": "hypophysis"
+      },
+      "synonymsHu": "hipofízis",
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.cor-structura",
+      "category": "physiology",
+      "name": {
+        "hu": "a szív felépítése",
+        "sv": "hjärtats uppbyggnad",
+        "la": "cor – structura"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.systema-conducens-cordis",
+      "category": "physiology",
+      "name": {
+        "hu": "a szív ingerületképző és -vezető rendszere",
+        "sv": "hjärtats retledningssystem",
+        "la": "systema conducens cordis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.cyclus-cordis",
+      "category": "physiology",
+      "name": {
+        "hu": "szívciklus",
+        "sv": "hjärtcykeln",
+        "la": "cyclus cordis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.pressio-sanguinis",
+      "category": "physiology",
+      "name": {
+        "hu": "vérnyomás és szabályozása",
+        "sv": "blodtryck och dess reglering",
+        "la": "pressio sanguinis et eius regulatio"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.vasa-microcirculatio",
+      "category": "physiology",
+      "name": {
+        "hu": "erek és mikrokeringés",
+        "sv": "kärl och mikrocirkulation",
+        "la": "vasa et microcirculatio"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.sanguis",
+      "category": "physiology",
+      "name": {
+        "hu": "a vér",
+        "sv": "blodet",
+        "la": "sanguis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.haemostasis",
+      "category": "physiology",
+      "name": {
+        "hu": "vérzéscsillapítás és véralvadás",
+        "sv": "hemostas och koagulation",
+        "la": "haemostasis et coagulatio"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.systema-lymphaticum",
+      "category": "physiology",
+      "name": {
+        "hu": "nyirokrendszer és ödéma",
+        "sv": "lymfsystemet och ödem",
+        "la": "systema lymphaticum et oedema"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.responsio-cardiovascularis-ad-laborem",
+      "category": "physiology",
+      "name": {
+        "hu": "a keringés alkalmazkodása a terheléshez",
+        "sv": "cirkulationens svar på fysisk aktivitet",
+        "la": "responsio cardiovascularis ad laborem"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.atrium-cordis",
+      "category": "basics",
+      "name": {
+        "hu": "pitvar",
+        "sv": "förmak",
+        "la": "atrium cordis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.ventriculus-cordis",
+      "category": "basics",
+      "name": {
+        "hu": "szívkamra",
+        "sv": "hjärtkammare",
+        "la": "ventriculus cordis"
+      },
+      "synonymsHu": "kamra",
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.valva-mitralis",
+      "category": "basics",
+      "name": {
+        "hu": "kéthegyű billentyű (mitrális billentyű)",
+        "sv": "mitralisklaffen",
+        "la": "valva mitralis"
+      },
+      "synonymsHu": "mitralis billentyű",
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.aorta",
+      "category": "basics",
+      "name": {
+        "hu": "aorta (főverőér)",
+        "sv": "aorta (stora kroppspulsådern)",
+        "la": "aorta"
+      },
+      "synonymsHu": "főverőér",
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.erythrocytus",
+      "category": "physiology",
+      "name": {
+        "hu": "vörösvértest",
+        "sv": "röd blodkropp (erytrocyt)",
+        "la": "erythrocytus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.leucocytus",
+      "category": "physiology",
+      "name": {
+        "hu": "fehérvérsejt",
+        "sv": "vit blodkropp (leukocyt)",
+        "la": "leucocytus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.thrombocytus",
+      "category": "physiology",
+      "name": {
+        "hu": "vérlemezke",
+        "sv": "blodplätt (trombocyt)",
+        "la": "thrombocytus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.haemoglobinum",
+      "category": "physiology",
+      "name": {
+        "hu": "hemoglobin (vérfesték)",
+        "sv": "hemoglobin",
+        "la": "haemoglobinum"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.nodus-sinuatrialis",
+      "category": "basics",
+      "name": {
+        "hu": "szinuszcsomó",
+        "sv": "sinusknutan",
+        "la": "nodus sinuatrialis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.mechanica-ventilationis",
+      "category": "physiology",
+      "name": {
+        "hu": "a légzés mechanikája",
+        "sv": "andningsmekanik",
+        "la": "mechanica ventilationis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.volumina-pulmonum",
+      "category": "physiology",
+      "name": {
+        "hu": "tüdőtérfogatok és spirometria",
+        "sv": "lungvolymer och spirometri",
+        "la": "volumina pulmonum et spirometria"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.permutatio-gasorum",
+      "category": "physiology",
+      "name": {
+        "hu": "gázcsere",
+        "sv": "gasutbyte",
+        "la": "permutatio gasorum"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.transportatio-oxygenii",
+      "category": "physiology",
+      "name": {
+        "hu": "oxigénszállítás",
+        "sv": "syrgastransport",
+        "la": "transportatio oxygenii"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.transportatio-dioxidi-carbonis",
+      "category": "physiology",
+      "name": {
+        "hu": "szén-dioxid-szállítás",
+        "sv": "koldioxidtransport",
+        "la": "transportatio dioxidi carbonis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.regulatio-respirationis",
+      "category": "physiology",
+      "name": {
+        "hu": "a légzés szabályozása",
+        "sv": "andningens reglering",
+        "la": "regulatio respirationis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.aequilibrium-acidi-et-basis",
+      "category": "physiology",
+      "name": {
+        "hu": "sav-bázis egyensúly",
+        "sv": "syra–basbalans",
+        "la": "aequilibrium acidi et basis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.respiratio-in-labore",
+      "category": "physiology",
+      "name": {
+        "hu": "légzés fizikai terhelés alatt",
+        "sv": "andning vid fysisk aktivitet",
+        "la": "respiratio in labore"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.pulmo",
+      "category": "basics",
+      "name": {
+        "hu": "tüdő",
+        "sv": "lunga",
+        "la": "pulmo"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.bronchus",
+      "category": "basics",
+      "name": {
+        "hu": "hörgő",
+        "sv": "bronk (luftrörsgren)",
+        "la": "bronchus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.alveolus-pulmonis",
+      "category": "basics",
+      "name": {
+        "hu": "léghólyagocska (tüdőalveolus)",
+        "sv": "lungblåsa (alveol)",
+        "la": "alveolus pulmonis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.trachea",
+      "category": "basics",
+      "name": {
+        "hu": "légcső",
+        "sv": "luftstrupe",
+        "la": "trachea"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.pleura",
+      "category": "basics",
+      "name": {
+        "hu": "mellhártya",
+        "sv": "lungsäck (pleura)",
+        "la": "pleura"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.factor-superficialis",
+      "category": "physiology",
+      "name": {
+        "hu": "felületaktív anyag (surfactant)",
+        "sv": "surfaktant",
+        "la": "factor superficialis (surfactant)"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.capsulitis-adhaesiva",
+      "category": "basics",
+      "name": {
+        "hu": "fagyott váll (adhezív capsulitis)",
+        "sv": "frusen skuldra (adhesiv kapsulit)",
+        "la": "capsulitis adhaesiva"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.tendinopathia-cuffiae-rotatorum",
+      "category": "basics",
+      "name": {
+        "hu": "rotátorköpeny-tendinopathia (subacromialis fájdalom)",
+        "sv": "rotatorkufftendinopati (subakromiell smärta)",
+        "la": "tendinopathia cuffiae rotatorum"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.ruptura-cuffiae-rotatorum",
+      "category": "basics",
+      "name": {
+        "hu": "rotátorköpeny-szakadás",
+        "sv": "rotatorkuffruptur",
+        "la": "ruptura cuffiae rotatorum"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.luxatio-humeri-anterior",
+      "category": "basics",
+      "name": {
+        "hu": "elülső vállficam",
+        "sv": "främre axelluxation",
+        "la": "luxatio humeri anterior"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.epicondylalgia-lateralis-humeri",
+      "category": "basics",
+      "name": {
+        "hu": "teniszkönyök (laterális epicondylalgia)",
+        "sv": "tennisarmbåge (lateral epikondylalgi)",
+        "la": "epicondylalgia lateralis humeri"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.syndroma-canalis-carpi",
+      "category": "basics",
+      "name": {
+        "hu": "kéztőalagút-szindróma (carpalis alagút szindróma)",
+        "sv": "karpaltunnelsyndrom",
+        "la": "syndroma canalis carpi"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.tenosynovitis-stenosans-de-quervain",
+      "category": "basics",
+      "name": {
+        "hu": "de Quervain-tenosynovitis",
+        "sv": "de Quervains tenosynovit",
+        "la": "tenosynovitis stenosans de Quervain"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.fractura-radii-distalis",
+      "category": "basics",
+      "name": {
+        "hu": "distalis radiustörés (csuklótörés)",
+        "sv": "distal radiusfraktur (handledsfraktur)",
+        "la": "fractura radii distalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.lumbalgia-non-specifica",
+      "category": "basics",
+      "name": {
+        "hu": "nem specifikus derékfájás",
+        "sv": "ospecifik ländryggssmärta",
+        "la": "lumbalgia non specifica"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.hernia-disci-lumbalis-cum-radiculopathia",
+      "category": "basics",
+      "name": {
+        "hu": "ágyéki porckorongsérv gyöki tünetekkel",
+        "sv": "lumbalt diskbråck med radikulopati",
+        "la": "hernia disci lumbalis cum radiculopathia"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.stenosis-canalis-vertebralis-lumbalis",
+      "category": "basics",
+      "name": {
+        "hu": "ágyéki gerinccsatorna-szűkület",
+        "sv": "lumbal spinal stenos",
+        "la": "stenosis canalis vertebralis lumbalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.scoliosis-idiopathica-adolescentium",
+      "category": "basics",
+      "name": {
+        "hu": "serdülőkori idiopathiás scoliosis",
+        "sv": "adolescent idiopatisk skolios",
+        "la": "scoliosis idiopathica adolescentium"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.coxarthrosis",
+      "category": "basics",
+      "name": {
+        "hu": "csípőízületi kopás (coxarthrosis)",
+        "sv": "höftartros (coxarthrosis)",
+        "la": "coxarthrosis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.fractura-colli-femoris",
+      "category": "basics",
+      "name": {
+        "hu": "combnyaktörés (csípőtörés)",
+        "sv": "höftfraktur (cervikal collumfraktur)",
+        "la": "fractura colli femoris"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.arthroplastica-totalis-coxae",
+      "category": "basics",
+      "name": {
+        "hu": "teljes csípőprotézis és rehabilitáció",
+        "sv": "total höftledsplastik och rehabilitering",
+        "la": "arthroplastica totalis coxae"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.gonarthrosis",
+      "category": "basics",
+      "name": {
+        "hu": "térdízületi kopás (gonarthrosis)",
+        "sv": "knäartros (gonarthrosis)",
+        "la": "gonarthrosis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.arthroplastica-totalis-genus",
+      "category": "basics",
+      "name": {
+        "hu": "teljes térdprotézis és rehabilitáció",
+        "sv": "total knäledsplastik och rehabilitering",
+        "la": "arthroplastica totalis genus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.ruptura-ligamenti-cruciati-anterioris",
+      "category": "basics",
+      "name": {
+        "hu": "elülső keresztszalag-szakadás",
+        "sv": "främre korsbandsruptur",
+        "la": "ruptura ligamenti cruciati anterioris"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.laesio-menisci",
+      "category": "basics",
+      "name": {
+        "hu": "meniscussérülés",
+        "sv": "meniskskada",
+        "la": "laesio menisci"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.dolor-patellofemoralis",
+      "category": "basics",
+      "name": {
+        "hu": "patellofemoralis fájdalom",
+        "sv": "patellofemoral smärta",
+        "la": "dolor patellofemoralis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.distorsio-articulationis-talocruralis",
+      "category": "basics",
+      "name": {
+        "hu": "bokarándulás (laterális bokaszalag-sérülés)",
+        "sv": "lateral fotledsdistorsion (stukning)",
+        "la": "distorsio articulationis talocruralis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.tendinopathia-tendinis-calcanei",
+      "category": "basics",
+      "name": {
+        "hu": "Achilles-ín tendinopathia",
+        "sv": "hälsenetendinopati (akillestendinopati)",
+        "la": "tendinopathia tendinis calcanei"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.fasciitis-plantaris",
+      "category": "basics",
+      "name": {
+        "hu": "talpi bőnyegyulladás (plantaris fasciitis)",
+        "sv": "plantarfasciit (hälsporre)",
+        "la": "fasciitis plantaris"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.osteoporosis",
+      "category": "basics",
+      "name": {
+        "hu": "csontritkulás (osteoporosis)",
+        "sv": "benskörhet (osteoporos)",
+        "la": "osteoporosis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.infraspinatus-rotatio-lateralis-humeri-contra-resistentiam",
+      "category": "basics",
+      "name": {
+        "hu": "Kifelé forgatás gumiszalaggal",
+        "sv": "Utåtrotation med gummiband",
+        "la": "m. infraspinatus – rotatio lateralis humeri contra resistentiam"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.supraspinatus-elevatio-humeri-in-plano-scapulae",
+      "category": "basics",
+      "name": {
+        "hu": "Kar emelése a lapocka síkjában (\"full can\")",
+        "sv": "Armlyft i skulderbladsplanet (\"full can\")",
+        "la": "m. supraspinatus – elevatio humeri in plano scapulae"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.deltoideus-flexio-et-abductio-humeri-supra-caput",
+      "category": "basics",
+      "name": {
+        "hu": "Vállból nyomás (fej fölé nyomás)",
+        "sv": "Axelpress (press över huvudet)",
+        "la": "m. deltoideus – flexio et abductio humeri supra caput"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.infraspinatus-adductio-horizontalis-humeri-passiva",
+      "category": "basics",
+      "name": {
+        "hu": "Kar keresztbe húzása (hátsó vállnyújtás)",
+        "sv": "Armen över bröstet (töjning av bakre axeln)",
+        "la": "m. infraspinatus – adductio horizontalis humeri passiva"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.serratus-anterior-rotatio-superior-scapulae",
+      "category": "basics",
+      "name": {
+        "hu": "Falcsúsztatás (serratus wall slide)",
+        "sv": "Väggglidning (serratus wall slide)",
+        "la": "m. serratus anterior – rotatio superior scapulae"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.serratus-anterior-protractio-scapulae",
+      "category": "basics",
+      "name": {
+        "hu": "Fekvőtámasz \"plusz\" (push-up plus)",
+        "sv": "Armhävning \"plus\" (push-up plus)",
+        "la": "m. serratus anterior – protractio scapulae"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.pars-ascendens-trapezii-rotatio-superior-et-depressio-scapulae",
+      "category": "basics",
+      "name": {
+        "hu": "Hason fekvő \"Y\" emelés",
+        "sv": "\"Y\"-lyft i magliggande",
+        "la": "pars ascendens m. trapezii – rotatio superior et depressio scapulae"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.pars-transversa-trapezii-retractio-scapulae",
+      "category": "basics",
+      "name": {
+        "hu": "Hason fekvő \"T\" emelés",
+        "sv": "\"T\"-lyft i magliggande",
+        "la": "pars transversa m. trapezii – retractio scapulae"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.biceps-brachii-flexio-cubiti",
+      "category": "basics",
+      "name": {
+        "hu": "Bicepsz hajlítás (curl)",
+        "sv": "Bicepscurl",
+        "la": "m. biceps brachii – flexio cubiti"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.triceps-brachii-extensio-cubiti",
+      "category": "basics",
+      "name": {
+        "hu": "Tricepsz nyújtás fej fölött",
+        "sv": "Tricepsextension över huvudet",
+        "la": "m. triceps brachii – extensio cubiti"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.extensor-carpi-radialis-brevis-extensio-manus-eccentrica",
+      "category": "basics",
+      "name": {
+        "hu": "Excentrikus csuklófeszítés",
+        "sv": "Excentrisk handledsextension",
+        "la": "m. extensor carpi radialis brevis – extensio manus eccentrica"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.extensor-carpi-radialis-brevis-flexio-palmaris-manus-passiva",
+      "category": "basics",
+      "name": {
+        "hu": "Csuklófeszítők nyújtása",
+        "sv": "Töjning av handledsextensorerna",
+        "la": "m. extensor carpi radialis brevis – flexio palmaris manus passiva"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.flexores-digitorum-flexio-digitorum-prehensio",
+      "category": "basics",
+      "name": {
+        "hu": "Markolat-erősítés gyurmával vagy labdával",
+        "sv": "Greppstyrka med terapilera eller boll",
+        "la": "mm. flexores digitorum – flexio digitorum (prehensio)"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.interossei-manus-abductio-et-adductio-digitorum",
+      "category": "basics",
+      "name": {
+        "hu": "Kéz kisizmainak gyakorlása (ujjterpesztés, \"asztal\" helyzet)",
+        "sv": "Träning av handens inre muskler (fingerspretning, \"bordsställning\")",
+        "la": "mm. interossei manus – abductio et adductio digitorum"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.pectoralis-major-abductio-horizontalis-humeri-passiva",
+      "category": "basics",
+      "name": {
+        "hu": "Mellizomnyújtás ajtókeretben",
+        "sv": "Bröstmuskeltöjning i dörröppning",
+        "la": "m. pectoralis major – abductio horizontalis humeri passiva"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.pars-descendens-trapezii-lateroflexio-colli-contralateralis-passiva",
+      "category": "basics",
+      "name": {
+        "hu": "Felső csuklyásizom nyújtása",
+        "sv": "Töjning av övre trapezius",
+        "la": "pars descendens m. trapezii – lateroflexio colli contralateralis passiva"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.levator-scapulae-flexio-et-rotatio-colli-contralateralis-passiva",
+      "category": "basics",
+      "name": {
+        "hu": "Lapockaemelő izom nyújtása",
+        "sv": "Töjning av m. levator scapulae",
+        "la": "m. levator scapulae – flexio et rotatio colli contralateralis passiva"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.longus-colli-flexio-craniocervicalis",
+      "category": "basics",
+      "name": {
+        "hu": "Állbehúzás (craniocervicalis flexió)",
+        "sv": "Hakindragning (kraniocervikal flexion)",
+        "la": "m. longus colli – flexio craniocervicalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.columna-thoracica-rotatio",
+      "category": "basics",
+      "name": {
+        "hu": "\"Nyitott könyv\" – háti gerinc rotáció oldalfekvésben",
+        "sv": "\"Öppen bok\" – rotation av bröstryggen i sidliggande",
+        "la": "columna thoracica – rotatio"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.transversus-abdominis-stabilisatio-lumbopelvica",
+      "category": "basics",
+      "name": {
+        "hu": "\"Döglött bogár\" (dead bug)",
+        "sv": "\"Död insekt\" (dead bug)",
+        "la": "m. transversus abdominis – stabilisatio lumbopelvica"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.quadratus-lumborum-stabilisatio-lateralis-trunci",
+      "category": "basics",
+      "name": {
+        "hu": "Oldalsó alkartámasz (side plank)",
+        "sv": "Sidoplanka",
+        "la": "m. quadratus lumborum – stabilisatio lateralis trunci"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.multifidus-stabilisatio-columnae-lumbalis",
+      "category": "basics",
+      "name": {
+        "hu": "Négykézláb kar- és lábnyújtás (bird dog)",
+        "sv": "Fyrfota arm- och benlyft (bird dog)",
+        "la": "m. multifidus – stabilisatio columnae lumbalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.quadratus-lumborum-lateroflexio-trunci-contralateralis-passiva",
+      "category": "basics",
+      "name": {
+        "hu": "Álló oldalhajlító nyújtás (törzs oldalsó nyújtása)",
+        "sv": "Stående sidoböjning (töjning av bålens sida)",
+        "la": "m. quadratus lumborum – lateroflexio trunci contralateralis passiva"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.diaphragma-respiratio-abdominalis",
+      "category": "basics",
+      "name": {
+        "hu": "Rekeszlégzés (hasi légzés)",
+        "sv": "Diafragmaandning (bukandning)",
+        "la": "diaphragma – respiratio abdominalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.contractio-eccentrica",
+      "category": "physiology",
+      "name": {
+        "hu": "excentrikus összehúzódás",
+        "sv": "excentrisk kontraktion",
+        "la": "contractio eccentrica"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.contractio-concentrica",
+      "category": "physiology",
+      "name": {
+        "hu": "koncentrikus összehúzódás",
+        "sv": "koncentrisk kontraktion",
+        "la": "contractio concentrica"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.contractio-isometrica",
+      "category": "physiology",
+      "name": {
+        "hu": "izometriás összehúzódás",
+        "sv": "isometrisk kontraktion",
+        "la": "contractio isometrica"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.exercitatio",
+      "category": "basics",
+      "name": {
+        "hu": "gyakorlat",
+        "sv": "övning",
+        "la": "exercitatio"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.gluteus-maximus-extensio-coxae",
+      "category": "basics",
+      "name": {
+        "hu": "Medenceemelés (glute bridge)",
+        "sv": "Höftlyft (glute bridge)",
+        "la": "m. gluteus maximus – extensio coxae"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.gluteus-medius-rotatio-lateralis-et-abductio-coxae",
+      "category": "basics",
+      "name": {
+        "hu": "Kagyló gyakorlat (clamshell)",
+        "sv": "Mussla (clamshell)",
+        "la": "m. gluteus medius – rotatio lateralis et abductio coxae"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.gluteus-medius-abductio-coxae",
+      "category": "basics",
+      "name": {
+        "hu": "Oldalfekvéses lábemelés (csípő abductio)",
+        "sv": "Sidliggande benlyft (höftabduktion)",
+        "la": "m. gluteus medius – abductio coxae"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.iliopsoas-extensio-coxae-passiva",
+      "category": "basics",
+      "name": {
+        "hu": "Csípőhajlító nyújtás fél térdelésben",
+        "sv": "Höftböjartöjning i halvknästående",
+        "la": "m. iliopsoas – extensio coxae passiva"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.piriformis-flexio-et-rotatio-coxae-passiva",
+      "category": "basics",
+      "name": {
+        "hu": "Körtemizom (m. piriformis) nyújtása",
+        "sv": "Töjning av m. piriformis",
+        "la": "m. piriformis – flexio et rotatio coxae passiva"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.adductores-coxae-adductio-isometrica",
+      "category": "basics",
+      "name": {
+        "hu": "Combközelítő szorítás labdával",
+        "sv": "Adduktorkramning med boll",
+        "la": "mm. adductores coxae – adductio isometrica"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.adductor-longus-adductio-coxae-in-fulcimento-laterali",
+      "category": "basics",
+      "name": {
+        "hu": "Copenhagen combközelítő gyakorlat",
+        "sv": "Köpenhamnsövningen (Copenhagen adduction)",
+        "la": "m. adductor longus – adductio coxae in fulcimento laterali"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.quadriceps-femoris-extensio-genus-et-coxae-squat",
+      "category": "basics",
+      "name": {
+        "hu": "Guggolás (squat)",
+        "sv": "Knäböj (squat)",
+        "la": "m. quadriceps femoris – extensio genus et coxae (squat)"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.quadriceps-femoris-extensio-genus-in-passu-lunge",
+      "category": "basics",
+      "name": {
+        "hu": "Kitörés (lunge)",
+        "sv": "Utfallssteg (lunge)",
+        "la": "m. quadriceps femoris – extensio genus in passu (lunge)"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.quadriceps-femoris-extensio-genus-in-gradu",
+      "category": "basics",
+      "name": {
+        "hu": "Fellépés (step-up)",
+        "sv": "Uppkliv på steg (step-up)",
+        "la": "m. quadriceps femoris – extensio genus in gradu"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.ischiocrurales-flexio-genus-eccentrica-nordic",
+      "category": "basics",
+      "name": {
+        "hu": "Nordic combhajlító gyakorlat",
+        "sv": "Nordic hamstring",
+        "la": "mm. ischiocrurales – flexio genus eccentrica (Nordic)"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.ischiocrurales-flexio-coxae-passiva-genu-extenso",
+      "category": "basics",
+      "name": {
+        "hu": "Combhajlítók nyújtása",
+        "sv": "Töjning av hamstrings",
+        "la": "mm. ischiocrurales – flexio coxae passiva genu extenso"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.rectus-femoris-flexio-genus-et-extensio-coxae-passiva",
+      "category": "basics",
+      "name": {
+        "hu": "Négyfejű combizom nyújtása",
+        "sv": "Töjning av quadriceps",
+        "la": "m. rectus femoris – flexio genus et extensio coxae passiva"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.quadriceps-femoris-contractio-isometrica-genus-extensum",
+      "category": "basics",
+      "name": {
+        "hu": "Négyfejű combizom megfeszítése (quadriceps setting)",
+        "sv": "Quadricepsaktivering (statisk quadricepskontraktion)",
+        "la": "m. quadriceps femoris – contractio isometrica (genus extensum)"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.quadriceps-femoris-flexio-coxae-genu-extenso",
+      "category": "basics",
+      "name": {
+        "hu": "Egyenes lábemelés (SLR)",
+        "sv": "Raka benlyft (SLR)",
+        "la": "m. quadriceps femoris – flexio coxae genu extenso"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.vastus-medialis-extensio-terminalis-genus",
+      "category": "basics",
+      "name": {
+        "hu": "Terminális térdnyújtás gumiszalaggal (TKE)",
+        "sv": "Terminal knäextension med gummiband (TKE)",
+        "la": "m. vastus medialis – extensio terminalis genus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.gastrocnemius-flexio-plantaris-genu-extenso",
+      "category": "basics",
+      "name": {
+        "hu": "Sarokemelés nyújtott térddel",
+        "sv": "Tåhävning med rakt knä",
+        "la": "m. gastrocnemius – flexio plantaris genu extenso"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.soleus-flexio-plantaris-genu-flexo",
+      "category": "basics",
+      "name": {
+        "hu": "Sarokemelés hajlított térddel",
+        "sv": "Tåhävning med böjt knä",
+        "la": "m. soleus – flexio plantaris genu flexo"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.tendo-calcaneus-flexio-dorsalis-eccentrica-alfredson",
+      "category": "basics",
+      "name": {
+        "hu": "Excentrikus sarokleengedés (Alfredson-protokoll)",
+        "sv": "Excentrisk hälsänkning (Alfredsons protokoll)",
+        "la": "tendo calcaneus – flexio dorsalis eccentrica (Alfredson)"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.gastrocnemius-flexio-dorsalis-passiva-genu-extenso",
+      "category": "basics",
+      "name": {
+        "hu": "Vádlinyújtás nyújtott térddel (gastrocnemius)",
+        "sv": "Vadtöjning med rakt knä (gastrocnemius)",
+        "la": "m. gastrocnemius – flexio dorsalis passiva genu extenso"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.soleus-flexio-dorsalis-passiva-genu-flexo",
+      "category": "basics",
+      "name": {
+        "hu": "Vádlinyújtás hajlított térddel (soleus)",
+        "sv": "Vadtöjning med böjt knä (soleus)",
+        "la": "m. soleus – flexio dorsalis passiva genu flexo"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.tibialis-anterior-flexio-dorsalis-pedis-contra-resistentiam",
+      "category": "basics",
+      "name": {
+        "hu": "Lábfej felhúzása gumiszalag ellenében (m. tibialis anterior)",
+        "sv": "Dorsalflexion mot gummiband (m. tibialis anterior)",
+        "la": "m. tibialis anterior – flexio dorsalis pedis contra resistentiam"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.abductor-hallucis-elevatio-arcus-pedis-short-foot",
+      "category": "basics",
+      "name": {
+        "hu": "Rövid láb gyakorlat (short foot)",
+        "sv": "Kort fot (short foot)",
+        "la": "m. abductor hallucis – elevatio arcus pedis (\"short foot\")"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.flexores-digitorum-pedis-flexio-digitorum-pedis",
+      "category": "basics",
+      "name": {
+        "hu": "Törölközőgyűrés lábujjakkal",
+        "sv": "Handduksdragning med tårna",
+        "la": "mm. flexores digitorum pedis – flexio digitorum pedis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.articulatio-talocruralis-stabilisatio-in-statione-unipedali",
+      "category": "basics",
+      "name": {
+        "hu": "Egylábas egyensúlygyakorlat",
+        "sv": "Balansträning på ett ben",
+        "la": "articulatio talocruralis – stabilisatio in statione unipedali"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
     }
   ]
 }

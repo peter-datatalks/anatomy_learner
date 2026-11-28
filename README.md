@@ -3,7 +3,7 @@
 A trilingual (Hungarian · Swedish · Latin) anatomy study app for physiotherapy students, aligned with
 the Karolinska Institutet Fysioterapeutprogrammet (1FY26). It installs on a phone and works offline.
 
-Status: Phase 0 (Foundation) is done, and Phase 1 (musculoskeletal system) is complete in draft form: 4 upper-limb, 4 lower-limb, 2 trunk and 1 head-and-neck modules, each with a 3D view. All content is an unreviewed draft. Start reviewing with [docs/review-notes.md](docs/review-notes.md).
+Status: Phase 0 (Foundation) is done, and 28 modules in draft form: musculoskeletal system (11 modules with 3D), nervous system (plexus brachialis, cranial nerves, cerebrum, cerebellum/brainstem/spinal cord, pathways, peripheral nervous system), physiology (7 modules from the cell to exercise physiology), orthopaedics (2) and exercises (3, including children's motor development). Latin names appear everywhere, and the language switch has an LA mode. All content is an unreviewed draft. Start reviewing with [docs/review-notes.md](docs/review-notes.md).
 
 ## Run it
 
@@ -66,7 +66,7 @@ The build fails unless all of these hold:
 - Every module has a body region, an order, a quiz topic with the same id, and (if it groups its datasheets) groups that list exactly its structures.
 - KI semesters add up to 30 hp each and 180 hp in total.
 
-Modules without a custom page get one automatically at `#modul-<id>`. Record ids are namespaced: `t.` terms, `m.` muscles, `art.` joints, `n.` nerves, `cn.` cranial nerves.
+Modules without a custom page get one automatically at `#modul-<id>`. Record ids are namespaced: `t.` terms, `m.` muscles, `art.` joints, `n.` nerves, `cn.` cranial nerves, `br.` brain regions, `tr.` pathways, `ph.` physiology topics, `dx.` conditions, `ex.` exercises. Exercises list the muscles and joints they work in `targets`, and every muscle's datasheet shows its exercises.
 
 ## 3D anatomy
 

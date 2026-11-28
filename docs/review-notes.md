@@ -117,6 +117,29 @@ When a record is checked, set its `review` to `{"status": "reviewed", "by": "<na
 - **No 3D mesh** for latissimus dorsi, multifidus, quadratus lumborum, rectus abdominis, internal oblique, transversus abdominis, masseter, temporalis or the pterygoids (not in BodyParts3D).
 - **Simplified meshes:** the intercostal, oblique, diaphragm and other dense meshes were simplified to at most 6,000 triangles per part for download size.
 
+## Nervous system, physiology, orthopaedics, exercises (added after Szandra's feedback)
+- **Latin passes:** Latin was added by script plus manual review. Group names use conventional Latin (mm. ischiocrurales, mm. glutei, mm. masticatorii, mm. scaleni), not strict TA terms. A few spots were skipped where the text read badly.
+- **Exercise and condition `name.la`** values are constructed medical Latin ("target – movement", e.g. "m. quadriceps femoris – extensio genus").
+- **Nervous system:**
+  - crossing share of corticospinal fibres 85–90%; lamination of the lateral corticospinal tract (debated)
+  - pusher syndrome localisation; hemiballismus cause in na8
+  - conus medullaris L1–L2; ASIA/AIS wording simplified
+  - Hungarian "mediális szalag", "karcsú/ékalakú mag", "rejtett ideg" (n. saphenus)
+  - Swedish "lillhjärnsskänklarna", "ridbyxeanestesi"
+- **Physiology:**
+  - reference values (Hb, VO2max norms, thyroid values, glucose limits for exercise in diabetes, ACSM intensity zones, EWGSOP2 cut-offs) are rounded and vary by lab or guideline
+  - healing and fracture timelines; Starling numbers
+  - Swedish "dead space" left in English
+- **Orthopaedics:**
+  - CSAW/FIMPACT wording; KANON summary; hip-fracture mortality 20–30%; TKA flexion targets
+  - recurrence after shoulder dislocation; AIS bracing thresholds
+  - 1FY060 as the second linked course
+- **Exercises:**
+  - dosing protocols (Alfredson, Silbernagel pain rule, Nordic, Copenhagen) are simplified
+  - effect sizes ("~40% fewer groin problems", "~50% fewer hamstring injuries") are rounded
+  - milestone ages vary by source; "konduktív létraszék" and Swedish "stegstol/ribbsäng" need checking
+- **Overlap:** the visual pathway exists both as a pathway (tr.via-optica) and as a physiology topic (ph.via-optica). A reviewer may keep one.
+
 ## Fixed during drafting
 - The median nerve "benediction/oath hand" means **fingers 2–3** stay extended. Earlier text said 1–2.
 - The plexus roots C5–T1 include the first thoracic segment.

@@ -17,13 +17,25 @@ const IC = {
   down:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>'
 };
 
+const KIND_LABEL={izom:['Izom','Muskel'],izulet:['Ízület','Led'],ideg:['Ideg','Nerv'],brain:['Agyterület','Hjärnområde'],pathway:['Pálya','Bana'],
+  topic:['Élettan','Fysiologi'],condition:['Kórkép','Tillstånd'],exercise:['Gyakorlat','Övning']};
+const kindLabel=k=>{const l=KIND_LABEL[k]||[k,k];return u(l[0],l[1])};
+// field order for the generic datasheet kinds (first three become the key-fact tiles)
+const GENERIC_ORDER={brain:['location','function','lesion','parts','connections','bloodSupply','examination','clinicalRelevance'],
+  pathway:['origin','course','termination','decussation','function','lesion','examination','clinicalRelevance'],
+  topic:['definition','mechanism','physiotherapyRelevance','regulation','normalValues','clinicalRelevance','examination'],
+  condition:['definition','symptoms','treatment','causes','examination','diagnosis','prognosis','redFlags'],
+  exercise:['startPosition','execution','purpose','dosage','progression','regression','commonErrors','precautions']};
+const GENERIC_TINT={brain:'nerve',pathway:'nerve',topic:'accent',condition:'bone',exercise:'joint'};
 const CAT = {
   alap:{label:'Alapfogalmak',cls:'',color:'var(--accent)'},
   csont:{label:'Csontok',cls:'bone',color:'var(--bone)'},
   izulet:{label:'Ízületek',cls:'joint',color:'var(--joint)'},
   izom:{label:'Izmok',cls:'muscle',color:'var(--muscle)'},
   ideg:{label:'Idegrendszer',cls:'nerve',color:'var(--nerve)'},
-  elettan:{label:'Élettan',cls:'',color:'var(--ink-3)'}
+  elettan:{label:'Élettan',cls:'',color:'var(--ink-3)'},
+  brain:{label:'',cls:'nerve',color:'var(--nerve)'},pathway:{label:'',cls:'nerve',color:'var(--nerve)'},topic:{label:'',cls:'',color:'var(--accent)'},
+  condition:{label:'',cls:'bone',color:'var(--bone)'},exercise:{label:'',cls:'joint',color:'var(--joint)'}
 };
 
 // Trilingual terminology [hu, sv, la, cat, synonyms]
@@ -68,7 +80,8 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fold=s=>String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-const triRaw=(hu,sv,la)=>`<div class="tri"><div><span class="lbl">HU</span><span class="v">${hu}</span></div><div><span class="lbl">SV</span><span class="v">${sv}</span></div><div><span class="lbl">LA</span><span class="v la">${la}</span></div></div>`;
+const triRaw=(hu,sv,la)=>{const H=`<div><span class="lbl">HU</span><span class="v">${hu}</span></div>`,S=`<div><span class="lbl">SV</span><span class="v">${sv}</span></div>`,L=`<div><span class="lbl">LA</span><span class="v la">${la}</span></div>`;
+  return `<div class="tri">${lang==='la'?L+H+S:H+S+L}</div>`};
 const tri=(hu,sv,la)=>triRaw(esc(hu),esc(sv),esc(la));
 /* Swedish content (AI-translated, pending expert review) */
 
@@ -94,14 +107,14 @@ let LINK_SV;
 const topicName=k=>u(TOPICS[k],TOPICS_SV[k]);
 const cnType=k=>u(CN_TYPE[k][0],CNT_SV[k]);
 function lb(hu,sv){sv=sv||LBL_SV[hu];if(lang==='hu'||!sv)return esc(hu);if(lang==='sv')return esc(sv);return `${esc(hu)} <span class="h2-sv">· ${esc(sv)}</span>`}
-function H1(hu,sv){if(lang==='hu')return `<h1>${esc(hu)}</h1>`;if(lang==='sv')return `<h1 lang="sv">${esc(sv)}</h1>`;return `<h1>${esc(hu)}</h1><p class="h1-sv" lang="sv">${esc(sv)}</p>`}
+function H1(hu,sv,la){if(lang==='la'&&la)return `<h1 class="la" style="font-family:var(--f-latin);font-weight:600;font-stretch:100%">${esc(la)}</h1><p class="h1-sv">${esc(hu)} · <span lang="sv">${esc(sv)}</span></p>`;if(lang==='hu')return `<h1>${esc(hu)}</h1>`;if(lang==='sv')return `<h1 lang="sv">${esc(sv)}</h1>`;return `<h1>${esc(hu)}</h1><p class="h1-sv" lang="sv">${esc(sv)}</p>`}
 function biHtml(hu,sv){
   if(lang==='hu'||!sv)return hu;
   if(lang==='sv')return `<div lang="sv" style="display:flex;flex-direction:column;gap:12px">${sv}</div>`;
   return `<div class="bi-cols"><div><span class="lang-tag">MAGYAR</span>${hu}</div><div lang="sv"><span class="lang-tag sv">SVENSKA</span>${sv}</div></div>`;
 }
 const layerHtml=(mod,k)=>{const l=(MOD_LESSONS[mod]||{})[k]||{hu:'',sv:''};return biHtml(l.hu,l.sv)};
-function langSwitch(){return [['hu','HU'],['both','HU + SV'],['sv','SV']].map(([k,l])=>`<button data-lang-set="${k}" aria-pressed="${lang===k}">${l}</button>`).join('')}
+function langSwitch(){return [['hu','HU'],['both','HU+SV'],['sv','SV'],['la','LA']].map(([k,l])=>`<button data-lang-set="${k}" aria-pressed="${lang===k}">${l}</button>`).join('')}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-lang-set]');if(!b)return;lang=b.dataset.langSet;store.set('lang',lang);
   render()});
 const K=(lbl,v,c)=>`<div class="fact" style="--c:var(--${c})"><span class="eyebrow">${lbl}</span><p>${esc(v)}</p></div>`;
@@ -155,7 +168,7 @@ function navRoutes(){
     ['ki-utvonal','KI-útvonal',IC.path,null,'KI-studieväg']];
   Object.entries(REGIONS).forEach(([rid,reg])=>{
     const mods=Object.values(MODS).filter(m=>m.region===rid).sort((a,b)=>a.order-b.order);
-    const items=mods.map(m=>[moduleRoute(m.id),(m.navLabel||m.title).hu,rid==='nervous'?IC.plexus:IC.mod,null,(m.navLabel||m.title).sv]);
+    const items=mods.map(m=>[moduleRoute(m.id),lang==='la'?m.latin:(m.navLabel||m.title).hu,rid==='nervous'?IC.plexus:IC.mod,null,lang==='la'?(m.navLabel||m.title).hu:(m.navLabel||m.title).sv]);
     if(rid==='nervous')items.push(['agyidegek','Agyidegek',IC.brain,null,'Kranialnerver']);
     if(items.length){items[0][3]=reg;r.push(...items)}
   });
@@ -168,7 +181,7 @@ function renderNav(cur){
   $('#langRail').innerHTML=langSwitch();
   $('#railFoot').textContent=u('Prototípus · oktatási célú tartalom, nem helyettesíti a klinikai döntést. A HU/SV fordítások szakmai ellenőrzésre várnak.','Prototyp · innehåll för utbildning, ersätter inte klinisk bedömning. HU/SV-översättningarna väntar på fackgranskning.');
   $('#nav').innerHTML=navRoutes().map(([id,label,ic,grp,sv])=>(grp?`<div class="grp">${esc(u(grp.hu,grp.sv))}</div>`:'')+
-    `<a href="#${id}" ${cur===id?'aria-current="page"':''}>${ic}<span class="lbl">${lang==='sv'?sv:label}${lang==='both'&&sv!==label?`<span class="sv">${sv}</span>`:''}</span>${id==='kviz'&&due?`<span class="due-pill tnum">${due}</span>`:''}</a>`).join('');
+    `<a href="#${id}" ${cur===id?'aria-current="page"':''}>${ic}<span class="lbl">${lang==='sv'?sv:label}${(lang==='both'||lang==='la')&&sv!==label?`<span class="sv">${esc(sv)}</span>`:''}</span>${id==='kviz'&&due?`<span class="due-pill tnum">${due}</span>`:''}</a>`).join('');
   const inModules=cur==='modulok'||cur==='agyidegek'||cur.startsWith('modul-')||Object.keys(CUSTOM_MODULE_VIEWS).includes(cur);
   $('#tabbar').innerHTML=TABBAR.map(([id,label,ic,sv])=>
     `<a href="#${id}" ${cur===id||(id==='modulok'&&inModules)?'aria-current="page"':''}>${ic}<span>${lang==='sv'?sv:label}</span>${id==='kviz'&&due?`<span class="due-pill tnum">${due}</span>`:''}</a>`).join('');
@@ -261,7 +274,7 @@ let LAYERS;
 function viewShoulder(){
   return `
   <div class="mod-head plate muscle" data-wm="cingulum pectorale"><span class="eyebrow">1FY053 Anatomi · 1FY055 Rörelsevetenskap · ${u('Pillér','Pelare')} 1</span>
-    ${H1('Vállöv és vállízület','Skuldergördel och axelled')}${tri('vállöv','skuldergördel','cingulum pectorale')}</div>
+    ${H1('Vállöv és vállízület','Skuldergördel och axelled','cingulum pectorale et articulatio humeri')}${tri('vállöv','skuldergördel','cingulum pectorale')}</div>
   <section class="card stack">
     <div class="row" style="justify-content:space-between"><h2>${lb('Tananyag','Kursinnehåll')}</h2>
       <div class="seg" id="layers">${[['alap',u('Kezdő','Grund')],['egyetem',u('Egyetemi','Universitet')],['klinika',u('Klinikai','Klinik')]].map(([k,l])=>`<button data-l="${k}" aria-pressed="${modState.layer===k}">${l}</button>`).join('')}</div></div>
@@ -269,7 +282,7 @@ function viewShoulder(){
   </section>
   <section class="stack">
     <h2>${lb('Adatlapok','Faktablad')}</h2>
-    <div class="sheets" id="sheetBtns">${SHEET_ORDER.map(k=>{const s=SHEETS[k];return `<button class="sheet-btn" data-s="${k}" aria-pressed="${modState.sheet===k}"><span class="chip ${CAT[s.kind].cls}"><span class="dot" style="background:${CAT[s.kind].color}"></span>${s.kind==='izom'?u('Izom','Muskel'):s.kind==='ideg'?u('Ideg','Nerv'):u('Ízület','Led')}</span><span class="la">${esc(s.la)}</span><span class="small muted">${esc(s.hu)} · ${esc(s.sv)}</span></button>`}).join('')}</div>
+    <div class="sheets" id="sheetBtns">${SHEET_ORDER.map(k=>{const s=SHEETS[k];return `<button class="sheet-btn" data-s="${k}" aria-pressed="${modState.sheet===k}"><span class="chip ${CAT[s.kind].cls}"><span class="dot" style="background:${CAT[s.kind].color}"></span>${kindLabel(s.kind)}</span><span class="la">${esc(s.la)}</span><span class="small muted">${esc(s.hu)} · ${esc(s.sv)}</span></button>`}).join('')}</div>
     <div class="card" id="sheet"></div>
   </section>`;
 }
@@ -296,15 +309,30 @@ function renderSheetInto(el,key){
   let body='';
   if(s.kind==='izom') body=`<div class="facts" style="--n:2">${KF('Origo','origo','bone')}${KF('Insertio','insertio','bone')}${KF('Innervatio','innervatio','nerve')}${KF('Actio','actio','muscle')}</div><dl class="fields">${F('Elhelyezkedés','loc')}${F('Vérellátás','ver')}${F('Szinergisták','syn')}${F('Antagonisták','ant')}${F('Érintett ízület','izulet')}${F('Palpáció','palp')}${F('Klinikai teszt','teszt')}${F('Klinikai jelentőség','klin')}</dl>`;
   if(s.kind==='izulet') body=`<div class="facts" style="--n:2">${KF('Alkotó csontok','csontok','bone')}${KF('Ízülettípus','tipus','joint')}</div><dl class="fields">${F('Ízületi tok','tok')}${F('Szalagok','szalag')}${F('Stabilizáló struktúrák','stab')}${F('Mozgások','mozgas')}</dl>
-    <div class="stack"><h3>${lb('Mozgásterjedelem (aktív ROM, tájékoztató normálértékek)','Rörelseomfång (aktivt ROM, ungefärliga normalvärden)')}</h3><div class="rom">${s.rom.map(([l,d],i)=>romSvg(lang==='sv'&&sv.rom?sv.rom[i]:(lang==='both'&&sv.rom?l+' · '+sv.rom[i]:l),d)).join('')}</div><p class="small muted">${u('A normálértékek forrásonként eltérnek (pl. AAOS); goniometriás mérésnél mindig az ép oldallal hasonlíts.','Normalvärdena skiljer sig mellan källor (t.ex. AAOS); jämför alltid med den friska sidan vid goniometri.')}</p></div>
+    ${s.rom&&s.rom.length?`<div class="stack"><h3>${lb('Mozgásterjedelem (aktív ROM, tájékoztató normálértékek)','Rörelseomfång (aktivt ROM, ungefärliga normalvärden)')}</h3><div class="rom">${s.rom.map(([l,d],i)=>romSvg(lang==='sv'&&sv.rom?sv.rom[i]:(lang==='both'&&sv.rom?l+' · '+sv.rom[i]:l),d)).join('')}</div><p class="small muted">${u('A normálértékek forrásonként eltérnek (pl. AAOS); goniometriás mérésnél mindig az ép oldallal hasonlíts.','Normalvärdena skiljer sig mellan källor (t.ex. AAOS); jämför alltid med den friska sidan vid goniometri.')}</p></div>`:''}
     <dl class="fields">${F('Mozgató izmok','izmok')}${F('Beidegzés','beidegzes')}${F('Funkcionális szerep','funkcio')}${F('Vizsgálati módszerek','vizsg')}${F('Gyakori kompenzációk','komp')}${F('Klinikai összefüggések','klin')}</dl>`;
   if(s.kind==='ideg') body=`<div class="facts">${KF('Eredés · gyökök','eredes','nerve')}${KF('Motoros','motor','muscle')}${KF('Szenzoros','szenz','joint')}</div><dl class="fields">${F('Lefutás','lefutas')}${F('Vizsgálat','vizsg')}${F('Tipikus sérülési hely','serules')}${F('Kiesési tünetek','tunetek')}</dl>`;
+  if(s.generic){
+    const order=GENERIC_ORDER[s.kind].filter(k=>s.fields[k]);
+    const L=k=>{const l=(FIELD_LABELS[s.kind]||{})[k]||{hu:k,sv:k};return lb(l.hu,l.sv)};
+    const tiles=order.slice(0,3),rest=order.slice(3);
+    const long=tiles.some(k=>(s.fields[k].hu||"").length>180);
+    body=`<div class="facts" style="--n:${long?1:tiles.length===3?3:2}">${tiles.map(k=>`<div class="fact" style="--c:var(--${GENERIC_TINT[s.kind]})"><span class="eyebrow">${L(k)}</span><p>${bi(s.fields[k].hu,s.fields[k].sv)}</p></div>`).join('')}</div>
+      <dl class="fields">${rest.map(k=>`<dt>${L(k)}</dt><dd>${bi(s.fields[k].hu,s.fields[k].sv)}</dd>`).join('')}</dl>`;
+    if(s.kind==='exercise'){
+      const et=EXERCISE_TYPES[s.exerciseType];
+      body=`<div class="row">${et?`<span class="chip joint">${esc(u(et.hu,et.sv))}</span>`:''}<span class="small muted">${u('Célzott struktúrák:','Målstrukturer:')}</span>${s.targets.map(t=>SHEETS[t]?`<a class="chip ${CAT[SHEETS[t].kind].cls}" href="#${moduleRoute(STRUCT_MODULE[t])}" data-open-sheet="${esc(t)}"><span class="la">${esc(SHEETS[t].la)}</span></a>`:'').join('')}</div>`+body;
+    }
+  }
+  const exs=(EXERCISES_FOR[key]||[]).filter(id=>SHEETS[id]);
+  if(exs.length)body+=`<section class="stack"><h3>${lb('Gyakorlatok ehhez','Övningar för detta')}</h3><div class="row">${exs.map(id=>{const e=SHEETS[id],et=EXERCISE_TYPES[e.exerciseType];return `<a class="chip joint" href="#${moduleRoute(STRUCT_MODULE[id])}" data-open-sheet="${esc(id)}">${esc(lang==='sv'?e.sv:e.hu)}${et?` · ${esc(u(et.hu,et.sv))}`:''}</a>`}).join('')}</div></section>`;
   const qs=Q.filter(q=>q.link&&q.link[1]===key);
   el.innerHTML=`<div class="sheet">${reviewBadge(key)}${tri(s.hu,s.sv,s.la)}${v3dHtml(key)}${body}
     ${qs.length?`<div class="row"><span class="small muted">${u('Kapcsolódó kérdések','Relaterade frågor')}: ${qs.length}</span><button class="btn" id="sheetQuiz">${u('Gyakorold ezt az adatlapot','Öva på detta faktablad')}</button></div>`:''}
     ${tutorHtml(s.la)}</div>`;
   if(qs.length)$('#sheetQuiz').onclick=()=>{quizState=newQuiz(qs.map(q=>q.id),'gyak');location.hash='kviz'};
   bindTutor(()=>`Adatlap: ${s.la} (${s.hu} / ${s.sv}). Tartalom: ${JSON.stringify(s)}`);
+  el.querySelectorAll('[data-open-sheet]').forEach(a=>a.addEventListener('click',()=>openSheet(a.dataset.openSheet)));
   mount3d(el,key);
 }
 function bindShoulder(){
@@ -321,14 +349,14 @@ const moduleRoute=id=>CUSTOM_MODULE_VIEWS[id]||'modul-'+id;
 const genState={};
 function modStateFor(id){return genState[id]||(genState[id]={layer:'alap',sheet:MODS[id].structures[0]})}
 const REGION_TINT={'upper-limb':'muscle','lower-limb':'bone','trunk':'joint','head-neck':'joint',nervous:'nerve'};
-function sheetBtn(k,pressed){const s=SHEETS[k];return `<button class="sheet-btn" data-s="${k}" aria-pressed="${pressed}"><span class="chip ${CAT[s.kind].cls}"><span class="dot" style="background:${CAT[s.kind].color}"></span>${s.kind==='izom'?u('Izom','Muskel'):s.kind==='ideg'?u('Ideg','Nerv'):u('Ízület','Led')}</span><span class="la">${esc(s.la)}</span><span class="small muted">${esc(s.hu)} · ${esc(s.sv)}</span></button>`}
+function sheetBtn(k,pressed){const s=SHEETS[k];return `<button class="sheet-btn" data-s="${k}" aria-pressed="${pressed}"><span class="chip ${CAT[s.kind].cls}"><span class="dot" style="background:${CAT[s.kind].color}"></span>${kindLabel(s.kind)}</span><span class="la">${esc(s.la)}</span><span class="small muted">${esc(s.hu)} · ${esc(s.sv)}</span></button>`}
 function viewModule(id){
   const m=MODS[id],st=modStateFor(id),reg=REGIONS[m.region]||{hu:'',sv:''};
   const qn=Q.filter(q=>q.topic===id).length;
   const groups=m.structureGroups&&m.structureGroups.length?m.structureGroups:[{title:{hu:'Adatlapok',sv:'Faktablad'},structures:m.structures}];
   return `
   <div class="mod-head plate ${REGION_TINT[m.region]||''}" data-wm="${esc(m.latin)}"><span class="eyebrow">${esc(m.kiCourses.join(' · '))} · ${esc(u(reg.hu,reg.sv))}</span>
-    ${H1(m.title.hu,m.title.sv)}${tri(m.termName.hu,m.termName.sv,m.termName.la)}</div>
+    ${H1(m.title.hu,m.title.sv,m.latin)}${tri(m.termName.hu,m.termName.sv,m.termName.la)}</div>
   <section class="card stack">
     <div class="row" style="justify-content:space-between"><h2>${lb('Tananyag','Kursinnehåll')}</h2>
       <div class="seg" id="genLayers">${[['alap',u('Kezdő','Grund')],['egyetem',u('Egyetemi','Universitet')],['klinika',u('Klinikai','Klinik')]].map(([k,l])=>`<button data-l="${k}" aria-pressed="${st.layer===k}">${l}</button>`).join('')}</div></div>
@@ -419,7 +447,7 @@ let plexLayer='alap';
 function viewPlexus(){
   return `
   <div class="mod-head plate nerve" data-wm="plexus brachialis"><span class="eyebrow">1FY053 Anatomi · 1FY056 Undersökningsmetodik · ${u('Pillér','Pelare')} 2</span>
-    ${H1('Plexus brachialis','Plexus brachialis · armplexus')}${tri('karfonat','armplexus','plexus brachialis')}</div>
+    ${H1('Plexus brachialis','Plexus brachialis · armplexus','plexus brachialis')}${tri('karfonat','armplexus','plexus brachialis')}</div>
   <section class="card stack">
     <div class="row" style="justify-content:space-between"><h2>${lb('Szerkezet','Struktur')}</h2>
       <div class="seg" id="pxMode"><button data-m="" aria-pressed="${!plexLesion}">${u('Végágak','Ändgrenar')}</button>${Object.entries(PX_LESIONS).map(([k,l])=>`<button data-m="${k}" aria-pressed="${plexLesion===k}">${u(l.label,(SV.lesions[k]||{}).label)}</button>`).join('')}</div></div>
@@ -435,7 +463,7 @@ function viewPlexus(){
   </section>
   <section class="stack">
     <h2>${lb('Végágak adatlapjai','Faktablad för ändgrenarna')}</h2>
-    <div class="sheets" id="pxBtns">${Object.keys(PX.term).map(k=>{const s=SHEETS[k];return `<button class="sheet-btn" data-s="${k}" aria-pressed="${plexSel===k}"><span class="chip nerve"><span class="dot" style="background:var(--nerve)"></span>${u('Ideg','Nerv')}</span><span class="la">${esc(s.la)}</span><span class="small muted">${esc(s.hu)} · ${esc(s.sv)}</span></button>`}).join('')}</div>
+    <div class="sheets" id="pxBtns">${Object.keys(PX.term).map(k=>{const s=SHEETS[k];return `<button class="sheet-btn" data-s="${k}" aria-pressed="${plexSel===k}"><span class="chip nerve"><span class="dot" style="background:var(--nerve)"></span>${kindLabel('ideg')}</span><span class="la">${esc(s.la)}</span><span class="small muted">${esc(s.hu)} · ${esc(s.sv)}</span></button>`}).join('')}</div>
     <div class="card" id="pxSheet"></div>
   </section>
   <section class="card stack"><h2>${lb('Gyökvizsgálat: dermatóma, myotóma, reflex','Rotundersökning: dermatom, myotom, reflex')}</h2>
@@ -499,7 +527,7 @@ function bindTutor(ctx){
 let cnSel='VII';
 function viewCN(){
   return `
-  <div class="mod-head plate nerve" data-wm="nervi craniales"><span class="eyebrow">${u('5.3 · Neuroanatómia','5.3 · Neuroanatomi')} · ${u('Pillér','Pelare')} 2</span>${H1('A 12 agyideg','De tolv kranialnerverna')}
+  <div class="mod-head plate nerve" data-wm="nervi craniales"><span class="eyebrow">${u('5.3 · Neuroanatómia','5.3 · Neuroanatomi')} · ${u('Pillér','Pelare')} 2</span>${H1('A 12 agyideg','De tolv kranialnerverna','nervi craniales')}
   <p class="muted">${u('Minden agyideghez ugyanaz a sablon: név három nyelven, magok, eredés, kilépés, funkció, beidegzett struktúrák, vizsgálat és kiesési tünetek.','Samma mall för varje kranialnerv: namn på tre språk, kärnor, utgång, utträde, funktion, innerverade strukturer, undersökning och bortfallssymtom.')}</p>
   <div class="typekey">${Object.entries(CN_TYPE).map(([k,[l,c]])=>`<span class="chip ${c}">${cnType(k)}</span>`).join('')}</div></div>
   <div class="cn-list" id="cnList">${CN.map(c=>`<button class="cn" data-n="${c.n}" style="--c:var(--${CN_TYPE[c.type][1]});--cs:var(--${CN_TYPE[c.type][1]}-soft)" aria-pressed="${cnSel===c.n}"><span class="row" style="justify-content:space-between"><span class="num">${c.n}</span><span class="chip ${CN_TYPE[c.type][1]}">${cnType(c.type).split(' ')[0]}</span></span><span class="la">${esc(c.la)}</span><span class="small muted">${lang==='sv'?esc(c.sv):lang==='both'?esc(c.hu)+' · '+esc(c.sv):esc(c.hu)}</span></button>`).join('')}</div>
@@ -711,6 +739,7 @@ window.addEventListener('hashchange',()=>{if(TERMS){render();window.scrollTo(0,0
    written against the prototype's in-memory shapes, so hydrate() maps the content
    model onto those shapes. New views should read BUNDLE directly. */
 const STRUCT_MODULE={};
+let EXERCISES_FOR={},FIELD_LABELS={},EXERCISE_TYPES={};
 let BUNDLE=null,MODS={},MOD_LESSONS={},REGIONS={},MODELS3D=[],MODEL_OF={};
 const REVIEW={};
 const CAT_KEY={basics:'alap',bones:'csont',joints:'izulet',muscles:'izom',nervous:'ideg',physiology:'elettan'};
@@ -735,7 +764,14 @@ function hydrate(b){
   TERMS=b.terms.map(t=>{const a=[t.name.hu,t.name.sv,t.name.la,CAT_KEY[t.category],t.synonymsHu||''];a.id=t.id;rv(t.id,t.review);return a});
   // structures
   SHEETS={};
+  EXERCISES_FOR={};FIELD_LABELS=b.taxonomy.fieldLabels||{};EXERCISE_TYPES=b.taxonomy.exerciseTypes||{};
   b.structures.forEach(s=>{
+    if(!KIND[s.type]){ // generic kinds: brain, pathway, topic, condition, exercise
+      SHEETS[s.id]={kind:s.type,generic:true,hu:s.name.hu,sv:s.name.sv,la:s.name.la,fields:s.fields,targets:s.targets||[],exerciseType:s.exerciseType};
+      sv.sheets[s.id]={};rv(s.id,s.review);STRUCT_MODULE[s.id]=s.module;
+      (s.targets||[]).forEach(t=>{(EXERCISES_FOR[t]=EXERCISES_FOR[t]||[]).push(s.id)});
+      return;
+    }
     const o={kind:KIND[s.type],hu:s.name.hu,sv:s.name.sv,la:s.name.la},v={};
     Object.entries(s.fields).forEach(([k,p])=>{const ok=FIELD_KEYS[s.type][k];o[ok]=p.hu;v[ok]=p.sv});
     if(s.rom){o.rom=s.rom.map(r=>[r.movement.hu,r.degrees]);v.rom=s.rom.map(r=>r.movement.sv)}
@@ -829,7 +865,7 @@ function v3dHtml(key){
   const m=MODEL_OF[key];
   if(!m){
     return SHEETS[key]&&SHEETS[key].kind==='ideg'?`<p class="small muted">${u('Az idegek 3D-modellje még nem érhető el: a jelenlegi forrás (BodyParts3D) nem tartalmaz perifériás idegeket.','3D-modell för nerver finns inte än: den nuvarande källan (BodyParts3D) innehåller inga perifera nerver.')}</p>`
-      :`<p class="small muted">${u('Ehhez a struktúrához nincs külön 3D-modell a jelenlegi forrásban (BodyParts3D).','Den här strukturen har ingen egen 3D-modell i den nuvarande källan (BodyParts3D).')}</p>`;
+      :SHEETS[key]&&SHEETS[key].generic?'':`<p class="small muted">${u('Ehhez a struktúrához nincs külön 3D-modell a jelenlegi forrásban (BodyParts3D).','Den här strukturen har ingen egen 3D-modell i den nuvarande källan (BodyParts3D).')}</p>`;
   }
   return `<section class="v3d-panel">
     <div class="row" style="justify-content:space-between"><h3>${lb('3D nézet','3D-vy')}</h3>
@@ -859,6 +895,7 @@ async function mount3d(root,key){
     const v=await viewerMod.mountViewer(box,{modelId:m.id,structure:key});
     if(token!==viewerToken){v.dispose();return}
     viewer=v;
+    const lab=document.createElement('div');lab.className='v3d-label la';lab.textContent=SHEETS[key].la;box.appendChild(lab);
     const panel=box.closest('.v3d-panel'),tools=panel.querySelector('.v3d-tools');tools.hidden=false;
     tools.querySelectorAll('[data-layer]').forEach(c=>c.onchange=()=>viewer.setLayer(c.dataset.layer,c.checked));
     tools.querySelector('[data-v3d-reset]').onclick=()=>viewer.resetView();

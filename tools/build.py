@@ -34,7 +34,25 @@ STRUCT_FIELDS = {
                            'examination', 'compensations', 'clinicalRelevance']},
     'nerve': {'required': ['origin', 'motor', 'sensory'],
               'optional': ['course', 'examination', 'injurySites', 'deficits']},
+    # brain region (cerebrum, lobes, cerebellum, brainstem, ...)
+    'brain': {'required': ['location', 'function', 'lesion'],
+              'optional': ['parts', 'connections', 'bloodSupply', 'examination', 'clinicalRelevance']},
+    # nerve pathway (tractus)
+    'pathway': {'required': ['origin', 'course', 'termination', 'function', 'lesion'],
+                'optional': ['decussation', 'examination', 'clinicalRelevance']},
+    # physiology topic
+    'topic': {'required': ['definition', 'mechanism', 'physiotherapyRelevance'],
+              'optional': ['regulation', 'normalValues', 'clinicalRelevance', 'examination']},
+    # orthopaedic / clinical condition
+    'condition': {'required': ['definition', 'symptoms', 'examination', 'treatment'],
+                  'optional': ['causes', 'diagnosis', 'prognosis', 'redFlags']},
+    # exercise (links to the muscles it works via "targets")
+    'exercise': {'required': ['startPosition', 'execution', 'purpose'],
+                 'optional': ['dosage', 'progression', 'regression', 'commonErrors', 'precautions']},
 }
+ID_PREFIX = {'muscle': 'm.', 'joint': 'art.', 'nerve': 'n.', 'brain': 'br.', 'pathway': 'tr.', 'topic': 'ph.',
+             'condition': 'dx.', 'exercise': 'ex.'}
+EXERCISE_TYPES = {'strengthening', 'stretching', 'mobility', 'motor-control', 'functional', 'pediatric'}
 CN_FIELDS = ['nuclei', 'brainstemOrigin', 'skullExit', 'function', 'innervates', 'examination', 'lesion']
 MODALITIES = {'sensory', 'motor', 'motor+parasympathetic', 'mixed'}
 ALLOWED_LICENSES = {'CC0 1.0', 'public domain', 'CC BY 4.0', 'CC BY-SA 4.0', 'MIT'}
@@ -99,6 +117,13 @@ def validate():
     modules = load('modules.json')['modules']
     taxonomy = load('taxonomy.json')
 
+    labels = taxonomy.get('fieldLabels', {})
+    for t in ('brain', 'pathway', 'topic', 'condition', 'exercise'):
+        for f in STRUCT_FIELDS[t]['required'] + STRUCT_FIELDS[t]['optional']:
+            if f not in labels.get(t, {}):
+                c.err('taxonomy.fieldLabels', f'missing label for {t}.{f}')
+            else:
+                c.pair(f'taxonomy.fieldLabels.{t}', labels[t][f], f)
     regions = taxonomy.get('regions', {})
     for k, v in regions.items():
         c.pair(f'taxonomy.regions.{k}', v, 'label')
@@ -140,6 +165,17 @@ def validate():
             if f not in spec['required'] + spec['optional']:
                 c.err(w, f'unknown field "{f}" for a {s["type"]}')
             c.pair(w, v, f)
+        if not str(s.get('id', '')).startswith(ID_PREFIX[s['type']]):
+            c.err(w, f'a {s["type"]} id must start with "{ID_PREFIX[s["type"]]}"')
+        if s['type'] == 'exercise':
+            if s.get('exerciseType') not in EXERCISE_TYPES:
+                c.err(w, f'exerciseType must be one of {sorted(EXERCISE_TYPES)}')
+            targets = s.get('targets', [])
+            if not targets:
+                c.err(w, 'an exercise needs "targets": the ids of the structures it works')
+            for t in targets:
+                if t not in struct_ids:
+                    c.err(w, f'target "{t}" is not a structure')
         if s['type'] == 'joint':
             for i, r in enumerate(s.get('rom', [])):
                 c.pair(w, r.get('movement'), f'rom[{i}].movement')

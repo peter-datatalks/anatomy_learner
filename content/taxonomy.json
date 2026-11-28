@@ -85,6 +85,70 @@
     "fej-nyak": {
       "hu": "Fej és nyak",
       "sv": "Huvud och hals"
+    },
+    "nagyagy": {
+      "hu": "Nagyagy",
+      "sv": "Storhjärnan"
+    },
+    "kisagy-agytorzs": {
+      "hu": "Kisagy, agytörzs, gerincvelő",
+      "sv": "Lillhjärna, hjärnstam, ryggmärg"
+    },
+    "palyak": {
+      "hu": "Idegpályák",
+      "sv": "Nervbanor"
+    },
+    "periferias": {
+      "hu": "Perifériás idegrendszer",
+      "sv": "Perifera nervsystemet"
+    },
+    "sejt-szovet": {
+      "hu": "Sejt és szövetek",
+      "sv": "Cell och vävnader"
+    },
+    "ideg-izom": {
+      "hu": "Ideg- és izomélettan",
+      "sv": "Nerv- och muskelfysiologi"
+    },
+    "keringes": {
+      "hu": "Szív, keringés, vér",
+      "sv": "Hjärta, cirkulation, blod"
+    },
+    "legzes": {
+      "hu": "Légzés",
+      "sv": "Andning"
+    },
+    "erzekszervek": {
+      "hu": "Érzékszervek",
+      "sv": "Sinnesorgan"
+    },
+    "belso-szervek": {
+      "hu": "Belső szervek élettana",
+      "sv": "De inre organens fysiologi"
+    },
+    "terheles": {
+      "hu": "Terhelésélettan",
+      "sv": "Arbetsfysiologi"
+    },
+    "orto-felso-gerinc": {
+      "hu": "Ortopédia: felső végtag és gerinc",
+      "sv": "Ortopedi: övre extremitet och rygg"
+    },
+    "orto-also": {
+      "hu": "Ortopédia: alsó végtag",
+      "sv": "Ortopedi: nedre extremitet"
+    },
+    "gyak-felso-torzs": {
+      "hu": "Gyakorlatok: felső végtag és törzs",
+      "sv": "Övningar: övre extremitet och bål"
+    },
+    "gyak-also": {
+      "hu": "Gyakorlatok: alsó végtag",
+      "sv": "Övningar: nedre extremitet"
+    },
+    "gyak-gyermek": {
+      "hu": "Gyermek mozgásfejlesztés",
+      "sv": "Motorisk träning för barn"
     }
   },
   "regions": {
@@ -107,6 +171,212 @@
     "nervous": {
       "hu": "Idegrendszer",
       "sv": "Nervsystemet"
+    },
+    "physiology": {
+      "hu": "Élettan",
+      "sv": "Fysiologi"
+    },
+    "orthopaedics": {
+      "hu": "Ortopédia",
+      "sv": "Ortopedi"
+    },
+    "exercise": {
+      "hu": "Gyakorlatok",
+      "sv": "Övningar"
+    }
+  },
+  "fieldLabels": {
+    "brain": {
+      "location": {
+        "hu": "Elhelyezkedés",
+        "sv": "Läge"
+      },
+      "parts": {
+        "hu": "Részei",
+        "sv": "Delar"
+      },
+      "function": {
+        "hu": "Feladata",
+        "sv": "Funktion"
+      },
+      "connections": {
+        "hu": "Kapcsolatai",
+        "sv": "Förbindelser"
+      },
+      "bloodSupply": {
+        "hu": "Vérellátás",
+        "sv": "Blodförsörjning"
+      },
+      "lesion": {
+        "hu": "Sérülés tünetei",
+        "sv": "Symtom vid skada"
+      },
+      "examination": {
+        "hu": "Vizsgálat",
+        "sv": "Undersökning"
+      },
+      "clinicalRelevance": {
+        "hu": "Klinikai jelentőség",
+        "sv": "Klinisk betydelse"
+      }
+    },
+    "pathway": {
+      "origin": {
+        "hu": "Kiindulás (1. neuron)",
+        "sv": "Ursprung (1:a neuronet)"
+      },
+      "course": {
+        "hu": "Lefutás",
+        "sv": "Förlopp"
+      },
+      "decussation": {
+        "hu": "Kereszteződés",
+        "sv": "Korsning"
+      },
+      "termination": {
+        "hu": "Végződés",
+        "sv": "Slutpunkt"
+      },
+      "function": {
+        "hu": "Mit szabályoz",
+        "sv": "Vad den styr"
+      },
+      "lesion": {
+        "hu": "Sérülés tünetei",
+        "sv": "Symtom vid skada"
+      },
+      "examination": {
+        "hu": "Vizsgálat",
+        "sv": "Undersökning"
+      },
+      "clinicalRelevance": {
+        "hu": "Klinikai jelentőség",
+        "sv": "Klinisk betydelse"
+      }
+    },
+    "topic": {
+      "definition": {
+        "hu": "Meghatározás",
+        "sv": "Definition"
+      },
+      "mechanism": {
+        "hu": "Működés",
+        "sv": "Mekanism"
+      },
+      "regulation": {
+        "hu": "Szabályozás",
+        "sv": "Reglering"
+      },
+      "normalValues": {
+        "hu": "Normálértékek",
+        "sv": "Normalvärden"
+      },
+      "clinicalRelevance": {
+        "hu": "Klinikai jelentőség",
+        "sv": "Klinisk betydelse"
+      },
+      "physiotherapyRelevance": {
+        "hu": "Jelentőség a gyógytornában",
+        "sv": "Betydelse för fysioterapin"
+      },
+      "examination": {
+        "hu": "Vizsgálat, mérés",
+        "sv": "Undersökning, mätning"
+      }
+    },
+    "condition": {
+      "definition": {
+        "hu": "Meghatározás",
+        "sv": "Definition"
+      },
+      "causes": {
+        "hu": "Okok, kockázati tényezők",
+        "sv": "Orsaker, riskfaktorer"
+      },
+      "symptoms": {
+        "hu": "Tünetek",
+        "sv": "Symtom"
+      },
+      "examination": {
+        "hu": "Vizsgálat, tesztek",
+        "sv": "Undersökning, tester"
+      },
+      "diagnosis": {
+        "hu": "Diagnózis, képalkotás",
+        "sv": "Diagnos, bilddiagnostik"
+      },
+      "treatment": {
+        "hu": "Kezelés, gyógytorna",
+        "sv": "Behandling, fysioterapi"
+      },
+      "prognosis": {
+        "hu": "Prognózis",
+        "sv": "Prognos"
+      },
+      "redFlags": {
+        "hu": "Vörös zászlók",
+        "sv": "Röda flaggor"
+      }
+    },
+    "exercise": {
+      "startPosition": {
+        "hu": "Kiinduló helyzet",
+        "sv": "Utgångsställning"
+      },
+      "execution": {
+        "hu": "Kivitelezés",
+        "sv": "Utförande"
+      },
+      "purpose": {
+        "hu": "Mit fejleszt",
+        "sv": "Vad den utvecklar"
+      },
+      "dosage": {
+        "hu": "Adagolás",
+        "sv": "Dosering"
+      },
+      "progression": {
+        "hu": "Nehezítés",
+        "sv": "Progression"
+      },
+      "regression": {
+        "hu": "Könnyítés",
+        "sv": "Regression"
+      },
+      "commonErrors": {
+        "hu": "Gyakori hibák",
+        "sv": "Vanliga fel"
+      },
+      "precautions": {
+        "hu": "Óvatosság",
+        "sv": "Försiktighet"
+      }
+    }
+  },
+  "exerciseTypes": {
+    "strengthening": {
+      "hu": "Erősítés",
+      "sv": "Styrka"
+    },
+    "stretching": {
+      "hu": "Nyújtás",
+      "sv": "Stretching"
+    },
+    "mobility": {
+      "hu": "Mobilizálás",
+      "sv": "Rörlighet"
+    },
+    "motor-control": {
+      "hu": "Motoros kontroll",
+      "sv": "Motorisk kontroll"
+    },
+    "functional": {
+      "hu": "Funkcionális",
+      "sv": "Funktionell"
+    },
+    "pediatric": {
+      "hu": "Gyermek mozgásfejlesztés",
+      "sv": "Motorisk träning för barn"
     }
   }
 }
