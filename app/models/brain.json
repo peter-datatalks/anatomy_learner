@@ -1,0 +1,889 @@
+{
+ "id": "brain",
+ "units": "mm",
+ "up": "z",
+ "bboxMin": [
+  -71.1499,
+  -169.677,
+  1464.53
+ ],
+ "bboxMax": [
+  69.6987,
+  10.3293,
+  1630.46
+ ],
+ "source": {
+  "name": "BodyParts3D",
+  "version": "4.0 (isa, 99% reduction)",
+  "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "BodyParts3D, © The Database Center for Life Science, licensed under CC Attribution 4.0 International",
+  "changes": "Brain, brainstem, cerebellum and eye/visual pathway parts (both sides) selected, merged per part and converted to a compact binary mesh format."
+ },
+ "parts": [
+  {
+   "key": "superior-frontal-gyrus-r",
+   "kind": "organ",
+   "vertexCount": 2855,
+   "indexCount": 17118,
+   "positionOffset": 0,
+   "indexOffset": 17132,
+   "indexType": "uint16"
+  },
+  {
+   "key": "middle-frontal-gyrus-r",
+   "kind": "organ",
+   "vertexCount": 1960,
+   "indexCount": 9978,
+   "positionOffset": 51368,
+   "indexOffset": 63128,
+   "indexType": "uint16"
+  },
+  {
+   "key": "inferior-frontal-gyrus-r",
+   "kind": "organ",
+   "vertexCount": 1928,
+   "indexCount": 9876,
+   "positionOffset": 83084,
+   "indexOffset": 94652,
+   "indexType": "uint16"
+  },
+  {
+   "key": "precentral-gyrus-r",
+   "kind": "organ",
+   "vertexCount": 2382,
+   "indexCount": 12126,
+   "positionOffset": 114404,
+   "indexOffset": 128696,
+   "indexType": "uint16"
+  },
+  {
+   "key": "postcentral-gyrus-r",
+   "kind": "organ",
+   "vertexCount": 2045,
+   "indexCount": 10812,
+   "positionOffset": 152948,
+   "indexOffset": 165220,
+   "indexType": "uint16"
+  },
+  {
+   "key": "superior-parietal-lobule-r",
+   "kind": "organ",
+   "vertexCount": 3241,
+   "indexCount": 16920,
+   "positionOffset": 186844,
+   "indexOffset": 206292,
+   "indexType": "uint16"
+  },
+  {
+   "key": "supramarginal-gyrus-r",
+   "kind": "organ",
+   "vertexCount": 1368,
+   "indexCount": 6942,
+   "positionOffset": 240132,
+   "indexOffset": 248340,
+   "indexType": "uint16"
+  },
+  {
+   "key": "angular-gyrus-r",
+   "kind": "organ",
+   "vertexCount": 2084,
+   "indexCount": 10662,
+   "positionOffset": 262224,
+   "indexOffset": 274728,
+   "indexType": "uint16"
+  },
+  {
+   "key": "middle-temporal-gyrus-r",
+   "kind": "organ",
+   "vertexCount": 1563,
+   "indexCount": 8262,
+   "positionOffset": 296052,
+   "indexOffset": 305432,
+   "indexType": "uint16"
+  },
+  {
+   "key": "inferior-temporal-gyrus-r",
+   "kind": "organ",
+   "vertexCount": 1610,
+   "indexCount": 8304,
+   "positionOffset": 321956,
+   "indexOffset": 331616,
+   "indexType": "uint16"
+  },
+  {
+   "key": "fusiform-gyrus-r",
+   "kind": "organ",
+   "vertexCount": 909,
+   "indexCount": 4878,
+   "positionOffset": 348224,
+   "indexOffset": 353680,
+   "indexType": "uint16"
+  },
+  {
+   "key": "parahippocampal-gyrus-r",
+   "kind": "organ",
+   "vertexCount": 482,
+   "indexCount": 2646,
+   "positionOffset": 363436,
+   "indexOffset": 366328,
+   "indexType": "uint16"
+  },
+  {
+   "key": "occipital-lobe-r",
+   "kind": "organ",
+   "vertexCount": 2625,
+   "indexCount": 13692,
+   "positionOffset": 371620,
+   "indexOffset": 387372,
+   "indexType": "uint16"
+  },
+  {
+   "key": "insula-r",
+   "kind": "organ",
+   "vertexCount": 1261,
+   "indexCount": 7344,
+   "positionOffset": 414756,
+   "indexOffset": 422324,
+   "indexType": "uint16"
+  },
+  {
+   "key": "cingulate-gyrus-r",
+   "kind": "organ",
+   "vertexCount": 1330,
+   "indexCount": 7038,
+   "positionOffset": 437012,
+   "indexOffset": 444992,
+   "indexType": "uint16"
+  },
+  {
+   "key": "caudate-nucleus-r",
+   "kind": "organ",
+   "vertexCount": 1334,
+   "indexCount": 7710,
+   "positionOffset": 459068,
+   "indexOffset": 467072,
+   "indexType": "uint16"
+  },
+  {
+   "key": "putamen-r",
+   "kind": "organ",
+   "vertexCount": 2931,
+   "indexCount": 17577,
+   "positionOffset": 482492,
+   "indexOffset": 500080,
+   "indexType": "uint16"
+  },
+  {
+   "key": "globus-pallidus-r",
+   "kind": "organ",
+   "vertexCount": 2674,
+   "indexCount": 16032,
+   "positionOffset": 535236,
+   "indexOffset": 551280,
+   "indexType": "uint16"
+  },
+  {
+   "key": "thalamus-r",
+   "kind": "organ",
+   "vertexCount": 381,
+   "indexCount": 2274,
+   "positionOffset": 583344,
+   "indexOffset": 585632,
+   "indexType": "uint16"
+  },
+  {
+   "key": "hippocampus-r",
+   "kind": "organ",
+   "vertexCount": 515,
+   "indexCount": 3060,
+   "positionOffset": 590180,
+   "indexOffset": 593272,
+   "indexType": "uint16"
+  },
+  {
+   "key": "amygdala-r",
+   "kind": "organ",
+   "vertexCount": 202,
+   "indexCount": 1152,
+   "positionOffset": 599392,
+   "indexOffset": 600604,
+   "indexType": "uint16"
+  },
+  {
+   "key": "internal-capsule-r",
+   "kind": "organ",
+   "vertexCount": 2669,
+   "indexCount": 16107,
+   "positionOffset": 602908,
+   "indexOffset": 618924,
+   "indexType": "uint16"
+  },
+  {
+   "key": "lens-r",
+   "kind": "organ",
+   "vertexCount": 801,
+   "indexCount": 4794,
+   "positionOffset": 651140,
+   "indexOffset": 655948,
+   "indexType": "uint16"
+  },
+  {
+   "key": "vitreous-body-r",
+   "kind": "organ",
+   "vertexCount": 2775,
+   "indexCount": 16308,
+   "positionOffset": 665536,
+   "indexOffset": 682188,
+   "indexType": "uint16"
+  },
+  {
+   "key": "optic-nerve-r",
+   "kind": "organ",
+   "vertexCount": 2283,
+   "indexCount": 12708,
+   "positionOffset": 714804,
+   "indexOffset": 728504,
+   "indexType": "uint16"
+  },
+  {
+   "key": "optic-tract-r",
+   "kind": "organ",
+   "vertexCount": 1195,
+   "indexCount": 6996,
+   "positionOffset": 753920,
+   "indexOffset": 761092,
+   "indexType": "uint16"
+  },
+  {
+   "key": "superior-temporal-gyrus-r",
+   "kind": "organ",
+   "vertexCount": 2302,
+   "indexCount": 12468,
+   "positionOffset": 775084,
+   "indexOffset": 788896,
+   "indexType": "uint16"
+  },
+  {
+   "key": "superior-temporal-gyrus-post-r",
+   "kind": "organ",
+   "vertexCount": 1220,
+   "indexCount": 6792,
+   "positionOffset": 813832,
+   "indexOffset": 821152,
+   "indexType": "uint16"
+  },
+  {
+   "key": "retina-r",
+   "kind": "organ",
+   "vertexCount": 2199,
+   "indexCount": 16194,
+   "positionOffset": 834736,
+   "indexOffset": 847932,
+   "indexType": "uint16"
+  },
+  {
+   "key": "superior-frontal-gyrus-l",
+   "kind": "organ",
+   "vertexCount": 2979,
+   "indexCount": 17850,
+   "positionOffset": 880320,
+   "indexOffset": 898196,
+   "indexType": "uint16"
+  },
+  {
+   "key": "middle-frontal-gyrus-l",
+   "kind": "organ",
+   "vertexCount": 1973,
+   "indexCount": 10248,
+   "positionOffset": 933896,
+   "indexOffset": 945736,
+   "indexType": "uint16"
+  },
+  {
+   "key": "inferior-frontal-gyrus-l",
+   "kind": "organ",
+   "vertexCount": 1927,
+   "indexCount": 9870,
+   "positionOffset": 966232,
+   "indexOffset": 977796,
+   "indexType": "uint16"
+  },
+  {
+   "key": "precentral-gyrus-l",
+   "kind": "organ",
+   "vertexCount": 2336,
+   "indexCount": 12126,
+   "positionOffset": 997536,
+   "indexOffset": 1011552,
+   "indexType": "uint16"
+  },
+  {
+   "key": "postcentral-gyrus-l",
+   "kind": "organ",
+   "vertexCount": 2033,
+   "indexCount": 10812,
+   "positionOffset": 1035804,
+   "indexOffset": 1048004,
+   "indexType": "uint16"
+  },
+  {
+   "key": "superior-parietal-lobule-l",
+   "kind": "organ",
+   "vertexCount": 3181,
+   "indexCount": 16092,
+   "positionOffset": 1069628,
+   "indexOffset": 1088716,
+   "indexType": "uint16"
+  },
+  {
+   "key": "supramarginal-gyrus-l",
+   "kind": "organ",
+   "vertexCount": 1323,
+   "indexCount": 7032,
+   "positionOffset": 1120900,
+   "indexOffset": 1128840,
+   "indexType": "uint16"
+  },
+  {
+   "key": "angular-gyrus-l",
+   "kind": "organ",
+   "vertexCount": 2048,
+   "indexCount": 10764,
+   "positionOffset": 1142904,
+   "indexOffset": 1155192,
+   "indexType": "uint16"
+  },
+  {
+   "key": "middle-temporal-gyrus-l",
+   "kind": "organ",
+   "vertexCount": 1528,
+   "indexCount": 8130,
+   "positionOffset": 1176720,
+   "indexOffset": 1185888,
+   "indexType": "uint16"
+  },
+  {
+   "key": "inferior-temporal-gyrus-l",
+   "kind": "organ",
+   "vertexCount": 1573,
+   "indexCount": 8196,
+   "positionOffset": 1202148,
+   "indexOffset": 1211588,
+   "indexType": "uint16"
+  },
+  {
+   "key": "fusiform-gyrus-l",
+   "kind": "organ",
+   "vertexCount": 869,
+   "indexCount": 4650,
+   "positionOffset": 1227980,
+   "indexOffset": 1233196,
+   "indexType": "uint16"
+  },
+  {
+   "key": "parahippocampal-gyrus-l",
+   "kind": "organ",
+   "vertexCount": 435,
+   "indexCount": 2220,
+   "positionOffset": 1242496,
+   "indexOffset": 1245108,
+   "indexType": "uint16"
+  },
+  {
+   "key": "occipital-lobe-l",
+   "kind": "organ",
+   "vertexCount": 2538,
+   "indexCount": 13170,
+   "positionOffset": 1249548,
+   "indexOffset": 1264776,
+   "indexType": "uint16"
+  },
+  {
+   "key": "insula-l",
+   "kind": "organ",
+   "vertexCount": 1250,
+   "indexCount": 7344,
+   "positionOffset": 1291116,
+   "indexOffset": 1298616,
+   "indexType": "uint16"
+  },
+  {
+   "key": "cingulate-gyrus-l",
+   "kind": "organ",
+   "vertexCount": 1365,
+   "indexCount": 7248,
+   "positionOffset": 1313304,
+   "indexOffset": 1321496,
+   "indexType": "uint16"
+  },
+  {
+   "key": "caudate-nucleus-l",
+   "kind": "organ",
+   "vertexCount": 1334,
+   "indexCount": 7632,
+   "positionOffset": 1335992,
+   "indexOffset": 1343996,
+   "indexType": "uint16"
+  },
+  {
+   "key": "putamen-l",
+   "kind": "organ",
+   "vertexCount": 2912,
+   "indexCount": 17475,
+   "positionOffset": 1359260,
+   "indexOffset": 1376732,
+   "indexType": "uint16"
+  },
+  {
+   "key": "globus-pallidus-l",
+   "kind": "organ",
+   "vertexCount": 2771,
+   "indexCount": 16713,
+   "positionOffset": 1411684,
+   "indexOffset": 1428312,
+   "indexType": "uint16"
+  },
+  {
+   "key": "thalamus-l",
+   "kind": "organ",
+   "vertexCount": 853,
+   "indexCount": 5106,
+   "positionOffset": 1461740,
+   "indexOffset": 1466860,
+   "indexType": "uint16"
+  },
+  {
+   "key": "hippocampus-l",
+   "kind": "organ",
+   "vertexCount": 492,
+   "indexCount": 2940,
+   "positionOffset": 1477072,
+   "indexOffset": 1480024,
+   "indexType": "uint16"
+  },
+  {
+   "key": "amygdala-l",
+   "kind": "organ",
+   "vertexCount": 202,
+   "indexCount": 1146,
+   "positionOffset": 1485904,
+   "indexOffset": 1487116,
+   "indexType": "uint16"
+  },
+  {
+   "key": "internal-capsule-l",
+   "kind": "organ",
+   "vertexCount": 2671,
+   "indexCount": 16092,
+   "positionOffset": 1489408,
+   "indexOffset": 1505436,
+   "indexType": "uint16"
+  },
+  {
+   "key": "lens-l",
+   "kind": "organ",
+   "vertexCount": 805,
+   "indexCount": 4818,
+   "positionOffset": 1537620,
+   "indexOffset": 1542452,
+   "indexType": "uint16"
+  },
+  {
+   "key": "vitreous-body-l",
+   "kind": "organ",
+   "vertexCount": 2764,
+   "indexCount": 16344,
+   "positionOffset": 1552088,
+   "indexOffset": 1568672,
+   "indexType": "uint16"
+  },
+  {
+   "key": "optic-nerve-l",
+   "kind": "organ",
+   "vertexCount": 2278,
+   "indexCount": 12708,
+   "positionOffset": 1601360,
+   "indexOffset": 1615028,
+   "indexType": "uint16"
+  },
+  {
+   "key": "optic-tract-l",
+   "kind": "organ",
+   "vertexCount": 1194,
+   "indexCount": 7008,
+   "positionOffset": 1640444,
+   "indexOffset": 1647608,
+   "indexType": "uint16"
+  },
+  {
+   "key": "superior-temporal-gyrus-l",
+   "kind": "organ",
+   "vertexCount": 2239,
+   "indexCount": 12204,
+   "positionOffset": 1661624,
+   "indexOffset": 1675060,
+   "indexType": "uint16"
+  },
+  {
+   "key": "superior-temporal-gyrus-post-l",
+   "kind": "organ",
+   "vertexCount": 1200,
+   "indexCount": 6792,
+   "positionOffset": 1699468,
+   "indexOffset": 1706668,
+   "indexType": "uint16"
+  },
+  {
+   "key": "retina-l",
+   "kind": "organ",
+   "vertexCount": 2195,
+   "indexCount": 16224,
+   "positionOffset": 1720252,
+   "indexOffset": 1733424,
+   "indexType": "uint16"
+  },
+  {
+   "key": "hypothalamus",
+   "kind": "organ",
+   "vertexCount": 2374,
+   "indexCount": 12234,
+   "positionOffset": 1765872,
+   "indexOffset": 1780116,
+   "indexType": "uint16"
+  },
+  {
+   "key": "corpus-callosum",
+   "kind": "organ",
+   "vertexCount": 2775,
+   "indexCount": 17694,
+   "positionOffset": 1804584,
+   "indexOffset": 1821236,
+   "indexType": "uint16"
+  },
+  {
+   "key": "cerebellum",
+   "kind": "organ",
+   "vertexCount": 2160,
+   "indexCount": 14004,
+   "positionOffset": 1856624,
+   "indexOffset": 1869584,
+   "indexType": "uint16"
+  },
+  {
+   "key": "midbrain",
+   "kind": "organ",
+   "vertexCount": 2530,
+   "indexCount": 15816,
+   "positionOffset": 1897592,
+   "indexOffset": 1912772,
+   "indexType": "uint16"
+  },
+  {
+   "key": "pons",
+   "kind": "organ",
+   "vertexCount": 2823,
+   "indexCount": 17910,
+   "positionOffset": 1944404,
+   "indexOffset": 1961344,
+   "indexType": "uint16"
+  },
+  {
+   "key": "medulla-oblongata",
+   "kind": "organ",
+   "vertexCount": 2528,
+   "indexCount": 15876,
+   "positionOffset": 1997164,
+   "indexOffset": 2012332,
+   "indexType": "uint16"
+  },
+  {
+   "key": "optic-chiasm",
+   "kind": "organ",
+   "vertexCount": 909,
+   "indexCount": 5364,
+   "positionOffset": 2044084,
+   "indexOffset": 2049540,
+   "indexType": "uint16"
+  },
+  {
+   "key": "fourth-ventricle",
+   "kind": "organ",
+   "vertexCount": 2819,
+   "indexCount": 16968,
+   "positionOffset": 2060268,
+   "indexOffset": 2077184,
+   "indexType": "uint16"
+  }
+ ],
+ "structures": {
+  "br.lobus-frontalis": [
+   "superior-frontal-gyrus-r",
+   "superior-frontal-gyrus-l",
+   "middle-frontal-gyrus-r",
+   "middle-frontal-gyrus-l",
+   "inferior-frontal-gyrus-r",
+   "inferior-frontal-gyrus-l",
+   "precentral-gyrus-r",
+   "precentral-gyrus-l"
+  ],
+  "br.lobus-parietalis": [
+   "postcentral-gyrus-r",
+   "postcentral-gyrus-l",
+   "superior-parietal-lobule-r",
+   "superior-parietal-lobule-l",
+   "supramarginal-gyrus-r",
+   "supramarginal-gyrus-l",
+   "angular-gyrus-r",
+   "angular-gyrus-l"
+  ],
+  "br.lobus-temporalis": [
+   "superior-temporal-gyrus-r",
+   "superior-temporal-gyrus-l",
+   "middle-temporal-gyrus-r",
+   "middle-temporal-gyrus-l",
+   "inferior-temporal-gyrus-r",
+   "inferior-temporal-gyrus-l",
+   "fusiform-gyrus-r",
+   "fusiform-gyrus-l",
+   "parahippocampal-gyrus-r",
+   "parahippocampal-gyrus-l"
+  ],
+  "br.lobus-occipitalis": [
+   "occipital-lobe-r",
+   "occipital-lobe-l"
+  ],
+  "br.lobus-insularis": [
+   "insula-r",
+   "insula-l"
+  ],
+  "br.gyrus-precentralis": [
+   "precentral-gyrus-r",
+   "precentral-gyrus-l"
+  ],
+  "br.gyrus-postcentralis": [
+   "postcentral-gyrus-r",
+   "postcentral-gyrus-l"
+  ],
+  "br.area-broca": [
+   "inferior-frontal-gyrus-l"
+  ],
+  "br.area-wernicke": [
+   "superior-temporal-gyrus-post-l"
+  ],
+  "br.nuclei-basales": [
+   "caudate-nucleus-r",
+   "caudate-nucleus-l",
+   "putamen-r",
+   "putamen-l",
+   "globus-pallidus-r",
+   "globus-pallidus-l"
+  ],
+  "br.systema-limbicum": [
+   "hippocampus-r",
+   "hippocampus-l",
+   "amygdala-r",
+   "amygdala-l",
+   "cingulate-gyrus-r",
+   "cingulate-gyrus-l",
+   "parahippocampal-gyrus-r",
+   "parahippocampal-gyrus-l"
+  ],
+  "br.thalamus": [
+   "thalamus-r",
+   "thalamus-l"
+  ],
+  "br.hypothalamus": [
+   "hypothalamus"
+  ],
+  "br.corpus-callosum": [
+   "corpus-callosum"
+  ],
+  "br.capsula-interna": [
+   "internal-capsule-r",
+   "internal-capsule-l"
+  ],
+  "br.cerebellum": [
+   "cerebellum"
+  ],
+  "br.mesencephalon": [
+   "midbrain"
+  ],
+  "br.pons": [
+   "pons"
+  ],
+  "br.medulla-oblongata": [
+   "medulla-oblongata"
+  ],
+  "br.formatio-reticularis": [
+   "midbrain",
+   "pons",
+   "medulla-oblongata"
+  ],
+  "tr.corticospinalis-lateralis": [
+   "precentral-gyrus-r",
+   "precentral-gyrus-l",
+   "internal-capsule-r",
+   "internal-capsule-l",
+   "midbrain",
+   "pons",
+   "medulla-oblongata"
+  ],
+  "tr.corticospinalis-anterior": [
+   "precentral-gyrus-r",
+   "precentral-gyrus-l",
+   "internal-capsule-r",
+   "internal-capsule-l",
+   "midbrain",
+   "pons",
+   "medulla-oblongata"
+  ],
+  "tr.corticonuclearis": [
+   "precentral-gyrus-r",
+   "precentral-gyrus-l",
+   "internal-capsule-r",
+   "internal-capsule-l",
+   "midbrain",
+   "pons",
+   "medulla-oblongata"
+  ],
+  "tr.fasciculus-gracilis-cuneatus": [
+   "medulla-oblongata",
+   "pons",
+   "midbrain",
+   "thalamus-r",
+   "thalamus-l",
+   "internal-capsule-r",
+   "internal-capsule-l",
+   "postcentral-gyrus-r",
+   "postcentral-gyrus-l"
+  ],
+  "tr.spinothalamicus-lateralis": [
+   "medulla-oblongata",
+   "pons",
+   "midbrain",
+   "thalamus-r",
+   "thalamus-l",
+   "internal-capsule-r",
+   "internal-capsule-l",
+   "postcentral-gyrus-r",
+   "postcentral-gyrus-l"
+  ],
+  "tr.spinothalamicus-anterior": [
+   "medulla-oblongata",
+   "pons",
+   "midbrain",
+   "thalamus-r",
+   "thalamus-l",
+   "internal-capsule-r",
+   "internal-capsule-l",
+   "postcentral-gyrus-r",
+   "postcentral-gyrus-l"
+  ],
+  "tr.spinocerebellaris-posterior": [
+   "medulla-oblongata",
+   "cerebellum"
+  ],
+  "tr.spinocerebellaris-anterior": [
+   "medulla-oblongata",
+   "pons",
+   "midbrain",
+   "cerebellum"
+  ],
+  "tr.rubrospinalis": [
+   "midbrain",
+   "pons",
+   "medulla-oblongata"
+  ],
+  "tr.reticulospinalis": [
+   "pons",
+   "medulla-oblongata"
+  ],
+  "tr.vestibulospinalis": [
+   "pons",
+   "medulla-oblongata",
+   "cerebellum"
+  ],
+  "tr.tectospinalis": [
+   "midbrain",
+   "pons",
+   "medulla-oblongata"
+  ],
+  "tr.via-optica": [
+   "retina-r",
+   "retina-l",
+   "optic-nerve-r",
+   "optic-nerve-l",
+   "optic-chiasm",
+   "optic-tract-r",
+   "optic-tract-l",
+   "thalamus-r",
+   "thalamus-l",
+   "occipital-lobe-r",
+   "occipital-lobe-l"
+  ],
+  "ph.via-optica": [
+   "retina-r",
+   "retina-l",
+   "optic-nerve-r",
+   "optic-nerve-l",
+   "optic-chiasm",
+   "optic-tract-r",
+   "optic-tract-l",
+   "thalamus-r",
+   "thalamus-l",
+   "occipital-lobe-r",
+   "occipital-lobe-l"
+  ],
+  "ph.oculus-structura": [
+   "lens-r",
+   "lens-l",
+   "vitreous-body-r",
+   "vitreous-body-l",
+   "retina-r",
+   "retina-l",
+   "optic-nerve-r",
+   "optic-nerve-l"
+  ],
+  "ph.visus-accommodatio": [
+   "lens-r",
+   "lens-l",
+   "vitreous-body-r",
+   "vitreous-body-l",
+   "retina-r",
+   "retina-l"
+  ],
+  "ph.retina-photoreceptio": [
+   "retina-r",
+   "retina-l"
+  ],
+  "ph.nociceptio": [
+   "medulla-oblongata",
+   "pons",
+   "midbrain",
+   "thalamus-r",
+   "thalamus-l",
+   "insula-r",
+   "insula-l",
+   "cingulate-gyrus-r",
+   "cingulate-gyrus-l",
+   "postcentral-gyrus-r",
+   "postcentral-gyrus-l"
+  ],
+  "ph.somatosensibilitas-proprioceptio": [
+   "postcentral-gyrus-r",
+   "postcentral-gyrus-l",
+   "thalamus-r",
+   "thalamus-l",
+   "cerebellum"
+  ],
+  "ph.regulatio-respirationis": [
+   "pons",
+   "medulla-oblongata"
+  ],
+  "ph.thermoregulatio": [
+   "hypothalamus"
+  ]
+ }
+}

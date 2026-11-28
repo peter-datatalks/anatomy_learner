@@ -69,6 +69,7 @@ export async function mountViewer(el, { modelId = 'upper-limb', structure = null
   const colors = {
     bone: cssColor('--bone', '#cdb68c').lerp(new THREE.Color('#f3ead8'), 0.55),
     muscle: cssColor('--muscle', '#b23a48'),
+    organ: new THREE.Color('#d9a0a0'),
     hi: cssColor('--nerve', '#e2b94a')
   };
   const meshes = {};
@@ -84,8 +85,9 @@ export async function mountViewer(el, { modelId = 'upper-limb', structure = null
   controls.enableDamping = false;
   controls.addEventListener('change', render);
 
-  const layers = { bone: true, muscle: true };
-  let current = null;
+  const layers = { bone: true, muscle: true, organ: true };
+  let current = null; // a structure id, or an array of ids (e.g. an exercise's target muscles)
+  const partsOf = sel => (Array.isArray(sel) ? sel : sel ? [sel] : []).flatMap(id => manifest.structures[id] || []);
 
   function render() { renderer.render(scene, camera); }
 
@@ -122,7 +124,7 @@ export async function mountViewer(el, { modelId = 'upper-limb', structure = null
   }
 
   function apply() {
-    const sel = new Set(current ? manifest.structures[current] || [] : []);
+    const sel = new Set(partsOf(current));
     for (const m of Object.values(meshes)) {
       const { key: k, kind } = m.userData;
       const on = sel.has(k);
@@ -154,13 +156,14 @@ export async function mountViewer(el, { modelId = 'upper-limb', structure = null
 
   const api = {
     highlight(structureId) {
-      current = structureId && manifest.structures[structureId] ? structureId : null;
+      current = partsOf(structureId).length ? structureId : null;
       apply();
-      frame(current ? manifest.structures[current] : [], true);
+      frame(partsOf(current), true);
       render();
     },
     setLayer(kind, visible) { layers[kind] = visible; apply(); },
-    resetView() { frame(current ? manifest.structures[current] : [], true); render(); },
+    resetView() { frame(partsOf(current), true); render(); },
+    kinds: [...new Set(Object.values(meshes).map(m => m.userData.kind))],
     has: id => !!manifest.structures[id],
     source: manifest.source,
     dispose() { ro.disconnect(); controls.dispose(); renderer.dispose(); el.replaceChildren(); }

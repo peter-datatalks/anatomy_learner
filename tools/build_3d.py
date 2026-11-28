@@ -87,7 +87,8 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
 
     for model in spec['models']:
-        groups = [('bone', k, v) for k, v in model['bones'].items()] + [('muscle', k, v) for k, v in model['muscles'].items()]
+        groups = ([('bone', k, v) for k, v in model.get('bones', {}).items()] + [('muscle', k, v) for k, v in model.get('muscles', {}).items()]
+                  + [('organ', k, v) for k, v in model.get('organs', {}).items()])
         meshes = []
         lo, hi = [float('inf')] * 3, [float('-inf')] * 3
         for kind, key, names in groups:
@@ -127,8 +128,9 @@ def main():
             parts.append({'key': key, 'kind': kind, 'vertexCount': len(verts), 'indexCount': len(faces) * 3,
                           'positionOffset': pos_off, 'indexOffset': idx_off, 'indexType': 'uint32' if wide else 'uint16'})
 
-        structures = {k: [k] for k in model['muscles']}
-        structures.update({k: v for k, v in model['joints'].items()})
+        structures = {k: [k] for k in model.get('muscles', {})}
+        structures.update(model.get('joints', {}))
+        structures.update(model.get('composites', {}))  # any set of parts (lobes, pathways, organ systems)
         manifest = {'id': model['id'], 'units': 'mm', 'up': 'z', 'bboxMin': lo, 'bboxMax': hi,
                     'source': model['source'], 'parts': parts, 'structures': structures}
         (OUT / f'{model["id"]}.bin').write_bytes(bytes(blob))

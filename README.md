@@ -70,7 +70,7 @@ Modules without a custom page get one automatically at `#modul-<id>`. Record ids
 
 ## 3D anatomy
 
-Datasheets of muscles and joints have a 3D view (right upper limb, right lower limb, or trunk with head and neck). The selected structure lights up,
+Datasheets have a 3D view where BodyParts3D has the structure: right upper limb, right lower limb, trunk with head and neck, brain with the visual pathway, and the internal organs. Pathways light up the brain regions along their route, physiology topics light up their organs, and exercises light up their target muscles. The quiz has a generated 3D recognition mode (name the highlighted structure). The selected structure lights up,
 the bone and muscle layers can be switched off, and tapping a part shows its name. The viewer downloads
 1.2–3.5 MB per body region (plus three.js, 0.7 MB once) the first time a student opens it; after that it works offline.
 

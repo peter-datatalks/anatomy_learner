@@ -104,7 +104,7 @@ let TOPICS_SV;
 const CNT_SV={S:'Sensorisk',M:'Motorisk','M+P':'Motorisk + parasympatisk',Kevert:'Blandad'};
 const GRP_SV={'Tanulás':'Lärande','Modulok':'Moduler','Gyakorlás':'Övning'};
 let LINK_SV;
-const topicName=k=>u(TOPICS[k],TOPICS_SV[k]);
+const topicName=k=>k==='3d'?u('3D-felismerés','3D-igenkänning'):u(TOPICS[k],TOPICS_SV[k]);
 const cnType=k=>u(CN_TYPE[k][0],CNT_SV[k]);
 function lb(hu,sv){sv=sv||LBL_SV[hu];if(lang==='hu'||!sv)return esc(hu);if(lang==='sv')return esc(sv);return `${esc(hu)} <span class="h2-sv">· ${esc(sv)}</span>`}
 function H1(hu,sv,la){if(lang==='la'&&la)return `<h1 class="la" style="font-family:var(--f-latin);font-weight:600;font-stretch:100%">${esc(la)}</h1><p class="h1-sv">${esc(hu)} · <span lang="sv">${esc(sv)}</span></p>`;if(lang==='hu')return `<h1>${esc(hu)}</h1>`;if(lang==='sv')return `<h1 lang="sv">${esc(sv)}</h1>`;return `<h1>${esc(hu)}</h1><p class="h1-sv" lang="sv">${esc(sv)}</p>`}
@@ -592,6 +592,7 @@ function quizStart(){
     <div class="card stack"><span class="eyebrow">${u('Ismétlés','Repetition')}</span><h3>${u('Mai esedékes kérdések','Dagens frågor att repetera')}</h3><p class="small muted">${u('A hibázott és a lejárt kérdések, az ismétlési ütemezés szerint.','Felbesvarade och förfallna frågor enligt repetitionsschemat.')}</p><b style="font-family:var(--f-display);font-size:2rem" class="tnum">${due.length}</b><button class="btn primary" data-start="ism" ${due.length?'':'disabled'}>${u('Ismétlés indítása','Starta repetition')}</button></div>
     <div class="card stack"><span class="eyebrow">${u('Gyakorlás','Övning')}</span><h3>${u('Témakör szerint','Per ämne')}</h3>
       <div class="stack">${Object.entries(TOPICS).map(([k,l])=>`<button class="btn" data-start="gyak" data-topic="${k}">${topicName(k)} <span class="muted tnum" style="margin-left:auto">${cnt(k)}</span></button>`).join('')}</div></div>
+    <div class="card stack"><span class="eyebrow">3D</span><h3>${u('Mi világít? 3D-felismerés','Vad lyser? 3D-igenkänning')}</h3><p class="small muted">${u('10 kérdés: a 3D-modellen kiemelt izmot, ízületet vagy agyterületet kell megnevezni (latinul és magyarul).','10 frågor: namnge muskeln, leden eller hjärnområdet som är markerat i 3D-modellen (på latin och svenska).')}</p><button class="btn" data-start="v3d">${u('3D-kvíz indítása','Starta 3D-quiz')}</button></div>
     <div class="card stack"><span class="eyebrow">${u('Vizsgaszimuláció','Tentasimulering')}</span><h3>${u('10 kérdés, időre','10 frågor på tid')}</h3><p class="small muted">${u('45 másodperc jut egy kérdésre. A magyarázatokat a végén látod.','45 sekunder per fråga. Förklaringarna visas i slutet.')}</p><button class="btn" data-start="vizsga">${u('Vizsga indítása','Starta tentan')}</button></div>
    </div>`;
 }
@@ -599,6 +600,7 @@ function bindQuizStart(){
   document.querySelectorAll('[data-start]').forEach(b=>b.onclick=()=>{
     const m=b.dataset.start;let ids;
     if(m==='ism')ids=dueList().map(q=>q.id);
+    else if(m==='v3d'){store.set('v3d',true);ids=makeV3dQuestions(10)}
     else if(m==='vizsga')ids=shuffle(Q).slice(0,10).map(q=>q.id);
     else ids=shuffle(Q.filter(q=>q.topic===b.dataset.topic)).map(q=>q.id);
     quizState=newQuiz(ids,m);render();
@@ -617,8 +619,31 @@ function bindQuiz(){
     tick();timerInt=setInterval(tick,1000);
   }
 }
+// generated "name the highlighted structure" questions (not stored in content)
+const DYN_Q={};
+const getQ=id=>Q.find(x=>x.id===id)||DYN_Q[id];
+function makeV3dQuestions(n){
+  const pool=Object.keys(MODEL_OF).filter(id=>SHEETS[id]&&/^(m|art|br)\./.test(id));
+  return shuffle(pool).slice(0,n).map(sid=>{
+    const model=MODEL_OF[sid].id,pre=sid.split('.')[0];
+    const same=shuffle(pool.filter(x=>x!==sid&&MODEL_OF[x].id===model&&x.split('.')[0]===pre));
+    const opts=shuffle([sid,...same.slice(0,3)]);
+    const L=(x,l)=>`${SHEETS[x].la} (${l==='sv'?SHEETS[x].sv:SHEETS[x].hu})`;
+    const id='v3d-'+sid;
+    DYN_Q[id]={id,topic:'3d',type:'mc',v3d:{model,sid},q:'Melyik struktúra világít a 3D-képen?',a:opts.indexOf(sid),
+      opts:opts.map(x=>[L(x,'hu'),x===sid?'':'Ez egy másik struktúra; a kiemelt rész nem ez.']),
+      exp:`A kiemelt struktúra: ${SHEETS[sid].la} (${SHEETS[sid].hu}).`,link:['#'+moduleRoute(STRUCT_MODULE[sid]),sid]};
+    SV.q[id]={q:'Vilken struktur är markerad i 3D-bilden?',opts:opts.map(x=>[L(x,'sv'),x===sid?'':'Det här är en annan struktur; den markerade delen är inte denna.']),
+      exp:`Den markerade strukturen: ${SHEETS[sid].la} (${SHEETS[sid].sv}).`};
+    return id;
+  });
+}
+async function loadViewerMod(){
+  return viewerMod=viewerMod||await import(new URL('js/viewer3d.js?v='+encodeURIComponent((document.querySelector('meta[name=build]')||{}).content||'dev'),document.baseURI).href);
+}
+let quizViewer=null;
 function renderQ(){
-  const q=Q.find(x=>x.id===quizState.ids[quizState.i]);
+  const q=getQ(quizState.ids[quizState.i]);
   const exam=quizState.mode==='vizsga';
   const svq=SV.q[q.id]||{};
   let body='';
@@ -641,8 +666,15 @@ function renderQ(){
       <div class="row"><button class="btn primary" id="check">${u('Ellenőrzés','Kontrollera')}</button></div>`;
   }
   const tl=(lang==='sv'?{mc:'Flerval',tf:'Sant eller falskt',match:'Matchning',order:'Ordningsföljd'}:{mc:'Feleletválasztás',tf:'Igaz vagy hamis',match:'Párosítás',order:'Sorrend'})[q.type];
-  $('#qcard').innerHTML=`<div class="q-meta"><span class="chip">${topicName(q.topic)}</span><span class="row" style="gap:6px">${reviewBadge(q.id)}<span class="small muted">${tl}</span></span></div>
-    <div class="q-text">${bi(q.q,svq.q)}</div>${body}<div id="fb"></div>`;
+  $('#qcard').innerHTML=`<div class="q-meta"><span class="chip">${topicName(q.topic)}</span><span class="row" style="gap:6px">${q.v3d?'':reviewBadge(q.id)}<span class="small muted">${tl}</span></span></div>
+    <div class="q-text">${bi(q.q,svq.q)}</div>${q.v3d?'<div class="v3d" id="quiz3d"><p class="muted small v3d-intro">'+u('3D-modell betöltése…','Läser in 3D-modell…')+'</p></div>':''}${body}<div id="fb"></div>`;
+  if(q.v3d){
+    if(quizViewer){quizViewer.dispose();quizViewer=null}
+    const box=$('#quiz3d'),qid=q.id;
+    loadViewerMod().then(mod=>mod.mountViewer(box,{modelId:q.v3d.model,structure:q.v3d.sid})).then(v=>{
+      if(!document.body.contains(box)||getQ(quizState.ids[quizState.i])!==DYN_Q[qid]){v.dispose();return}quizViewer=v;
+    }).catch(()=>{box.innerHTML=`<p class="small muted v3d-intro">${u('A 3D nézet nem tölthető be ezen az eszközön.','3D-vyn kan inte läsas in på den här enheten.')}</p>`});
+  }
 
   const finish=(ok)=>{
     quizState.answered=true;grade(q.id,ok);quizState.res.push(ok);
@@ -683,7 +715,7 @@ function next(){quizState.i++;quizState.answered=false;quizState.order=null;quiz
 function quizDone(){
   clearInterval(timerInt);
   const n=quizState.res.length,ok=quizState.res.filter(Boolean).length,pct=n?Math.round(ok/n*100):0;
-  const wrong=quizState.ids.filter((_,k)=>!quizState.res[k]).map(id=>Q.find(q=>q.id===id));
+  const wrong=quizState.ids.filter((_,k)=>!quizState.res[k]).map(getQ);
   return `<div class="mod-head"><span class="eyebrow">${quizState.mode==='vizsga'?u('Vizsgaszimuláció','Tentasimulering'):u('Kör vége','Omgången klar')}</span><h1>${ok} / ${n} ${u('helyes','rätt')} · ${pct}%</h1>
     <p class="muted">${pct>=80?u('Erős eredmény. A helyes kérdések hosszabb időközzel jönnek vissza.','Starkt resultat. Rätt besvarade frågor kommer tillbaka med längre mellanrum.'):pct>=50?u('Jó alap. A hibázott kérdések holnap újra előkerülnek.','Bra grund. Felbesvarade frågor kommer tillbaka i morgon.'):u('Érdemes visszamenni a tananyaghoz, mielőtt újra próbálod.','Gå gärna tillbaka till kursinnehållet innan du försöker igen.')}</p></div>
     ${wrong.length?`<section class="stack"><h2>${lb('Átnézendő','Att gå igenom')}</h2>${wrong.map(q=>`<div class="card stack"><span class="chip">${topicName(q.topic)}</span><b>${bi(q.q,(SV.q[q.id]||{}).q)}</b><div class="small">${bi(q.exp,(SV.q[q.id]||{}).exp)}</div></div>`).join('')}</section>`:''}
@@ -740,6 +772,7 @@ window.addEventListener('hashchange',()=>{if(TERMS){render();window.scrollTo(0,0
    model onto those shapes. New views should read BUNDLE directly. */
 const STRUCT_MODULE={};
 let EXERCISES_FOR={},FIELD_LABELS={},EXERCISE_TYPES={};
+let EX3D={};
 let BUNDLE=null,MODS={},MOD_LESSONS={},REGIONS={},MODELS3D=[],MODEL_OF={};
 const REVIEW={};
 const CAT_KEY={basics:'alap',bones:'csont',joints:'izulet',muscles:'izom',nervous:'ideg',physiology:'elettan'};
@@ -812,6 +845,13 @@ function hydrate(b){
     o.link=['#'+q.link.view,it?(it.startsWith('cn.')?it.slice(3):it):''];
     sv.q[q.id]=v;rv(q.id,q.review);return o});
   MODELS3D=b.models3d||[];MODEL_OF={};MODELS3D.forEach(m=>m.structures.forEach(id=>{MODEL_OF[id]=m}));
+  // exercises: show their targets in the model that holds most of them
+  EX3D={};
+  b.structures.filter(s=>s.type==='exercise').forEach(e=>{
+    const by={};(e.targets||[]).forEach(t=>{const m=MODEL_OF[t];if(m)(by[m.id]=by[m.id]||[]).push(t)});
+    const best=Object.entries(by).sort((a,b)=>b[1].length-a[1].length)[0];
+    if(best){const mus=best[1].filter(t=>t.startsWith('m.'));EX3D[e.id]=mus.length?mus:best[1];MODEL_OF[e.id]=MODELS3D.find(m=>m.id===best[0])}
+  });
   SV=sv;
 }
 
@@ -850,7 +890,20 @@ const SKULL_LA={'occipital-bone':'os occipitale','temporal-bone':'os temporale',
   manubrium:'manubrium sterni','body-of-sternum':'corpus sterni'};
 const ORD={first:1,second:2,third:3,fourth:4,fifth:5,sixth:6,seventh:7,eighth:8,ninth:9,tenth:10,eleventh:11,twelfth:12};
 const ROMAN_N=['','I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'];
+const ORGAN_LA={'superior-frontal-gyrus':'gyrus frontalis superior','middle-frontal-gyrus':'gyrus frontalis medius','inferior-frontal-gyrus':'gyrus frontalis inferior',
+  'precentral-gyrus':'gyrus precentralis','postcentral-gyrus':'gyrus postcentralis','superior-parietal-lobule':'lobulus parietalis superior','supramarginal-gyrus':'gyrus supramarginalis',
+  'angular-gyrus':'gyrus angularis','superior-temporal-gyrus':'gyrus temporalis superior','superior-temporal-gyrus-post':'gyrus temporalis superior (pars posterior)',
+  'middle-temporal-gyrus':'gyrus temporalis medius','inferior-temporal-gyrus':'gyrus temporalis inferior','fusiform-gyrus':'gyrus fusiformis','parahippocampal-gyrus':'gyrus parahippocampalis',
+  'occipital-lobe':'lobus occipitalis','insula':'insula','cingulate-gyrus':'gyrus cinguli','caudate-nucleus':'nucleus caudatus','putamen':'putamen','globus-pallidus':'globus pallidus',
+  thalamus:'thalamus',hippocampus:'hippocampus',amygdala:'corpus amygdaloideum','internal-capsule':'capsula interna',lens:'lens','vitreous-body':'corpus vitreum',
+  'optic-nerve':'n. opticus','optic-tract':'tractus opticus',retina:'retina',hypothalamus:'hypothalamus','corpus-callosum':'corpus callosum',cerebellum:'cerebellum',
+  midbrain:'mesencephalon',pons:'pons','medulla-oblongata':'medulla oblongata','optic-chiasm':'chiasma opticum','fourth-ventricle':'ventriculus quartus',
+  'heart-atria':'atria cordis','heart-ventricles':'ventriculi cordis','heart-wall':'paries cordis',papillary:'mm. papillares',aorta:'aorta','pulmonary-trunk':'truncus pulmonalis',
+  trachea:'trachea',bronchi:'bronchi principales',esophagus:'oesophagus',stomach:'gaster (ventriculus)',duodenum:'duodenum',jejunum:'jejunum',ileum:'ileum',colon:'colon',
+  liver:'hepar',gallbladder:'vesica biliaris',pancreas:'pancreas',spleen:'splen (lien)',kidneys:'renes',adrenals:'glandulae suprarenales',bladder:'vesica urinaria'};
 function boneLatin(k){
+  const side=k.match(/-(r|l)$/);const base=side?k.slice(0,-2):k;
+  if(ORGAN_LA[base])return ORGAN_LA[base]+(side?(side[1]==='r'?' (dexter)':' (sinister)'):'');
   if(BONE_LA[k])return BONE_LA[k];
   if(SKULL_LA[k])return SKULL_LA[k];
   let m=k.match(/^([ctl])-(\w+)$/);
@@ -870,8 +923,7 @@ function v3dHtml(key){
   return `<section class="v3d-panel">
     <div class="row" style="justify-content:space-between"><h3>${lb('3D nézet','3D-vy')}</h3>
       <div class="row v3d-tools" hidden>
-        <label><input type="checkbox" data-layer="bone" checked> ${u('Csontok','Skelett')}</label>
-        <label><input type="checkbox" data-layer="muscle" checked> ${u('Izmok','Muskler')}</label>
+        <span class="row v3d-layers" style="gap:14px"></span>
         <button class="btn ghost" type="button" data-v3d-reset>${u('Nézet visszaállítása','Återställ vy')}</button></div></div>
     <div class="v3d"></div>
     <p class="small muted v3d-pick" role="status">${u('Forgatás: húzás · Nagyítás: görgetés vagy csippentés · Koppints egy részre a nevéért.','Rotera: dra · Zooma: scrolla eller nyp · Tryck på en del för att se namnet.')}</p>
@@ -890,13 +942,16 @@ async function mount3d(root,key){
   }
   box.innerHTML=`<p class="muted small v3d-intro">${u('3D-modell betöltése…','Läser in 3D-modell…')}</p>`;
   try{
-    viewerMod=viewerMod||await import(new URL('js/viewer3d.js?v='+encodeURIComponent((document.querySelector('meta[name=build]')||{}).content||'dev'),document.baseURI).href);
+    await loadViewerMod();
     if(token!==viewerToken||!document.body.contains(box))return;
-    const v=await viewerMod.mountViewer(box,{modelId:m.id,structure:key});
+    const v=await viewerMod.mountViewer(box,{modelId:m.id,structure:EX3D[key]||key});
     if(token!==viewerToken){v.dispose();return}
     viewer=v;
     const lab=document.createElement('div');lab.className='v3d-label la';lab.textContent=SHEETS[key].la;box.appendChild(lab);
     const panel=box.closest('.v3d-panel'),tools=panel.querySelector('.v3d-tools');tools.hidden=false;
+    const LAYER_NAMES={bone:u('Csontok','Skelett'),muscle:u('Izmok','Muskler'),organ:u('Szervek','Organ')};
+    const lw=tools.querySelector('.v3d-layers');
+    lw.innerHTML=v.kinds.length>1?v.kinds.map(k=>`<label><input type="checkbox" data-layer="${k}" checked> ${LAYER_NAMES[k]||k}</label>`).join(''):'';
     tools.querySelectorAll('[data-layer]').forEach(c=>c.onchange=()=>viewer.setLayer(c.dataset.layer,c.checked));
     tools.querySelector('[data-v3d-reset]').onclick=()=>viewer.resetView();
     box.addEventListener('v3d-pick',e=>{

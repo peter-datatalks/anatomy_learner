@@ -1,0 +1,310 @@
+{
+ "id": "organs",
+ "units": "mm",
+ "up": "z",
+ "bboxMin": [
+  -126.525,
+  -196.928,
+  789.732
+ ],
+ "bboxMax": [
+  117.344,
+  -46.1961,
+  1395.44
+ ],
+ "source": {
+  "name": "BodyParts3D",
+  "version": "4.0 (isa, 99% reduction)",
+  "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "BodyParts3D, © The Database Center for Life Science, licensed under CC Attribution 4.0 International",
+  "changes": "Heart, great vessels, airways and abdominal organs selected, merged per organ and converted to a compact binary mesh format."
+ },
+ "parts": [
+  {
+   "key": "heart-atria",
+   "kind": "organ",
+   "vertexCount": 1856,
+   "indexCount": 14304,
+   "positionOffset": 0,
+   "indexOffset": 11136,
+   "indexType": "uint16"
+  },
+  {
+   "key": "heart-ventricles",
+   "kind": "organ",
+   "vertexCount": 2580,
+   "indexCount": 17058,
+   "positionOffset": 39744,
+   "indexOffset": 55224,
+   "indexType": "uint16"
+  },
+  {
+   "key": "heart-wall",
+   "kind": "organ",
+   "vertexCount": 1936,
+   "indexCount": 15801,
+   "positionOffset": 89340,
+   "indexOffset": 100956,
+   "indexType": "uint16"
+  },
+  {
+   "key": "papillary",
+   "kind": "organ",
+   "vertexCount": 2090,
+   "indexCount": 9594,
+   "positionOffset": 132560,
+   "indexOffset": 145100,
+   "indexType": "uint16"
+  },
+  {
+   "key": "aorta",
+   "kind": "organ",
+   "vertexCount": 3065,
+   "indexCount": 16878,
+   "positionOffset": 164288,
+   "indexOffset": 182680,
+   "indexType": "uint16"
+  },
+  {
+   "key": "pulmonary-trunk",
+   "kind": "organ",
+   "vertexCount": 871,
+   "indexCount": 3906,
+   "positionOffset": 216436,
+   "indexOffset": 221664,
+   "indexType": "uint16"
+  },
+  {
+   "key": "trachea",
+   "kind": "organ",
+   "vertexCount": 2607,
+   "indexCount": 14988,
+   "positionOffset": 229476,
+   "indexOffset": 245120,
+   "indexType": "uint16"
+  },
+  {
+   "key": "bronchi",
+   "kind": "organ",
+   "vertexCount": 2734,
+   "indexCount": 16431,
+   "positionOffset": 275096,
+   "indexOffset": 291500,
+   "indexType": "uint16"
+  },
+  {
+   "key": "esophagus",
+   "kind": "organ",
+   "vertexCount": 323,
+   "indexCount": 1734,
+   "positionOffset": 324364,
+   "indexOffset": 326304,
+   "indexType": "uint16"
+  },
+  {
+   "key": "stomach",
+   "kind": "organ",
+   "vertexCount": 914,
+   "indexCount": 5430,
+   "positionOffset": 329772,
+   "indexOffset": 335256,
+   "indexType": "uint16"
+  },
+  {
+   "key": "duodenum",
+   "kind": "organ",
+   "vertexCount": 977,
+   "indexCount": 5580,
+   "positionOffset": 346116,
+   "indexOffset": 351980,
+   "indexType": "uint16"
+  },
+  {
+   "key": "jejunum",
+   "kind": "organ",
+   "vertexCount": 3021,
+   "indexCount": 17994,
+   "positionOffset": 363140,
+   "indexOffset": 381268,
+   "indexType": "uint16"
+  },
+  {
+   "key": "ileum",
+   "kind": "organ",
+   "vertexCount": 2503,
+   "indexCount": 17790,
+   "positionOffset": 417256,
+   "indexOffset": 432276,
+   "indexType": "uint16"
+  },
+  {
+   "key": "colon",
+   "kind": "organ",
+   "vertexCount": 2909,
+   "indexCount": 17685,
+   "positionOffset": 467856,
+   "indexOffset": 485312,
+   "indexType": "uint16"
+  },
+  {
+   "key": "liver",
+   "kind": "organ",
+   "vertexCount": 2512,
+   "indexCount": 15060,
+   "positionOffset": 520684,
+   "indexOffset": 535756,
+   "indexType": "uint16"
+  },
+  {
+   "key": "gallbladder",
+   "kind": "organ",
+   "vertexCount": 1202,
+   "indexCount": 7188,
+   "positionOffset": 565876,
+   "indexOffset": 573088,
+   "indexType": "uint16"
+  },
+  {
+   "key": "pancreas",
+   "kind": "organ",
+   "vertexCount": 2462,
+   "indexCount": 14670,
+   "positionOffset": 587464,
+   "indexOffset": 602236,
+   "indexType": "uint16"
+  },
+  {
+   "key": "spleen",
+   "kind": "organ",
+   "vertexCount": 689,
+   "indexCount": 3990,
+   "positionOffset": 631576,
+   "indexOffset": 635712,
+   "indexType": "uint16"
+  },
+  {
+   "key": "kidneys",
+   "kind": "organ",
+   "vertexCount": 2660,
+   "indexCount": 15876,
+   "positionOffset": 643692,
+   "indexOffset": 659652,
+   "indexType": "uint16"
+  },
+  {
+   "key": "adrenals",
+   "kind": "organ",
+   "vertexCount": 3002,
+   "indexCount": 17988,
+   "positionOffset": 691404,
+   "indexOffset": 709416,
+   "indexType": "uint16"
+  },
+  {
+   "key": "bladder",
+   "kind": "organ",
+   "vertexCount": 127,
+   "indexCount": 678,
+   "positionOffset": 745392,
+   "indexOffset": 746156,
+   "indexType": "uint16"
+  }
+ ],
+ "structures": {
+  "ph.cor-structura": [
+   "heart-atria",
+   "heart-ventricles",
+   "heart-wall",
+   "papillary",
+   "aorta",
+   "pulmonary-trunk"
+  ],
+  "ph.systema-conducens-cordis": [
+   "heart-atria",
+   "heart-ventricles",
+   "heart-wall"
+  ],
+  "ph.cyclus-cordis": [
+   "heart-atria",
+   "heart-ventricles",
+   "heart-wall",
+   "papillary",
+   "aorta",
+   "pulmonary-trunk"
+  ],
+  "ph.volumen-minutum-cordis": [
+   "heart-atria",
+   "heart-ventricles",
+   "heart-wall",
+   "papillary",
+   "aorta",
+   "pulmonary-trunk"
+  ],
+  "ph.pressio-sanguinis": [
+   "aorta",
+   "heart-ventricles",
+   "kidneys"
+  ],
+  "ph.vasa-microcirculatio": [
+   "aorta",
+   "pulmonary-trunk"
+  ],
+  "ph.responsio-cardiovascularis-ad-laborem": [
+   "heart-atria",
+   "heart-ventricles",
+   "heart-wall",
+   "papillary",
+   "aorta",
+   "pulmonary-trunk"
+  ],
+  "ph.mechanica-ventilationis": [
+   "trachea",
+   "bronchi"
+  ],
+  "ph.permutatio-gasorum": [
+   "trachea",
+   "bronchi",
+   "pulmonary-trunk"
+  ],
+  "ph.ren-formatio-urinae": [
+   "kidneys",
+   "bladder"
+  ],
+  "ph.aequilibrium-aquae-electrolytorum": [
+   "kidneys",
+   "adrenals"
+  ],
+  "ph.digestio-absorptio": [
+   "esophagus",
+   "stomach",
+   "duodenum",
+   "jejunum",
+   "ileum",
+   "colon",
+   "pancreas",
+   "liver",
+   "gallbladder"
+  ],
+  "ph.hepar-metabolismus": [
+   "liver",
+   "gallbladder"
+  ],
+  "ph.insulinum-diabetes": [
+   "pancreas"
+  ],
+  "ph.glandulae-suprarenales-stress": [
+   "adrenals"
+  ],
+  "ph.systema-endocrinum": [
+   "pancreas",
+   "adrenals"
+  ],
+  "ph.aequilibrium-acidi-et-basis": [
+   "kidneys",
+   "trachea",
+   "bronchi"
+  ]
+ }
+}

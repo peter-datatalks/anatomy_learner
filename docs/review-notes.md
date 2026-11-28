@@ -140,6 +140,12 @@ When a record is checked, set its `review` to `{"status": "reviewed", "by": "<na
   - milestone ages vary by source; "konduktív létraszék" and Swedish "stegstol/ribbsäng" need checking
 - **Overlap:** the visual pathway exists both as a pathway (tr.via-optica) and as a physiology topic (ph.via-optica). A reviewer may keep one.
 
+## 3D limits to know
+- Pathways are shown by the brain regions they pass through (cortex, internal capsule, brainstem, thalamus). The tracts themselves and the spinal cord are not meshes in BodyParts3D.
+- The cerebellum is one mesh, so the vermis, hemispheres and functional divisions have no separate 3D view.
+- Broca's and Wernicke's areas are shown on the left hemisphere (the language-dominant side in most people) as the whole inferior frontal gyrus and the posterior part of the superior temporal gyrus. That is broader than the areas themselves.
+- The lungs are not in BodyParts3D; breathing topics show the trachea and bronchi only.
+
 ## Fixed during drafting
 - The median nerve "benediction/oath hand" means **fingers 2–3** stay extended. Earlier text said 1–2.
 - The plexus roots C5–T1 include the first thoracic segment.

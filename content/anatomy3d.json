@@ -1060,6 +1060,703 @@
         "torzs",
         "fej-nyak"
       ]
+    },
+    {
+      "id": "brain",
+      "title": {
+        "hu": "Agy és látópálya",
+        "sv": "Hjärna och synbana"
+      },
+      "source": {
+        "name": "BodyParts3D",
+        "version": "4.0 (isa, 99% reduction)",
+        "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "BodyParts3D, © The Database Center for Life Science, licensed under CC Attribution 4.0 International",
+        "changes": "Brain, brainstem, cerebellum and eye/visual pathway parts (both sides) selected, merged per part and converted to a compact binary mesh format."
+      },
+      "bones": {},
+      "muscles": {},
+      "joints": {},
+      "organs": {
+        "superior-frontal-gyrus-r": [
+          "right superior frontal gyrus"
+        ],
+        "middle-frontal-gyrus-r": [
+          "right middle frontal gyrus"
+        ],
+        "inferior-frontal-gyrus-r": [
+          "right inferior frontal gyrus"
+        ],
+        "precentral-gyrus-r": [
+          "right precentral gyrus"
+        ],
+        "postcentral-gyrus-r": [
+          "right postcentral gyrus"
+        ],
+        "superior-parietal-lobule-r": [
+          "right superior parietal lobule"
+        ],
+        "supramarginal-gyrus-r": [
+          "right supramarginal gyrus"
+        ],
+        "angular-gyrus-r": [
+          "right angular gyrus"
+        ],
+        "middle-temporal-gyrus-r": [
+          "right middle temporal gyrus"
+        ],
+        "inferior-temporal-gyrus-r": [
+          "right inferior temporal gyrus"
+        ],
+        "fusiform-gyrus-r": [
+          "right fusiform gyrus"
+        ],
+        "parahippocampal-gyrus-r": [
+          "right parahippocampal gyrus"
+        ],
+        "occipital-lobe-r": [
+          "right occipital lobe"
+        ],
+        "insula-r": [
+          "right insula"
+        ],
+        "cingulate-gyrus-r": [
+          "right cingulate gyrus"
+        ],
+        "caudate-nucleus-r": [
+          "right caudate nucleus"
+        ],
+        "putamen-r": [
+          "right putamen"
+        ],
+        "globus-pallidus-r": [
+          "right globus pallidus"
+        ],
+        "thalamus-r": [
+          "right thalamus"
+        ],
+        "hippocampus-r": [
+          "right hippocampus"
+        ],
+        "amygdala-r": [
+          "right amygdala"
+        ],
+        "internal-capsule-r": [
+          "right internal capsule"
+        ],
+        "lens-r": [
+          "right lens"
+        ],
+        "vitreous-body-r": [
+          "right vitreous body"
+        ],
+        "optic-nerve-r": [
+          "right optic nerve"
+        ],
+        "optic-tract-r": [
+          "right optic tract"
+        ],
+        "superior-temporal-gyrus-r": [
+          "anterior part of right superior temporal gyrus",
+          "posterior part of right superior temporal gyrus"
+        ],
+        "superior-temporal-gyrus-post-r": [
+          "posterior part of right superior temporal gyrus"
+        ],
+        "retina-r": [
+          "optic part of right retina"
+        ],
+        "superior-frontal-gyrus-l": [
+          "left superior frontal gyrus"
+        ],
+        "middle-frontal-gyrus-l": [
+          "left middle frontal gyrus"
+        ],
+        "inferior-frontal-gyrus-l": [
+          "left inferior frontal gyrus"
+        ],
+        "precentral-gyrus-l": [
+          "left precentral gyrus"
+        ],
+        "postcentral-gyrus-l": [
+          "left postcentral gyrus"
+        ],
+        "superior-parietal-lobule-l": [
+          "left superior parietal lobule"
+        ],
+        "supramarginal-gyrus-l": [
+          "left supramarginal gyrus"
+        ],
+        "angular-gyrus-l": [
+          "left angular gyrus"
+        ],
+        "middle-temporal-gyrus-l": [
+          "left middle temporal gyrus"
+        ],
+        "inferior-temporal-gyrus-l": [
+          "left inferior temporal gyrus"
+        ],
+        "fusiform-gyrus-l": [
+          "left fusiform gyrus"
+        ],
+        "parahippocampal-gyrus-l": [
+          "left parahippocampal gyrus"
+        ],
+        "occipital-lobe-l": [
+          "left occipital lobe"
+        ],
+        "insula-l": [
+          "left insula"
+        ],
+        "cingulate-gyrus-l": [
+          "left cingulate gyrus"
+        ],
+        "caudate-nucleus-l": [
+          "left caudate nucleus"
+        ],
+        "putamen-l": [
+          "left putamen"
+        ],
+        "globus-pallidus-l": [
+          "left globus pallidus"
+        ],
+        "thalamus-l": [
+          "left thalamus"
+        ],
+        "hippocampus-l": [
+          "left hippocampus"
+        ],
+        "amygdala-l": [
+          "left amygdala"
+        ],
+        "internal-capsule-l": [
+          "left internal capsule"
+        ],
+        "lens-l": [
+          "left lens"
+        ],
+        "vitreous-body-l": [
+          "left vitreous body"
+        ],
+        "optic-nerve-l": [
+          "left optic nerve"
+        ],
+        "optic-tract-l": [
+          "left optic tract"
+        ],
+        "superior-temporal-gyrus-l": [
+          "anterior part of left superior temporal gyrus",
+          "posterior part of left superior temporal gyrus"
+        ],
+        "superior-temporal-gyrus-post-l": [
+          "posterior part of left superior temporal gyrus"
+        ],
+        "retina-l": [
+          "optic part of left retina"
+        ],
+        "hypothalamus": [
+          "hypothalamus"
+        ],
+        "corpus-callosum": [
+          "corpus callosum"
+        ],
+        "cerebellum": [
+          "cerebellum"
+        ],
+        "midbrain": [
+          "midbrain"
+        ],
+        "pons": [
+          "pons"
+        ],
+        "medulla-oblongata": [
+          "medulla oblongata"
+        ],
+        "optic-chiasm": [
+          "optic chiasm"
+        ],
+        "fourth-ventricle": [
+          "fourth ventricle"
+        ]
+      },
+      "composites": {
+        "br.lobus-frontalis": [
+          "superior-frontal-gyrus-r",
+          "superior-frontal-gyrus-l",
+          "middle-frontal-gyrus-r",
+          "middle-frontal-gyrus-l",
+          "inferior-frontal-gyrus-r",
+          "inferior-frontal-gyrus-l",
+          "precentral-gyrus-r",
+          "precentral-gyrus-l"
+        ],
+        "br.lobus-parietalis": [
+          "postcentral-gyrus-r",
+          "postcentral-gyrus-l",
+          "superior-parietal-lobule-r",
+          "superior-parietal-lobule-l",
+          "supramarginal-gyrus-r",
+          "supramarginal-gyrus-l",
+          "angular-gyrus-r",
+          "angular-gyrus-l"
+        ],
+        "br.lobus-temporalis": [
+          "superior-temporal-gyrus-r",
+          "superior-temporal-gyrus-l",
+          "middle-temporal-gyrus-r",
+          "middle-temporal-gyrus-l",
+          "inferior-temporal-gyrus-r",
+          "inferior-temporal-gyrus-l",
+          "fusiform-gyrus-r",
+          "fusiform-gyrus-l",
+          "parahippocampal-gyrus-r",
+          "parahippocampal-gyrus-l"
+        ],
+        "br.lobus-occipitalis": [
+          "occipital-lobe-r",
+          "occipital-lobe-l"
+        ],
+        "br.lobus-insularis": [
+          "insula-r",
+          "insula-l"
+        ],
+        "br.gyrus-precentralis": [
+          "precentral-gyrus-r",
+          "precentral-gyrus-l"
+        ],
+        "br.gyrus-postcentralis": [
+          "postcentral-gyrus-r",
+          "postcentral-gyrus-l"
+        ],
+        "br.area-broca": [
+          "inferior-frontal-gyrus-l"
+        ],
+        "br.area-wernicke": [
+          "superior-temporal-gyrus-post-l"
+        ],
+        "br.nuclei-basales": [
+          "caudate-nucleus-r",
+          "caudate-nucleus-l",
+          "putamen-r",
+          "putamen-l",
+          "globus-pallidus-r",
+          "globus-pallidus-l"
+        ],
+        "br.systema-limbicum": [
+          "hippocampus-r",
+          "hippocampus-l",
+          "amygdala-r",
+          "amygdala-l",
+          "cingulate-gyrus-r",
+          "cingulate-gyrus-l",
+          "parahippocampal-gyrus-r",
+          "parahippocampal-gyrus-l"
+        ],
+        "br.thalamus": [
+          "thalamus-r",
+          "thalamus-l"
+        ],
+        "br.hypothalamus": [
+          "hypothalamus"
+        ],
+        "br.corpus-callosum": [
+          "corpus-callosum"
+        ],
+        "br.capsula-interna": [
+          "internal-capsule-r",
+          "internal-capsule-l"
+        ],
+        "br.cerebellum": [
+          "cerebellum"
+        ],
+        "br.mesencephalon": [
+          "midbrain"
+        ],
+        "br.pons": [
+          "pons"
+        ],
+        "br.medulla-oblongata": [
+          "medulla-oblongata"
+        ],
+        "br.formatio-reticularis": [
+          "midbrain",
+          "pons",
+          "medulla-oblongata"
+        ],
+        "tr.corticospinalis-lateralis": [
+          "precentral-gyrus-r",
+          "precentral-gyrus-l",
+          "internal-capsule-r",
+          "internal-capsule-l",
+          "midbrain",
+          "pons",
+          "medulla-oblongata"
+        ],
+        "tr.corticospinalis-anterior": [
+          "precentral-gyrus-r",
+          "precentral-gyrus-l",
+          "internal-capsule-r",
+          "internal-capsule-l",
+          "midbrain",
+          "pons",
+          "medulla-oblongata"
+        ],
+        "tr.corticonuclearis": [
+          "precentral-gyrus-r",
+          "precentral-gyrus-l",
+          "internal-capsule-r",
+          "internal-capsule-l",
+          "midbrain",
+          "pons",
+          "medulla-oblongata"
+        ],
+        "tr.fasciculus-gracilis-cuneatus": [
+          "medulla-oblongata",
+          "pons",
+          "midbrain",
+          "thalamus-r",
+          "thalamus-l",
+          "internal-capsule-r",
+          "internal-capsule-l",
+          "postcentral-gyrus-r",
+          "postcentral-gyrus-l"
+        ],
+        "tr.spinothalamicus-lateralis": [
+          "medulla-oblongata",
+          "pons",
+          "midbrain",
+          "thalamus-r",
+          "thalamus-l",
+          "internal-capsule-r",
+          "internal-capsule-l",
+          "postcentral-gyrus-r",
+          "postcentral-gyrus-l"
+        ],
+        "tr.spinothalamicus-anterior": [
+          "medulla-oblongata",
+          "pons",
+          "midbrain",
+          "thalamus-r",
+          "thalamus-l",
+          "internal-capsule-r",
+          "internal-capsule-l",
+          "postcentral-gyrus-r",
+          "postcentral-gyrus-l"
+        ],
+        "tr.spinocerebellaris-posterior": [
+          "medulla-oblongata",
+          "cerebellum"
+        ],
+        "tr.spinocerebellaris-anterior": [
+          "medulla-oblongata",
+          "pons",
+          "midbrain",
+          "cerebellum"
+        ],
+        "tr.rubrospinalis": [
+          "midbrain",
+          "pons",
+          "medulla-oblongata"
+        ],
+        "tr.reticulospinalis": [
+          "pons",
+          "medulla-oblongata"
+        ],
+        "tr.vestibulospinalis": [
+          "pons",
+          "medulla-oblongata",
+          "cerebellum"
+        ],
+        "tr.tectospinalis": [
+          "midbrain",
+          "pons",
+          "medulla-oblongata"
+        ],
+        "tr.via-optica": [
+          "retina-r",
+          "retina-l",
+          "optic-nerve-r",
+          "optic-nerve-l",
+          "optic-chiasm",
+          "optic-tract-r",
+          "optic-tract-l",
+          "thalamus-r",
+          "thalamus-l",
+          "occipital-lobe-r",
+          "occipital-lobe-l"
+        ],
+        "ph.via-optica": [
+          "retina-r",
+          "retina-l",
+          "optic-nerve-r",
+          "optic-nerve-l",
+          "optic-chiasm",
+          "optic-tract-r",
+          "optic-tract-l",
+          "thalamus-r",
+          "thalamus-l",
+          "occipital-lobe-r",
+          "occipital-lobe-l"
+        ],
+        "ph.oculus-structura": [
+          "lens-r",
+          "lens-l",
+          "vitreous-body-r",
+          "vitreous-body-l",
+          "retina-r",
+          "retina-l",
+          "optic-nerve-r",
+          "optic-nerve-l"
+        ],
+        "ph.visus-accommodatio": [
+          "lens-r",
+          "lens-l",
+          "vitreous-body-r",
+          "vitreous-body-l",
+          "retina-r",
+          "retina-l"
+        ],
+        "ph.retina-photoreceptio": [
+          "retina-r",
+          "retina-l"
+        ],
+        "ph.nociceptio": [
+          "medulla-oblongata",
+          "pons",
+          "midbrain",
+          "thalamus-r",
+          "thalamus-l",
+          "insula-r",
+          "insula-l",
+          "cingulate-gyrus-r",
+          "cingulate-gyrus-l",
+          "postcentral-gyrus-r",
+          "postcentral-gyrus-l"
+        ],
+        "ph.somatosensibilitas-proprioceptio": [
+          "postcentral-gyrus-r",
+          "postcentral-gyrus-l",
+          "thalamus-r",
+          "thalamus-l",
+          "cerebellum"
+        ],
+        "ph.regulatio-respirationis": [
+          "pons",
+          "medulla-oblongata"
+        ],
+        "ph.thermoregulatio": [
+          "hypothalamus"
+        ]
+      },
+      "regions": [
+        "nagyagy",
+        "kisagy-agytorzs",
+        "palyak",
+        "erzekszervek"
+      ]
+    },
+    {
+      "id": "organs",
+      "title": {
+        "hu": "Belső szervek",
+        "sv": "Inre organ"
+      },
+      "source": {
+        "name": "BodyParts3D",
+        "version": "4.0 (isa, 99% reduction)",
+        "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "BodyParts3D, © The Database Center for Life Science, licensed under CC Attribution 4.0 International",
+        "changes": "Heart, great vessels, airways and abdominal organs selected, merged per organ and converted to a compact binary mesh format."
+      },
+      "bones": {},
+      "muscles": {},
+      "joints": {},
+      "organs": {
+        "heart-atria": [
+          "wall of right atrium",
+          "wall of left atrium"
+        ],
+        "heart-ventricles": [
+          "wall of ventricle"
+        ],
+        "heart-wall": [
+          "region of wall of heart"
+        ],
+        "papillary": [
+          "anterior papillary muscle of right ventricle",
+          "posterior papillary muscle of right ventricle",
+          "septal papillary muscle of right ventricle",
+          "lateral papillary muscle of left ventricle"
+        ],
+        "aorta": [
+          "ascending aorta",
+          "arch of aorta",
+          "descending thoracic aorta",
+          "abdominal aorta"
+        ],
+        "pulmonary-trunk": [
+          "pulmonary trunk"
+        ],
+        "trachea": [
+          "trachea"
+        ],
+        "bronchi": [
+          "right main bronchus proper",
+          "main bronchus"
+        ],
+        "esophagus": [
+          "esophagus"
+        ],
+        "stomach": [
+          "stomach"
+        ],
+        "duodenum": [
+          "duodenum"
+        ],
+        "jejunum": [
+          "proximal part of jejunum",
+          "middle part of jejunum",
+          "distal part of jejunum"
+        ],
+        "ileum": [
+          "proximal part of ileum",
+          "middle part of ileum",
+          "distal part of ileum"
+        ],
+        "colon": [
+          "ascending colon",
+          "transverse colon",
+          "descending colon"
+        ],
+        "liver": [
+          "segment of liver",
+          "caudate lobe of liver"
+        ],
+        "gallbladder": [
+          "gallbladder"
+        ],
+        "pancreas": [
+          "pancreas"
+        ],
+        "spleen": [
+          "spleen"
+        ],
+        "kidneys": [
+          "right kidney",
+          "left kidney"
+        ],
+        "adrenals": [
+          "right adrenal gland",
+          "left adrenal gland"
+        ],
+        "bladder": [
+          "urinary bladder"
+        ]
+      },
+      "composites": {
+        "ph.cor-structura": [
+          "heart-atria",
+          "heart-ventricles",
+          "heart-wall",
+          "papillary",
+          "aorta",
+          "pulmonary-trunk"
+        ],
+        "ph.systema-conducens-cordis": [
+          "heart-atria",
+          "heart-ventricles",
+          "heart-wall"
+        ],
+        "ph.cyclus-cordis": [
+          "heart-atria",
+          "heart-ventricles",
+          "heart-wall",
+          "papillary",
+          "aorta",
+          "pulmonary-trunk"
+        ],
+        "ph.volumen-minutum-cordis": [
+          "heart-atria",
+          "heart-ventricles",
+          "heart-wall",
+          "papillary",
+          "aorta",
+          "pulmonary-trunk"
+        ],
+        "ph.pressio-sanguinis": [
+          "aorta",
+          "heart-ventricles",
+          "kidneys"
+        ],
+        "ph.vasa-microcirculatio": [
+          "aorta",
+          "pulmonary-trunk"
+        ],
+        "ph.responsio-cardiovascularis-ad-laborem": [
+          "heart-atria",
+          "heart-ventricles",
+          "heart-wall",
+          "papillary",
+          "aorta",
+          "pulmonary-trunk"
+        ],
+        "ph.mechanica-ventilationis": [
+          "trachea",
+          "bronchi"
+        ],
+        "ph.permutatio-gasorum": [
+          "trachea",
+          "bronchi",
+          "pulmonary-trunk"
+        ],
+        "ph.ren-formatio-urinae": [
+          "kidneys",
+          "bladder"
+        ],
+        "ph.aequilibrium-aquae-electrolytorum": [
+          "kidneys",
+          "adrenals"
+        ],
+        "ph.digestio-absorptio": [
+          "esophagus",
+          "stomach",
+          "duodenum",
+          "jejunum",
+          "ileum",
+          "colon",
+          "pancreas",
+          "liver",
+          "gallbladder"
+        ],
+        "ph.hepar-metabolismus": [
+          "liver",
+          "gallbladder"
+        ],
+        "ph.insulinum-diabetes": [
+          "pancreas"
+        ],
+        "ph.glandulae-suprarenales-stress": [
+          "adrenals"
+        ],
+        "ph.systema-endocrinum": [
+          "pancreas",
+          "adrenals"
+        ],
+        "ph.aequilibrium-acidi-et-basis": [
+          "kidneys",
+          "trachea",
+          "bronchi"
+        ]
+      },
+      "regions": [
+        "keringes",
+        "legzes",
+        "belso-szervek"
+      ]
     }
   ]
 }

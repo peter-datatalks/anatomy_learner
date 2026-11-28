@@ -318,19 +318,26 @@ def validate():
             c.text(w, src.get(f), f'source.{f}')
         if src.get('license') not in ALLOWED_LICENSES:
             c.err(w, f'licence "{src.get("license")}" is not on the allowed list {sorted(ALLOWED_LICENSES)}')
-        for sid in list(mdl.get('muscles', {})) + list(mdl.get('joints', {})):
+        for sid in list(mdl.get('muscles', {})) + list(mdl.get('joints', {})) + list(mdl.get('composites', {})):
             if sid not in struct_ids:
                 c.err(w, f'"{sid}" is not a structure')
         for sid, bones in mdl.get('joints', {}).items():
             for b in bones:
                 if b not in mdl.get('bones', {}):
                     c.err(w, f'joint "{sid}" uses unknown bone "{b}"')
+        part_keys = set(mdl.get('bones', {})) | set(mdl.get('muscles', {})) | set(mdl.get('organs', {}))
+        for sid, keys in mdl.get('composites', {}).items():
+            if not keys:
+                c.err(w, f'composite "{sid}" lists no parts')
+            for k in keys:
+                if k not in part_keys:
+                    c.err(w, f'composite "{sid}" uses unknown part "{k}"')
         binf, manf = APP / 'models' / f'{mdl["id"]}.bin', APP / 'models' / f'{mdl["id"]}.json'
         if not (binf.exists() and manf.exists()):
             c.err(w, f'model files missing in app/models/ — run tools/build_3d.py')
             continue
         man = json.loads(manf.read_text(encoding='utf-8'))
-        expected = set(mdl.get('muscles', {})) | set(mdl.get('joints', {}))
+        expected = set(mdl.get('muscles', {})) | set(mdl.get('joints', {})) | set(mdl.get('composites', {}))
         if set(man.get('structures', {})) != expected:
             c.err(w, 'app/models manifest is out of date with content/anatomy3d.json — run tools/build_3d.py')
         models3d.append({'id': mdl['id'], 'structures': sorted(expected), 'sizeMB': round(binf.stat().st_size / 1e6, 1),
