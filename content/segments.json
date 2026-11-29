@@ -1,0 +1,892 @@
+{
+ "source": {
+  "hu": "ISNCSCI 2019 (American Spinal Injury Association): kulcs-érzőpontok és kulcsizmok. A dermatómák határai forrásonként eltérnek.",
+  "sv": "ISNCSCI 2019 (American Spinal Injury Association): nyckelpunkter för sensibilitet och nyckelmuskler. Dermatomgränser skiljer sig mellan källor."
+ },
+ "segments": [
+  {
+   "id": "seg.c2",
+   "root": "C2",
+   "sensory": {
+    "view": "back",
+    "xy": [
+     90,
+     44
+    ],
+    "point": {
+     "hu": "Legalább 1 cm-rel a protuberantia occipitalis externától oldalra (vagy 3 cm-rel a fül mögött)",
+     "sv": "Minst 1 cm lateralt om protuberantia occipitalis externa (eller 3 cm bakom örat)"
+    },
+    "area": {
+     "hu": "Nyakszirt, a fejtető hátsó része",
+     "sv": "Nacken och bakhuvudet"
+    }
+   },
+   "myotome": {
+    "text": {
+     "hu": "Nyak hajlítása",
+     "sv": "Nackflexion"
+    },
+    "key": false,
+    "muscles": []
+   },
+   "reflexes": [],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "seg.c3",
+   "root": "C3",
+   "sensory": {
+    "view": "front",
+    "xy": [
+     84,
+     72
+    ],
+    "point": {
+     "hu": "Fossa supraclavicularis, a medioclavicularis vonalban, a kulcscsont mögött",
+     "sv": "Fossa supraclavicularis i medioklavikularlinjen, bakom nyckelbenet"
+    },
+    "area": {
+     "hu": "Nyak, kulcscsont feletti terület",
+     "sv": "Halsen, området ovanför nyckelbenet"
+    }
+   },
+   "myotome": {
+    "text": {
+     "hu": "Nyak oldalra hajlítása; a rekeszizom (C3–C5) beidegzése",
+     "sv": "Lateralflexion av nacken; diafragman (C3–C5)"
+    },
+    "key": false,
+    "muscles": [
+     "m.diaphragma"
+    ]
+   },
+   "reflexes": [],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "seg.c4",
+   "root": "C4",
+   "sensory": {
+    "view": "front",
+    "xy": [
+     66,
+     78
+    ],
+    "point": {
+     "hu": "Az articulatio acromioclavicularis felett",
+     "sv": "Över articulatio acromioclavicularis"
+    },
+    "area": {
+     "hu": "A váll teteje",
+     "sv": "Skulderns ovansida"
+    }
+   },
+   "myotome": {
+    "text": {
+     "hu": "Vállemelés (m. trapezius); rekeszizom",
+     "sv": "Skulderelevation (m. trapezius); diafragman"
+    },
+    "key": false,
+    "muscles": [
+     "m.trapezius",
+     "m.diaphragma"
+    ]
+   },
+   "reflexes": [],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "seg.c5",
+   "root": "C5",
+   "sensory": {
+    "view": "front",
+    "xy": [
+     48,
+     147
+    ],
+    "point": {
+     "hu": "A fossa cubiti lateralis (radialis) oldala, közvetlenül a könyökhajlat felett",
+     "sv": "Laterala (radiala) sidan av fossa cubiti, strax proximalt om armbågsvecket"
+    },
+    "area": {
+     "hu": "A felkar laterális oldala",
+     "sv": "Överarmens laterala sida"
+    }
+   },
+   "myotome": {
+    "text": {
+     "hu": "Könyökhajlítás (m. biceps brachii, m. brachialis)",
+     "sv": "Armbågsflexion (m. biceps brachii, m. brachialis)"
+    },
+    "key": true,
+    "muscles": [
+     "m.biceps-brachii",
+     "m.brachialis"
+    ]
+   },
+   "reflexes": [
+    "rx.bicipitalis"
+   ],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "seg.c6",
+   "root": "C6",
+   "sensory": {
+    "view": "back",
+    "xy": [
+     28,
+     257
+    ],
+    "point": {
+     "hu": "A hüvelykujj proximális ujjpercének háti felszíne",
+     "sv": "Dorsala sidan av tummens proximala falang"
+    },
+    "area": {
+     "hu": "Az alkar laterális oldala, hüvelykujj",
+     "sv": "Underarmens laterala sida och tummen"
+    }
+   },
+   "myotome": {
+    "text": {
+     "hu": "Csuklófeszítés (m. extensor carpi radialis longus et brevis)",
+     "sv": "Handledsextension (m. extensor carpi radialis longus et brevis)"
+    },
+    "key": true,
+    "muscles": [
+     "m.extensor-carpi-radialis-longus",
+     "m.extensor-carpi-radialis-brevis"
+    ]
+   },
+   "reflexes": [
+    "rx.brachioradialis",
+    "rx.bicipitalis"
+   ],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "seg.c7",
+   "root": "C7",
+   "sensory": {
+    "view": "back",
+    "xy": [
+     34,
+     284
+    ],
+    "point": {
+     "hu": "A középső ujj proximális ujjpercének háti felszíne",
+     "sv": "Dorsala sidan av långfingrets proximala falang"
+    },
+    "area": {
+     "hu": "A középső ujj, a kéz közepe",
+     "sv": "Långfingret och handens mitt"
+    }
+   },
+   "myotome": {
+    "text": {
+     "hu": "Könyökfeszítés (m. triceps brachii)",
+     "sv": "Armbågsextension (m. triceps brachii)"
+    },
+    "key": true,
+    "muscles": [
+     "m.triceps-brachii"
+    ]
+   },
+   "reflexes": [
+    "rx.tricipitalis"
+   ],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "seg.c8",
+   "root": "C8",
+   "sensory": {
+    "view": "back",
+    "xy": [
+     42,
+     276
+    ],
+    "point": {
+     "hu": "A kisujj proximális ujjpercének háti felszíne",
+     "sv": "Dorsala sidan av lillfingrets proximala falang"
+    },
+    "area": {
+     "hu": "A kisujj, a kéz és az alkar ulnaris széle",
+     "sv": "Lillfingret, handens och underarmens ulnara kant"
+    }
+   },
+   "myotome": {
+    "text": {
+     "hu": "A középső ujj távoli ujjpercének hajlítása (m. flexor digitorum profundus)",
+     "sv": "Flexion av långfingrets distala falang (m. flexor digitorum profundus)"
+    },
+    "key": true,
+    "muscles": [
+     "m.flexor-digitorum-profundus"
+    ]
+   },
+   "reflexes": [
+    "rx.flexorum-digitorum"
+   ],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "seg.t1",
+   "root": "T1",
+   "sensory": {
+    "view": "front",
+    "xy": [
+     56,
+     151
+    ],
+    "point": {
+     "hu": "A fossa cubiti medialis (ulnaris) oldala, az epicondylus medialis felett",
+     "sv": "Mediala (ulnara) sidan av fossa cubiti, proximalt om epicondylus medialis"
+    },
+    "area": {
+     "hu": "Az alkar és a felkar mediális oldala",
+     "sv": "Under- och överarmens mediala sida"
+    }
+   },
+   "myotome": {
+    "text": {
+     "hu": "A kisujj távolítása (m. abductor digiti minimi)",
+     "sv": "Abduktion av lillfingret (m. abductor digiti minimi)"
+    },
+    "key": true,
+    "muscles": [
+     "m.abductor-digiti-minimi-manus",
+     "m.interossei-dorsales-manus"
+    ]
+   },
+   "reflexes": [],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "seg.t2",
+   "root": "T2",
+   "sensory": {
+    "view": "front",
+    "xy": [
+     70,
+     98
+    ],
+    "point": {
+     "hu": "A hónalj csúcsa",
+     "sv": "Axillens topp"
+    },
+    "area": {
+     "hu": "A hónalj és a felkar mediális felső része",
+     "sv": "Axillen och överarmens mediala övre del"
+    }
+   },
+   "reflexes": [],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "seg.t3",
+   "root": "T3",
+   "sensory": {
+    "view": "front",
+    "xy": [
+     83,
+     102
+    ],
+    "point": {
+     "hu": "3. bordaköz, a medioclavicularis vonalban",
+     "sv": "3:e interkostalrummet, i medioklavikularlinjen"
+    },
+    "area": {
+     "hu": "Övszerű sáv a törzsön",
+     "sv": "Bältesformat band på bålen"
+    }
+   },
+   "reflexes": [],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "seg.t4",
+   "root": "T4",
+   "sensory": {
+    "view": "front",
+    "xy": [
+     83,
+     114
+    ],
+    "point": {
+     "hu": "4. bordaköz, a mellbimbó vonalában, a medioclavicularis vonalban",
+     "sv": "4:e interkostalrummet, i höjd med bröstvårtan, i medioklavikularlinjen"
+    },
+    "area": {
+     "hu": "A mellbimbó magassága",
+     "sv": "Bröstvårtans nivå"
+    }
+   },
+   "reflexes": [],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "seg.t5",
+   "root": "T5",
+   "sensory": {
+    "view": "front",
+    "xy": [
+     83,
+     125
+    ],
+    "point": {
+     "hu": "5. bordaköz (T4 és T6 között félúton), a medioclavicularis vonalban",
+     "sv": "5:e interkostalrummet (mitt emellan T4 och T6), i medioklavikularlinjen"
+    },
+    "area": {
+     "hu": "Övszerű sáv a törzsön",
+     "sv": "Bältesformat band på bålen"
+    }
+   },
+   "reflexes": [],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "seg.t6",
+   "root": "T6",
+   "sensory": {
+    "view": "front",
+    "xy": [
+     83,
+     136
+    ],
+    "point": {
+     "hu": "A processus xiphoideus magassága, a medioclavicularis vonalban",
+     "sv": "I höjd med processus xiphoideus, i medioklavikularlinjen"
+    },
+    "area": {
+     "hu": "A szegycsont alsó vége",
+     "sv": "Bröstbenets nedre ände"
+    }
+   },
+   "reflexes": [],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "seg.t7",
+   "root": "T7",
+   "sensory": {
+    "view": "front",
+    "xy": [
+     83,
+     146
+    ],
+    "point": {
+     "hu": "T6 és T8 között félúton, a medioclavicularis vonalban",
+     "sv": "Mitt emellan T6 och T8, i medioklavikularlinjen"
+    },
+    "area": {
+     "hu": "Övszerű sáv a törzsön",
+     "sv": "Bältesformat band på bålen"
+    }
+   },
+   "reflexes": [
+    "rx.abdominales"
+   ],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "seg.t8",
+   "root": "T8",
+   "sensory": {
+    "view": "front",
+    "xy": [
+     83,
+     156
+    ],
+    "point": {
+     "hu": "A processus xiphoideus és a köldök közötti távolság felénél, a medioclavicularis vonalban",
+     "sv": "Halvvägs mellan processus xiphoideus och naveln, i medioklavikularlinjen"
+    },
+    "area": {
+     "hu": "Övszerű sáv a törzsön",
+     "sv": "Bältesformat band på bålen"
+    }
+   },
+   "reflexes": [
+    "rx.abdominales"
+   ],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "seg.t9",
+   "root": "T9",
+   "sensory": {
+    "view": "front",
+    "xy": [
+     83,
+     166
+    ],
+    "point": {
+     "hu": "T8 és T10 között félúton, a medioclavicularis vonalban",
+     "sv": "Mitt emellan T8 och T10, i medioklavikularlinjen"
+    },
+    "area": {
+     "hu": "Övszerű sáv a törzsön",
+     "sv": "Bältesformat band på bålen"
+    }
+   },
+   "reflexes": [
+    "rx.abdominales"
+   ],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "seg.t10",
+   "root": "T10",
+   "sensory": {
+    "view": "front",
+    "xy": [
+     83,
+     176
+    ],
+    "point": {
+     "hu": "A köldök magassága, a medioclavicularis vonalban",
+     "sv": "I höjd med naveln, i medioklavikularlinjen"
+    },
+    "area": {
+     "hu": "A köldök magassága",
+     "sv": "Navelns nivå"
+    }
+   },
+   "reflexes": [
+    "rx.abdominales"
+   ],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "seg.t11",
+   "root": "T11",
+   "sensory": {
+    "view": "front",
+    "xy": [
+     83,
+     188
+    ],
+    "point": {
+     "hu": "T10 és T12 között félúton, a medioclavicularis vonalban",
+     "sv": "Mitt emellan T10 och T12, i medioklavikularlinjen"
+    },
+    "area": {
+     "hu": "Övszerű sáv a törzsön",
+     "sv": "Bältesformat band på bålen"
+    }
+   },
+   "reflexes": [
+    "rx.abdominales"
+   ],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "seg.t12",
+   "root": "T12",
+   "sensory": {
+    "view": "front",
+    "xy": [
+     86,
+     203
+    ],
+    "point": {
+     "hu": "A ligamentum inguinale középpontja",
+     "sv": "Mittpunkten av ligamentum inguinale"
+    },
+    "area": {
+     "hu": "A lágyék",
+     "sv": "Ljumsken"
+    }
+   },
+   "reflexes": [
+    "rx.abdominales"
+   ],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "seg.l1",
+   "root": "L1",
+   "sensory": {
+    "view": "front",
+    "xy": [
+     90,
+     214
+    ],
+    "point": {
+     "hu": "A T12 és L2 pont közötti távolság felénél (a comb elülső felső részén)",
+     "sv": "Halvvägs mellan T12- och L2-punkterna (lårets främre övre del)"
+    },
+    "area": {
+     "hu": "A lágyék és a comb felső, elülső része",
+     "sv": "Ljumsken och lårets övre främre del"
+    }
+   },
+   "reflexes": [
+    "rx.cremastericus"
+   ],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "seg.l2",
+   "root": "L2",
+   "sensory": {
+    "view": "front",
+    "xy": [
+     92,
+     262
+    ],
+    "point": {
+     "hu": "A comb elülső-mediális oldala, a ligamentum inguinale közepe és a condylus medialis femoris között félúton",
+     "sv": "Lårets främre mediala sida, mitt emellan ligamentum inguinales mittpunkt och condylus medialis femoris"
+    },
+    "area": {
+     "hu": "A comb elülső-mediális része",
+     "sv": "Lårets främre mediala del"
+    }
+   },
+   "myotome": {
+    "text": {
+     "hu": "Csípőhajlítás (m. iliopsoas)",
+     "sv": "Höftflexion (m. iliopsoas)"
+    },
+    "key": true,
+    "muscles": [
+     "m.psoas-major"
+    ]
+   },
+   "reflexes": [
+    "rx.adductorius"
+   ],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "seg.l3",
+   "root": "L3",
+   "sensory": {
+    "view": "front",
+    "xy": [
+     94,
+     316
+    ],
+    "point": {
+     "hu": "A condylus medialis femoris, közvetlenül a térd felett",
+     "sv": "Condylus medialis femoris, strax ovanför knät"
+    },
+    "area": {
+     "hu": "A comb alsó, mediális része és a térd",
+     "sv": "Lårets nedre mediala del och knät"
+    }
+   },
+   "myotome": {
+    "text": {
+     "hu": "Térdfeszítés (m. quadriceps femoris)",
+     "sv": "Knäextension (m. quadriceps femoris)"
+    },
+    "key": true,
+    "muscles": [
+     "m.rectus-femoris",
+     "m.vastus-lateralis",
+     "m.vastus-medialis",
+     "m.vastus-intermedius"
+    ]
+   },
+   "reflexes": [
+    "rx.patellaris",
+    "rx.adductorius"
+   ],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "seg.l4",
+   "root": "L4",
+   "sensory": {
+    "view": "front",
+    "xy": [
+     90,
+     408
+    ],
+    "point": {
+     "hu": "A malleolus medialis",
+     "sv": "Malleolus medialis"
+    },
+    "area": {
+     "hu": "A lábszár mediális oldala",
+     "sv": "Underbenets mediala sida"
+    }
+   },
+   "myotome": {
+    "text": {
+     "hu": "A boka dorsalflexiója (m. tibialis anterior)",
+     "sv": "Dorsalflexion i fotleden (m. tibialis anterior)"
+    },
+    "key": true,
+    "muscles": [
+     "m.tibialis-anterior"
+    ]
+   },
+   "reflexes": [
+    "rx.patellaris"
+   ],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "seg.l5",
+   "root": "L5",
+   "sensory": {
+    "view": "front",
+    "xy": [
+     79,
+     432
+    ],
+    "point": {
+     "hu": "A lábhát a 3. metatarsophalangealis ízület felett",
+     "sv": "Fotryggen över 3:e metatarsofalangealleden"
+    },
+    "area": {
+     "hu": "A lábszár laterális oldala és a lábhát",
+     "sv": "Underbenets laterala sida och fotryggen"
+    }
+   },
+   "myotome": {
+    "text": {
+     "hu": "A nagylábujj feszítése (m. extensor hallucis longus)",
+     "sv": "Extension av stortån (m. extensor hallucis longus)"
+    },
+    "key": true,
+    "muscles": [
+     "m.extensor-hallucis-longus"
+    ]
+   },
+   "reflexes": [],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "seg.s1",
+   "root": "S1",
+   "sensory": {
+    "view": "back",
+    "xy": [
+     73,
+     430
+    ],
+    "point": {
+     "hu": "A sarok laterális oldala (calcaneus)",
+     "sv": "Hälens laterala sida (calcaneus)"
+    },
+    "area": {
+     "hu": "A láb laterális széle, a talp és a sarok",
+     "sv": "Fotens laterala kant, fotsulan och hälen"
+    }
+   },
+   "myotome": {
+    "text": {
+     "hu": "A boka plantarflexiója (m. gastrocnemius, m. soleus)",
+     "sv": "Plantarflexion i fotleden (m. gastrocnemius, m. soleus)"
+    },
+    "key": true,
+    "muscles": [
+     "m.gastrocnemius",
+     "m.soleus"
+    ]
+   },
+   "reflexes": [
+    "rx.tendinis-calcanei",
+    "rx.plantaris"
+   ],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "seg.s2",
+   "root": "S2",
+   "sensory": {
+    "view": "back",
+    "xy": [
+     85,
+     322
+    ],
+    "point": {
+     "hu": "A fossa poplitea közepe",
+     "sv": "Mitten av fossa poplitea"
+    },
+    "area": {
+     "hu": "A comb és a lábszár hátsó felszíne",
+     "sv": "Lårets och underbenets baksida"
+    }
+   },
+   "reflexes": [
+    "rx.plantaris",
+    "rx.analis"
+   ],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "seg.s3",
+   "root": "S3",
+   "sensory": {
+    "view": "back",
+    "xy": [
+     86,
+     232
+    ],
+    "point": {
+     "hu": "A tuber ischiadicum vagy az infragluteális redő",
+     "sv": "Tuber ischiadicum eller infraglutealvecket"
+    },
+    "area": {
+     "hu": "A far alsó, mediális része",
+     "sv": "Sätets nedre mediala del"
+    }
+   },
+   "reflexes": [
+    "rx.analis"
+   ],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "seg.s45",
+   "root": "S4-5",
+   "sensory": {
+    "view": "back",
+    "xy": [
+     97,
+     222
+    ],
+    "point": {
+     "hu": "Perianális terület, kevesebb mint 1 cm-re a bőr-nyálkahártya határtól",
+     "sv": "Perianalt, mindre än 1 cm lateralt om övergången hud–slemhinna"
+    },
+    "area": {
+     "hu": "A gát és a végbélnyílás környéke („nyeregterület”)",
+     "sv": "Perineum och området runt anus (”ridbyxområdet”)"
+    }
+   },
+   "myotome": {
+    "text": {
+     "hu": "Akaratlagos analis sphincter-összehúzás",
+     "sv": "Viljemässig kontraktion av analsfinktern"
+    },
+    "key": false,
+    "muscles": []
+   },
+   "reflexes": [
+    "rx.analis"
+   ],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  }
+ ]
+}

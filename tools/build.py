@@ -22,7 +22,7 @@ CONTENT = ROOT / 'content'
 APP = ROOT / 'app'
 DIST = ROOT / 'dist'
 
-VIEWS = {'attekintes', 'szotar', 'modulok', 'vall', 'plexus', 'agyidegek', 'ki-utvonal', 'kviz', 'statisztika'}
+VIEWS = {'gyokterkep', 'attekintes', 'szotar', 'modulok', 'vall', 'plexus', 'agyidegek', 'ki-utvonal', 'kviz', 'statisztika'}
 # every module also has a page at 'modul-<module id>'
 REVIEW_STATUSES = {'draft', 'in-review', 'reviewed'}
 STRUCT_FIELDS = {
@@ -206,6 +206,32 @@ def validate():
         c.review(w, n.get('review'))
 
     cn_ids = {n['id'] for n in cranial}
+
+    # spinal roots: ISNCSCI key sensory points, key muscles, reflexes (the root map view)
+    segfile = load('segments.json')
+    segments = segfile.get('segments', [])
+    c.pair('segments', segfile.get('source'), 'source')
+    c.unique('segments', [s.get('id') for s in segments])
+    for s in segments:
+        w = f'segments/{s.get("id")}'
+        c.text(w, s.get('root'), 'root')
+        sen = s.get('sensory') or {}
+        if sen.get('view') not in ('front', 'back'):
+            c.err(w, '"sensory.view" must be "front" or "back"')
+        xy = sen.get('xy')
+        if not (isinstance(xy, list) and len(xy) == 2 and all(isinstance(v, (int, float)) for v in xy)):
+            c.err(w, '"sensory.xy" must be two numbers')
+        c.pair(w, sen.get('point'), 'sensory.point')
+        c.pair(w, sen.get('area'), 'sensory.area')
+        if 'myotome' in s:
+            c.pair(w, s['myotome'].get('text'), 'myotome.text')
+            for m in s['myotome'].get('muscles', []):
+                if m not in struct_ids or not m.startswith('m.'):
+                    c.err(w, f'myotome muscle "{m}" does not exist')
+        for x in s.get('reflexes', []):
+            if x not in struct_ids or not x.startswith('rx.'):
+                c.err(w, f'reflex "{x}" does not exist')
+        c.review(w, s.get('review'))
     c.unique('questions', [q.get('id') for q in questions])
     for q in questions:
         w = f'questions/{q.get("id")}'
@@ -354,12 +380,12 @@ def validate():
                          'sourceName': src.get('name'), 'sourceUrl': src.get('url'), 'license': src.get('license'),
                          'licenseUrl': src.get('licenseUrl'), 'attribution': src.get('attribution')})
 
-    bundle = {'terms': terms, 'structures': structures, 'cranialNerves': cranial, 'questions': questions,
+    bundle = {'terms': terms, 'structures': structures, 'cranialNerves': cranial, 'segments': segfile, 'questions': questions,
               'ki': ki, 'modules': modules, 'taxonomy': taxonomy, 'models3d': models3d}
-    counts = {'terms': len(terms), 'structures': len(structures), 'cranial nerves': len(cranial),
+    counts = {'terms': len(terms), 'structures': len(structures), 'cranial nerves': len(cranial), 'spinal roots': len(segments),
               'questions': len(questions), 'KI courses': len(ki.get('courses', [])), 'modules': len(modules),
               '3D-mapped structures': sum(len(m['structures']) for m in models3d)}
-    records = terms + structures + cranial + questions + modules
+    records = terms + structures + cranial + segments + questions + modules
     reviewed = sum(1 for r in records if (r.get('review') or {}).get('status') == 'reviewed')
     return c.errors, bundle, counts, (reviewed, len(records))
 

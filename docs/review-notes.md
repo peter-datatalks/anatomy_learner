@@ -160,3 +160,12 @@ When a record is checked, set its `review` to `{"status": "reviewed", "by": "<na
 - Integration ages: stepping ≈2 mo; rooting 3–4 mo; Moro 4–6 mo; palmar grasp 3–6 mo; ATNR 4–6 mo; Galant 3–6 mo; STNR appears 6–8, integrated 9–12 mo; plantar grasp 9–12 mo; Babinski ≈12 (–24) mo; Landau from 3–4 mo, fades 12–24 mo; parachute forward 6–9, sideways 6–8, backward 9–12 mo. Crossed extensor prominent until ≈1–2 mo.
 - Mechanisms: Jendrassik as mainly reduced presynaptic inhibition; clasp-knife via group II/III afferents rather than Golgi tendon organ; spasticity as loss of spinal inhibition rather than γ-hyperactivity.
 - Numbers: γ-motoneurons ≈30 %; Aγ 15–30 m/s; 2–12 intrafusal fibres per spindle; VOR latency ≈10 ms; stretch reflex 20–30 ms (arm), 30–40 ms (leg).
+
+## Gyökök térképe (content/segments.json)
+
+Based on the ISNCSCI 2019 key sensory points and key muscles. Please check:
+
+- C3 and C4 myotomes (neck lateral flexion, shoulder elevation, diaphragm) are not ISNCSCI key muscles; they are shown as plain myotomes.
+- Reflex ↔ root links are simplified: biceps C5 (+C6), brachioradialis C6, triceps C7, finger flexor C8, patellar L3–L4, adductor L2–L3, Achilles and plantar S1 (+S2), abdominal T7–T12, cremasteric L1, anal S2–S4-5.
+- Body-map positions are schematic; C6–C8 sit on the dorsal fingers in the back view, as ISNCSCI tests the dorsal proximal phalanges.
+- The lesion finder's scoring (sensation 2, key muscle 2, reflex 1 point) and its cord rule (at least 4 consecutive caudal points, ≥80 % affected) are teaching heuristics, not a clinical algorithm.

@@ -41,6 +41,7 @@ content/             the learning content — the source of truth
   terms.json         trilingual dictionary
   structures.json    muscles, joints and nerves (datasheets)
   cranial-nerves.json
+  segments.json      spinal roots C2–S4-5: ISNCSCI key sensory points, key muscles, reflexes (root map)
   modules.json       modules: body region, order, lessons, grouped datasheets
   questions.json     quiz questions with explanations
   ki-programme.json  KI 1FY26 courses, credits and topics
@@ -60,6 +61,12 @@ Five sections, the same on desktop (sidebar) and phone (tab bar): **Kezdőlap** 
 Module pages open on a compact datasheet list with tabs for lessons and quiz. Every datasheet has its own
 address, `#a-<id>` (e.g. `#a-m.deltoideus`), with a breadcrumb and previous/next. The search box finds
 datasheets, modules, cranial nerves and dictionary terms in Hungarian, Swedish and Latin.
+
+**Gyökök térképe** (`#gyokterkep`, Idegrendszer) is an interactive body map of the spinal roots built on the
+ISNCSCI (ASIA) standard: the 28 key sensory points front and back, the 10 key muscles (lit up in 3D) and the
+tendon reflexes. It has three modes: *explore* a root, a *lesion finder* (mark reduced sensation, weak key muscles
+and reduced reflexes per side; it ranks the roots and recognises a spinal-cord pattern with its sensory level),
+and *practice* (name the root from a short case).
 
 ## Content rules
 

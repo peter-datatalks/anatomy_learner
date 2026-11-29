@@ -507,3 +507,69 @@ body.v3d-open .tabbar{display:none}
 .rx-steps li.n3 .rx-i,.rx-steps li.n4 .rx-i{background:var(--muscle)}
 .rx-steps p{font-size:.95rem}
 .rx-resp{border-left:4px solid var(--muscle)}
+
+/* ---------- Root map (dermatomes / myotomes / reflexes) ---------- */
+.wrap:has(.rm-grid){max-width:1280px}
+.rm-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:16px;align-items:start;margin-top:12px}
+.rm-map{position:sticky;top:12px}
+.rm-svg{width:100%;height:auto;max-height:78vh;display:block;margin:0 auto}
+.rm-body ellipse,.rm-body path{fill:#f3efe9;stroke:#bdb5a8;stroke-width:1.2;stroke-linejoin:round}
+.rm-body .rm-line{fill:none;stroke:#cfc7ba;stroke-width:1}
+.rm-cap{font-size:12px;fill:var(--ink-3);font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.rm-side{font-size:11px;fill:var(--ink-3);font-weight:700}
+.rm-pt{cursor:pointer;--pc:var(--ink-3)}
+.rm-pt.nerve{--pc:var(--nerve)}.rm-pt.joint{--pc:var(--joint)}.rm-pt.muscle{--pc:var(--muscle)}.rm-pt.bone{--pc:var(--bone)}
+.rm-pt circle{fill:var(--surface);stroke:var(--pc);stroke-width:1.6}
+.rm-pt text{font-size:8.5px;fill:var(--ink-3);opacity:0;transition:opacity .15s;pointer-events:none}
+.rm-svg:hover .rm-pt text,.rm-pt:focus text{opacity:.85}
+.rm-pt:hover circle,.rm-pt:focus circle{fill:var(--pc)}
+.rm-pt:focus{outline:none}
+.rm-pt.on circle{fill:var(--pc)}
+.rm-pt.on text{opacity:1;fill:var(--ink);font-weight:700}
+.rm-pt .rm-halo{fill:var(--pc)!important;opacity:.18;stroke:none!important;animation:rmPulse 1.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.rm-pt.bad circle{fill:var(--bad);stroke:var(--bad)}
+.rm-pt.bad .rm-halo{fill:var(--bad)!important}
+@keyframes rmPulse{50%{opacity:.32;transform:scale(1.25)}}
+@media (prefers-reduced-motion:reduce){.rm-pt .rm-halo{animation:none}}
+.rm-strip{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:12px}
+.rm-grp{--gc:var(--ink-3)}.rm-grp.nerve{--gc:var(--nerve)}.rm-grp.joint{--gc:var(--joint)}.rm-grp.muscle{--gc:var(--muscle)}.rm-grp.bone{--gc:var(--bone)}
+.rm-grp .eyebrow{color:var(--gc)}
+.rm-roots{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+.rm-roots button{min-width:40px;padding:5px 7px;border:1px solid var(--line);background:var(--surface);border-radius:7px;font-size:.86rem;font-weight:600;font-variant-numeric:tabular-nums}
+.rm-roots button:hover{border-color:var(--gc)}
+.rm-roots button[aria-pressed="true"]{background:var(--gc);border-color:var(--gc);color:#fff}
+.rm-roots button.ok{background:var(--good);border-color:var(--good);color:#fff}
+.rm-roots button.no{background:var(--bad);border-color:var(--bad);color:#fff}
+.rm-card{--gc:var(--ink-3);display:flex;flex-direction:column;gap:12px}
+.rm-card.nerve,.rm-badge.nerve{--gc:var(--nerve)}.rm-card.joint,.rm-badge.joint{--gc:var(--joint)}.rm-card.muscle,.rm-badge.muscle{--gc:var(--muscle)}.rm-card.bone,.rm-badge.bone{--gc:var(--bone)}
+.rm-badge{display:inline-grid;place-items:center;min-width:54px;height:54px;padding:0 8px;border-radius:12px;background:var(--gc,var(--accent));color:#fff;font-weight:800;font-size:1.35rem;font-variant-numeric:tabular-nums}
+.rm-badge.sm{min-width:34px;height:26px;font-size:.85rem;border-radius:7px}
+.rm-dl{display:grid;grid-template-columns:1fr;gap:4px;margin:0}
+.rm-dl dt{font-size:.74rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);margin-top:8px}
+.rm-dl dd{margin:0}
+.rm-chips{gap:6px;margin-top:6px;flex-wrap:wrap}
+.rm-chip{text-decoration:none}
+#rm3d{margin-top:16px}
+#rm3d .v3d{min-height:min(380px,50vh)}
+.rm-togs{display:grid;grid-template-columns:1fr;gap:4px;margin-top:6px}
+.rm-togrow{display:flex;align-items:center;gap:6px;font-size:.92rem}
+.rm-tog{width:30px;height:28px;border:1px solid var(--line);background:var(--surface);border-radius:6px;font-weight:700;font-size:.8rem;flex:none}
+.rm-tog[aria-pressed="true"]{background:var(--bad);border-color:var(--bad);color:#fff}
+.rm-result{border-top:1px solid var(--line);padding-top:12px;display:flex;flex-direction:column;gap:8px}
+.rm-result ol{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
+.rm-result li.top{font-weight:600}
+.rm-cord{background:var(--bad-soft);border-radius:8px;padding:8px 10px}
+.linkish{background:none;border:0;color:var(--accent);padding:0;text-decoration:underline;font-size:.88rem}
+.rm-case{background:var(--surface-2);border-radius:var(--r);padding:12px 14px;display:flex;flex-direction:column;gap:6px}
+.rm-case ul{margin:0;padding-left:20px}
+.rm-fb{padding:8px 12px;border-radius:8px;font-weight:700}
+.rm-fb.good{background:var(--good-soft);color:var(--good)}.rm-fb.bad{background:var(--bad-soft);color:var(--bad)}
+.tool-tag{background:var(--nerve-soft);color:var(--nerve)}
+@media (max-width:1000px){.rm-grid{grid-template-columns:1fr}.rm-map{position:static}.rm-svg{max-height:none}}
+.rm-band{fill:var(--joint);opacity:.22;stroke:none!important}
+.tool-link{display:flex;align-items:center;gap:12px;padding:10px 14px;margin-bottom:12px;border:1px solid var(--line);border-left:4px solid var(--nerve);border-radius:var(--r);background:var(--surface);color:inherit;text-decoration:none}
+.tool-link:hover{border-color:var(--nerve)}
+.tool-link>span:nth-child(2){display:flex;flex-direction:column;flex:1}
+.tool-link-ic{width:34px;height:34px;display:grid;place-items:center;border-radius:8px;background:var(--nerve-soft);color:var(--nerve);flex:none}
+.tool-link-ic svg{width:22px;height:22px}
+.rm-pt circle.rm-hit{fill:transparent!important;stroke:none!important}

@@ -56,6 +56,16 @@ class ContentChecks(unittest.TestCase):
             d['terms.json']['terms'][0]['review'] = {'status': 'reviewed', 'by': None, 'date': None}
         self.assertTrue(any('review.by' in e for e in run_with(m)))
 
+    def test_segment_with_unknown_reflex_fails(self):
+        def m(d):
+            d['segments.json']['segments'][4]['reflexes'] = ['rx.does-not-exist']
+        self.assertTrue(any('reflex "rx.does-not-exist"' in e for e in run_with(m)), run_with(m))
+
+    def test_segment_needs_swedish_key_point(self):
+        def m(d):
+            d['segments.json']['segments'][0]['sensory']['point']['sv'] = ''
+        self.assertTrue(any('segments/' in e and 'Swedish' in e for e in run_with(m)))
+
     def test_duplicate_ids_fail(self):
         def m(d):
             t = d['terms.json']['terms']
