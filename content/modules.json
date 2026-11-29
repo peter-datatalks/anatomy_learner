@@ -1574,6 +1574,182 @@
       }
     },
     {
+      "id": "reflexek",
+      "region": "nervous",
+      "order": 6,
+      "title": {
+        "hu": "Reflexek és motoros kontroll",
+        "sv": "Reflexer och motorisk kontroll"
+      },
+      "latin": "reflexus et moderatio motoria",
+      "termName": {
+        "hu": "reflex",
+        "sv": "reflex",
+        "la": "reflexus"
+      },
+      "kiCourses": [
+        "1FY053",
+        "1FY056"
+      ],
+      "lessons": {
+        "basic": {
+          "hu": "<p>A reflex gyors, akaratunktól független, mindig hasonló válasz egy ingerre. Ha a reflexkalapáccsal a térdkalács alatti ínra (<span class=\"la\">ligamentum patellae</span>) ütünk, a lábszár előrelendül – ez a térdreflex (<span class=\"la\">reflexus patellaris</span>). A válasz azért ilyen gyors, mert nem kell „megkérdezni” az agyat: a gerincvelő (<span class=\"la\">medulla spinalis</span>) maga kapcsol.</p><ul><li><b>A reflexív (<span class=\"la\">arcus reflexus</span>) öt része:</b> receptor (érzékelő) → érzőideg (afferens) → központ (gerincvelő vagy agytörzs) → mozgatóideg (efferens) → végrehajtó szerv (izom vagy mirigy).</li><li><b>Nyújtási reflex:</b> az izomban lévő izomorsó (<span class=\"la\">fusus neuromuscularis</span>) jelzi, ha az izmot hirtelen megnyújtják, és az izom reflexesen összehúzódik. Ezt vizsgáljuk a karon és a lábon a kalapáccsal.</li><li><b>Védekező reflexek:</b> ha forró tárgyhoz érünk vagy szögbe lépünk, a végtagot visszarántjuk, miközben a másik láb megtart minket.</li><li><b>Agytörzsi reflexek:</b> a pupilla fényre szűkül, a szem pislog, ha valami a szaruhártyához (<span class=\"la\">cornea</span>) ér, a garat (<span class=\"la\">pharynx</span>) megérintésére öklendezünk.</li><li><b>Csecsemőreflexek:</b> az újszülött megmarkolja az ujjat, a fej hátraesésére kitárja a karját (Moro-reflex). Ezek az idegrendszer érésével néhány hónap alatt eltűnnek, helyettük egyensúlyi és védekező reakciók jelennek meg.</li></ul><p>A reflexek mellett az akaratlagos mozgást a nagyagykéreg (<span class=\"la\">cortex cerebri</span>) tervezi és indítja, a bazális ganglionok (<span class=\"la\">nuclei basales</span>) segítenek kiválasztani a megfelelő mozgást, a kisagy (<span class=\"la\">cerebellum</span>) pedig pontossá és simává teszi. Az új mozgást gyakorlással tanuljuk meg: eleinte sok figyelem kell hozzá, később automatikussá válik.</p><p>A gyógytornász azért vizsgálja a reflexeket, mert megmutatják, hol sérült az idegrendszer: a túl gyenge reflex inkább a gerincvelőn kívüli (ideggyök, ideg), a túl erős reflex inkább az agyi vagy gerincvelői pályák sérülésére utal.</p>",
+          "sv": "<p>En reflex är ett snabbt, ofrivilligt och alltid likartat svar på ett stimulus. Om man slår med reflexhammaren på senan nedanför knäskålen (<span class=\"la\">ligamentum patellae</span>) sparkar underbenet fram – det är knäreflexen (<span class=\"la\">reflexus patellaris</span>). Svaret är så snabbt eftersom hjärnan inte behöver ”tillfrågas”: ryggmärgen (<span class=\"la\">medulla spinalis</span>) kopplar om själv.</p><ul><li><b>Reflexbågens (<span class=\"la\">arcus reflexus</span>) fem delar:</b> receptor (sinnescell) → sensorisk nerv (afferent) → centrum (ryggmärg eller hjärnstam) → motorisk nerv (efferent) → effektor (muskel eller körtel).</li><li><b>Sträckreflex:</b> muskelspolen (<span class=\"la\">fusus neuromuscularis</span>) i muskeln signalerar när muskeln plötsligt sträcks, och muskeln drar reflexmässigt ihop sig. Detta testas på armar och ben med reflexhammaren.</li><li><b>Skyddsreflexer:</b> om man rör vid något hett eller kliver på en spik dras extremiteten undan, medan det andra benet bär kroppen.</li><li><b>Hjärnstamsreflexer:</b> pupillen dras ihop i ljus, ögat blinkar när något nuddar hornhinnan (<span class=\"la\">cornea</span>), och man kväljs när svalget (<span class=\"la\">pharynx</span>) berörs.</li><li><b>Spädbarnsreflexer:</b> den nyfödda griper om ett finger och slår ut armarna när huvudet faller bakåt (Mororeflexen). De försvinner under några månader när nervsystemet mognar, och ersätts av balans- och skyddsreaktioner.</li></ul><p>Utöver reflexerna planeras och startas viljemässiga rörelser av storhjärnsbarken (<span class=\"la\">cortex cerebri</span>), de basala ganglierna (<span class=\"la\">nuclei basales</span>) hjälper till att välja rätt rörelse och lillhjärnan (<span class=\"la\">cerebellum</span>) gör den exakt och mjuk. Nya rörelser lär vi oss genom övning: först krävs mycket uppmärksamhet, senare blir rörelsen automatisk.</p><p>Fysioterapeuten undersöker reflexer eftersom de visar var nervsystemet är skadat: en för svag reflex talar oftare för en skada utanför ryggmärgen (nervrot, nerv), en för stark reflex för skada på banorna i hjärnan eller ryggmärgen.</p>"
+        },
+        "university": {
+          "hu": "<p><b>A reflexív</b> (<span class=\"la\">arcus reflexus</span>): receptor → afferens neuron (sejtteste a gerincvelői dúcban – <span class=\"la\">ganglion spinale</span> – vagy agyidegdúcban) → központ (egy vagy több szinapszis) → efferens neuron (α-motoneuron az elülső szarvban – <span class=\"la\">cornu anterius</span> –, vagy vegetatív neuron) → effektor. A reflexek mindig a leszálló pályák befolyása alatt állnak.</p><ul><li><b>Monoszinaptikus</b> reflex: egyetlen szinapszis az afferens és az efferens neuron között – csak a nyújtási (miotatikus) reflex (<span class=\"la\">reflexus myotaticus</span>), pl. biceps, triceps, patella, Achilles. <b>Poliszinaptikus</b> reflex: egy vagy több interneuron, több szegmentumra terjed, a válasz erőssége és kiterjedése az ingertől függ (felületes, elhárító reflexek).</li><li><b>Izomorsó és γ-rendszer:</b> az izomorsó (<span class=\"la\">fusus neuromuscularis</span>) párhuzamos az izomrostokkal, a hosszt és a nyújtás sebességét méri (Ia: dinamikus és statikus, II: statikus). A γ-motoneuronok az intrafusalis rostokat feszítik; az α–γ koaktiváció miatt az orsó összehúzódás közben is érzékeny marad.</li><li><b>Golgi-féle ínorsó</b> (<span class=\"la\">organum tendineum</span>): sorosan kapcsolt erőérzékelő; az Ib-afferens diszinaptikusan gátolja a saját izmot (autogén gátlás, fordított miotatikus reflex), és folyamatosan finomhangolja az erőt.</li><li><b>Reciprok gátlás:</b> az Ia-afferens egy Ia-gátló interneuronon át gátolja az antagonistát. Visszatérő (Renshaw-) és preszinaptikus gátlás teszi a reflexeket feladatfüggővé.</li><li><b>Flexor-elhárító és keresztezett extensor reflex</b> (<span class=\"la\">reflexus flexorius</span>, <span class=\"la\">reflexus extensorius cruciatus</span>): fájdalmas ingerre az azonos oldali hajlítók serkentődnek, a feszítők gátlódnak, az ellenoldalon fordítva – a testsúly a másik lábra kerül.</li></ul><p><b>Szegmentumok</b> (a vizsgálandó minimum): bicepsz C5–C6, brachioradialis C5–C6, tricepsz C7, ujjhajlító C8, hasbőrreflexek T7–T12, cremaster L1–L2, adduktor L2–L4, patella L3–L4, Achilles S1, talpreflex S1–S2, anális S2–S4.</p><ul><li><b>Felső motoneuron-sérülés</b> (<span class=\"la\">neuron motorium superius</span>): hyperreflexia, kiterjedt reflexzóna, clonus, Babinski-jel (<span class=\"la\">signum Babinski</span>), Hoffmann-jel, kieső hasbőrreflexek, sebességfüggő tónusfokozódás (spaszticitás), mintázatos gyengeség; akut szakban (spinális sokk) átmenetileg petyhüdt bénulás és areflexia.</li><li><b>Alsó motoneuron-sérülés</b> (<span class=\"la\">neuron motorium inferius</span>): hypo- vagy areflexia, petyhüdt bénulás (hypotonia), kifejezett sorvadás, fasciculatio, a gyengeség gyök- vagy ideg szerinti eloszlású.</li></ul><p><b>Primitív reflexek és testtartási reakciók:</b> az agytörzs és a gerincvelő által szervezett újszülöttkori reflexek a kéreg érésével gátlás alá kerülnek (integrálódnak): automatikus járás kb. 2 hó, keresőreflex 3–4 hó, Moro, ATNR (<span class=\"la\">reflexus tonicus cervicalis asymmetricus</span>) és tenyéri fogóreflex kb. 4–6 hó, Galant 3–6 hó, STNR 9–12 hó, talpi fogóreflex 9–12 hó, Babinski-jel kb. 12 hó. Közben felegyenesítő és egyensúlyi reakciók jelennek meg: Landau (3–4 hónaptól), ejtőernyő-reakció előre 6–9 hónaptól – ez egész életen át megmarad.</p><p><b>Motoros kontroll:</b> a motoros egységek (<span class=\"la\">unitas motoria</span>) a Henneman-féle méretelv szerint toborzódnak (kicsi, lassú egységek először). A ritmikus mozgások (járás) alapmintázatát gerincvelői központi mintázatgenerátorok adják, amelyeket az agytörzs indít, a kisagy és a kéreg pontosít. A mozgás <b>előrecsatolással</b> (előre programozott, pl. anticipációs testtartási igazítás) és <b>visszacsatolással</b> (érzőinformáció alapján) szabályozott. A kéreg tervez és végrehajt, a bazális ganglionok (<span class=\"la\">nuclei basales</span>) kiválasztanak, indítanak és skáláznak, a kisagy (<span class=\"la\">cerebellum</span>) összevet, korrigál és tanul. A motoros tanulás szakaszai Fitts és Posner szerint: kognitív → asszociatív → autonóm.</p>",
+          "sv": "<p><b>Reflexbågen</b> (<span class=\"la\">arcus reflexus</span>): receptor → afferent neuron (cellkropp i spinalgangliet – <span class=\"la\">ganglion spinale</span> – eller i ett kranialnervsganglion) → centrum (en eller flera synapser) → efferent neuron (α-motorneuron i framhornet – <span class=\"la\">cornu anterius</span> – eller autonomt neuron) → effektor. Reflexerna står alltid under inflytande av nedåtgående banor.</p><ul><li><b>Monosynaptisk</b> reflex: en enda synaps mellan afferent och efferent neuron – endast sträckreflexen (<span class=\"la\">reflexus myotaticus</span>), t.ex. biceps, triceps, patellar, akilles. <b>Polysynaptisk</b> reflex: ett eller flera interneuron, sprids över flera segment, svarets styrka och utbredning beror på stimulit (ytliga reflexer, undandragningsreflexer).</li><li><b>Muskelspole och γ-system:</b> muskelspolen (<span class=\"la\">fusus neuromuscularis</span>) ligger parallellt med muskelfibrerna och mäter längd och sträckningshastighet (Ia: dynamisk och statisk, II: statisk). γ-motorneuronen spänner de intrafusala fibrerna; tack vare α–γ-koaktivering förblir spolen känslig även under kontraktion.</li><li><b>Golgis senorgan</b> (<span class=\"la\">organum tendineum</span>): seriekopplad kraftsensor; Ib-afferensen hämmar disynaptiskt den egna muskeln (autogen hämning, omvänd sträckreflex) och finjusterar kraften kontinuerligt.</li><li><b>Reciprok hämning:</b> Ia-afferensen hämmar antagonisten via en Ia-hämmande interneuron. Rekurrent (Renshaw-) och presynaptisk hämning gör reflexerna uppgiftsberoende.</li><li><b>Flexorreflex och korsad extensorreflex</b> (<span class=\"la\">reflexus flexorius</span>, <span class=\"la\">reflexus extensorius cruciatus</span>): vid smärtstimulus exciteras ipsilaterala flexorer och hämmas extensorer, på motsatta sidan tvärtom – kroppsvikten förs över till det andra benet.</li></ul><p><b>Segment</b> (minimum att kunna): biceps C5–C6, brachioradialis C5–C6, triceps C7, fingerflexor C8, bukhudsreflexer T7–T12, kremaster L1–L2, adduktor L2–L4, patellar L3–L4, akilles S1, plantarreflex S1–S2, anal S2–S4.</p><ul><li><b>Övre motorneuronskada</b> (<span class=\"la\">neuron motorium superius</span>): hyperreflexi, utvidgad reflexzon, klonus, Babinskis tecken (<span class=\"la\">signum Babinski</span>), Hoffmanns tecken, utsläckta bukhudsreflexer, hastighetsberoende tonusökning (spasticitet), mönstermässig svaghet; i akut skede (spinal chock) övergående slapp förlamning och areflexi.</li><li><b>Nedre motorneuronskada</b> (<span class=\"la\">neuron motorium inferius</span>): hypo- eller areflexi, slapp förlamning (hypotoni), uttalad atrofi, fascikulationer, svaghet med rot- eller nervutbredning.</li></ul><p><b>Primitiva reflexer och posturala reaktioner:</b> nyföddas reflexer, organiserade av hjärnstam och ryggmärg, hämmas (integreras) när cortex mognar: automatisk gång ca 2 mån, sökreflex 3–4 mån, Moro, ATNR (<span class=\"la\">reflexus tonicus cervicalis asymmetricus</span>) och palmar gripreflex ca 4–6 mån, Galant 3–6 mån, STNR 9–12 mån, plantar gripreflex 9–12 mån, Babinskis tecken ca 12 mån. Samtidigt utvecklas uppräta och balansreaktioner: Landau (från 3–4 mån), skyddsreaktion (fallskärmsreaktion) framåt från 6–9 mån – den kvarstår hela livet.</p><p><b>Motorisk kontroll:</b> motoriska enheter (<span class=\"la\">unitas motoria</span>) rekryteras enligt Hennemans storleksprincip (små, långsamma enheter först). Grundmönstret för rytmiska rörelser (gång) skapas av spinala centrala mönstergeneratorer, som startas från hjärnstammen och finjusteras av lillhjärnan och cortex. Rörelsen styrs med <b>framkoppling</b> (förprogrammerad, t.ex. förberedande posturala justeringar) och <b>återkoppling</b> (utifrån sensorisk information). Cortex planerar och verkställer, de basala ganglierna (<span class=\"la\">nuclei basales</span>) väljer, startar och skalar, lillhjärnan (<span class=\"la\">cerebellum</span>) jämför, korrigerar och lär. Den motoriska inlärningens stadier enligt Fitts och Posner: kognitivt → associativt → autonomt.</p>"
+        },
+        "clinical": {
+          "hu": "<p><b>Hogyan vizsgálja a gyógytornász a reflexeket?</b> Ellazult beteg, szimmetrikus testhelyzet, az izom enyhe nyújtásban; a kalapácsot a csuklóból, lazán ejtjük az ínra. Mindig a két oldalt hasonlítjuk össze, és a reflexet az izomerővel, az érzéssel (dermatoma) és a tónussal együtt értelmezzük.</p><ul><li><b>Fokozatok</b> (0–4+): 0 = nem váltható ki; 1+ = gyenge, esetleg csak erősítéssel; 2+ = normális; 3+ = élénk, a normálisnál erősebb (lehet még normális); 4+ = kórosan fokozott, clonusszal. A kétoldali 1+ vagy 3+ önmagában gyakran normális változat; az <b>aszimmetria</b> és a kísérő jelek a döntők.</li><li><b>Jendrassik-műfogás:</b> ha a reflex nem váltható ki, a beteg a kalapácsütés pillanatában összekulcsolt kezét erősen széthúzza (karreflexeknél fogait összeszorítja vagy a combját nyomja). Csak erősítéssel kiváltható reflex = 1+, nem 0.</li><li><b>Gyöki minta</b> (pl. derék- vagy nyakfájás kisugárzással): csökkent reflex + az adott myotoma gyengesége + dermatoma szerinti érzészavar. Hiányzó Achilles-reflex és gyenge talpi hajlítás → S1; gyenge térdreflex és térdnyújtás → L4; gyenge tricepsz-reflex → C7; gyenge bicepsz-/brachioradialis-reflex → C6 (C5).</li><li><b>Felső motoneuron-minta:</b> élénk reflexek, kiterjedt reflexzóna, tartós clonus, Babinski- és Hoffmann-jel, sebességfüggő tónusfokozódás (Modified Ashworth Scale). Nyakfájós betegnél kézügyetlenséggel, járászavarral → nyaki myelopathia gyanúja; orvoshoz irányítás.</li><li><b>Polyneuropathia:</b> kétoldali, disztálisan kezdődő reflexcsökkenés (először az Achilles-reflex), harisnyaszerű érzészavar.</li><li><b>Vörös zászlók – azonnali orvosi ellátás:</b> új, gyorsan romló gyengeség; nyeregérzéskiesés, vizelet- vagy székletzavar, kieső anális reflex (cauda equina-szindróma); új, egyoldali tág, fénymerev pupilla fejsérülés után; akut szédülés normális fejimpulzus-teszttel és egyéb központi jelekkel (lehetséges agytörzsi vagy kisagyi stroke).</li></ul><p><b>Csecsemők és kisgyermekek:</b> a primitív reflexeket a korhoz viszonyítva értékeljük. Kóros a hiányzó vagy aszimmetrikus reflex (pl. aszimmetrikus Moro → plexus brachialis-sérülés vagy a kulcscsont – <span class=\"la\">clavicula</span> – törése), a „kötelező” reflex (a gyermek nem tud kilépni belőle), a várt integrációs kor után is fennmaradó reflex (pl. 6 hónaposan is erős ATNR), valamint a védekező reakciók késése. A fennmaradó primitív reflexek akadályozzák a forgást, a középvonali kézhasználatot, az ülést és a mászást – cerebralis paresis (<span class=\"la\">paralysis cerebralis infantilis</span>) gyanújánál korai beutalás és pozicionálás szükséges.</p><p><b>Mozgáskontroll a gyakorlatban:</b> a tónusvizsgálatnál elkülönítjük a spaszticitást (sebességfüggő, felső motoneuron) a rigiditástól (nem sebességfüggő, bazális ganglionok) és a kisagyi hypotoniától. A terápiát a motoros tanulás szakaszához igazítjuk: kezdetben egyszerű utasítás és gyakori visszajelzés, később ritkább visszajelzés, változatos, feladatspecifikus gyakorlás és kettős feladatok.</p><p class=\"note\">Oktatási célú összefoglaló; nem helyettesíti a szakmai irányelveket és az egyéni klinikai döntést.</p>",
+          "sv": "<p><b>Hur undersöker fysioterapeuten reflexer?</b> Avslappnad patient, symmetrisk ställning, muskeln i lätt sträckning; hammaren släpps löst från handleden mot senan. Jämför alltid sidorna och tolka reflexen tillsammans med muskelstyrka, känsel (dermatom) och tonus.</p><ul><li><b>Gradering</b> (0–4+): 0 = ej utlösbar; 1+ = svag, eventuellt bara med förstärkning; 2+ = normal; 3+ = livlig, starkare än normalt (kan fortfarande vara normal); 4+ = patologiskt stegrad, med klonus. Bilateral 1+ eller 3+ är ofta en normalvariant; <b>asymmetri</b> och åtföljande tecken är avgörande.</li><li><b>Jendrassiks manöver:</b> om reflexen inte kan utlösas drar patienten isär sina hopkrokade händer kraftigt i samma ögonblick som slaget ges (för armreflexer biter patienten ihop eller trycker mot låret). En reflex som bara kan utlösas med förstärkning = 1+, inte 0.</li><li><b>Rotmönster</b> (t.ex. rygg- eller nacksmärta med utstrålning): nedsatt reflex + svaghet i aktuellt myotom + känselstörning enligt dermatom. Utsläckt akillesreflex och svag plantarflexion → S1; svag patellarreflex och knäextension → L4; svag tricepsreflex → C7; svag biceps-/brachioradialisreflex → C6 (C5).</li><li><b>Övre motorneuronmönster:</b> livliga reflexer, utvidgad reflexzon, ihållande klonus, Babinskis och Hoffmanns tecken, hastighetsberoende tonusökning (Modified Ashworth Scale). Hos nackpatient med klumpiga händer och gångstörning → misstanke om cervikal myelopati; remiss till läkare.</li><li><b>Polyneuropati:</b> bilateral, distalt börjande reflexnedsättning (först akillesreflexen), strumpformad känselstörning.</li><li><b>Röda flaggor – omedelbar läkarbedömning:</b> ny, snabbt progredierande svaghet; ridbyxanestesi, blås- eller tarmstörning, utsläckt analreflex (cauda equina-syndrom); ny ensidigt vid, ljusstel pupill efter skallskada; akut yrsel med normalt huvudimpulstest och andra centrala tecken (möjlig stroke i hjärnstam eller lillhjärna).</li></ul><p><b>Spädbarn och småbarn:</b> primitiva reflexer bedöms i förhållande till åldern. Patologiskt är en saknad eller asymmetrisk reflex (t.ex. asymmetrisk Moro → plexus brachialis-skada eller fraktur på nyckelbenet – <span class=\"la\">clavicula</span>), en ”obligatorisk” reflex (barnet kan inte bryta mönstret), en reflex som kvarstår efter förväntad ålder (t.ex. stark ATNR vid 6 månader) samt försenade skyddsreaktioner. Kvarstående primitiva reflexer hindrar rullning, användning av händerna i mittlinjen, sittande och krypning – vid misstänkt cerebral pares (<span class=\"la\">paralysis cerebralis infantilis</span>) behövs tidig remiss och positionering.</p><p><b>Motorisk kontroll i praktiken:</b> vid tonusbedömning skiljer man spasticitet (hastighetsberoende, övre motorneuron) från rigiditet (inte hastighetsberoende, basala ganglier) och cerebellär hypotoni. Terapin anpassas till inlärningsstadiet: först enkel instruktion och frekvent återkoppling, senare glesare återkoppling, varierad uppgiftsspecifik övning och dubbeluppgifter.</p><p class=\"note\">Sammanfattning för utbildningssyfte; ersätter inte professionella riktlinjer eller individuell klinisk bedömning.</p>"
+        }
+      },
+      "structureGroups": [
+        {
+          "title": {
+            "hu": "Mély ínreflexek",
+            "sv": "Djupa senreflexer"
+          },
+          "structures": [
+            "rx.bicipitalis",
+            "rx.brachioradialis",
+            "rx.tricipitalis",
+            "rx.flexorum-digitorum",
+            "rx.patellaris",
+            "rx.tendinis-calcanei",
+            "rx.adductorius",
+            "rx.mandibularis"
+          ]
+        },
+        {
+          "title": {
+            "hu": "Felületes reflexek",
+            "sv": "Ytliga reflexer"
+          },
+          "structures": [
+            "rx.abdominales",
+            "rx.cremastericus",
+            "rx.plantaris",
+            "rx.analis"
+          ]
+        },
+        {
+          "title": {
+            "hu": "Kóros reflexek",
+            "sv": "Patologiska reflexer"
+          },
+          "structures": [
+            "rx.babinski",
+            "rx.hoffmann",
+            "rx.clonus-pedis",
+            "rx.chaddock"
+          ]
+        },
+        {
+          "title": {
+            "hu": "Agytörzsi és vegetatív reflexek",
+            "sv": "Hjärnstamsreflexer och autonoma reflexer"
+          },
+          "structures": [
+            "rx.pupillaris",
+            "rx.cornealis",
+            "rx.pharyngeus",
+            "rx.vestibulo-ocularis"
+          ]
+        },
+        {
+          "title": {
+            "hu": "Gerincvelői poliszinaptikus reflexek",
+            "sv": "Polysynaptiska spinala reflexer"
+          },
+          "structures": [
+            "rx.flexorius",
+            "rx.extensorius-cruciatus",
+            "rx.myotaticus-inversus"
+          ]
+        },
+        {
+          "title": {
+            "hu": "Primitív reflexek és testtartási reakciók",
+            "sv": "Primitiva reflexer och posturala reaktioner"
+          },
+          "structures": [
+            "rx.moro",
+            "rx.prensionis-palmaris",
+            "rx.prensionis-plantaris",
+            "rx.tonicus-cervicalis-asymmetricus",
+            "rx.tonicus-cervicalis-symmetricus",
+            "rx.quaerendi",
+            "rx.gressus-automaticus",
+            "rx.galant",
+            "rx.landau",
+            "rx.reactio-protectiva"
+          ]
+        },
+        {
+          "title": {
+            "hu": "Motoros kontroll",
+            "sv": "Motorisk kontroll"
+          },
+          "structures": [
+            "ph.systema-fusimotorium",
+            "ph.inhibitio-spinalis",
+            "ph.principium-magnitudinis",
+            "ph.generator-motorius-centralis",
+            "ph.moderatio-motoria",
+            "ph.doctrina-motoria"
+          ]
+        }
+      ],
+      "structures": [
+        "rx.bicipitalis",
+        "rx.brachioradialis",
+        "rx.tricipitalis",
+        "rx.flexorum-digitorum",
+        "rx.patellaris",
+        "rx.tendinis-calcanei",
+        "rx.adductorius",
+        "rx.mandibularis",
+        "rx.abdominales",
+        "rx.cremastericus",
+        "rx.plantaris",
+        "rx.analis",
+        "rx.babinski",
+        "rx.hoffmann",
+        "rx.clonus-pedis",
+        "rx.chaddock",
+        "rx.pupillaris",
+        "rx.cornealis",
+        "rx.pharyngeus",
+        "rx.vestibulo-ocularis",
+        "rx.flexorius",
+        "rx.extensorius-cruciatus",
+        "rx.myotaticus-inversus",
+        "rx.moro",
+        "rx.prensionis-palmaris",
+        "rx.prensionis-plantaris",
+        "rx.tonicus-cervicalis-asymmetricus",
+        "rx.tonicus-cervicalis-symmetricus",
+        "rx.quaerendi",
+        "rx.gressus-automaticus",
+        "rx.galant",
+        "rx.landau",
+        "rx.reactio-protectiva",
+        "ph.systema-fusimotorium",
+        "ph.inhibitio-spinalis",
+        "ph.principium-magnitudinis",
+        "ph.generator-motorius-centralis",
+        "ph.moderatio-motoria",
+        "ph.doctrina-motoria"
+      ],
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
       "id": "orto-felso-gerinc",
       "region": "orthopaedics",
       "order": 1,

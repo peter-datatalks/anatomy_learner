@@ -49,9 +49,13 @@ STRUCT_FIELDS = {
     # exercise (links to the muscles it works via "targets")
     'exercise': {'required': ['startPosition', 'execution', 'purpose'],
                  'optional': ['dosage', 'progression', 'regression', 'commonErrors', 'precautions']},
+    # reflex (links to its effector muscles via "targets"; drawn as a reflex arc)
+    'reflex': {'required': ['receptor', 'afferent', 'center', 'efferent', 'effector', 'response'],
+               'optional': ['segment', 'examination', 'grading', 'normalAge', 'lesion', 'clinicalRelevance']},
 }
 ID_PREFIX = {'muscle': 'm.', 'joint': 'art.', 'nerve': 'n.', 'brain': 'br.', 'pathway': 'tr.', 'topic': 'ph.',
-             'condition': 'dx.', 'exercise': 'ex.'}
+             'condition': 'dx.', 'exercise': 'ex.', 'reflex': 'rx.'}
+REFLEX_CLASSES = {'deep-tendon', 'superficial', 'pathological', 'primitive', 'postural', 'autonomic', 'brainstem', 'polysynaptic'}
 EXERCISE_TYPES = {'strengthening', 'stretching', 'mobility', 'motor-control', 'functional', 'pediatric'}
 CN_FIELDS = ['nuclei', 'brainstemOrigin', 'skullExit', 'function', 'innervates', 'examination', 'lesion']
 MODALITIES = {'sensory', 'motor', 'motor+parasympathetic', 'mixed'}
@@ -118,7 +122,7 @@ def validate():
     taxonomy = load('taxonomy.json')
 
     labels = taxonomy.get('fieldLabels', {})
-    for t in ('brain', 'pathway', 'topic', 'condition', 'exercise'):
+    for t in ('brain', 'pathway', 'topic', 'condition', 'exercise', 'reflex'):
         for f in STRUCT_FIELDS[t]['required'] + STRUCT_FIELDS[t]['optional']:
             if f not in labels.get(t, {}):
                 c.err('taxonomy.fieldLabels', f'missing label for {t}.{f}')
@@ -176,6 +180,12 @@ def validate():
             for t in targets:
                 if t not in struct_ids:
                     c.err(w, f'target "{t}" is not a structure')
+        if s['type'] == 'reflex':
+            if s.get('reflexClass') not in REFLEX_CLASSES:
+                c.err(w, f'reflexClass must be one of {sorted(REFLEX_CLASSES)}')
+            for t in s.get('targets', []):
+                if t not in struct_ids or not t.startswith('m.'):
+                    c.err(w, f'target "{t}" is not a muscle')
         if s['type'] == 'joint':
             for i, r in enumerate(s.get('rom', [])):
                 c.pair(w, r.get('movement'), f'rom[{i}].movement')

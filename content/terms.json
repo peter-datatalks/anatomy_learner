@@ -8826,6 +8826,748 @@
         "by": null,
         "date": null
       }
+    },
+    {
+      "id": "t.reflexus-bicipitalis",
+      "category": "nervous",
+      "name": {
+        "hu": "bicepsz-reflex (kétfejű karizom ínreflexe)",
+        "sv": "bicepsreflex",
+        "la": "reflexus bicipitalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.reflexus-brachioradialis",
+      "category": "nervous",
+      "name": {
+        "hu": "brachioradialis-reflex (radius-periostreflex)",
+        "sv": "brachioradialisreflex",
+        "la": "reflexus brachioradialis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.reflexus-tricipitalis",
+      "category": "nervous",
+      "name": {
+        "hu": "tricepsz-reflex (háromfejű karizom ínreflexe)",
+        "sv": "tricepsreflex",
+        "la": "reflexus tricipitalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.reflexus-flexorum-digitorum",
+      "category": "nervous",
+      "name": {
+        "hu": "ujjhajlító reflex",
+        "sv": "fingerflexorreflex",
+        "la": "reflexus flexorum digitorum"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.reflexus-patellaris",
+      "category": "nervous",
+      "name": {
+        "hu": "térdreflex (patellareflex)",
+        "sv": "patellarreflex (knäreflex)",
+        "la": "reflexus patellaris"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.reflexus-tendinis-calcanei",
+      "category": "nervous",
+      "name": {
+        "hu": "Achilles-reflex",
+        "sv": "akillesreflex",
+        "la": "reflexus tendinis calcanei"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.reflexus-adductorius",
+      "category": "nervous",
+      "name": {
+        "hu": "adduktor-reflex (combközelítő reflex)",
+        "sv": "adduktorreflex",
+        "la": "reflexus adductorius"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.reflexus-mandibularis",
+      "category": "nervous",
+      "name": {
+        "hu": "masszeter-reflex (állkapocsreflex)",
+        "sv": "masseterreflex (käkreflex)",
+        "la": "reflexus mandibularis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.reflexus-abdominales",
+      "category": "nervous",
+      "name": {
+        "hu": "hasbőrreflexek",
+        "sv": "bukhudsreflexer",
+        "la": "reflexus abdominales"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.reflexus-cremastericus",
+      "category": "nervous",
+      "name": {
+        "hu": "cremaster-reflex (here-felemelő reflex)",
+        "sv": "kremasterreflex",
+        "la": "reflexus cremastericus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.reflexus-plantaris",
+      "category": "nervous",
+      "name": {
+        "hu": "talpreflex (normál, hajlító talpi válasz)",
+        "sv": "plantarreflex (normal, flexor plantarsvar)",
+        "la": "reflexus plantaris"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.reflexus-analis",
+      "category": "nervous",
+      "name": {
+        "hu": "anális reflex (végbélnyílás-reflex)",
+        "sv": "analreflex",
+        "la": "reflexus analis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.signum-hoffmann",
+      "category": "nervous",
+      "name": {
+        "hu": "Hoffmann-jel",
+        "sv": "Hoffmanns tecken",
+        "la": "signum Hoffmann"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.clonus-pedis",
+      "category": "nervous",
+      "name": {
+        "hu": "bokaclonus (lábclonus)",
+        "sv": "fotklonus",
+        "la": "clonus pedis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.signum-chaddock",
+      "category": "nervous",
+      "name": {
+        "hu": "Chaddock-jel",
+        "sv": "Chaddocks tecken",
+        "la": "signum Chaddock"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.reflexus-pupillaris",
+      "category": "nervous",
+      "name": {
+        "hu": "pupilla-fényreflex",
+        "sv": "pupillreflex (ljusreflex)",
+        "la": "reflexus pupillaris"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.reflexus-cornealis",
+      "category": "nervous",
+      "name": {
+        "hu": "cornea-reflex (szaruhártya-reflex)",
+        "sv": "kornealreflex",
+        "la": "reflexus cornealis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.reflexus-pharyngeus",
+      "category": "nervous",
+      "name": {
+        "hu": "garatreflex (öklendezési reflex)",
+        "sv": "kväljningsreflex (svalgreflex)",
+        "la": "reflexus pharyngeus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.reflexus-vestibulo-ocularis",
+      "category": "nervous",
+      "name": {
+        "hu": "vestibulo-ocularis reflex (VOR)",
+        "sv": "vestibulookulär reflex (VOR)",
+        "la": "reflexus vestibulo-ocularis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.reflexus-flexorius",
+      "category": "nervous",
+      "name": {
+        "hu": "flexor-elhárító reflex",
+        "sv": "flexorreflex (undandragningsreflex)",
+        "la": "reflexus flexorius"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.reflexus-extensorius-cruciatus",
+      "category": "nervous",
+      "name": {
+        "hu": "keresztezett extensor (feszítő) reflex",
+        "sv": "korsad extensorreflex",
+        "la": "reflexus extensorius cruciatus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.reflexus-myotaticus-inversus",
+      "category": "nervous",
+      "name": {
+        "hu": "fordított miotatikus reflex",
+        "sv": "omvänd sträckreflex",
+        "la": "reflexus myotaticus inversus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.reflexus-moro",
+      "category": "nervous",
+      "name": {
+        "hu": "Moro-reflex",
+        "sv": "Mororeflex",
+        "la": "reflexus Moro"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.reflexus-prensionis-palmaris",
+      "category": "nervous",
+      "name": {
+        "hu": "tenyéri fogóreflex",
+        "sv": "palmar gripreflex",
+        "la": "reflexus prensionis palmaris"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.reflexus-prensionis-plantaris",
+      "category": "nervous",
+      "name": {
+        "hu": "talpi fogóreflex",
+        "sv": "plantar gripreflex",
+        "la": "reflexus prensionis plantaris"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.reflexus-tonicus-cervicalis-symmetricus",
+      "category": "nervous",
+      "name": {
+        "hu": "szimmetrikus tónusos nyaki reflex (STNR)",
+        "sv": "symmetrisk tonisk nackreflex (STNR)",
+        "la": "reflexus tonicus cervicalis symmetricus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.reflexus-quaerendi",
+      "category": "nervous",
+      "name": {
+        "hu": "keresőreflex",
+        "sv": "sökreflex",
+        "la": "reflexus quaerendi"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.gressus-automaticus",
+      "category": "nervous",
+      "name": {
+        "hu": "automatikus járás (lépegető reflex)",
+        "sv": "gångreflex (automatisk gång)",
+        "la": "gressus automaticus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.reflexus-galant",
+      "category": "nervous",
+      "name": {
+        "hu": "Galant-reflex (törzsbehajlító reflex)",
+        "sv": "Galantreflex",
+        "la": "reflexus Galant"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.reactio-landau",
+      "category": "nervous",
+      "name": {
+        "hu": "Landau-reakció",
+        "sv": "Landaureaktion",
+        "la": "reactio Landau"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.reactio-protectiva",
+      "category": "nervous",
+      "name": {
+        "hu": "ejtőernyő-reakció",
+        "sv": "skyddsreaktion (fallskärmsreaktion)",
+        "la": "reactio protectiva"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.systema-fusimotorium",
+      "category": "physiology",
+      "name": {
+        "hu": "fuzimotoros (γ-) rendszer",
+        "sv": "fusimotoriska (γ-)systemet",
+        "la": "systema fusimotorium"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.inhibitio-spinalis",
+      "category": "physiology",
+      "name": {
+        "hu": "gerincvelői gátlás",
+        "sv": "spinal hämning",
+        "la": "inhibitio spinalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.principium-magnitudinis",
+      "category": "physiology",
+      "name": {
+        "hu": "méretelv (Henneman-elv)",
+        "sv": "storleksprincipen (Hennemans princip)",
+        "la": "principium magnitudinis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.generator-motorius-centralis",
+      "category": "physiology",
+      "name": {
+        "hu": "központi mintázatgenerátor",
+        "sv": "central mönstergenerator",
+        "la": "generator motorius centralis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.moderatio-motoria",
+      "category": "physiology",
+      "name": {
+        "hu": "motoros kontroll",
+        "sv": "motorisk kontroll",
+        "la": "moderatio motoria"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.doctrina-motoria",
+      "category": "physiology",
+      "name": {
+        "hu": "motoros tanulás",
+        "sv": "motorisk inlärning",
+        "la": "doctrina motoria"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.reflexus",
+      "category": "nervous",
+      "name": {
+        "hu": "reflex",
+        "sv": "reflex",
+        "la": "reflexus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.arcus-reflexus",
+      "category": "nervous",
+      "name": {
+        "hu": "reflexív",
+        "sv": "reflexbåge",
+        "la": "arcus reflexus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.neuron-motorium-gamma",
+      "category": "nervous",
+      "name": {
+        "hu": "γ-motoneuron",
+        "sv": "γ-motorneuron",
+        "la": "neuron motorium gamma"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.neuron-motorium-alpha",
+      "category": "nervous",
+      "name": {
+        "hu": "α-motoneuron",
+        "sv": "α-motorneuron",
+        "la": "neuron motorium alpha"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.inhibitio-reciproca",
+      "category": "physiology",
+      "name": {
+        "hu": "reciprok gátlás",
+        "sv": "reciprok hämning",
+        "la": "inhibitio reciproca"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.inhibitio-autogenica",
+      "category": "physiology",
+      "name": {
+        "hu": "autogén gátlás",
+        "sv": "autogen hämning",
+        "la": "inhibitio autogenica"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.cellula-renshaw",
+      "category": "nervous",
+      "name": {
+        "hu": "Renshaw-sejt",
+        "sv": "Renshawcell",
+        "la": "cellula Renshaw"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.hyperreflexia",
+      "category": "nervous",
+      "name": {
+        "hu": "fokozott reflexek (hyperreflexia)",
+        "sv": "hyperreflexi",
+        "la": "hyperreflexia"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.areflexia",
+      "category": "nervous",
+      "name": {
+        "hu": "reflexhiány (areflexia)",
+        "sv": "areflexi",
+        "la": "areflexia"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.spasticitas",
+      "category": "nervous",
+      "name": {
+        "hu": "spaszticitás",
+        "sv": "spasticitet",
+        "la": "spasticitas"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.rigiditas",
+      "category": "nervous",
+      "name": {
+        "hu": "rigor (merevség)",
+        "sv": "rigiditet",
+        "la": "rigiditas"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.paralysis-flaccida",
+      "category": "nervous",
+      "name": {
+        "hu": "petyhüdt bénulás",
+        "sv": "slapp förlamning",
+        "la": "paralysis flaccida"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.fasciculatio",
+      "category": "nervous",
+      "name": {
+        "hu": "fasciculatio (izomrángás)",
+        "sv": "fascikulation",
+        "la": "fasciculatio"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.clonus",
+      "category": "nervous",
+      "name": {
+        "hu": "clonus",
+        "sv": "klonus",
+        "la": "clonus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.reactiones-posturales",
+      "category": "nervous",
+      "name": {
+        "hu": "testtartási reakciók",
+        "sv": "posturala reaktioner",
+        "la": "reactiones posturales"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.adaptatio-posturalis-anticipatoria",
+      "category": "physiology",
+      "name": {
+        "hu": "anticipációs testtartási igazítás",
+        "sv": "förberedande postural justering",
+        "la": "adaptatio posturalis anticipatoria"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
     }
   ]
 }

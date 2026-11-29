@@ -155,10 +155,10 @@ export async function mountViewer(el, { modelId = 'upper-limb', structure = null
   ro.observe(canvasWrap);
 
   const api = {
-    highlight(structureId) {
+    highlight(structureId, keepView = false) {
       current = partsOf(structureId).length ? structureId : null;
       apply();
-      frame(partsOf(current), true);
+      if (!keepView) frame(partsOf(current), true);
       render();
     },
     setLayer(kind, visible) { layers[kind] = visible; apply(); },

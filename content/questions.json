@@ -31038,6 +31038,2669 @@
         "by": null,
         "date": null
       }
+    },
+    {
+      "id": "rx1",
+      "topic": "reflexek",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy betegnél derékfájás kisugárzik a lábszár hátsó oldalán a talp laterális széléig. Az Achilles-reflex (reflexus tendinis calcanei) kiesett, és nem tud ismételten lábujjhegyre állni a beteg lábán. Melyik ideggyök érintett a legvalószínűbben?",
+        "sv": "En patient har ländryggssmärta som strålar ut längs underbenets baksida till fotens laterala kant. Akillesreflexen (reflexus tendinis calcanei) är utsläckt och patienten kan inte upprepat stå på tå på det drabbade benet. Vilken nervrot är troligast påverkad?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "L4",
+            "sv": "L4"
+          },
+          "whyWrong": {
+            "hu": "Az L4 gyök a térdreflexet (reflexus patellaris) és a térdnyújtást adja, érzése a lábszár mediális oldalán van.",
+            "sv": "Roten L4 står för patellarreflexen (reflexus patellaris) och knäextension; dess känsel finns på underbenets mediala sida."
+          }
+        },
+        {
+          "text": {
+            "hu": "L5",
+            "sv": "L5"
+          },
+          "whyWrong": {
+            "hu": "Az L5 gyöknek nincs megbízható standard ínreflexe; tünete a nagylábujj-feszítés és a dorsalflexio gyengesége, érzészavar a lábháton.",
+            "sv": "Roten L5 saknar en tillförlitlig standardsenreflex; den ger svaghet i stortåextension och dorsalflexion och känselstörning på fotryggen."
+          }
+        },
+        {
+          "text": {
+            "hu": "S1",
+            "sv": "S1"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "S3",
+            "sv": "S3"
+          },
+          "whyWrong": {
+            "hu": "Az S3 gyök nem ad Achilles-reflexet és nem felel a talpi hajlításért; a nyeregtájék és a záróizmok működésében vesz részt.",
+            "sv": "Roten S3 ger ingen akillesreflex och ansvarar inte för plantarflexion; den deltar i ridbyxområdets och sfinktrarnas funktion."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "Az Achilles-reflex az S1 gyök reflexe: a m. triceps surae a n. tibialison át S1 (S1–S2) beidegzést kap. Az S1 radiculopathiát leggyakrabban L5–S1 discushernia okozza; a reflexkiesés, a talpi hajlítás gyengesége és a lábfej laterális szélének érzészavara együtt adja a gyöki mintát.",
+        "sv": "Akillesreflexen är reflexen för roten S1: m. triceps surae innerveras via n. tibialis från S1 (S1–S2). S1-radikulopati orsakas oftast av diskbråck L5–S1; reflexbortfall, svag plantarflexion och känselstörning längs fotens laterala kant ger tillsammans rotmönstret."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "rx.tendinis-calcanei"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx2",
+      "topic": "reflexek",
+      "type": "mc",
+      "prompt": {
+        "hu": "Ülő helyzetben vizsgált betegnél a jobb oldali térdreflex (reflexus patellaris) gyenge, a jobb térdnyújtás gyengült, és a lábszár mediális oldalán zsibbadást jelez. Melyik gyök érintett?",
+        "sv": "Hos en sittande patient är högra patellarreflexen (reflexus patellaris) svag, knäextensionen på höger sida är försvagad och patienten anger domningar på underbenets mediala sida. Vilken rot är påverkad?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "L2",
+            "sv": "L2"
+          },
+          "whyWrong": {
+            "hu": "Az L2 főleg csípőhajlítás és a comb elülső-felső bőrének érzése; a térdreflexben csak kis részben vesz részt.",
+            "sv": "L2 står främst för höftflexion och känsel på lårets övre framsida; den deltar bara i liten grad i patellarreflexen."
+          }
+        },
+        {
+          "text": {
+            "hu": "L4",
+            "sv": "L4"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "L5",
+            "sv": "L5"
+          },
+          "whyWrong": {
+            "hu": "Az L5 kiesés a nagylábujj-feszítést és a lábhát érzését érinti, a térdreflexet nem.",
+            "sv": "Bortfall av L5 påverkar stortåextension och känsel på fotryggen, inte patellarreflexen."
+          }
+        },
+        {
+          "text": {
+            "hu": "S1",
+            "sv": "S1"
+          },
+          "whyWrong": {
+            "hu": "Az S1 az Achilles-reflexet és a talpi hajlítást érinti.",
+            "sv": "S1 påverkar akillesreflexen och plantarflexionen."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "A térdreflex szegmentuma L3–L4 (L2–L4), afferense és efferense a n. femoralis. Az L4 gyök érzési területe a lábszár mediális oldala a belső bokáig, ezért a három lelet együtt L4 radiculopathiára utal (pl. L3–L4 vagy foraminalis L4–L5 discushernia).",
+        "sv": "Patellarreflexens segment är L3–L4 (L2–L4), afferent och efferent går i n. femoralis. Rotens L4 känselområde är underbenets mediala sida ned till inre fotknölen, så de tre fynden tillsammans talar för L4-radikulopati (t.ex. diskbråck L3–L4 eller foraminalt L4–L5)."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "rx.patellaris"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx3",
+      "topic": "reflexek",
+      "type": "mc",
+      "prompt": {
+        "hu": "Nyakfájós betegnél a tricepsz-reflex (reflexus tricipitalis) bal oldalon csökkent, a könyöknyújtás gyenge, a középső ujj zsibbad. Melyik gyök érintett?",
+        "sv": "En nackpatient har nedsatt tricepsreflex (reflexus tricipitalis) på vänster sida, svag armbågsextension och domningar i långfingret. Vilken rot är påverkad?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "C5",
+            "sv": "C5"
+          },
+          "whyWrong": {
+            "hu": "A C5 a vállabdukciót és a bicepsz-reflex egy részét adja; érzése a váll laterális oldalán van.",
+            "sv": "C5 står för axelabduktion och en del av bicepsreflexen; känseln finns på axelns laterala sida."
+          }
+        },
+        {
+          "text": {
+            "hu": "C6",
+            "sv": "C6"
+          },
+          "whyWrong": {
+            "hu": "A C6 a bicepsz- és brachioradialis-reflexet adja, érzése a hüvelykujjon van.",
+            "sv": "C6 står för biceps- och brachioradialisreflexen; känseln finns på tummen."
+          }
+        },
+        {
+          "text": {
+            "hu": "C8",
+            "sv": "C8"
+          },
+          "whyWrong": {
+            "hu": "A C8 az ujjhajlítókat és a kisujj érzését adja, a tricepsz-reflexben csak kis részben vesz részt.",
+            "sv": "C8 står för fingerböjarna och känseln i lillfingret och deltar bara i liten grad i tricepsreflexen."
+          }
+        },
+        {
+          "text": {
+            "hu": "C7",
+            "sv": "C7"
+          },
+          "whyWrong": null
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "hu": "A tricepsz-reflex fő szegmentuma C7, a reflex a n. radialison fut. A C7 gyök a könyöknyújtásért (m. triceps brachii) és a középső ujj érzéséért felel. A C6–C7 discushernia a leggyakoribb nyaki gyöki kórkép.",
+        "sv": "Tricepsreflexens huvudsegment är C7, och reflexen går i n. radialis. Roten C7 ansvarar för armbågsextension (m. triceps brachii) och känsel i långfingret. Diskbråck C6–C7 är det vanligaste cervikala rottillståndet."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "rx.tricipitalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx4",
+      "topic": "reflexek",
+      "type": "match",
+      "prompt": {
+        "hu": "Párosítsd a reflexet a szegmentumával és az idegével!",
+        "sv": "Para ihop reflexen med dess segment och nerv!"
+      },
+      "rows": [
+        [
+          "bicepsz-reflex / bicepsreflex",
+          "C5–C6",
+          "n. musculocutaneus"
+        ],
+        [
+          "tricepsz-reflex / tricepsreflex",
+          "C7",
+          "n. radialis"
+        ],
+        [
+          "térdreflex / patellarreflex",
+          "L3–L4",
+          "n. femoralis"
+        ],
+        [
+          "Achilles-reflex / akillesreflex",
+          "S1",
+          "n. tibialis"
+        ],
+        [
+          "adduktor-reflex / adduktorreflex",
+          "L2–L4",
+          "n. obturatorius"
+        ]
+      ],
+      "heads": {
+        "hu": [
+          "REFLEX",
+          "SZEGMENTUM",
+          "IDEG"
+        ],
+        "sv": [
+          "REFLEX",
+          "SEGMENT",
+          "NERV"
+        ]
+      },
+      "explanation": {
+        "hu": "Az ínreflexek a nyújtott izom saját idegén futnak, mind az afferens (Ia), mind az efferens (α) szár. A szegmentumokat a myotoma- és dermatoma-vizsgálattal együtt használjuk a gyöki szint meghatározására.",
+        "sv": "Senreflexerna går i den sträckta muskelns egen nerv, både den afferenta (Ia) och den efferenta (α) delen. Segmenten används tillsammans med myotom- och dermatomundersökning för att bestämma rotnivån."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": null
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx5",
+      "topic": "reflexek",
+      "type": "order",
+      "prompt": {
+        "hu": "Állítsd sorrendbe a térdreflex (reflexus patellaris) reflexívének elemeit!",
+        "sv": "Ordna delarna i patellarreflexens (reflexus patellaris) reflexbåge!"
+      },
+      "items": [
+        {
+          "hu": "Izomorsó (fusus neuromuscularis) a m. quadriceps femorisban",
+          "sv": "Muskelspole (fusus neuromuscularis) i m. quadriceps femoris"
+        },
+        {
+          "hu": "Ia-afferens rost a n. femoralisban",
+          "sv": "Ia-afferent fiber i n. femoralis"
+        },
+        {
+          "hu": "Monoszinaptikus kapcsolat a gerincvelőben (medulla spinalis) L3–L4",
+          "sv": "Monosynaptisk koppling i ryggmärgen (medulla spinalis) L3–L4"
+        },
+        {
+          "hu": "α-motoneuron az elülső szarvban (cornu anterius) és axonja a n. femoralisban",
+          "sv": "α-motorneuron i framhornet (cornu anterius) och dess axon i n. femoralis"
+        },
+        {
+          "hu": "A m. quadriceps femoris összehúzódása – térdnyújtás",
+          "sv": "Kontraktion av m. quadriceps femoris – knäextension"
+        }
+      ],
+      "explanation": {
+        "hu": "Minden reflexív öt elemből áll: receptor, afferens, központ, efferens, effektor. A nyújtási reflexnél a központ egyetlen szinapszis; az afferens sejtteste a gerincvelői dúcban (ganglion spinale) van. Bármelyik elem sérülése csökkenti vagy megszünteti a reflexet.",
+        "sv": "Varje reflexbåge består av fem delar: receptor, afferent, centrum, efferent, effektor. Vid sträckreflexen är centrum en enda synaps; den afferenta cellkroppen ligger i spinalgangliet (ganglion spinale). Skada på vilken del som helst minskar eller släcker reflexen."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "rx.patellaris"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx6",
+      "topic": "reflexek",
+      "type": "mc",
+      "prompt": {
+        "hu": "A reflexek 0–4+ skáláján mit jelent a 4+ fokozat?",
+        "sv": "Vad betyder graden 4+ på reflexskalan 0–4+?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Normális, átlagos reflex",
+            "sv": "Normal, genomsnittlig reflex"
+          },
+          "whyWrong": {
+            "hu": "A normális reflex 2+.",
+            "sv": "En normal reflex är 2+."
+          }
+        },
+        {
+          "text": {
+            "hu": "Élénk reflex, amely még normális lehet",
+            "sv": "Livlig reflex som fortfarande kan vara normal"
+          },
+          "whyWrong": {
+            "hu": "Ez a 3+ fokozat; kétoldali 3+ gyakran normális változat.",
+            "sv": "Det är grad 3+; bilateral 3+ är ofta en normalvariant."
+          }
+        },
+        {
+          "text": {
+            "hu": "Kórosan fokozott reflex clonusszal",
+            "sv": "Patologiskt stegrad reflex med klonus"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Csak Jendrassik-műfogással kiváltható reflex",
+            "sv": "Reflex som bara kan utlösas med Jendrassiks manöver"
+          },
+          "whyWrong": {
+            "hu": "Az erősítéssel kiváltható gyenge reflex 1+.",
+            "sv": "En svag reflex som kan utlösas med förstärkning är 1+."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "A klasszikus skála: 0 – nincs, 1+ – gyenge, 2+ – normális, 3+ – élénk, 4+ – kórosan fokozott, clonusszal. A 4+ felső motoneuron-sérülésre utal, különösen aszimmetria vagy Babinski-jel mellett.",
+        "sv": "Den klassiska skalan: 0 – saknas, 1+ – svag, 2+ – normal, 3+ – livlig, 4+ – patologiskt stegrad med klonus. 4+ talar för övre motorneuronskada, särskilt vid asymmetri eller Babinskis tecken."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "rx.clonus-pedis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx7",
+      "topic": "reflexek",
+      "type": "tf",
+      "prompt": {
+        "hu": "Egy egészséges 75 éves embernél a kétoldalt gyenge (1+), csak Jendrassik-műfogással kiváltható Achilles-reflex (reflexus tendinis calcanei) önmagában normális lelet lehet.",
+        "sv": "Hos en frisk 75-åring kan en bilateralt svag (1+) akillesreflex (reflexus tendinis calcanei), som bara kan utlösas med Jendrassiks manöver, i sig vara ett normalt fynd."
+      },
+      "answer": true,
+      "explanation": {
+        "hu": "Igaz. Az életkorral az Achilles-reflex gyakran gyengül vagy csak erősítéssel váltható ki. Kóros jelentősége akkor van, ha aszimmetrikus, ha érzészavar, gyengeség vagy egyéb neuropathiás jel kíséri.",
+        "sv": "Sant. Med åldern blir akillesreflexen ofta svagare eller kan bara utlösas med förstärkning. Den blir betydelsefull om den är asymmetrisk eller åtföljs av känselstörning, svaghet eller andra neuropatiska tecken."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "rx.tendinis-calcanei"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx8",
+      "topic": "reflexek",
+      "type": "mc",
+      "prompt": {
+        "hu": "Mi a Jendrassik-műfogás lényege?",
+        "sv": "Vad går Jendrassiks manöver ut på?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "A vizsgált végtag izmainak erős akaratlagos összehúzása a kalapácsütés alatt",
+            "sv": "Kraftig viljemässig kontraktion av den undersökta extremitetens muskler under slaget"
+          },
+          "whyWrong": {
+            "hu": "A vizsgált izom akaratlagos megfeszítése elfedi a reflexet; a műfogás távoli izmokat használ.",
+            "sv": "Viljemässig spänning i den undersökta muskeln döljer reflexen; manövern använder avlägsna muskler."
+          }
+        },
+        {
+          "text": {
+            "hu": "Távoli izmok (pl. összekulcsolt kezek széthúzása) izometriás összehúzása az ütés pillanatában, ami felerősíti a reflexet",
+            "sv": "Isometrisk kontraktion av avlägsna muskler (t.ex. att dra isär hopkrokade händer) i slagögonblicket, vilket förstärker reflexen"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "A clonus megszüntetése a lábfej gyors talpi hajlításával",
+            "sv": "Att häva klonus genom snabb plantarflexion av foten"
+          },
+          "whyWrong": {
+            "hu": "Ez nem a Jendrassik-műfogás; a clonus a nyújtás megszüntetésével áll le.",
+            "sv": "Detta är inte Jendrassiks manöver; klonus upphör när sträckningen släpps."
+          }
+        },
+        {
+          "text": {
+            "hu": "A talp laterális szélének ingerlése a Babinski-jel kiváltására",
+            "sv": "Retning av fotsulans laterala kant för att utlösa Babinskis tecken"
+          },
+          "whyWrong": {
+            "hu": "Ez a talpreflex / Babinski-jel vizsgálata.",
+            "sv": "Detta är undersökning av plantarreflexen / Babinskis tecken."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "A Jendrassik-műfogás távoli izmok összehúzásával növeli a gerincvelő ingerlékenységét (csökken a preszinaptikus gátlás, nő a motoneuronok általános serkentése), így a gyenge reflex kiváltható. A csak így kiváltható reflex 1+, és nem tekintjük hiányzónak.",
+        "sv": "Jendrassiks manöver ökar ryggmärgens retbarhet genom kontraktion av avlägsna muskler (minskad presynaptisk hämning, ökad allmän facilitering av motorneuronen), så att en svag reflex kan utlösas. En reflex som bara kan utlösas så graderas 1+ och räknas inte som utsläckt."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "ph.systema-fusimotorium"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx9",
+      "topic": "reflexek",
+      "type": "mc",
+      "prompt": {
+        "hu": "Melyik lelet utal felső motoneuron-sérülésre (neuron motorium superius)?",
+        "sv": "Vilket fynd talar för övre motorneuronskada (neuron motorium superius)?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Fasciculatio a combizmokban",
+            "sv": "Fascikulationer i lårmusklerna"
+          },
+          "whyWrong": {
+            "hu": "A fasciculatio az alsó motoneuron (elülső szarv, gyök) károsodásának jele.",
+            "sv": "Fascikulationer är ett tecken på nedre motorneuronskada (framhorn, rot)."
+          }
+        },
+        {
+          "text": {
+            "hu": "Kifejezett izomsorvadás néhány hét alatt",
+            "sv": "Uttalad muskelatrofi inom några veckor"
+          },
+          "whyWrong": {
+            "hu": "A gyors, kifejezett sorvadás alsó motoneuron-sérülésre jellemző; felső motoneuron-sérülésnél csak lassú inaktivitási sorvadás van.",
+            "sv": "Snabb, uttalad atrofi är typiskt för nedre motorneuronskada; vid övre motorneuronskada ses endast långsam inaktivitetsatrofi."
+          }
+        },
+        {
+          "text": {
+            "hu": "Pozitív Babinski-jel (signum Babinski)",
+            "sv": "Positivt Babinskis tecken (signum Babinski)"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Kiesett Achilles-reflex",
+            "sv": "Utsläckt akillesreflex"
+          },
+          "whyWrong": {
+            "hu": "A reflex kiesése alsó motoneuron-, gyök- vagy perifériás idegkárosodásra utal (kivéve a spinális sokk akut szakát).",
+            "sv": "Utsläckt reflex talar för nedre motorneuron-, rot- eller perifer nervskada (utom i akut skede av spinal chock)."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "A felső motoneuron jelei: spaszticitás, hyperreflexia, clonus, Babinski- és Hoffmann-jel, mintázatos gyengeség. Az alsó motoneuron jelei: hypo-/areflexia, petyhüdt bénulás, kifejezett sorvadás, fasciculatio.",
+        "sv": "Tecken på övre motorneuronskada: spasticitet, hyperreflexi, klonus, Babinskis och Hoffmanns tecken, mönstermässig svaghet. Tecken på nedre motorneuronskada: hypo-/areflexi, slapp förlamning, uttalad atrofi, fascikulationer."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "rx.babinski"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx10",
+      "topic": "reflexek",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy fiatal férfi a mellkasi gerinc sérülése után 1 nappal mindkét lábán petyhüdten béna, reflexei kiestek, Babinski-jele nincs. Mi a legvalószínűbb magyarázat?",
+        "sv": "En ung man är dagen efter en skada i bröstryggen slappt förlamad i båda benen, reflexerna är utsläckta och Babinskis tecken saknas. Vad är den troligaste förklaringen?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Spinális sokk egy gerincvelő-sérülés akut szakában",
+            "sv": "Spinal chock i akut skede av en ryggmärgsskada"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Kétoldali perifériás idegsérülés",
+            "sv": "Bilateral perifer nervskada"
+          },
+          "whyWrong": {
+            "hu": "A mechanizmus és a kétoldali, szint alatti kép gerincvelői sérülésre utal, nem perifériás idegre.",
+            "sv": "Mekanismen och den bilaterala bilden nedanför en nivå talar för ryggmärgsskada, inte perifer nerv."
+          }
+        },
+        {
+          "text": {
+            "hu": "A sérülés kizárja a gerincvelő károsodását, mert a reflexek nem fokozottak",
+            "sv": "Skadan utesluter ryggmärgsskada eftersom reflexerna inte är stegrade"
+          },
+          "whyWrong": {
+            "hu": "Akut gerincvelő-sérülés után a felső motoneuron-jelek napokig–hetekig hiányozhatnak.",
+            "sv": "Efter akut ryggmärgsskada kan övre motorneurontecken saknas i dagar till veckor."
+          }
+        },
+        {
+          "text": {
+            "hu": "Kisagyi (cerebellum) sérülés",
+            "sv": "Skada på lillhjärnan (cerebellum)"
+          },
+          "whyWrong": {
+            "hu": "A kisagyi sérülés nem okoz bénulást és areflexiát.",
+            "sv": "Lillhjärnsskada ger inte förlamning och areflexi."
+          }
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "hu": "Súlyos gerincvelő-sérülés után a sérülés alatt átmenetileg kiesik minden reflex működés (spinális sokk), mert hiányzik a leszálló serkentés. Napok–hetek alatt a reflexek visszatérnek és fokozottá válnak, majd megjelenik a spaszticitás, a clonus és a Babinski-jel.",
+        "sv": "Efter svår ryggmärgsskada faller all reflexaktivitet nedanför skadan tillfälligt bort (spinal chock), eftersom den nedåtgående faciliteringen saknas. Under dagar till veckor återkommer reflexerna och blir stegrade, och spasticitet, klonus och Babinskis tecken uppträder."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "rx.babinski"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx11",
+      "topic": "reflexek",
+      "type": "tf",
+      "prompt": {
+        "hu": "Egy 6 hónapos, egészséges csecsemőnél a talp ingerlésére a nagylábujj felfelé mozdul. Ez normális lelet.",
+        "sv": "Hos ett friskt 6 månader gammalt spädbarn rör sig stortån uppåt när fotsulan stryks. Detta är ett normalt fynd."
+      },
+      "answer": true,
+      "explanation": {
+        "hu": "Igaz. A feszítő talpi válasz kb. 12 (legfeljebb 24) hónapos korig normális, mert a tractus corticospinalis még nem érett (myelinisatio). Egyéves kor után, különösen járó gyermeknél, a Babinski-jel kóros.",
+        "sv": "Sant. Ett extensorsvar är normalt till ca 12 (högst 24) månaders ålder eftersom tractus corticospinalis ännu inte är mogen (myelinisering). Efter ett års ålder, särskilt hos ett gående barn, är Babinskis tecken patologiskt."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "rx.babinski"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx12",
+      "topic": "reflexek",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy 62 éves nyakfájós beteg panasza, hogy ügyetlen a keze (nehezen gombol) és bizonytalanul jár. Mindkét oldalon pozitív a Hoffmann-jel, a karreflexek élénkek. Mire gondol elsősorban?",
+        "sv": "En 62-årig nackpatient klagar på klumpiga händer (svårt att knäppa knappar) och ostadig gång. Hoffmanns tecken är positivt bilateralt och armreflexerna är livliga. Vad misstänker du främst?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Kétoldali carpalis alagút-szindróma",
+            "sv": "Bilateralt karpaltunnelsyndrom"
+          },
+          "whyWrong": {
+            "hu": "Ez perifériás (alsó motoneuron) kórkép, nem ad Hoffmann-jelet és élénk reflexeket, és nem okoz járászavart.",
+            "sv": "Det är ett perifert (nedre motorneuron-) tillstånd som inte ger Hoffmanns tecken, livliga reflexer eller gångstörning."
+          }
+        },
+        {
+          "text": {
+            "hu": "C6 radiculopathia",
+            "sv": "C6-radikulopati"
+          },
+          "whyWrong": {
+            "hu": "A gyöki sérülés csökkenti a reflexet, és egyoldali.",
+            "sv": "Rotskada minskar reflexen och är ensidig."
+          }
+        },
+        {
+          "text": {
+            "hu": "Nyaki myelopathia (a gerincvelő nyaki szakaszának kompressziója)",
+            "sv": "Cervikal myelopati (kompression av halsryggmärgen)"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "N. ulnaris-neuropathia a könyöknél",
+            "sv": "Ulnarisneuropati vid armbågen"
+          },
+          "whyWrong": {
+            "hu": "Perifériás idegkárosodás; reflexcsökkenést és ulnaris eloszlású tüneteket adna.",
+            "sv": "Perifer nervskada; skulle ge reflexnedsättning och symtom med ulnar utbredning."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "A kézügyetlenség, a járászavar és a felső motoneuron-jelek (Hoffmann-jel, hyperreflexia) együtt degeneratív nyaki myelopathiára utalnak. Ez progresszív lehet, ezért orvosi kivizsgálás (MR) szükséges; a manuális nyaki manipuláció kerülendő.",
+        "sv": "Klumpiga händer, gångstörning och övre motorneurontecken (Hoffmanns tecken, hyperreflexi) talar tillsammans för degenerativ cervikal myelopati. Tillståndet kan vara progressivt och kräver läkarbedömning (MR); manipulation av halsryggen ska undvikas."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "rx.hoffmann"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx13",
+      "topic": "reflexek",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy betegnél mind a négy végtagon fokozottak az ínreflexek, és a masszeter-reflex (reflexus mandibularis) is élénk. Hol a legvalószínűbb a sérülés?",
+        "sv": "En patient har stegrade senreflexer i alla fyra extremiteterna och även en livlig masseterreflex (reflexus mandibularis). Var sitter skadan troligast?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "A nyaki gerincvelőben (C4 szinten)",
+            "sv": "I halsryggmärgen (nivå C4)"
+          },
+          "whyWrong": {
+            "hu": "A nyaki gerincvelő sérülése a híd alatti, ezért a trigeminus-reflexet nem fokozza.",
+            "sv": "En skada i halsryggmärgen ligger nedanför pons och stegrar därför inte trigeminusreflexen."
+          }
+        },
+        {
+          "text": {
+            "hu": "Kétoldali, a híd (pons) feletti felső motoneuron-sérülés",
+            "sv": "Bilateral övre motorneuronskada ovanför pons"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "A n. trigeminus perifériás sérülése",
+            "sv": "Perifer skada på n. trigeminus"
+          },
+          "whyWrong": {
+            "hu": "Perifériás sérülés csökkentené vagy megszüntetné a reflexet.",
+            "sv": "En perifer skada skulle minska eller släcka reflexen."
+          }
+        },
+        {
+          "text": {
+            "hu": "Polyneuropathia",
+            "sv": "Polyneuropati"
+          },
+          "whyWrong": {
+            "hu": "A polyneuropathia csökkenti a reflexeket.",
+            "sv": "Polyneuropati minskar reflexerna."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "A masszeter-reflex központja a hídban van. Ha élénk, a felső motoneuron-sérülés a híd felett van (kétoldali corticonuclearis érintettség, pl. ALS, pseudobulbaris paresis). Nyaki myelopathiában a végtagreflexek fokozottak, de a masszeter-reflex normális – ez segít a szint meghatározásában.",
+        "sv": "Masseterreflexens centrum ligger i pons. Är den livlig sitter övre motorneuronskadan ovanför pons (bilateral kortikonukleär påverkan, t.ex. ALS, pseudobulbär pares). Vid cervikal myelopati är extremitetsreflexerna stegrade men masseterreflexen normal – det hjälper att bestämma nivån."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "rx.mandibularis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx14",
+      "topic": "reflexek",
+      "type": "mc",
+      "prompt": {
+        "hu": "A bokaclonus (clonus pedis) vizsgálatakor a lábfej gyors dorsalflexiója után folyamatos, nem kifáradó rángás jelentkezik, amíg a nyomást fenntartjuk. Mit jelez ez?",
+        "sv": "Vid undersökning av fotklonus (clonus pedis) uppstår efter snabb dorsalflexion kontinuerliga, icke avklingande ryckningar så länge trycket bibehålls. Vad visar detta?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Normális változat szorongó betegnél",
+            "sv": "Normalvariant hos en orolig patient"
+          },
+          "whyWrong": {
+            "hu": "Szorongó betegnél legfeljebb néhány, szimmetrikus, kifáradó ütés lehet normális, a tartós clonus nem.",
+            "sv": "Hos oroliga patienter kan högst några symmetriska, avklingande slag vara normalt, inte ihållande klonus."
+          }
+        },
+        {
+          "text": {
+            "hu": "S1 radiculopathia",
+            "sv": "S1-radikulopati"
+          },
+          "whyWrong": {
+            "hu": "A gyöki sérülés csökkenti az Achilles-reflexet, nem okoz clonust.",
+            "sv": "Rotskada minskar akillesreflexen och ger inte klonus."
+          }
+        },
+        {
+          "text": {
+            "hu": "Sarokín-ruptura",
+            "sv": "Hälseneruptur"
+          },
+          "whyWrong": {
+            "hu": "Rupturánál a reflex és a talpi hajlítás gyengül, clonus nincs.",
+            "sv": "Vid ruptur försvagas reflexen och plantarflexionen; klonus förekommer inte."
+          }
+        },
+        {
+          "text": {
+            "hu": "Felső motoneuron-sérülés",
+            "sv": "Övre motorneuronskada"
+          },
+          "whyWrong": null
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "hu": "A tartós clonus a nyújtási reflex önfenntartó ismétlődése, ami a leszálló gátlás kiesésekor jön létre. A spaszticitás része (stroke, sclerosis multiplex, gerincvelő-sérülés), és a 0–4+ skálán 4+ fokozatnak felel meg.",
+        "sv": "Ihållande klonus är en självunderhållande upprepning av sträckreflexen som uppstår när den nedåtgående hämningen fallit bort. Den är en del av spasticiteten (stroke, multipel skleros, ryggmärgsskada) och motsvarar grad 4+ på skalan 0–4+."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "rx.clonus-pedis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx15",
+      "topic": "reflexek",
+      "type": "mc",
+      "prompt": {
+        "hu": "A brachioradialis-reflex vizsgálatakor a m. brachioradialis nem húzódik össze, helyette az ujjak hajlanak (invertált supinator-reflex). Mire utal ez?",
+        "sv": "Vid undersökning av brachioradialisreflexen kontraheras inte m. brachioradialis, i stället flekteras fingrarna (inverterad supinatorreflex). Vad talar detta för?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "N. radialis-sérülés a felkaron",
+            "sv": "Skada på n. radialis på överarmen"
+          },
+          "whyWrong": {
+            "hu": "A n. radialis-sérülés a reflexet csökkenti, de nem okoz ujjhajlítást, mert az ujjhajlítók reflexe nem fokozódik.",
+            "sv": "En radialisskada minskar reflexen men ger inte fingerflexion, eftersom fingerflexorernas reflex inte stegras."
+          }
+        },
+        {
+          "text": {
+            "hu": "A gerincvelő C5–C6 szintű károsodása (pl. nyaki myelopathia)",
+            "sv": "Ryggmärgsskada i nivå C5–C6 (t.ex. cervikal myelopati)"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Normális változat",
+            "sv": "Normalvariant"
+          },
+          "whyWrong": {
+            "hu": "Az invertált válasz nem normális változat.",
+            "sv": "Det inverterade svaret är ingen normalvariant."
+          }
+        },
+        {
+          "text": {
+            "hu": "Polyneuropathia",
+            "sv": "Polyneuropati"
+          },
+          "whyWrong": {
+            "hu": "Polyneuropathiában minden reflex csökken, az ujjhajlító reflex sem fokozódik.",
+            "sv": "Vid polyneuropati minskar alla reflexer; inte heller fingerflexorreflexen stegras."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "A C5–C6 szintű gerincvelő-sérülés a szinten alsó motoneuron-hatású (a brachioradialis reflexíve kiesik), a szint alatt viszont felső motoneuron-hatású (a C8 ujjhajlító reflex felszabadul). Ezért az ütés az ujjhajlítókat aktiválja. Ez a nyaki myelopathia klasszikus jele.",
+        "sv": "En ryggmärgsskada i nivå C5–C6 verkar som nedre motorneuronskada i nivån (brachioradialis reflexbåge faller bort) men som övre motorneuronskada nedanför (C8-fingerflexorreflexen frigörs). Därför aktiverar slaget fingerböjarna. Detta är ett klassiskt tecken på cervikal myelopati."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "rx.brachioradialis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx16",
+      "topic": "reflexek",
+      "type": "mc",
+      "prompt": {
+        "hu": "Ha a beteg jobb szemének szaruhártyáját (cornea) megérintjük, egyik szem sem pislog; a bal szem érintésére mindkét szem pislog. Hol a sérülés?",
+        "sv": "När man nuddar höger ögas hornhinna (cornea) blinkar inget av ögonen; vid beröring av vänster öga blinkar båda. Var sitter skadan?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Jobb n. facialis (VII)",
+            "sv": "Höger n. facialis (VII)"
+          },
+          "whyWrong": {
+            "hu": "Jobb VII-sérülésnél a bal szem érintésére a jobb szem nem pislogna, csak a bal.",
+            "sv": "Vid skada på höger VII skulle höger öga inte blinka vid beröring av vänster öga, bara det vänstra."
+          }
+        },
+        {
+          "text": {
+            "hu": "Bal n. facialis (VII)",
+            "sv": "Vänster n. facialis (VII)"
+          },
+          "whyWrong": {
+            "hu": "Bal VII-sérülésnél a bal szem egyik ingerre sem pislogna.",
+            "sv": "Vid skada på vänster VII skulle vänster öga inte blinka vid något stimulus."
+          }
+        },
+        {
+          "text": {
+            "hu": "Jobb n. ophthalmicus (V1)",
+            "sv": "Höger n. ophthalmicus (V1)"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Bal n. ophthalmicus (V1)",
+            "sv": "Vänster n. ophthalmicus (V1)"
+          },
+          "whyWrong": {
+            "hu": "Bal V1-sérülésnél a bal szem érintése nem váltana ki pislogást.",
+            "sv": "Vid skada på vänster V1 skulle beröring av vänster öga inte utlösa blinkning."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "A cornea-reflex afferense a n. ophthalmicus (V1), efferense mindkét oldali n. facialis (VII). Ha az egyik oldal ingerlése egyik szemen sem vált ki pislogást, de a másik oldal ingerlése mindkettőn igen, az afferens szár sérült az ingerelt oldalon.",
+        "sv": "Kornealreflexens afferenta del är n. ophthalmicus (V1), den efferenta n. facialis (VII) på båda sidor. Om stimulering av ena sidan inte ger blinkning i något öga, men stimulering av andra sidan ger blinkning i båda, är den afferenta delen skadad på den stimulerade sidan."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "rx.cornealis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx17",
+      "topic": "reflexek",
+      "type": "mc",
+      "prompt": {
+        "hu": "A bal szem megvilágítására egyik pupilla sem szűkül, a jobb szem megvilágítására mindkettő szűkül. Melyik struktúra sérült?",
+        "sv": "Vid belysning av vänster öga dras ingen av pupillerna ihop; vid belysning av höger öga dras båda ihop. Vilken struktur är skadad?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Bal n. opticus (II)",
+            "sv": "Vänster n. opticus (II)"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Bal n. oculomotorius (III)",
+            "sv": "Vänster n. oculomotorius (III)"
+          },
+          "whyWrong": {
+            "hu": "Bal III-sérülésnél a bal pupilla egyik szem megvilágítására sem szűkülne, de a bal szem megvilágítása a jobb pupillát szűkítené.",
+            "sv": "Vid skada på vänster III skulle vänster pupill inte dras ihop vid belysning av något öga, men belysning av vänster öga skulle dra ihop höger pupill."
+          }
+        },
+        {
+          "text": {
+            "hu": "Jobb n. oculomotorius (III)",
+            "sv": "Höger n. oculomotorius (III)"
+          },
+          "whyWrong": {
+            "hu": "Ekkor a jobb pupilla soha nem szűkülne.",
+            "sv": "Då skulle höger pupill aldrig dras ihop."
+          }
+        },
+        {
+          "text": {
+            "hu": "Mindkét oldali Edinger–Westphal-mag",
+            "sv": "Edinger–Westphals kärna på båda sidor"
+          },
+          "whyWrong": {
+            "hu": "Kétoldali efferens-sérülésnél egyik szem megvilágítására sem szűkülne egyik pupilla sem.",
+            "sv": "Vid bilateral efferent skada skulle ingen pupill dras ihop vid belysning av något öga."
+          }
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "hu": "A fényreflex afferense a n. opticus, a középagyi kapcsolás kétoldali, az efferens a n. oculomotorius paraszimpatikus rostja. Ha az egyik szem megvilágítása semmilyen választ nem ad, de a másiké kétoldalit, az ingerelt oldali afferens (n. opticus) sérült – ez a relatív afferens pupilladefektus.",
+        "sv": "Ljusreflexens afferenta del är n. opticus, omkopplingen i mitthjärnan är bilateral och den efferenta delen är parasympatiska fibrer i n. oculomotorius. Om belysning av ena ögat inte ger något svar men belysning av det andra ger bilateralt svar, är afferensen (n. opticus) på den stimulerade sidan skadad – en relativ afferent pupilldefekt."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "rx.pupillaris"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx18",
+      "topic": "reflexek",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy fejsérült betegnél a jobb pupilla tág, sem direkt, sem konszenzuális fényre nem szűkül, és jobb oldali ptosis is van. Melyik ideg érintett?",
+        "sv": "En skallskadad patient har vid höger pupill som inte dras ihop vid varken direkt eller konsensuell belysning, och höger ptos. Vilken nerv är påverkad?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Jobb n. opticus (II)",
+            "sv": "Höger n. opticus (II)"
+          },
+          "whyWrong": {
+            "hu": "Afferens-sérülésnél a konszenzuális válasz (a bal szem megvilágítására) megmaradna.",
+            "sv": "Vid afferent skada skulle det konsensuella svaret (vid belysning av vänster öga) finnas kvar."
+          }
+        },
+        {
+          "text": {
+            "hu": "Jobb n. facialis (VII)",
+            "sv": "Höger n. facialis (VII)"
+          },
+          "whyWrong": {
+            "hu": "A n. facialis a pupillát nem idegzi be; sérülése szemhéjzárási zavart okoz, nem ptosist.",
+            "sv": "N. facialis innerverar inte pupillen; skada ger störd ögonslutning, inte ptos."
+          }
+        },
+        {
+          "text": {
+            "hu": "Jobb n. oculomotorius (III)",
+            "sv": "Höger n. oculomotorius (III)"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Jobb oldali szimpatikus lánc (Horner-szindróma)",
+            "sv": "Höger sympatiska kedja (Horners syndrom)"
+          },
+          "whyWrong": {
+            "hu": "Horner-szindrómában a pupilla szűk (miosis), nem tág, és a fényreakció megtartott.",
+            "sv": "Vid Horners syndrom är pupillen liten (mios), inte vid, och ljusreaktionen är bevarad."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "A n. oculomotorius viszi a pupillaszűkítő paraszimpatikus rostokat és a szemhéjemelő (m. levator palpebrae superioris) beidegzését. Fejsérült betegnél az új, egyoldali tág, fénymerev pupilla agyi beékelődés (uncalis herniatio) jele lehet – életveszélyes sürgősség.",
+        "sv": "N. oculomotorius för de parasympatiska pupillförträngande fibrerna och innervationen av ögonlockslyftaren (m. levator palpebrae superioris). Hos en skallskadad patient kan en ny ensidigt vid, ljusstel pupill vara tecken på inklämning (unkal herniering) – livshotande akutläge."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "rx.pupillaris"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx19",
+      "topic": "reflexek",
+      "type": "mc",
+      "prompt": {
+        "hu": "Fejimpulzus-tesztnél a fej gyors balra fordításakor a beteg szeme „elcsúszik”, majd egy korrekciós saccade-dal visszatér a célra; jobbra fordításkor nem. Mire utal ez?",
+        "sv": "Vid huvudimpulstest ”glider” patientens blick när huvudet snabbt vrids åt vänster och återvänder till målet med en korrigerande sackad; vid vridning åt höger inte. Vad talar detta för?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Bal oldali perifériás vesztibuláris hypofunkció",
+            "sv": "Vänstersidig perifer vestibulär hypofunktion"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Jobb oldali perifériás vesztibuláris hypofunkció",
+            "sv": "Högersidig perifer vestibulär hypofunktion"
+          },
+          "whyWrong": {
+            "hu": "A korrekciós saccade a gyenge oldal felé történő fordításkor jelenik meg.",
+            "sv": "Den korrigerande sackaden uppträder vid vridning mot den svaga sidan."
+          }
+        },
+        {
+          "text": {
+            "hu": "Normális vesztibulo-ocularis reflex",
+            "sv": "Normal vestibulookulär reflex"
+          },
+          "whyWrong": {
+            "hu": "Normális VOR-nál a szem a célon marad, korrekciós saccade nincs.",
+            "sv": "Vid normal VOR stannar blicken på målet utan korrigerande sackad."
+          }
+        },
+        {
+          "text": {
+            "hu": "A n. facialis bénulása",
+            "sv": "Facialispares"
+          },
+          "whyWrong": {
+            "hu": "A n. facialis nem vesz részt a VOR-ban.",
+            "sv": "N. facialis deltar inte i VOR."
+          }
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "hu": "A VOR a fejforgással ellentétes, azonos sebességű szemmozgást ad. Ha az egyik oldali labirintus vagy n. vestibularis gyenge, az e felé történő gyors forgatáskor a szem lemarad, és korrekciós saccade kell. A vesztibuláris rehabilitáció tekintetstabilizáló gyakorlatai ezt a reflexet adaptálják.",
+        "sv": "VOR ger en ögonrörelse lika snabb som, men motsatt, huvudrotationen. Om labyrinten eller n. vestibularis på ena sidan är svag släpar blicken efter vid snabb vridning mot den sidan, och en korrigerande sackad behövs. Vestibulär rehabiliterings blickstabiliseringsövningar adapterar denna reflex."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "rx.vestibulo-ocularis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx20",
+      "topic": "reflexek",
+      "type": "mc",
+      "prompt": {
+        "hu": "Melyik agyideg a garatreflex (reflexus pharyngeus) afferens szára?",
+        "sv": "Vilken kranialnerv är den afferenta delen av kväljningsreflexen (reflexus pharyngeus)?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "N. trigeminus (V)",
+            "sv": "N. trigeminus (V)"
+          },
+          "whyWrong": {
+            "hu": "A trigeminus a cornea-reflex és a masszeter-reflex afferense.",
+            "sv": "Trigeminus är afferent för kornealreflexen och masseterreflexen."
+          }
+        },
+        {
+          "text": {
+            "hu": "N. facialis (VII)",
+            "sv": "N. facialis (VII)"
+          },
+          "whyWrong": {
+            "hu": "A n. facialis a cornea-reflex efferense.",
+            "sv": "N. facialis är efferent för kornealreflexen."
+          }
+        },
+        {
+          "text": {
+            "hu": "N. hypoglossus (XII)",
+            "sv": "N. hypoglossus (XII)"
+          },
+          "whyWrong": {
+            "hu": "A n. hypoglossus tisztán motoros, a nyelvizmokat idegzi be.",
+            "sv": "N. hypoglossus är rent motorisk och innerverar tungmusklerna."
+          }
+        },
+        {
+          "text": {
+            "hu": "N. glossopharyngeus (IX)",
+            "sv": "N. glossopharyngeus (IX)"
+          },
+          "whyWrong": null
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "hu": "A garatreflex afferense a n. glossopharyngeus (IX), központja a nyúltvelő, efferense a n. vagus (X). Egészségesek jelentős részénél kétoldalt gyenge vagy hiányzó, ezért a nyelészavar megítélésére nem alkalmas; az egyoldali kiesés jelentősebb.",
+        "sv": "Kväljningsreflexens afferenta del är n. glossopharyngeus (IX), centrum är förlängda märgen och den efferenta delen n. vagus (X). Den är svag eller saknas bilateralt hos en betydande andel friska och lämpar sig därför inte för bedömning av dysfagi; ett ensidigt bortfall är mer betydelsefullt."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "rx.pharyngeus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx21",
+      "topic": "reflexek",
+      "type": "mc",
+      "prompt": {
+        "hu": "Melyik gerincvelői szegmentum a cremaster-reflex (reflexus cremastericus) központja?",
+        "sv": "Vilket ryggmärgssegment är centrum för kremasterreflexen (reflexus cremastericus)?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "T10",
+            "sv": "T10"
+          },
+          "whyWrong": {
+            "hu": "A T10 a középső hasbőrreflex szintje.",
+            "sv": "T10 är nivån för den mellersta bukhudsreflexen."
+          }
+        },
+        {
+          "text": {
+            "hu": "L1–L2",
+            "sv": "L1–L2"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "L4–L5",
+            "sv": "L4–L5"
+          },
+          "whyWrong": {
+            "hu": "Az L4–L5 szinthez a térd- és bokaizmok tartoznak, a cremaster nem.",
+            "sv": "Till nivå L4–L5 hör knä- och fotledsmuskler, inte kremaster."
+          }
+        },
+        {
+          "text": {
+            "hu": "S2–S4",
+            "sv": "S2–S4"
+          },
+          "whyWrong": {
+            "hu": "Az S2–S4 az anális reflex szintje.",
+            "sv": "S2–S4 är nivån för analreflexen."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "A cremaster-reflex afferense a n. genitofemoralis ramus femoralisa és a n. ilioinguinalis, efferense a n. genitofemoralis ramus genitalisa (L1–L2). Akut herefájdalommal együtt a kiesése heretorzióra utal, ami sürgős urológiai ellátást igényel.",
+        "sv": "Kremasterreflexens afferenta del är ramus femoralis av n. genitofemoralis och n. ilioinguinalis, den efferenta ramus genitalis av n. genitofemoralis (L1–L2). Tillsammans med akut testikelsmärta talar ett bortfall för testikeltorsion, som kräver akut urologisk bedömning."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "rx.cremastericus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx22",
+      "topic": "reflexek",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy 28 éves nőnél mindkét lábon élénk reflexeket talál, és a hasbőrreflexek (reflexus abdominales) jobb oldalon hiányoznak; a beteg vékony, hasi műtétje nem volt. Mire gondolhat?",
+        "sv": "Hos en 28-årig kvinna finner du livliga reflexer i båda benen och bukhudsreflexerna (reflexus abdominales) saknas på höger sida; hon är smal och har inte genomgått bukkirurgi. Vad kan det tala för?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Normális változat",
+            "sv": "Normalvariant"
+          },
+          "whyWrong": {
+            "hu": "Vékony, nem operált fiatal felnőttnél az egyoldali hiány nem tekinthető normálisnak.",
+            "sv": "Hos en smal, ej opererad ung vuxen kan ett ensidigt bortfall inte betraktas som normalt."
+          }
+        },
+        {
+          "text": {
+            "hu": "Központi idegrendszeri (felső motoneuron) érintettség, pl. sclerosis multiplex",
+            "sv": "Påverkan på CNS (övre motorneuron), t.ex. multipel skleros"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Lumbalis discushernia",
+            "sv": "Lumbalt diskbråck"
+          },
+          "whyWrong": {
+            "hu": "A lumbalis gyöki sérülés nem érinti a T7–T12 hasbőrreflexeket, és csökkenti a lábreflexeket.",
+            "sv": "Lumbal rotskada påverkar inte bukhudsreflexerna T7–T12 och minskar benreflexerna."
+          }
+        },
+        {
+          "text": {
+            "hu": "Polyneuropathia",
+            "sv": "Polyneuropati"
+          },
+          "whyWrong": {
+            "hu": "Polyneuropathiában a lábreflexek csökkennek, nem élénkek.",
+            "sv": "Vid polyneuropati är benreflexerna nedsatta, inte livliga."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "A hasbőrreflexek poliszinaptikusak, és ép leszálló pályákat igényelnek; felső motoneuron-sérülésnél azonos oldalon kiesnek, miközben az ínreflexek fokozódnak. Fiatal felnőttnél ez a kombináció sclerosis multiplex korai jele lehet. Elhízás, terhesség és hasi műtét után normálisan is hiányozhatnak.",
+        "sv": "Bukhudsreflexerna är polysynaptiska och kräver intakta nedåtgående banor; vid övre motorneuronskada försvinner de på samma sida medan senreflexerna stegras. Hos unga vuxna kan kombinationen vara ett tidigt tecken på multipel skleros. Efter fetma, graviditet och bukkirurgi kan de saknas även normalt."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "rx.abdominales"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx23",
+      "topic": "reflexek",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy derékfájós beteg elmondja, hogy két napja nem érzi a gátja és a fara bőrét, és nehezen indul a vizelete. Mi a teendő?",
+        "sv": "En ländryggspatient berättar att hon sedan två dagar inte känner huden runt mellangården och ändan och att det är svårt att få igång urinen. Vad ska göras?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Folytatni a megszokott McKenzie-tornát, és egy hét múlva újra vizsgálni",
+            "sv": "Fortsätta med vanlig McKenzieträning och undersöka igen om en vecka"
+          },
+          "whyWrong": {
+            "hu": "Ez vörös zászló; a várakozás maradandó hólyag-, bél- és szexuális zavarhoz vezethet.",
+            "sv": "Detta är en röd flagga; att vänta kan leda till bestående blås-, tarm- och sexuell dysfunktion."
+          }
+        },
+        {
+          "text": {
+            "hu": "Azonnal sürgősségi ellátásra küldeni cauda equina-szindróma gyanújával",
+            "sv": "Omedelbart remittera akut med misstanke om cauda equina-syndrom"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Lumbalis trakciót alkalmazni",
+            "sv": "Ge lumbal traktion"
+          },
+          "whyWrong": {
+            "hu": "Kezelés helyett azonnali orvosi vizsgálat kell.",
+            "sv": "I stället för behandling krävs omedelbar läkarbedömning."
+          }
+        },
+        {
+          "text": {
+            "hu": "Megvizsgálni a térdreflexet, és ha normális, megnyugtatni a beteget",
+            "sv": "Undersöka patellarreflexen och lugna patienten om den är normal"
+          },
+          "whyWrong": {
+            "hu": "A térdreflex (L3–L4) a sacralis gyököket nem vizsgálja; a cauda equina-szindrómát nem zárja ki.",
+            "sv": "Patellarreflexen (L3–L4) testar inte de sakrala rötterna och utesluter inte cauda equina-syndrom."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "A nyeregérzéskiesés, a vizelet- vagy székletürítési zavar és a kieső anális reflex (S2–S4) a cauda equina-szindróma jelei. Ez sebészi sürgősség: a gyors dekompresszió javítja a hólyagfunkció prognózisát, ezért azonnal sürgősségi ellátásra kell irányítani.",
+        "sv": "Ridbyxanestesi, störd blås- eller tarmtömning och utsläckt analreflex (S2–S4) är tecken på cauda equina-syndrom. Det är ett kirurgiskt akutläge: snabb dekompression förbättrar blåsfunktionens prognos, därför ska patienten omedelbart remitteras akut."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "rx.analis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx24",
+      "topic": "reflexek",
+      "type": "mc",
+      "prompt": {
+        "hu": "Mezítláb szögbe lép valaki. A sérült láb visszarándul, a másik láb pedig megfeszül és megtartja a testet. Mi teszi lehetővé az ellenoldali láb megfeszülését?",
+        "sv": "Någon kliver barfota på en spik. Den skadade foten rycks undan medan det andra benet spänns och bär kroppen. Vad gör att det motsatta benet sträcks?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "A monoszinaptikus nyújtási reflex az ellenoldalon",
+            "sv": "Den monosynaptiska sträckreflexen på motsatta sidan"
+          },
+          "whyWrong": {
+            "hu": "A nyújtási reflex nem keresztez, és nem fájdalominger váltja ki.",
+            "sv": "Sträckreflexen korsar inte och utlöses inte av smärtstimuli."
+          }
+        },
+        {
+          "text": {
+            "hu": "A Golgi-ínorsó (organum tendineum) autogén gátlása",
+            "sv": "Autogen hämning från golgis senorgan (organum tendineum)"
+          },
+          "whyWrong": {
+            "hu": "Az autogén gátlás a saját izmot gátolja, nem az ellenoldali feszítőket aktiválja.",
+            "sv": "Autogen hämning hämmar den egna muskeln och aktiverar inte motsatta sidans extensorer."
+          }
+        },
+        {
+          "text": {
+            "hu": "A keresztezett extensor reflex: a gerincvelőben a középvonalon átkereszteződő interneuronok serkentik az ellenoldali feszítőket",
+            "sv": "Den korsade extensorreflexen: interneuron som korsar mittlinjen i ryggmärgen exciterar motsatta sidans extensorer"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "A kisagy (cerebellum) akaratlagos korrekciója",
+            "sv": "Lillhjärnans (cerebellum) viljemässiga korrigering"
+          },
+          "whyWrong": {
+            "hu": "A válasz gyorsabb, mint bármely tudatos vagy kisagyi korrekció, és a gerincvelő egymagában is létrehozza.",
+            "sv": "Svaret är snabbare än någon medveten eller cerebellär korrigering och skapas av ryggmärgen ensam."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "A fájdalominger az azonos oldalon a hajlítókat serkenti és a feszítőket gátolja (flexor-elhárító reflex), a commissuralis interneuronok pedig az ellenoldalon fordított mintát hoznak létre (keresztezett extensor reflex). Mindkettő poliszinaptikus, több szegmentumos gerincvelői reflex.",
+        "sv": "Smärtstimulit exciterar flexorerna och hämmar extensorerna på samma sida (flexorreflex), medan kommissurala interneuron skapar det omvända mönstret på motsatta sidan (korsad extensorreflex). Båda är polysynaptiska, flersegmentella spinala reflexer."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "rx.extensorius-cruciatus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx25",
+      "topic": "reflexek",
+      "type": "tf",
+      "prompt": {
+        "hu": "A flexor-elhárító reflex (reflexus flexorius) monoszinaptikus reflex.",
+        "sv": "Flexorreflexen (reflexus flexorius) är en monosynaptisk reflex."
+      },
+      "answer": false,
+      "explanation": {
+        "hu": "Hamis. Az elhárító reflex poliszinaptikus: az Aδ- és C-afferensek interneuron-láncon át több szegmentum motoneuronjait érik el, ezért a válasz kiterjedése és időtartama az inger erősségétől függ. Az egyetlen monoszinaptikus reflex a nyújtási (miotatikus) reflex.",
+        "sv": "Falskt. Undandragningsreflexen är polysynaptisk: Aδ- och C-afferenterna når motorneuron i flera segment via en kedja av interneuron, därför beror svarets utbredning och duration på stimulits styrka. Den enda monosynaptiska reflexen är sträckreflexen (myotatiska reflexen)."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "rx.flexorius"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx26",
+      "topic": "reflexek",
+      "type": "mc",
+      "prompt": {
+        "hu": "Melyik receptor és afferens rost indítja a fordított miotatikus reflexet (autogén gátlás)?",
+        "sv": "Vilken receptor och afferent fiber startar den omvända sträckreflexen (autogen hämning)?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Izomorsó, Ia-rost",
+            "sv": "Muskelspole, Ia-fiber"
+          },
+          "whyWrong": {
+            "hu": "Az izomorsó Ia-rostja a nyújtási reflexet indítja, amely a saját izmot serkenti.",
+            "sv": "Muskelspolens Ia-fiber startar sträckreflexen, som exciterar den egna muskeln."
+          }
+        },
+        {
+          "text": {
+            "hu": "Golgi-féle ínorsó (organum tendineum), Ib-rost",
+            "sv": "Golgis senorgan (organum tendineum), Ib-fiber"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Izomorsó, II-es rost",
+            "sv": "Muskelspole, II-fiber"
+          },
+          "whyWrong": {
+            "hu": "A II-es rost az izom statikus hosszát jelzi.",
+            "sv": "II-fibern signalerar muskelns statiska längd."
+          }
+        },
+        {
+          "text": {
+            "hu": "Bőr nociceptor, C-rost",
+            "sv": "Hudnociceptor, C-fiber"
+          },
+          "whyWrong": {
+            "hu": "A nociceptorok a flexor-elhárító reflexet indítják.",
+            "sv": "Nociceptorer startar flexorreflexen."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "A Golgi-féle ínorsó az izom–ín átmenetben sorosan helyezkedik el, és az aktív feszülést érzékeli. Ib-afferense diszinaptikusan, gátló interneuronon át csökkenti a saját izom aktivitását. Ma úgy tartjuk, hogy elsősorban folyamatosan finomhangolja az erőt, nem csupán vészfék.",
+        "sv": "Golgis senorgan ligger seriekopplat i muskel–senövergången och känner av aktiv spänning. Dess Ib-afferens minskar disynaptiskt, via en hämmande interneuron, den egna muskelns aktivitet. I dag anses den främst finjustera kraften kontinuerligt, inte bara fungera som nödbroms."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "rx.myotaticus-inversus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx27",
+      "topic": "reflexek",
+      "type": "mc",
+      "prompt": {
+        "hu": "A térdreflex kiváltásakor a quadriceps összehúzódik, és közben a combhajlítók (m. biceps femoris, m. semitendinosus) ellazulnak. Mi felel ezért?",
+        "sv": "När patellarreflexen utlöses kontraheras quadriceps och samtidigt slappnar hamstrings (m. biceps femoris, m. semitendinosus) av. Vad ansvarar för detta?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Renshaw-sejtek visszatérő gátlása",
+            "sv": "Rekurrent hämning via Renshawceller"
+          },
+          "whyWrong": {
+            "hu": "A Renshaw-gátlás főként ugyanazt és a szinergista motoneuronokat gátolja, és a frekvenciát stabilizálja.",
+            "sv": "Renshawhämningen hämmar främst samma och synergistiska motorneuron och stabiliserar frekvensen."
+          }
+        },
+        {
+          "text": {
+            "hu": "A Golgi-ínorsó autogén gátlása",
+            "sv": "Autogen hämning från golgis senorgan"
+          },
+          "whyWrong": {
+            "hu": "Az autogén gátlás a saját izmot gátolja, nem az antagonistát.",
+            "sv": "Autogen hämning hämmar den egna muskeln, inte antagonisten."
+          }
+        },
+        {
+          "text": {
+            "hu": "Reciprok gátlás Ia-gátló interneuronon keresztül",
+            "sv": "Reciprok hämning via en Ia-hämmande interneuron"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "A kéreg akaratlagos parancsa",
+            "sv": "Ett viljemässigt kommando från cortex"
+          },
+          "whyWrong": {
+            "hu": "A válasz reflexes, kéreg nélkül, a gerincvelőben jön létre.",
+            "sv": "Svaret är reflexmässigt och uppstår i ryggmärgen utan cortex."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "A quadriceps izomorsóiból érkező Ia-afferens egyszerre serkenti a saját α-motoneuronokat és egy Ia-gátló interneuront, amely a combhajlítók motoneuronjait gátolja. A reciprok gátlás teszi lehetővé, hogy az agonista ne dolgozzon az antagonista ellen; felső motoneuron-sérülésnél csökken, ezért nő a ko-kontrakció.",
+        "sv": "Ia-afferensen från quadriceps muskelspolar exciterar samtidigt de egna α-motorneuronen och en Ia-hämmande interneuron, som hämmar hamstrings motorneuron. Reciprok hämning gör att agonisten inte arbetar mot antagonisten; vid övre motorneuronskada minskar den, därför ökar samkontraktionen."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "ph.inhibitio-spinalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx28",
+      "topic": "reflexek",
+      "type": "mc",
+      "prompt": {
+        "hu": "Mi a γ-motoneuronok fő feladata?",
+        "sv": "Vad är γ-motorneuronens huvuduppgift?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Az extrafusalis izomrostok összehúzása nagy erőkifejtéskor",
+            "sv": "Att kontrahera de extrafusala muskelfibrerna vid stor kraftutveckling"
+          },
+          "whyWrong": {
+            "hu": "Az extrafusalis rostokat az α-motoneuronok idegzik be.",
+            "sv": "De extrafusala fibrerna innerveras av α-motorneuron."
+          }
+        },
+        {
+          "text": {
+            "hu": "A fájdalom ingerület továbbítása a gerincvelőbe",
+            "sv": "Att leda smärtimpulser till ryggmärgen"
+          },
+          "whyWrong": {
+            "hu": "A fájdalmat Aδ- és C-afferensek viszik; a γ-rostok efferensek.",
+            "sv": "Smärta leds av Aδ- och C-afferenter; γ-fibrerna är efferenta."
+          }
+        },
+        {
+          "text": {
+            "hu": "Az izomorsó intrafusalis rostjainak feszítése, hogy az orsó összehúzódás közben is érzékeny maradjon",
+            "sv": "Att spänna muskelspolens intrafusala fibrer så att spolen förblir känslig även under kontraktion"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Az ínorsó érzékenységének csökkentése",
+            "sv": "Att minska senorganets känslighet"
+          },
+          "whyWrong": {
+            "hu": "A Golgi-ínorsónak nincs efferens beidegzése.",
+            "sv": "Golgis senorgan har ingen efferent innervation."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "A γ-motoneuronok az intrafusalis rostok végeit húzzák össze. Akaratlagos mozgáskor az α–γ koaktiváció biztosítja, hogy a rövidülő izomban az orsó ne lazuljon el, és tovább jelezze a hosszt. A dinamikus γ a sebesség-, a statikus γ a hosszérzékenységet növeli.",
+        "sv": "γ-motorneuronen kontraherar ändarna av de intrafusala fibrerna. Vid viljemässig rörelse ser α–γ-koaktiveringen till att spolen inte slaknar i den förkortade muskeln utan fortsätter att signalera längden. Dynamisk γ ökar hastighetskänsligheten, statisk γ längdkänsligheten."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "ph.systema-fusimotorium"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx29",
+      "topic": "reflexek",
+      "type": "tf",
+      "prompt": {
+        "hu": "A nyújtási (miotatikus) reflexben az izomorsó Ia-afferense közvetlenül, egyetlen szinapszissal kapcsolódik ugyanazon izom α-motoneuronjaihoz.",
+        "sv": "I sträckreflexen (den myotatiska reflexen) kopplar muskelspolens Ia-afferens direkt, med en enda synaps, till α-motorneuronen i samma muskel."
+      },
+      "answer": true,
+      "explanation": {
+        "hu": "Igaz. Ez az egyetlen monoszinaptikus reflex az emberben, ezért nagyon gyors (a karon kb. 20–30, a lábon kb. 30–40 ms latenciával). A reciprok antagonista-gátlás viszont már diszinaptikus, egy Ia-gátló interneuronon át.",
+        "sv": "Sant. Det är den enda monosynaptiska reflexen hos människan och därför mycket snabb (latens ca 20–30 ms i armen och ca 30–40 ms i benet). Den reciproka hämningen av antagonisten är däremot disynaptisk, via en Ia-hämmande interneuron."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "rx.patellaris"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx30",
+      "topic": "reflexek",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy beteg lassan, kis erővel emeli a poharat. Mely motoros egységek aktiválódnak először a Henneman-féle méretelv szerint?",
+        "sv": "En patient lyfter ett glas långsamt och med liten kraft. Vilka motoriska enheter aktiveras först enligt Hennemans storleksprincip?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Kis, lassú, fáradásálló (I. típusú) egységek",
+            "sv": "Små, långsamma, uttröttningståliga (typ I-) enheter"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Nagy, gyors, fáradékony (IIx típusú) egységek",
+            "sv": "Stora, snabba, uttröttbara (typ IIx-) enheter"
+          },
+          "whyWrong": {
+            "hu": "Ezek a legmagasabb küszöbűek, csak nagy erőigénynél kapcsolnak be.",
+            "sv": "Dessa har högst tröskel och rekryteras först vid stort kraftbehov."
+          }
+        },
+        {
+          "text": {
+            "hu": "Véletlenszerűen bármely egység",
+            "sv": "Slumpmässigt vilken enhet som helst"
+          },
+          "whyWrong": {
+            "hu": "A toborzás rendezett, a motoneuron mérete szerint történik.",
+            "sv": "Rekryteringen är ordnad efter motorneuronets storlek."
+          }
+        },
+        {
+          "text": {
+            "hu": "Először a gyors egységek, mert a mozdulat célzott",
+            "sv": "De snabba enheterna först, eftersom rörelsen är målinriktad"
+          },
+          "whyWrong": {
+            "hu": "A célzott, kis erejű mozdulat is az alacsony küszöbű egységekkel kezdődik.",
+            "sv": "Även en målinriktad rörelse med liten kraft börjar med lågtröskliga enheter."
+          }
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "hu": "A kis motoneuronok bemeneti ellenállása nagyobb, ezért hamarabb érik el a küszöböt; így a toborzás a kicsi, lassú egységekkel kezdődik, és a nagy, gyors egységek csak nagy erőnél kapcsolnak be. A II. típusú egységek edzéséhez ezért nagy terhelés vagy fáradásig végzett gyakorlat kell.",
+        "sv": "Små motorneuron har högre ingångsresistans och når därför tröskeln tidigare; rekryteringen börjar med små, långsamma enheter och stora, snabba enheter kopplas in först vid stor kraft. För att träna typ II-enheter krävs därför hög belastning eller övning till uttröttning."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "ph.principium-magnitudinis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx31",
+      "topic": "reflexek",
+      "type": "mc",
+      "prompt": {
+        "hu": "Miért fáraszt gyorsabban az elektromos izomstimuláció (NMES), mint az azonos erejű akaratlagos összehúzódás?",
+        "sv": "Varför tröttar elektrisk muskelstimulering (NMES) snabbare än en viljemässig kontraktion med samma kraft?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Mert csak I. típusú egységeket aktivál",
+            "sv": "Eftersom den bara aktiverar typ I-enheter"
+          },
+          "whyWrong": {
+            "hu": "A stimuláció nem korlátozódik a lassú egységekre.",
+            "sv": "Stimuleringen är inte begränsad till de långsamma enheterna."
+          }
+        },
+        {
+          "text": {
+            "hu": "Mert a toborzás nem követi a méretelvet: nem szelektív, szinkron, térben rögzített, és a gyorsan fáradó egységeket is korán bekapcsolja",
+            "sv": "Eftersom rekryteringen inte följer storleksprincipen: den är icke-selektiv, synkron och rumsligt fixerad och kopplar in snabbt uttröttbara enheter tidigt"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Mert gátolja a γ-motoneuronokat",
+            "sv": "Eftersom den hämmar γ-motorneuronen"
+          },
+          "whyWrong": {
+            "hu": "A fáradás oka nem a γ-rendszer gátlása.",
+            "sv": "Uttröttningen beror inte på hämning av γ-systemet."
+          }
+        },
+        {
+          "text": {
+            "hu": "Mert az izomban nincs szinaptikus átvitel",
+            "sv": "Eftersom det inte finns synaptisk överföring i muskeln"
+          },
+          "whyWrong": {
+            "hu": "A stimuláció az idegrostot ingerli, a neuromuszkuláris átvitel megvan.",
+            "sv": "Stimuleringen retar nervfibern; den neuromuskulära överföringen finns kvar."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "Akaratlagos összehúzódásnál a motoros egységek a méretelv szerint, aszinkron, váltakozó módon dolgoznak. Az NMES ugyanazokat az elektródához közeli egységeket szinkron kapcsolja be, és a nagy átmérőjű axonok könnyen ingerelhetők, így a fáradékony egységek is korán dolgoznak. Ezért az NMES-protokollok hosszabb pihenőket használnak.",
+        "sv": "Vid viljemässig kontraktion arbetar de motoriska enheterna enligt storleksprincipen, asynkront och växelvis. NMES aktiverar samma elektrodnära enheter synkront, och axon med stor diameter retas lätt, så även uttröttbara enheter arbetar tidigt. Därför används längre vilor i NMES-protokoll."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "ph.principium-magnitudinis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx32",
+      "topic": "reflexek",
+      "type": "mc",
+      "prompt": {
+        "hu": "Hol helyezkednek el elsősorban a járás ritmusát adó központi mintázatgenerátorok?",
+        "sv": "Var finns främst de centrala mönstergeneratorer som ger gångens rytm?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "A gyrus precentralisban",
+            "sv": "I gyrus precentralis"
+          },
+          "whyWrong": {
+            "hu": "A motoros kéreg pontosítja és módosítja a lépést, de a ritmust nem ő hozza létre.",
+            "sv": "Motoriska barken finjusterar och anpassar steget men skapar inte rytmen."
+          }
+        },
+        {
+          "text": {
+            "hu": "A kisagyban (cerebellum)",
+            "sv": "I lillhjärnan (cerebellum)"
+          },
+          "whyWrong": {
+            "hu": "A kisagy koordinál és adaptál, de nem ritmusgenerátor.",
+            "sv": "Lillhjärnan koordinerar och adapterar men är ingen rytmgenerator."
+          }
+        },
+        {
+          "text": {
+            "hu": "A bazális ganglionokban (nuclei basales)",
+            "sv": "I de basala ganglierna (nuclei basales)"
+          },
+          "whyWrong": {
+            "hu": "A bazális ganglionok a mozgásprogram kiválasztásában és indításában vesznek részt.",
+            "sv": "De basala ganglierna deltar i val och start av rörelseprogram."
+          }
+        },
+        {
+          "text": {
+            "hu": "A gerincvelő (medulla spinalis) lumbalis szakaszának interneuron-hálózataiban",
+            "sv": "I interneuronnätverk i ryggmärgens (medulla spinalis) lumbala del"
+          },
+          "whyWrong": null
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "hu": "A lépés alapritmusát a lumbalis gerincvelő interneuron-hálózatai adják; ezeket az agytörzsi locomotoros régió indítja, a kisagy és a kéreg pontosítja, az érzőbemenet időzíti. Ezt használja ki a testsúlytámasztásos futópados járásgyakorlás inkomplett gerincvelő-sérülés után.",
+        "sv": "Stegets grundrytm skapas av interneuronnätverk i lumbala ryggmärgen; de startas från hjärnstammens lokomotoriska region, finjusteras av lillhjärnan och cortex och tidsinställs av sensorisk input. Detta utnyttjas vid gångträning på löpband med viktavlastning efter inkomplett ryggmärgsskada."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "ph.generator-motorius-centralis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx33",
+      "topic": "reflexek",
+      "type": "order",
+      "prompt": {
+        "hu": "Állítsd sorrendbe a motoros tanulás szakaszait Fitts és Posner szerint!",
+        "sv": "Ordna den motoriska inlärningens stadier enligt Fitts och Posner!"
+      },
+      "items": [
+        {
+          "hu": "Kognitív szakasz – a feladat megértése, sok hiba, sok figyelem",
+          "sv": "Kognitivt stadium – förstå uppgiften, många fel, mycket uppmärksamhet"
+        },
+        {
+          "hu": "Asszociatív szakasz – finomítás, következetesebb teljesítmény",
+          "sv": "Associativt stadium – förfining, mer konsekvent prestation"
+        },
+        {
+          "hu": "Autonóm szakasz – automatikus mozgás, kettős feladat mellett is",
+          "sv": "Autonomt stadium – automatisk rörelse, även vid dubbeluppgift"
+        }
+      ],
+      "explanation": {
+        "hu": "A tanulás a tudatos, figyelemigényes kivitelezéstől halad az automatikus felé. A gyógytornász a visszajelzést és a gyakorlás szervezését a szakaszhoz igazítja: kezdetben gyakori visszajelzés és blokkos gyakorlás, később ritkább visszajelzés, változatos gyakorlás és kettős feladatok.",
+        "sv": "Inlärningen går från medvetet, uppmärksamhetskrävande utförande till automatiskt. Fysioterapeuten anpassar återkoppling och övningsupplägg efter stadiet: först frekvent återkoppling och blockad övning, senare glesare återkoppling, varierad övning och dubbeluppgifter."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "ph.doctrina-motoria"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx34",
+      "topic": "reflexek",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy stroke-on átesett beteg új átülési technikát tanul. Lassan, akadozva mozog, minden lépést hangosan végiggondol, sok hibát vét, és beszélgetés közben teljesen szétesik a mozdulat. Melyik szakaszban van, és mi segít a legjobban?",
+        "sv": "En strokepatient lär sig en ny förflyttningsteknik. Hon rör sig långsamt och hackigt, tänker högt igenom varje steg, gör många fel, och rörelsen faller helt isär när hon samtidigt pratar. Vilket stadium är hon i och vad hjälper bäst?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Autonóm szakasz – kettős feladatok gyakorlása",
+            "sv": "Autonomt stadium – träning med dubbeluppgifter"
+          },
+          "whyWrong": {
+            "hu": "Az autonóm szakaszban a mozgás kettős feladat mellett is stabil – itt éppen ez hiányzik.",
+            "sv": "I det autonoma stadiet är rörelsen stabil även vid dubbeluppgift – det är just det som saknas här."
+          }
+        },
+        {
+          "text": {
+            "hu": "Asszociatív szakasz – a visszajelzés teljes elhagyása",
+            "sv": "Associativt stadium – helt ta bort återkopplingen"
+          },
+          "whyWrong": {
+            "hu": "A sok hiba és a nagy figyelemigény még a kognitív szakaszra jellemző; a visszajelzést itt nem hagyjuk el.",
+            "sv": "Många fel och stort uppmärksamhetsbehov är typiskt för det kognitiva stadiet; återkopplingen tas inte bort här."
+          }
+        },
+        {
+          "text": {
+            "hu": "Kognitív szakasz – egyszerű, rövid utasítás, demonstráció, gyakori visszajelzés, nyugodt környezet",
+            "sv": "Kognitivt stadium – enkel, kort instruktion, demonstration, frekvent återkoppling, lugn miljö"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Kognitív szakasz – hosszú, részletes elméleti magyarázat az izmok működéséről",
+            "sv": "Kognitivt stadium – lång, detaljerad teoretisk förklaring av musklernas funktion"
+          },
+          "whyWrong": {
+            "hu": "A kognitív szakaszban a túl sok információ túlterheli a figyelmet; rövid, külső fókuszú utasítás hatékonyabb.",
+            "sv": "I det kognitiva stadiet överbelastar för mycket information uppmärksamheten; korta instruktioner med externt fokus är effektivare."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "A kognitív szakaszban a tanuló a feladat megértésével foglalkozik, ezért kevés, egyszerű, lehetőleg külső fókuszú utasításra, bemutatásra és gyakori visszajelzésre van szüksége. A kettős feladatok és a visszajelzés ritkítása későbbi szakaszokba valók.",
+        "sv": "I det kognitiva stadiet är den lärande upptagen av att förstå uppgiften och behöver därför få, enkla instruktioner, helst med externt fokus, demonstration och frekvent återkoppling. Dubbeluppgifter och glesare återkoppling hör till senare stadier."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "ph.doctrina-motoria"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx35",
+      "topic": "reflexek",
+      "type": "mc",
+      "prompt": {
+        "hu": "Melyik példa mutatja az előrecsatolásos (feedforward) motoros kontrollt?",
+        "sv": "Vilket exempel visar framkopplad (feedforward) motorisk kontroll?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "A m. transversus abdominis aktiválódása a gyors karemelés megkezdése előtt",
+            "sv": "Aktivering av m. transversus abdominis innan en snabb armlyftning påbörjas"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "A térdreflex a ligamentum patellae ütésére",
+            "sv": "Patellarreflexen vid slag på ligamentum patellae"
+          },
+          "whyWrong": {
+            "hu": "Ez gerincvelői reflex egy már bekövetkezett ingerre – visszacsatolás.",
+            "sv": "Det är en spinal reflex på ett stimulus som redan inträffat – återkoppling."
+          }
+        },
+        {
+          "text": {
+            "hu": "Egyensúlyvesztés után kilépő lépés",
+            "sv": "Ett utfallssteg efter balansförlust"
+          },
+          "whyWrong": {
+            "hu": "A kilépő lépés a zavarra adott válasz, tehát visszacsatolás.",
+            "sv": "Utfallssteget är ett svar på störningen, alltså återkoppling."
+          }
+        },
+        {
+          "text": {
+            "hu": "Korrekció a célzás végén, miután látjuk, hogy a kéz mellément",
+            "sv": "Korrigering i slutet av ett siktande när man ser att handen missat"
+          },
+          "whyWrong": {
+            "hu": "A látás alapú utólagos korrekció visszacsatolás.",
+            "sv": "Synbaserad efterhandskorrigering är återkoppling."
+          }
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "hu": "Előrecsatolásnál az idegrendszer a várható zavart előre kompenzálja egy belső modell alapján: a törzs- és lábizmok (anticipációs testtartási igazítás) a karizom előtt aktiválódnak, hogy a karmozgás ne billentse ki a testet. Derékfájós betegeknél ez az aktiváció késhet. A visszacsatolás pontos, de lassabb.",
+        "sv": "Vid framkoppling kompenserar nervsystemet en väntad störning i förväg utifrån en inre modell: bål- och benmusklerna (förberedande posturala justeringar) aktiveras före armmuskeln så att armrörelsen inte rubbar kroppen. Hos ländryggspatienter kan aktiveringen vara fördröjd. Återkoppling är exakt men långsammare."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "ph.moderatio-motoria"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx36",
+      "topic": "reflexek",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy betegnél lassú mozgásindítás (bradykinesia), nem sebességfüggő „ólomcső”-rigor és nyugalmi tremor látható; a lépések kicsik, de vonalak mentén jobban jár. Melyik rendszer érintett?",
+        "sv": "En patient har långsam rörelsestart (bradykinesi), icke hastighetsberoende ”blyrörs”-rigiditet och vilotremor; stegen är korta, men gången blir bättre med linjer på golvet. Vilket system är påverkat?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "A kisagy (cerebellum)",
+            "sv": "Lillhjärnan (cerebellum)"
+          },
+          "whyWrong": {
+            "hu": "Kisagyi sérülésnél intenciós (nem nyugalmi) tremor, ataxia és hypotonia jellemző.",
+            "sv": "Vid lillhjärnsskada ses intentions- (inte vilo-)tremor, ataxi och hypotoni."
+          }
+        },
+        {
+          "text": {
+            "hu": "A bazális ganglionok (nuclei basales) – Parkinson-kór",
+            "sv": "De basala ganglierna (nuclei basales) – Parkinsons sjukdom"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "A tractus corticospinalis",
+            "sv": "Tractus corticospinalis"
+          },
+          "whyWrong": {
+            "hu": "A piramispálya sérülése sebességfüggő spaszticitást, gyengeséget és Babinski-jelet ad.",
+            "sv": "Skada på pyramidbanan ger hastighetsberoende spasticitet, svaghet och Babinskis tecken."
+          }
+        },
+        {
+          "text": {
+            "hu": "Perifériás idegek – polyneuropathia",
+            "sv": "Perifera nerver – polyneuropati"
+          },
+          "whyWrong": {
+            "hu": "Polyneuropathia reflexcsökkenést és érzészavart ad, nem rigort.",
+            "sv": "Polyneuropati ger reflexnedsättning och känselstörning, inte rigiditet."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "A bazális ganglionok a mozgásprogram kiválasztásáért, indításáért és amplitúdójának skálázásáért felelnek; a substantia nigra dopaminhiánya bradykinesiát, rigort és nyugalmi tremort okoz. A külső vizuális és auditív jelek (vonalak, metronóm) megkerülik a hibás belső ütemezést, ezért javítják a járást.",
+        "sv": "De basala ganglierna ansvarar för val, start och amplitudskalning av rörelseprogram; dopaminbrist från substantia nigra ger bradykinesi, rigiditet och vilotremor. Yttre visuella och auditiva signaler (linjer, metronom) kringgår den störda inre rytmgivningen och förbättrar därför gången."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "ph.moderatio-motoria"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx37",
+      "topic": "reflexek",
+      "type": "mc",
+      "prompt": {
+        "hu": "Passzív mozgatáskor a könyökhajlítók ellenállása gyors mozgatásnál sokkal nagyobb, mint lassúnál, és a végén hirtelen enged. Mi ez?",
+        "sv": "Vid passiv rörelse är motståndet i armbågsflexorerna mycket större vid snabb rörelse än vid långsam, och det släpper plötsligt mot slutet. Vad är detta?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Rigiditás (rigor)",
+            "sv": "Rigiditet"
+          },
+          "whyWrong": {
+            "hu": "A rigor nem sebességfüggő, és a teljes mozgástartományban egyenletes vagy fogaskerékszerű.",
+            "sv": "Rigiditet är inte hastighetsberoende och är jämn eller kugghjulsliknande genom hela rörelsebanan."
+          }
+        },
+        {
+          "text": {
+            "hu": "Kisagyi hypotonia",
+            "sv": "Cerebellär hypotoni"
+          },
+          "whyWrong": {
+            "hu": "A hypotonia csökkent, nem fokozott ellenállás.",
+            "sv": "Hypotoni innebär minskat, inte ökat, motstånd."
+          }
+        },
+        {
+          "text": {
+            "hu": "Ízületi kontraktúra",
+            "sv": "Ledkontraktur"
+          },
+          "whyWrong": {
+            "hu": "A kontraktúra mechanikus, sebességtől független mozgáskorlátozás.",
+            "sv": "En kontraktur är en mekanisk, hastighetsoberoende rörelseinskränkning."
+          }
+        },
+        {
+          "text": {
+            "hu": "Spaszticitás (bicskazsebkés-jelenséggel) – felső motoneuron-sérülés",
+            "sv": "Spasticitet (med fällknivsfenomen) – övre motorneuronskada"
+          },
+          "whyWrong": null
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "hu": "A spaszticitás a nyújtási reflex sebességfüggő fokozódása felső motoneuron-sérülés után; a gyors nyújtás erősebb reflexválaszt ad. A végső „engedés” a bicskazsebkés-jelenség. Vizsgálata: passzív mozgatás lassan és gyorsan, Modified Ashworth vagy Tardieu skála.",
+        "sv": "Spasticitet är en hastighetsberoende förstärkning av sträckreflexen efter övre motorneuronskada; snabb sträckning ger starkare reflexsvar. Det plötsliga ”släppet” är fällknivsfenomenet. Bedömning: passiv rörelse långsamt och snabbt, Modified Ashworth- eller Tardieuskala."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "ph.inhibitio-spinalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx38",
+      "topic": "reflexek",
+      "type": "match",
+      "prompt": {
+        "hu": "Párosítsd a primitív reflexet a kiváltó ingerrel és az integráció idejével!",
+        "sv": "Para ihop den primitiva reflexen med det utlösande stimulit och integrationsåldern!"
+      },
+      "rows": [
+        [
+          "automatikus járás / gångreflex",
+          "talp a talajon, függőleges tartás / fotsulor mot underlaget, upprätt",
+          "kb. 2 hó / ca 2 mån"
+        ],
+        [
+          "keresőreflex / sökreflex",
+          "a szájzug megsimítása / strykning vid mungipan",
+          "3–4 hó / 3–4 mån"
+        ],
+        [
+          "Moro-reflex / Mororeflex",
+          "a fej hirtelen hátraesése / huvudet faller plötsligt bakåt",
+          "4–6 hó / 4–6 mån"
+        ],
+        [
+          "talpi fogóreflex / plantar gripreflex",
+          "nyomás a lábujjtövek alatt / tryck under tåbasen",
+          "9–12 hó / 9–12 mån"
+        ]
+      ],
+      "heads": {
+        "hu": [
+          "REFLEX",
+          "INGER",
+          "INTEGRÁCIÓ"
+        ],
+        "sv": [
+          "REFLEX",
+          "STIMULUS",
+          "INTEGRATION"
+        ]
+      },
+      "explanation": {
+        "hu": "A primitív reflexeket az agytörzs és a gerincvelő szervezi; a kéreg érésével gátlás alá kerülnek. A talpi fogóreflex az utolsók között integrálódik, mert az álláshoz és a járáshoz kell eltűnnie. A várt kor után is fennmaradó reflex központi idegrendszeri érési zavarra utalhat.",
+        "sv": "Primitiva reflexer organiseras av hjärnstam och ryggmärg och hämmas när cortex mognar. Den plantara gripreflexen är bland de sista att integreras, eftersom den måste försvinna för stående och gång. En reflex som kvarstår efter förväntad ålder kan tala för störd CNS-mognad."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "rx.moro"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx39",
+      "topic": "reflexek",
+      "type": "order",
+      "prompt": {
+        "hu": "Állítsd sorrendbe a reflexeket az integráció (eltűnés) várható ideje szerint, a legkorábbival kezdve!",
+        "sv": "Ordna reflexerna efter förväntad integrationsålder (när de försvinner), den tidigaste först!"
+      },
+      "items": [
+        {
+          "hu": "Automatikus járás (gressus automaticus) – kb. 2 hó",
+          "sv": "Automatisk gång (gressus automaticus) – ca 2 mån"
+        },
+        {
+          "hu": "Moro-reflex – kb. 4–6 hó",
+          "sv": "Mororeflex – ca 4–6 mån"
+        },
+        {
+          "hu": "Talpi fogóreflex – kb. 9–12 hó",
+          "sv": "Plantar gripreflex – ca 9–12 mån"
+        },
+        {
+          "hu": "Landau-reakció – kb. 12–24 hó",
+          "sv": "Landaureaktion – ca 12–24 mån"
+        }
+      ],
+      "explanation": {
+        "hu": "Az újszülöttkori reflexek többsége az első félévben integrálódik, a talpi fogóreflex az első év végére, a Landau-reakció pedig az akaratlagos testtartásba épül be 1–2 éves korra. A korok forrásonként kissé eltérnek; az egyéni eltérés és az aszimmetria értékelése fontosabb a pontos hónapnál.",
+        "sv": "De flesta nyföddhetsreflexerna integreras under första halvåret, den plantara gripreflexen vid slutet av första året och Landaureaktionen integreras i den viljemässiga hållningen vid 1–2 års ålder. Åldrarna varierar något mellan källor; bedömning av individuell avvikelse och asymmetri är viktigare än den exakta månaden."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "rx.prensionis-plantaris"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx40",
+      "topic": "reflexek",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy 9 hónapos csecsemőnél a fej oldalra fordításakor még mindig kötelező „vívóállás” (ATNR) jelentkezik, nem tud a középvonalban két kézzel játszani, és nem fordul. Mi a helyes értékelés?",
+        "sv": "Ett 9 månader gammalt barn har fortfarande en obligatorisk ”fäktarställning” (ATNR) när huvudet vrids, kan inte leka med båda händerna i mittlinjen och rullar inte. Vad är rätt bedömning?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Normális, az ATNR 12 hónapos korig várható",
+            "sv": "Normalt, ATNR förväntas till 12 månaders ålder"
+          },
+          "whyWrong": {
+            "hu": "Az ATNR kb. 4–6 hónapos korra integrálódik; 9 hónaposan kóros.",
+            "sv": "ATNR integreras vid ca 4–6 månader; vid 9 månader är den patologisk."
+          }
+        },
+        {
+          "text": {
+            "hu": "Fennmaradó primitív reflex, központi idegrendszeri érintettség (pl. cerebralis paresis) gyanúja – további vizsgálat és korai intervenció",
+            "sv": "Kvarstående primitiv reflex, misstanke om CNS-påverkan (t.ex. cerebral pares) – vidare utredning och tidig intervention"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Perifériás plexus brachialis-sérülés",
+            "sv": "Perifer plexus brachialis-skada"
+          },
+          "whyWrong": {
+            "hu": "A plexus-sérülés egyoldali gyengeséget ad, nem tartós tónusos reflexmintát.",
+            "sv": "En plexusskada ger ensidig svaghet, inte ett ihållande toniskt reflexmönster."
+          }
+        },
+        {
+          "text": {
+            "hu": "Az ATNR erősítése a cél, hogy a gyermek gyorsabban forduljon",
+            "sv": "Målet är att förstärka ATNR så att barnet rullar snabbare"
+          },
+          "whyWrong": {
+            "hu": "A fennmaradó ATNR éppen akadályozza a fordulást és a középvonali kézhasználatot.",
+            "sv": "En kvarstående ATNR hindrar just rullning och användning av händerna i mittlinjen."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "Az ATNR normálisan sosem kötelező, és 4–6 hónapos korra integrálódik. Fennmaradása akadályozza a fordulást, a középvonali kézhasználatot és a szimmetrikus testtartást, és cerebralis paresisre utalhat. A gyógytornász szimmetrikus, középvonali helyzeteket és aktivitásokat alkalmaz, és orvosi kivizsgálást kezdeményez.",
+        "sv": "ATNR är normalt aldrig obligatorisk och integreras vid 4–6 månader. Om den kvarstår hindrar den rullning, användning av händerna i mittlinjen och symmetrisk hållning, och kan tala för cerebral pares. Fysioterapeuten använder symmetriska mittlinjepositioner och aktiviteter och initierar läkarutredning."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "rx.tonicus-cervicalis-asymmetricus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx41",
+      "topic": "reflexek",
+      "type": "mc",
+      "prompt": {
+        "hu": "Mikor jelenik meg az előre irányuló ejtőernyő-reakció (reactio protectiva), és meddig marad meg?",
+        "sv": "När uppträder den framåtriktade skyddsreaktionen (fallskärmsreaktionen, reactio protectiva) och hur länge finns den kvar?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Születéskor jelen van, 4–6 hónaposan eltűnik",
+            "sv": "Finns vid födseln och försvinner vid 4–6 månader"
+          },
+          "whyWrong": {
+            "hu": "Ez a primitív reflexekre (pl. Moro) jellemző, nem a védekező reakciókra.",
+            "sv": "Detta gäller primitiva reflexer (t.ex. Moro), inte skyddsreaktioner."
+          }
+        },
+        {
+          "text": {
+            "hu": "Kb. 6–9 hónaposan jelenik meg, és egész életen át megmarad",
+            "sv": "Uppträder vid ca 6–9 månader och finns kvar hela livet"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Kb. 2 évesen jelenik meg, és iskoláskorra eltűnik",
+            "sv": "Uppträder vid ca 2 års ålder och försvinner vid skolåldern"
+          },
+          "whyWrong": {
+            "hu": "Túl késői megjelenés, és a reakció nem tűnik el.",
+            "sv": "För sent debut, och reaktionen försvinner inte."
+          }
+        },
+        {
+          "text": {
+            "hu": "Kb. 3 hónaposan jelenik meg, és 12 hónaposan eltűnik",
+            "sv": "Uppträder vid ca 3 månader och försvinner vid 12 månader"
+          },
+          "whyWrong": {
+            "hu": "3 hónaposan a Landau-reakció kezd megjelenni; az ejtőernyő-reakció később jön és megmarad.",
+            "sv": "Vid 3 månader börjar Landaureaktionen uppträda; skyddsreaktionen kommer senare och kvarstår."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "A védekező kitámasztási reakciók sorrendje: előre kb. 6–9, oldalra kb. 6–8, hátra kb. 9–12 hónapos korban. Ezek az érett egyensúlyi rendszer részei, és egész életen át védenek az elesés sérüléseitől. A késés vagy az aszimmetria (pl. hemiparesisben) kóros.",
+        "sv": "Skyddsreaktionernas ordning: framåt vid ca 6–9, åt sidan vid ca 6–8 och bakåt vid ca 9–12 månader. De är en del av det mogna balanssystemet och skyddar hela livet mot fallskador. Försening eller asymmetri (t.ex. vid hemipares) är patologiskt."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "rx.reactio-protectiva"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx42",
+      "topic": "reflexek",
+      "type": "tf",
+      "prompt": {
+        "hu": "A Landau-reakció (reactio Landau) már születéskor jelen van, és kb. 3 hónapos korra eltűnik.",
+        "sv": "Landaureaktionen (reactio Landau) finns redan vid födseln och försvinner vid ca 3 månaders ålder."
+      },
+      "answer": false,
+      "explanation": {
+        "hu": "Hamis. A Landau-reakció testtartási (felegyenesítő) reakció: kb. 3–4 hónapos korban jelenik meg, 6 hónaposan teljes, és kb. 12–24 hónapos korra beépül az akaratlagos testtartásba. Hiánya hypotoniára vagy neuromuszkuláris betegségre utalhat.",
+        "sv": "Falskt. Landaureaktionen är en hållnings- (uppräta) reaktion: den uppträder vid ca 3–4 månaders ålder, är fullt utvecklad vid 6 månader och integreras i den viljemässiga hållningen vid ca 12–24 månader. Avsaknad kan tala för hypotoni eller neuromuskulär sjukdom."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "rx.landau"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx43",
+      "topic": "reflexek",
+      "type": "mc",
+      "prompt": {
+        "hu": "Újszülöttnél a gerinc melletti bőrt fentről lefelé végighúzza. Mi a normális Galant-reflex (reflexus Galant) válasz?",
+        "sv": "Hos en nyfödd stryker du huden bredvid ryggraden uppifrån och ned. Vad är det normala svaret vid Galantreflexen (reflexus Galant)?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "A törzs oldalra hajlik az ingerelt oldal felé",
+            "sv": "Bålen böjs åt sidan mot den stimulerade sidan"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "A törzs az ellenoldal felé hajlik",
+            "sv": "Bålen böjs mot motsatta sidan"
+          },
+          "whyWrong": {
+            "hu": "A törzs az ingerelt oldal felé hajlik, ott lesz homorú.",
+            "sv": "Bålen böjs mot den stimulerade sidan och blir konkav där."
+          }
+        },
+        {
+          "text": {
+            "hu": "Mindkét kar kitárul",
+            "sv": "Båda armarna slås ut"
+          },
+          "whyWrong": {
+            "hu": "Ez a Moro-reflex első fázisa, amit a fej hátraesése vált ki.",
+            "sv": "Det är Mororeflexens första fas, som utlöses av att huvudet faller bakåt."
+          }
+        },
+        {
+          "text": {
+            "hu": "A lábujjak behajlanak",
+            "sv": "Tårna flekteras"
+          },
+          "whyWrong": {
+            "hu": "Ez a talpi fogóreflex.",
+            "sv": "Det är den plantara gripreflexen."
+          }
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "hu": "A Galant-reflex gerincvelői (thoracolumbalis) reflex, amely kb. 3–6 hónapos korra integrálódik. Hiánya az adott szint alatti gerincvelő-károsodásra, aszimmetriája vagy fennmaradása központi idegrendszeri érintettségre utalhat.",
+        "sv": "Galantreflexen är en spinal (thorakolumbal) reflex som integreras vid ca 3–6 månaders ålder. Avsaknad kan tala för ryggmärgsskada nedanför aktuell nivå, asymmetri eller kvarstående för CNS-påverkan."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "rx.galant"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx44",
+      "topic": "reflexek",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy nehéz szülés után született újszülöttnél a Moro-reflex (reflexus Moro) kiváltásakor a jobb kar nem távolodik el, a bal normálisan. A tenyéri fogóreflex mindkét oldalon megtartott. Mire gondol elsősorban?",
+        "sv": "Hos en nyfödd efter en svår förlossning abduceras inte höger arm när Mororeflexen (reflexus Moro) utlöses, medan vänster arm rör sig normalt. Den palmara gripreflexen är bevarad bilateralt. Vad misstänker du främst?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Felső plexus brachialis-sérülés (Erb-paresis, C5–C6) vagy jobb oldali kulcscsonttörés",
+            "sv": "Övre plexus brachialis-skada (Erbs pares, C5–C6) eller högersidig nyckelbensfraktur"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Normális aszimmetria",
+            "sv": "Normal asymmetri"
+          },
+          "whyWrong": {
+            "hu": "A Moro-reflex normálisan szimmetrikus.",
+            "sv": "Mororeflexen är normalt symmetrisk."
+          }
+        },
+        {
+          "text": {
+            "hu": "Kétoldali agykérgi károsodás",
+            "sv": "Bilateral kortikal skada"
+          },
+          "whyWrong": {
+            "hu": "Kétoldali központi károsodás inkább kétoldali eltérést okozna.",
+            "sv": "En bilateral central skada skulle hellre ge bilaterala avvikelser."
+          }
+        },
+        {
+          "text": {
+            "hu": "Alsó plexus-sérülés (Klumpke-paresis, C8–T1)",
+            "sv": "Nedre plexusskada (Klumpkes pares, C8–T1)"
+          },
+          "whyWrong": {
+            "hu": "Alsó plexus-sérülésnél a tenyéri fogóreflex esne ki, a vállabdukció megmaradna.",
+            "sv": "Vid nedre plexusskada skulle den palmara gripreflexen falla bort, medan axelabduktionen bevaras."
+          }
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "hu": "Az aszimmetrikus Moro-reflex perifériás okra utal. Ha a vállabdukció hiányzik, de a kéz megfog, a felső törzs (C5–C6, Erb) sérült; ha a fogás esik ki, az alsó (C8–T1, Klumpke). Kulcscsont- vagy felkartörés fájdalom miatt hasonló képet adhat.",
+        "sv": "En asymmetrisk Mororeflex talar för en perifer orsak. Om axelabduktion saknas men handen griper är den övre primärstammen (C5–C6, Erb) skadad; om greppet faller bort den nedre (C8–T1, Klumpke). Nyckelbens- eller överarmsfraktur kan ge en liknande bild på grund av smärta."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "rx.moro"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx45",
+      "topic": "reflexek",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy betegnél a jobb kéz kis izmai sorvadtak, fasciculatio látható, a reflexek gyengék, a tónus csökkent. Milyen típusú sérülésre utal ez?",
+        "sv": "En patient har atrofi i högra handens små muskler, synliga fascikulationer, svaga reflexer och nedsatt tonus. Vilken typ av skada talar detta för?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Felső motoneuron-sérülés",
+            "sv": "Övre motorneuronskada"
+          },
+          "whyWrong": {
+            "hu": "Felső motoneuron-sérülésnél fokozott reflex és spaszticitás lenne, fasciculatio nélkül.",
+            "sv": "Vid övre motorneuronskada skulle reflexerna vara stegrade och spasticitet föreligga, utan fascikulationer."
+          }
+        },
+        {
+          "text": {
+            "hu": "Kisagyi (cerebellum) sérülés",
+            "sv": "Skada på lillhjärnan (cerebellum)"
+          },
+          "whyWrong": {
+            "hu": "A kisagyi sérülés nem okoz sorvadást és fasciculatiót.",
+            "sv": "Lillhjärnsskada ger inte atrofi och fascikulationer."
+          }
+        },
+        {
+          "text": {
+            "hu": "Alsó motoneuron-sérülés (elülső szarv, gyök vagy perifériás ideg)",
+            "sv": "Nedre motorneuronskada (framhorn, rot eller perifer nerv)"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Bazális ganglion-betegség",
+            "sv": "Sjukdom i basala ganglier"
+          },
+          "whyWrong": {
+            "hu": "A bazális ganglionok betegsége rigort és bradykinesiát ad, a reflexek és az izomtömeg megtartottak.",
+            "sv": "Sjukdom i basala ganglier ger rigiditet och bradykinesi; reflexer och muskelmassa är bevarade."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "A sorvadás, a fasciculatio, a hypo-/areflexia és a petyhüdt tónus az alsó motoneuron (elülső szarv, gyök, plexus vagy perifériás ideg) jelei, mert maga a reflexív efferens szára sérült. Ha ugyanannál a betegnél a lábakon felső motoneuron-jelek vannak, ALS-re kell gondolni.",
+        "sv": "Atrofi, fascikulationer, hypo-/areflexi och slapp tonus är tecken på nedre motorneuronskada (framhorn, rot, plexus eller perifer nerv), eftersom själva reflexbågens efferenta del är skadad. Om samma patient har övre motorneurontecken i benen bör man misstänka ALS."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": null
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx46",
+      "topic": "reflexek",
+      "type": "match",
+      "prompt": {
+        "hu": "Párosítsd a jelet a felső és az alsó motoneuron-sérülésben látott formájával!",
+        "sv": "Para ihop tecknet med hur det ser ut vid övre respektive nedre motorneuronskada!"
+      },
+      "rows": [
+        [
+          "tónus / tonus",
+          "spaszticitás / spasticitet",
+          "petyhüdt, hypotonia / slapp, hypotoni"
+        ],
+        [
+          "ínreflexek / senreflexer",
+          "fokozott, clonus / stegrade, klonus",
+          "csökkent vagy hiányzó / nedsatta eller utsläckta"
+        ],
+        [
+          "talpi válasz / plantarsvar",
+          "Babinski-jel / Babinskis tecken",
+          "hajlító vagy nincs / flexor eller inget"
+        ],
+        [
+          "izomtömeg / muskelmassa",
+          "enyhe inaktivitási sorvadás / lätt inaktivitetsatrofi",
+          "kifejezett sorvadás, fasciculatio / uttalad atrofi, fascikulationer"
+        ]
+      ],
+      "heads": {
+        "hu": [
+          "JEL",
+          "FELSŐ MOTONEURON",
+          "ALSÓ MOTONEURON"
+        ],
+        "sv": [
+          "TECKEN",
+          "ÖVRE MOTORNEURON",
+          "NEDRE MOTORNEURON"
+        ]
+      },
+      "explanation": {
+        "hu": "A felső motoneuron-sérülés a gerincvelői reflexeket felszabadítja a leszálló gátlás alól, ezért fokozott reflexek és spaszticitás jönnek létre. Az alsó motoneuron-sérülés magát a reflexívet szakítja meg: a reflex kiesik, az izom petyhüdt és sorvad.",
+        "sv": "Övre motorneuronskada frigör de spinala reflexerna från nedåtgående hämning, så att reflexerna stegras och spasticitet uppstår. Nedre motorneuronskada avbryter själva reflexbågen: reflexen försvinner, muskeln blir slapp och atrofierar."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "rx.babinski"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx47",
+      "topic": "reflexek",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy 68 éves cukorbeteg mindkét oldalon hiányzó Achilles-reflexet, gyenge térdreflexet és zokniszerű érzészavart mutat. Mi a legvalószínűbb ok?",
+        "sv": "En 68-årig diabetiker har bilateralt utsläckta akillesreflexer, svaga patellarreflexer och strumpformad känselstörning. Vad är den troligaste orsaken?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Kétoldali S1 radiculopathia",
+            "sv": "Bilateral S1-radikulopati"
+          },
+          "whyWrong": {
+            "hu": "Kétoldali, egyforma gyöki sérülés ritka, és nem okoz harisnyaszerű érzészavart.",
+            "sv": "Bilateral likadan rotskada är ovanlig och ger inte strumpformad känselstörning."
+          }
+        },
+        {
+          "text": {
+            "hu": "Cauda equina-szindróma",
+            "sv": "Cauda equina-syndrom"
+          },
+          "whyWrong": {
+            "hu": "Ez nyeregérzéskiesést és záróizomzavart okozna; nem harisnyaszerű eloszlású.",
+            "sv": "Det skulle ge ridbyxanestesi och sfinkterstörning; utbredningen är inte strumpformad."
+          }
+        },
+        {
+          "text": {
+            "hu": "Diabéteszes (hossztól függő) polyneuropathia",
+            "sv": "Diabetisk (längdberoende) polyneuropati"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Nyaki myelopathia",
+            "sv": "Cervikal myelopati"
+          },
+          "whyWrong": {
+            "hu": "A myelopathia a lábakon fokozott reflexeket okoz.",
+            "sv": "Myelopati ger stegrade reflexer i benen."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "A hossztól függő polyneuropathia a leghosszabb idegrostokat érinti először, ezért a tünetek a lábujjakon kezdődnek és harisnyaszerűen terjednek felfelé; az Achilles-reflex rendszerint elsőként esik ki. A gyógytornász számára fontos az egyensúly, az esésveszély és a láb védelme.",
+        "sv": "Längdberoende polyneuropati drabbar de längsta nervfibrerna först, därför börjar symtomen i tårna och sprider sig strumpformat uppåt; akillesreflexen är vanligen den första som försvinner. För fysioterapeuten är balans, fallrisk och fotskydd viktigt."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "rx.tendinis-calcanei"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "rx48",
+      "topic": "reflexek",
+      "type": "tf",
+      "prompt": {
+        "hu": "Egészséges, élénk reflexű embereknél is előfordulhat pozitív Hoffmann-jel (signum Hoffmann), ezért egymagában, különösen kétoldali enyhe formában, nem diagnosztikus.",
+        "sv": "Ett positivt Hoffmanns tecken (signum Hoffmann) kan förekomma även hos friska med livliga reflexer och är därför inte diagnostiskt i sig, särskilt i lätt bilateral form."
+      },
+      "answer": true,
+      "explanation": {
+        "hu": "Igaz. A Hoffmann-jel lényegében fokozott ujjhajlító nyújtási reflex, amely élénk reflexű egészségeseknél is kiváltható. Az egyoldali pozitív jel, illetve a nyaki myelopathia egyéb tüneteivel (kézügyetlenség, járászavar, hyperreflexia) való együttes előfordulás teszi jelentőssé.",
+        "sv": "Sant. Hoffmanns tecken är i princip en stegrad sträckreflex i fingerböjarna som kan utlösas hos friska med livliga reflexer. Det blir betydelsefullt om det är ensidigt eller förekommer tillsammans med andra tecken på cervikal myelopati (klumpiga händer, gångstörning, hyperreflexi)."
+      },
+      "link": {
+        "view": "modul-reflexek",
+        "item": "rx.hoffmann"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
     }
   ]
 }

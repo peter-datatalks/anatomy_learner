@@ -150,3 +150,13 @@ When a record is checked, set its `review` to `{"status": "reviewed", "by": "<na
 - The median nerve "benediction/oath hand" means **fingers 2–3** stay extended. Earlier text said 1–2.
 - The plexus roots C5–T1 include the first thoracic segment.
 - Elbow ROM: a made-up "hyperextension 5°" entry was removed; normal extension is 0°.
+
+## Reflexek és motoros kontroll (`reflexek`)
+- Reflex classes are judgement calls: withdrawal, crossed extensor and inverse myotatic reflexes are `polysynaptic`; corneal, gag and VOR are `brainstem`; pupillary is `autonomic`.
+- Effector muscles without a datasheet have `targets: []` (cremaster, external anal sphincter, orbicularis oculi, pharyngeal constrictors, extraocular muscles, m. sphincter pupillae).
+- Plantar reflex segment given as S1–S2 (centre text says L5–S2; sources vary). Finger flexor / Hoffmann given as C7–C8 (often C8).
+- Abdominal reflexes: upper T8–T9 (T7–T9), middle T10, lower T11–T12.
+- Ankle clonus: ≤3–4 symmetric fading beats may be normal; sustained (≈≥5) pathological; cut-offs vary.
+- Integration ages: stepping ≈2 mo; rooting 3–4 mo; Moro 4–6 mo; palmar grasp 3–6 mo; ATNR 4–6 mo; Galant 3–6 mo; STNR appears 6–8, integrated 9–12 mo; plantar grasp 9–12 mo; Babinski ≈12 (–24) mo; Landau from 3–4 mo, fades 12–24 mo; parachute forward 6–9, sideways 6–8, backward 9–12 mo. Crossed extensor prominent until ≈1–2 mo.
+- Mechanisms: Jendrassik as mainly reduced presynaptic inhibition; clasp-knife via group II/III afferents rather than Golgi tendon organ; spasticity as loss of spinal inhibition rather than γ-hyperactivity.
+- Numbers: γ-motoneurons ≈30 %; Aγ 15–30 m/s; 2–12 intrafusal fibres per spindle; VOR latency ≈10 ms; stretch reflex 20–30 ms (arm), 30–40 ms (leg).

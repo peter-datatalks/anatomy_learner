@@ -3,7 +3,7 @@
 A trilingual (Hungarian · Swedish · Latin) anatomy study app for physiotherapy students, aligned with
 the Karolinska Institutet Fysioterapeutprogrammet (1FY26). It installs on a phone and works offline.
 
-Status: Phase 0 (Foundation) is done, and 28 modules in draft form: musculoskeletal system (11 modules with 3D), nervous system (plexus brachialis, cranial nerves, cerebrum, cerebellum/brainstem/spinal cord, pathways, peripheral nervous system), physiology (7 modules from the cell to exercise physiology), orthopaedics (2) and exercises (3, including children's motor development). Latin names appear everywhere, and the language switch has an LA mode. All content is an unreviewed draft. Start reviewing with [docs/review-notes.md](docs/review-notes.md).
+Status: Phase 0 (Foundation) is done, and 29 modules in draft form: musculoskeletal system (11 modules with 3D), nervous system (plexus brachialis, cranial nerves, cerebrum, cerebellum/brainstem/spinal cord, pathways, peripheral nervous system, reflexes and motor control), physiology (7 modules from the cell to exercise physiology), orthopaedics (2) and exercises (3, including children's motor development). Latin names appear everywhere, and the language switch has an LA mode. All content is an unreviewed draft. Start reviewing with [docs/review-notes.md](docs/review-notes.md).
 
 ## Run it
 
@@ -75,11 +75,11 @@ The build fails unless all of these hold:
 - Every module has a body region, an order, a quiz topic with the same id, and (if it groups its datasheets) groups that list exactly its structures.
 - KI semesters add up to 30 hp each and 180 hp in total.
 
-Modules without a custom page get one automatically at `#modul-<id>`. Record ids are namespaced: `t.` terms, `m.` muscles, `art.` joints, `n.` nerves, `cn.` cranial nerves, `br.` brain regions, `tr.` pathways, `ph.` physiology topics, `dx.` conditions, `ex.` exercises. Exercises list the muscles and joints they work in `targets`, and every muscle's datasheet shows its exercises.
+Modules without a custom page get one automatically at `#modul-<id>`. Record ids are namespaced: `t.` terms, `m.` muscles, `art.` joints, `n.` nerves, `cn.` cranial nerves, `br.` brain regions, `tr.` pathways, `ph.` physiology topics, `dx.` conditions, `ex.` exercises, `rx.` reflexes. Reflex datasheets are drawn as a reflex arc (receptor → afferent → centre → efferent → effector) with the spinal segment, and list their effector muscles in `targets` (lit up in 3D; every muscle's datasheet lists its reflexes). Exercises list the muscles and joints they work in `targets`, and every muscle's datasheet shows its exercises.
 
 ## 3D anatomy
 
-Datasheets have a 3D view where BodyParts3D has the structure: right upper limb, right lower limb, trunk with head and neck, brain with the visual pathway, and the internal organs. Pathways light up the brain regions along their route, physiology topics light up their organs, and exercises light up their target muscles. The quiz has a generated 3D recognition mode (name the highlighted structure). The selected structure lights up,
+Datasheets have a 3D view where BodyParts3D has the structure: right upper limb, right lower limb, trunk with head and neck, brain with the visual pathway, and the internal organs. Pathways light up the brain regions along their route, physiology topics light up their organs, and exercises light up their target muscles. Module pages show all of the module's structures in a 3D panel beside the datasheet list (hovering a datasheet lights it up), and datasheets keep their 3D view beside the text, with a full-screen button. The quiz has a generated 3D recognition mode (name the highlighted structure). The selected structure lights up,
 the bone and muscle layers can be switched off, and tapping a part shows its name. The viewer downloads
 1.2–3.5 MB per body region (plus three.js, 0.7 MB once) the first time a student opens it; after that it works offline.
 

@@ -149,6 +149,10 @@
     "gyak-gyermek": {
       "hu": "Gyermek mozgásfejlesztés",
       "sv": "Motorisk träning för barn"
+    },
+    "reflexek": {
+      "hu": "Reflexek és motoros kontroll",
+      "sv": "Reflexer och motorisk kontroll"
     }
   },
   "regions": {
@@ -351,6 +355,56 @@
         "hu": "Óvatosság",
         "sv": "Försiktighet"
       }
+    },
+    "reflex": {
+      "receptor": {
+        "hu": "Receptor",
+        "sv": "Receptor"
+      },
+      "afferent": {
+        "hu": "Afferens szár",
+        "sv": "Afferent bana"
+      },
+      "center": {
+        "hu": "Reflexközpont",
+        "sv": "Reflexcentrum"
+      },
+      "efferent": {
+        "hu": "Efferens szár",
+        "sv": "Efferent bana"
+      },
+      "effector": {
+        "hu": "Effektor",
+        "sv": "Effektor"
+      },
+      "response": {
+        "hu": "Válasz",
+        "sv": "Svar"
+      },
+      "segment": {
+        "hu": "Szegmentum",
+        "sv": "Segment"
+      },
+      "examination": {
+        "hu": "Vizsgálat",
+        "sv": "Undersökning"
+      },
+      "grading": {
+        "hu": "Értékelés",
+        "sv": "Gradering"
+      },
+      "normalAge": {
+        "hu": "Megjelenés és integráció",
+        "sv": "Uppträder och integreras"
+      },
+      "lesion": {
+        "hu": "Kóros eltérés jelentése",
+        "sv": "Avvikelsens betydelse"
+      },
+      "clinicalRelevance": {
+        "hu": "Klinikai jelentőség",
+        "sv": "Klinisk relevans"
+      }
     }
   },
   "exerciseTypes": {
@@ -377,6 +431,40 @@
     "pediatric": {
       "hu": "Gyermek mozgásfejlesztés",
       "sv": "Motorisk träning för barn"
+    }
+  },
+  "reflexClasses": {
+    "deep-tendon": {
+      "hu": "Mély ínreflex",
+      "sv": "Senreflex"
+    },
+    "superficial": {
+      "hu": "Felületes reflex",
+      "sv": "Ytlig reflex"
+    },
+    "pathological": {
+      "hu": "Kóros reflex",
+      "sv": "Patologisk reflex"
+    },
+    "primitive": {
+      "hu": "Primitív reflex",
+      "sv": "Primitiv reflex"
+    },
+    "postural": {
+      "hu": "Testtartási reakció",
+      "sv": "Posturalreaktion"
+    },
+    "autonomic": {
+      "hu": "Vegetatív reflex",
+      "sv": "Autonom reflex"
+    },
+    "brainstem": {
+      "hu": "Agytörzsi reflex",
+      "sv": "Hjärnstamsreflex"
+    },
+    "polysynaptic": {
+      "hu": "Gerincvelői poliszinaptikus reflex",
+      "sv": "Spinal polysynaptisk reflex"
     }
   }
 }
