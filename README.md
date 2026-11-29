@@ -42,6 +42,7 @@ content/             the learning content — the source of truth
   structures.json    muscles, joints and nerves (datasheets)
   cranial-nerves.json
   segments.json      spinal roots C2–S4-5: ISNCSCI key sensory points, key muscles, reflexes (root map)
+  lesions.json       lesion simulator presets (texts, side/levels, links); the deficit model is in app.js
   modules.json       modules: body region, order, lessons, grouped datasheets
   questions.json     quiz questions with explanations
   ki-programme.json  KI 1FY26 courses, credits and topics
@@ -67,6 +68,13 @@ ISNCSCI (ASIA) standard: the 28 key sensory points front and back, the 10 key mu
 tendon reflexes. It has three modes: *explore* a root, a *lesion finder* (mark reduced sensation, weak key muscles
 and reduced reflexes per side; it ranks the roots and recognises a spinal-cord pattern with its sensory level),
 and *practice* (name the root from a short case).
+
+**Lézió-szimulátor** (`#lezio`) covers 12 lesions: cortex (middle and anterior cerebral artery territory),
+internal capsule, lateral (Wallenberg) and medial medullary syndromes, Brown-Séquard, complete transection,
+anterior, posterior and central cord syndromes, a single root and cauda equina. Pick a side and level and it shows
+which tracts are interrupted on a neuraxis diagram (corticospinal, dorsal column–medial lemniscus, spinothalamic),
+the motor, vibration/position and pain/temperature deficits on the body map (central vs peripheral weakness),
+and tone, tendon reflexes, Babinski and Hoffmann for each side. A practice mode hides the lesion and asks for it.
 
 ## Content rules
 

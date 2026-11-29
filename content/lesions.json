@@ -1,0 +1,560 @@
+{
+ "lesions": [
+  {
+   "id": "lz.cortex-acm",
+   "model": "cortex-arm",
+   "name": {
+    "la": "laesio corticis (territorium arteriae cerebri mediae)",
+    "hu": "Kéreg: az a. cerebri media területe",
+    "sv": "Cortex: a. cerebri medias område"
+   },
+   "group": "brain",
+   "needsSide": true,
+   "levels": null,
+   "summary": {
+    "hu": "Az ellenoldali arc alsó része és a kar bénul és érzészavaros, a láb jóval kevésbé. A gyrus precentralis és postcentralis lateralis részén a kar és az arc képviselete van (homunculus).",
+    "sv": "Den motsatta sidans nedre ansikte och arm blir förlamade med sensibilitetsstörning, benet betydligt mindre. Den laterala delen av gyrus precentralis och postcentralis representerar arm och ansikte (homunkulus)."
+   },
+   "notes": [
+    {
+     "hu": "Domináns (általában bal) félteke: afázia (Broca, Wernicke).",
+     "sv": "Dominant (oftast vänster) hemisfär: afasi (Broca, Wernicke)."
+    },
+    {
+     "hu": "Nem domináns félteke: neglect, az ellenoldal figyelmen kívül hagyása.",
+     "sv": "Icke-dominant hemisfär: neglekt av den motsatta sidan."
+    },
+    {
+     "hu": "Kérgi érzészavar: a finom érzés (kétpont-diszkrimináció, sztereognózia) a legérintettebb.",
+     "sv": "Kortikal sensibilitetsstörning: den fina känseln (tvåpunktsdiskrimination, stereognosi) påverkas mest."
+    }
+   ],
+   "causes": {
+    "hu": "Stroke (az a. cerebri media elzáródása vagy vérzés).",
+    "sv": "Stroke (ocklusion av a. cerebri media eller blödning)."
+   },
+   "links": [
+    "br.gyrus-precentralis",
+    "br.gyrus-postcentralis",
+    "tr.corticospinalis-lateralis",
+    "br.area-broca"
+   ],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "lz.cortex-aca",
+   "model": "cortex-leg",
+   "name": {
+    "la": "laesio corticis (territorium arteriae cerebri anterioris)",
+    "hu": "Kéreg: az a. cerebri anterior területe",
+    "sv": "Cortex: a. cerebri anteriors område"
+   },
+   "group": "brain",
+   "needsSide": true,
+   "levels": null,
+   "summary": {
+    "hu": "Az ellenoldali láb bénul és érzészavaros; a kar és az arc alig érintett. A láb képviselete a féltekék közötti mediális felszínen van.",
+    "sv": "Den motsatta sidans ben blir förlamat med sensibilitetsstörning; arm och ansikte påverkas knappt. Benets representation ligger på hemisfärens mediala yta."
+   },
+   "notes": [
+    {
+     "hu": "Vizelettartási zavar és a kezdeményezőkészség csökkenése (frontális lebeny) gyakori.",
+     "sv": "Urininkontinens och nedsatt initiativförmåga (frontalloben) är vanligt."
+    }
+   ],
+   "causes": {
+    "hu": "Stroke az a. cerebri anterior területén.",
+    "sv": "Stroke i a. cerebri anteriors område."
+   },
+   "links": [
+    "br.lobus-frontalis",
+    "br.gyrus-precentralis",
+    "tr.corticospinalis-lateralis"
+   ],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "lz.capsula-interna",
+   "model": "capsule",
+   "name": {
+    "la": "laesio capsulae internae",
+    "hu": "Capsula interna",
+    "sv": "Capsula interna"
+   },
+   "group": "brain",
+   "needsSide": true,
+   "levels": null,
+   "summary": {
+    "hu": "Az ellenoldali arc alsó része, a kar és a láb egyformán bénul (tiszta motoros hemiparézis), mert a pályák itt szorosan egymás mellett futnak. Ha a hátsó szár hátsó része is sérül, az ellenoldali érzés is csökken.",
+    "sv": "Den motsatta sidans nedre ansikte, arm och ben blir lika förlamade (ren motorisk hemipares), eftersom banorna här ligger tätt intill varandra. Om även den bakre delen av bakre skänkeln skadas, nedsätts känseln på motsatt sida."
+   },
+   "notes": [
+    {
+     "hu": "Centrális arcidegbénulás: csak az arc alsó fele érintett, a homlok ráncolható (kétoldali kérgi beidegzés).",
+     "sv": "Central facialispares: bara nedre ansiktshalvan påverkas, pannan kan rynkas (bilateral kortikal innervation)."
+    },
+    {
+     "hu": "Kezdetben petyhüdt, hetek alatt spasztikus lesz (Wernicke–Mann-tartás).",
+     "sv": "Först slapp, inom veckor spastisk (Wernicke–Mann-hållning)."
+    }
+   ],
+   "causes": {
+    "hu": "Lakunáris infarktus (aa. lenticulostriatae), hypertoniás vérzés.",
+    "sv": "Lakunär infarkt (aa. lenticulostriatae), hypertoniblödning."
+   },
+   "links": [
+    "br.capsula-interna",
+    "tr.corticospinalis-lateralis",
+    "tr.corticonuclearis"
+   ],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "lz.medulla-lateralis",
+   "model": "wallenberg",
+   "name": {
+    "la": "syndroma medullae oblongatae lateralis (Wallenberg)",
+    "hu": "Wallenberg-szindróma (a nyúltvelő laterális része)",
+    "sv": "Wallenbergs syndrom (laterala förlängda märgen)"
+   },
+   "group": "brainstem",
+   "needsSide": true,
+   "levels": null,
+   "summary": {
+    "hu": "Keresztezett érzészavar: az azonos oldali arcon és az ellenoldali testen szűnik meg a fájdalom- és hőérzés. Az erő megmarad, mert a pyramis a mediális részen fut.",
+    "sv": "Korsad sensibilitetsstörning: smärt- och temperatursinnet försvinner i ansiktet på samma sida och på kroppen på motsatt sida. Kraften bevaras, eftersom pyramidbanan ligger medialt."
+   },
+   "notes": [
+    {
+     "hu": "Azonos oldali ataxia (pedunculus cerebellaris inferior, tractus spinocerebellaris).",
+     "sv": "Ataxi på samma sida (pedunculus cerebellaris inferior, tractus spinocerebellaris)."
+    },
+    {
+     "hu": "Azonos oldali Horner-szindróma (ptosis, miosis), szédülés, nystagmus.",
+     "sv": "Hornersyndrom på samma sida (ptos, mios), yrsel, nystagmus."
+    },
+    {
+     "hu": "Nyelési és beszédzavar (nucleus ambiguus: n. IX, n. X).",
+     "sv": "Sväljnings- och talsvårigheter (nucleus ambiguus: n. IX, n. X)."
+    }
+   ],
+   "causes": {
+    "hu": "Az a. vertebralis vagy az a. cerebelli inferior posterior (PICA) elzáródása.",
+    "sv": "Ocklusion av a. vertebralis eller a. cerebelli inferior posterior (PICA)."
+   },
+   "links": [
+    "br.medulla-oblongata",
+    "tr.spinothalamicus-lateralis",
+    "tr.spinocerebellaris-posterior"
+   ],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "lz.medulla-medialis",
+   "model": "medial-medulla",
+   "name": {
+    "la": "syndroma medullae oblongatae medialis",
+    "hu": "Mediális nyúltvelő-szindróma",
+    "sv": "Medialt förlängda märgen-syndrom"
+   },
+   "group": "brainstem",
+   "needsSide": true,
+   "levels": null,
+   "summary": {
+    "hu": "Ellenoldali hemiparézis (az arc nélkül) és ellenoldali vibrációs- és helyzetérzés-kiesés (lemniscus medialis). Az azonos oldali nyelv bénul.",
+    "sv": "Hemipares på motsatt sida (utan ansiktet) och bortfall av vibrations- och lägessinne på motsatt sida (lemniscus medialis). Tungan på samma sida förlamas."
+   },
+   "notes": [
+    {
+     "hu": "Kinyújtáskor a nyelv a sérülés oldalára tér ki (n. hypoglossus).",
+     "sv": "Utsträckt tunga avviker mot skadesidan (n. hypoglossus)."
+    }
+   ],
+   "causes": {
+    "hu": "Az a. spinalis anterior vagy az a. vertebralis paramedián ágainak elzáródása.",
+    "sv": "Ocklusion av a. spinalis anterior eller paramediana grenar av a. vertebralis."
+   },
+   "links": [
+    "br.medulla-oblongata",
+    "tr.corticospinalis-lateralis",
+    "tr.fasciculus-gracilis-cuneatus"
+   ],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "lz.hemisectio",
+   "model": "hemisection",
+   "name": {
+    "la": "hemisectio medullae spinalis (syndroma Brown-Séquard)",
+    "hu": "Brown-Séquard-szindróma (féloldali gerincvelő-sérülés)",
+    "sv": "Brown-Séquards syndrom (halvsidig ryggmärgsskada)"
+   },
+   "group": "cord",
+   "needsSide": true,
+   "levels": [
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "T1",
+    "T2",
+    "T4",
+    "T6",
+    "T8",
+    "T10",
+    "T12",
+    "L1"
+   ],
+   "summary": {
+    "hu": "A sérülés szintje alatt azonos oldalon centrális bénulás és a vibrációs- és helyzetérzés kiesése, az ellenoldalon a fájdalom- és hőérzés kiesése (1–2 szegmenssel lejjebb kezdődik). A sérülés szintjén azonos oldali perifériás bénulás és teljes érzéskiesés.",
+    "sv": "Under skadenivån: central förlamning och bortfall av vibrations- och lägessinne på samma sida, bortfall av smärt- och temperatursinne på motsatt sida (börjar 1–2 segment lägre). På skadenivån: perifer förlamning och fullständigt känselbortfall på samma sida."
+   },
+   "notes": [
+    {
+     "hu": "Az ok: a hátsó kötél és a corticospinalis pálya a gerincvelőben már nem kereszteződik, a spinothalamicus pálya viszont belépés után 1–2 szegmensen belül átkereszteződik.",
+     "sv": "Orsaken: bakstrången och den kortikospinala banan korsar inte längre i ryggmärgen, men den spinotalamiska banan korsar inom 1–2 segment efter inträdet."
+    },
+    {
+     "hu": "Ez a gerincvelő-sérülések közül a legjobb járási prognózisú.",
+     "sv": "Bland ryggmärgsskador har detta den bästa prognosen för gång."
+    }
+   ],
+   "causes": {
+    "hu": "Szúrt vagy lőtt sérülés, daganat, porckorongsérv.",
+    "sv": "Stick- eller skottskada, tumör, diskbråck."
+   },
+   "links": [
+    "tr.corticospinalis-lateralis",
+    "tr.fasciculus-gracilis-cuneatus",
+    "tr.spinothalamicus-lateralis",
+    "br.medulla-spinalis"
+   ],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "lz.transectio",
+   "model": "complete",
+   "name": {
+    "la": "transectio medullae spinalis completa",
+    "hu": "Teljes harántsérülés",
+    "sv": "Komplett tvärsnittsskada"
+   },
+   "group": "cord",
+   "needsSide": false,
+   "levels": [
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "T1",
+    "T2",
+    "T4",
+    "T6",
+    "T8",
+    "T10",
+    "T12",
+    "L1"
+   ],
+   "summary": {
+    "hu": "A sérülés szintje alatt kétoldalt minden mozgás és érzés kiesik (ASIA A). A szintjén perifériás, alatta centrális bénulás.",
+    "sv": "Under skadenivån försvinner all motorik och känsel på båda sidor (ASIA A). På nivån perifer, under den central förlamning."
+   },
+   "notes": [
+    {
+     "hu": "Az első napokban-hetekben spinális sokk: petyhüdt bénulás, kiesett reflexek; később spaszticitás és fokozott reflexek.",
+     "sv": "Under de första dagarna–veckorna spinal chock: slapp förlamning, utsläckta reflexer; senare spasticitet och stegrade reflexer."
+    },
+    {
+     "hu": "T6 felett autonóm diszreflexia veszélye.",
+     "sv": "Ovanför T6 risk för autonom dysreflexi."
+    },
+    {
+     "hu": "Hólyag- és bélműködési zavar.",
+     "sv": "Blås- och tarmdysfunktion."
+    }
+   ],
+   "causes": {
+    "hu": "Trauma (csigolyatörés), daganat, myelitis transversa.",
+    "sv": "Trauma (kotfraktur), tumör, transversell myelit."
+   },
+   "links": [
+    "br.medulla-spinalis",
+    "tr.corticospinalis-lateralis",
+    "tr.spinothalamicus-lateralis",
+    "tr.fasciculus-gracilis-cuneatus"
+   ],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "lz.syndroma-anterius",
+   "model": "anterior",
+   "name": {
+    "la": "syndroma medullae spinalis anterius",
+    "hu": "Elülső gerincvelő-szindróma",
+    "sv": "Främre ryggmärgssyndrom"
+   },
+   "group": "cord",
+   "needsSide": false,
+   "levels": [
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "T1",
+    "T2",
+    "T4",
+    "T6",
+    "T8",
+    "T10",
+    "T12",
+    "L1"
+   ],
+   "summary": {
+    "hu": "A sérülés alatt kétoldali centrális bénulás és fájdalom- és hőérzés-kiesés; a vibrációs- és helyzetérzés (hátsó kötelek) megmarad.",
+    "sv": "Under skadan: bilateral central förlamning och bortfall av smärt- och temperatursinne; vibrations- och lägessinnet (bakstrångarna) bevaras."
+   },
+   "notes": [
+    {
+     "hu": "Az a. spinalis anterior a gerincvelő elülső kétharmadát látja el; a hátsó kötelek a hátsó spinalis artériákból kapnak vért.",
+     "sv": "A. spinalis anterior försörjer ryggmärgens främre två tredjedelar; bakstrångarna får blod från de bakre spinalartärerna."
+    },
+    {
+     "hu": "A legrosszabb motoros prognózisú inkomplett szindróma.",
+     "sv": "Det inkompletta syndromet med sämst motorisk prognos."
+    }
+   ],
+   "causes": {
+    "hu": "Az a. spinalis anterior elzáródása (pl. aortaműtét után), flexiós sérülés.",
+    "sv": "Ocklusion av a. spinalis anterior (t.ex. efter aortakirurgi), flexionsskada."
+   },
+   "links": [
+    "tr.corticospinalis-lateralis",
+    "tr.spinothalamicus-lateralis"
+   ],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "lz.syndroma-posterius",
+   "model": "posterior",
+   "name": {
+    "la": "syndroma medullae spinalis posterius",
+    "hu": "Hátsó kötéli szindróma",
+    "sv": "Bakstrångssyndrom"
+   },
+   "group": "cord",
+   "needsSide": false,
+   "levels": [
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "T1",
+    "T2",
+    "T4",
+    "T6",
+    "T8",
+    "T10",
+    "T12",
+    "L1"
+   ],
+   "summary": {
+    "hu": "A sérülés alatt kétoldalt kiesik a vibrációs- és helyzetérzés; az erő és a fájdalomérzés megmarad. Szenzoros ataxia: csukott szemmel romlik az egyensúly (pozitív Romberg).",
+    "sv": "Under skadan försvinner vibrations- och lägessinnet på båda sidor; kraft och smärtsinne bevaras. Sensorisk ataxi: balansen försämras med slutna ögon (positivt Romberg)."
+   },
+   "notes": [
+    {
+     "hu": "Romberg-próba: a nyitott és csukott szemes állás különbsége a proprioceptív zavart mutatja.",
+     "sv": "Rombergs test: skillnaden mellan stående med öppna och slutna ögon visar den proprioceptiva störningen."
+    }
+   ],
+   "causes": {
+    "hu": "B12-vitamin-hiány (subacut combinált degeneráció), tabes dorsalis, extenziós sérülés.",
+    "sv": "B12-brist (subakut kombinerad degeneration), tabes dorsalis, extensionsskada."
+   },
+   "links": [
+    "tr.fasciculus-gracilis-cuneatus",
+    "tr.spinocerebellaris-posterior"
+   ],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "lz.syndroma-centrale",
+   "model": "central",
+   "name": {
+    "la": "syndroma medullae spinalis centrale (syringomyelia)",
+    "hu": "Centrális gerincvelő-szindróma (syringomyelia)",
+    "sv": "Centralt ryggmärgssyndrom (syringomyeli)"
+   },
+   "group": "cord",
+   "needsSide": false,
+   "levels": [
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "T1"
+   ],
+   "summary": {
+    "hu": "A központi csatorna körüli sérülés az átkereszteződő spinothalamicus rostokat vágja el: kétoldali, „pelerinszerű” fájdalom- és hőérzés-kiesés az érintett szegmensekben, a többi érzés megmarad. A szarvsejtek károsodása miatt ott perifériás gyengeség, a karok jobban érintettek, mint a lábak.",
+    "sv": "Skadan kring centralkanalen avbryter de korsande spinotalamiska fibrerna: bilateralt, ”kappformat” bortfall av smärt- och temperatursinne i de berörda segmenten, övriga sinnen bevaras. Skadade framhornsceller ger där perifer svaghet; armarna påverkas mer än benen."
+   },
+   "notes": [
+    {
+     "hu": "Disszociált érzészavar: a fájdalom- és hőérzés kiesik, a tapintás és a helyzetérzés megmarad.",
+     "sv": "Dissocierad sensibilitetsstörning: smärt- och temperatursinnet faller bort, beröring och lägessinne bevaras."
+    },
+    {
+     "hu": "Centrális gerincvelő-szindróma idős, spondylotikus nyakon hiperextenziós sérülés után is kialakul.",
+     "sv": "Centralt ryggmärgssyndrom uppstår också efter hyperextensionsskada i en äldre, spondylotisk nacke."
+    }
+   ],
+   "causes": {
+    "hu": "Syringomyelia (gyakran Chiari-malformációval), hiperextenziós nyaki sérülés.",
+    "sv": "Syringomyeli (ofta med Chiarimissbildning), hyperextensionsskada i nacken."
+   },
+   "links": [
+    "tr.spinothalamicus-lateralis",
+    "br.medulla-spinalis"
+   ],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "lz.radix",
+   "model": "root",
+   "name": {
+    "la": "radiculopathia",
+    "hu": "Gyöki sérülés (radiculopathia)",
+    "sv": "Rotpåverkan (radikulopati)"
+   },
+   "group": "peripheral",
+   "needsSide": true,
+   "levels": [
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "T1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "S1"
+   ],
+   "summary": {
+    "hu": "Egyetlen gyök sérülése az azonos oldalon a dermatómában érzészavart, a myotómában perifériás gyengeséget és a hozzá tartozó reflex gyengülését okozza. A szomszédos gyökök átfedése miatt a kiesés ritkán teljes.",
+    "sv": "En skadad rot ger på samma sida sensibilitetsstörning i dermatomet, perifer svaghet i myotomet och nedsatt tillhörande reflex. Eftersom grannrötterna överlappar blir bortfallet sällan fullständigt."
+   },
+   "notes": [
+    {
+     "hu": "A fájdalom gyakran a dermatómába sugárzik (pl. isiász), köhögésre, préselésre fokozódik.",
+     "sv": "Smärtan strålar ofta ut i dermatomet (t.ex. ischias) och ökar vid hosta och krystning."
+    },
+    {
+     "hu": "A gyöki tünetek részletesen: Gyökök térképe.",
+     "sv": "Rotsymtom i detalj: Rotkarta."
+    }
+   ],
+   "causes": {
+    "hu": "Porckorongsérv, foraminális szűkület.",
+    "sv": "Diskbråck, foraminal stenos."
+   },
+   "links": [
+    "dx.hernia-disci-lumbalis",
+    "rx.bicipitalis",
+    "rx.patellaris",
+    "rx.tendinis-calcanei"
+   ],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "lz.cauda-equina",
+   "model": "cauda",
+   "name": {
+    "la": "syndroma caudae equinae",
+    "hu": "Cauda equina-szindróma",
+    "sv": "Cauda equina-syndrom"
+   },
+   "group": "peripheral",
+   "needsSide": false,
+   "levels": null,
+   "summary": {
+    "hu": "Több ágyéki és keresztcsonti gyök sérül egyszerre: kétoldali (gyakran aszimmetrikus) perifériás gyengeség a lábakban, nyeregérzéstelenség, kiesett Achilles-reflex, hólyag- és bélműködési zavar.",
+    "sv": "Flera ländrygg- och korsbensrötter skadas samtidigt: bilateral (ofta asymmetrisk) perifer svaghet i benen, ridbyxanestesi, utsläckt hälseneflex, blås- och tarmdysfunktion."
+   },
+   "notes": [
+    {
+     "hu": "Sürgősségi állapot: azonnali képalkotás és műtét szükséges.",
+     "sv": "Akut tillstånd: omedelbar bilddiagnostik och kirurgi krävs."
+    },
+    {
+     "hu": "Babinski-jel nincs, mert nem a gerincvelő, hanem a gyökök sérülnek.",
+     "sv": "Inget Babinskis tecken, eftersom rötterna och inte ryggmärgen skadas."
+    }
+   ],
+   "causes": {
+    "hu": "Nagy centrális porckorongsérv, daganat, trauma.",
+    "sv": "Stort centralt diskbråck, tumör, trauma."
+   },
+   "links": [
+    "dx.hernia-disci-lumbalis",
+    "dx.stenosis-canalis-vertebralis-lumbalis",
+    "rx.analis",
+    "rx.tendinis-calcanei"
+   ],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  }
+ ]
+}

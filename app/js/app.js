@@ -191,6 +191,7 @@ function routeContext(key){
   if(key==='plexus')return {section:'tananyag',area:AREAS[1],module:'plexus'};
   if(key==='agyidegek')return {section:'tananyag',area:AREAS[1],module:'agyidegek'};
   if(key==='gyokterkep')return {section:'tananyag',area:AREAS[1],module:'gyokterkep'};
+  if(key==='lezio')return {section:'tananyag',area:AREAS[1],module:'lezio'};
   if(key==='tananyag'||key==='ki-utvonal')return {section:'tananyag'};
   if(key==='statisztika'||key==='haladas')return {section:'haladas'};
   return {section:key};
@@ -210,7 +211,7 @@ function renderNav(cur){
       const mods=modulesOfArea(a);let lastReg=null;
       inner=mods.map(m=>{const head=a.regions.length>1&&m.region!==lastReg?`<div class="subgrp">${esc(u(REGIONS[m.region].hu,REGIONS[m.region].sv))}</div>`:'';lastReg=m.region;
         return head+modLink(moduleRoute(m.id),m.navLabel||m.title,m.latin,ctx.module===m.id)}).join('');
-      if(a.id==='ideg')inner+=modLink('agyidegek',{hu:'A 12 agyideg',sv:'De tolv kranialnerverna'},'nervi craniales',ctx.module==='agyidegek')+modLink('gyokterkep',{hu:'Gyökök térképe',sv:'Rotkarta'},'dermatomata et myotomata',ctx.module==='gyokterkep');
+      if(a.id==='ideg')inner+=modLink('agyidegek',{hu:'A 12 agyideg',sv:'De tolv kranialnerverna'},'nervi craniales',ctx.module==='agyidegek')+modLink('gyokterkep',{hu:'Gyökök térképe',sv:'Rotkarta'},'dermatomata et myotomata',ctx.module==='gyokterkep')+modLink('lezio',{hu:'Lézió-szimulátor',sv:'Lesionssimulator'},'simulatio laesionum',ctx.module==='lezio');
     }
     return `<button class="area${open?' open':''}" data-area="${a.id}" aria-expanded="${open}">${navLabel(a.hu,a.sv)}<span class="chev">${open?'−':'+'}</span></button>${open?`<div class="area-list">${inner}</div>`:''}`;
   }).join('');
@@ -239,6 +240,7 @@ function buildSearch(){
   SEARCH=[];
   Object.entries(SHEETS).forEach(([id,s])=>SEARCH.push({t:'sheet',id,la:s.la,hu:s.hu,sv:s.sv,kind:s.kind,href:'#a-'+id}));
   Object.values(MODS).forEach(m=>SEARCH.push({t:'module',id:m.id,la:m.latin,hu:m.title.hu,sv:m.title.sv,href:'#'+moduleRoute(m.id)}));
+  SEARCH.push({t:'module',id:'lezio',la:'simulatio laesionum',hu:'Lézió-szimulátor',sv:'Lesionssimulator',syn:'Brown-Séquard Wallenberg capsula interna cauda equina gerincvelő-sérülés',href:'#lezio'});
   SEARCH.push({t:'module',id:'gyokterkep',la:'dermatomata et myotomata',hu:'Gyökök térképe: dermatóma, myotóma',sv:'Rotkarta: dermatom, myotom',syn:'ASIA ISNCSCI radiculopathia gyök',href:'#gyokterkep'});
   CN.forEach(c=>SEARCH.push({t:'cn',id:c.n,la:c.la,hu:c.hu,sv:c.sv,href:'#agyidegek'}));
   TERMS.forEach(t=>SEARCH.push({t:'term',id:t.id,la:t[2],hu:t[0],sv:t[1],syn:t[4],href:'#szotar'}));
@@ -284,6 +286,9 @@ function modCard(href,title,latin,n,qn,seen,region,has3d){
 function toolCard(){return `<a class="mcard tool" href="#gyokterkep" style="--c:var(--nerve);--cs:var(--nerve-soft)"><span class="mcard-ic">${REGION_IC.nervous}</span>
     <span class="mcard-main"><b>${esc(lang==='la'?'dermatomata et myotomata':u('Gyökök térképe','Rotkarta'))}</b><span class="small muted la">${esc(lang==='la'?u('Gyökök térképe','Rotkarta'):'dermatomata et myotomata')}</span>
     <span class="small muted">${u('Interaktív testtérkép · lézió-kereső','Interaktiv kroppskarta · lesionssökare')}</span></span><span class="tag3d tool-tag">${u('Eszköz','Verktyg')}</span></a>`}
+function lzCard(){return `<a class="mcard tool" href="#lezio" style="--c:var(--nerve);--cs:var(--nerve-soft)"><span class="mcard-ic">${REGION_IC.nervous}</span>
+    <span class="mcard-main"><b>${esc(lang==='la'?'simulatio laesionum':u('Lézió-szimulátor','Lesionssimulator'))}</b><span class="small muted la">${esc(lang==='la'?u('Lézió-szimulátor','Lesionssimulator'):'simulatio laesionum')}</span>
+    <span class="small muted">${u('Pályák, kiesések, reflexek · gyakorlás','Banor, bortfall, reflexer · övning')}</span></span><span class="tag3d tool-tag">${u('Eszköz','Verktyg')}</span></a>`}
 function viewLibrary(){
   return `<header class="page-head">${H1('Tananyag','Kursinnehåll','materia studii')}<p class="muted">${u('Válassz területet és modult. Minden modulban adatlapok, három szintű tananyag és kvíz van.','Välj område och modul. Varje modul har faktablad, kursinnehåll på tre nivåer och quiz.')}</p>
     <div class="only-mobile">${searchHtml('lsearch')}</div>
@@ -292,7 +297,7 @@ function viewLibrary(){
     const mods=modulesOfArea(a);let lastReg=null;
     const rows=mods.map(m=>{const [qn,seen]=moduleProgress(m);const head=a.regions.length>1&&m.region!==lastReg?`<h3 class="eyebrow list-head">${esc(u(REGIONS[m.region].hu,REGIONS[m.region].sv))}</h3>`:'';lastReg=m.region;
       return (head?'</div>'+head+'<div class="mgrid">':'')+modCard(moduleRoute(m.id),u(m.title.hu,m.title.sv),m.latin,m.structures.length,qn,seen,m.region,!!MOD3D[m.id])}).join('');
-    const extra=a.id==='ideg'?(()=>{const qs=Q.filter(q=>q.topic==='agyideg');return modCard('agyidegek',u('A 12 agyideg','De tolv kranialnerverna'),'nervi craniales',CN.length,qs.length,qs.filter(q=>srs[q.id]).length,'head-neck',false)})()+toolCard():'';
+    const extra=a.id==='ideg'?(()=>{const qs=Q.filter(q=>q.topic==='agyideg');return modCard('agyidegek',u('A 12 agyideg','De tolv kranialnerverna'),'nervi craniales',CN.length,qs.length,qs.filter(q=>srs[q.id]).length,'head-neck',false)})()+toolCard()+lzCard():'';
     return `<section class="card list-card" id="area-${a.id}"><h2 class="area-h"><span class="area-ic" style="--c:var(--${REGION_TINT[a.regions[0]]||'accent'})">${REGION_IC[a.regions[0]]}</span>${lb(a.hu,a.sv)}</h2><div class="mgrid">${rows}${extra}</div></section>`.replace('<div class="mgrid"></div>','');
   }).join('')}`;
 }
@@ -328,7 +333,10 @@ function viewModule(id){
   if(st.tab==='quiz')body=`<p class="muted">${u(`${qn} kérdés ebből a modulból, magyarázattal.`,`${qn} frågor från den här modulen, med förklaringar.`)}</p><div class="row"><button class="btn primary" id="modQuiz" ${qn?'':'disabled'}>${u('Kvíz indítása','Starta quiz')}</button></div>`;
   const m3=MOD3D[id];
   const head=`${moduleCrumbs(id)}<header class="page-head mod-hero" style="--c:var(--${REGION_TINT[m.region]||'accent'})"><span class="mod-ic">${REGION_IC[m.region]||''}</span><div class="stack" style="gap:4px">${H1(m.title.hu,m.title.sv,m.latin)}<p class="small muted">${esc(m.kiCourses.join(' · '))} · ${esc(u(m.termName.hu,m.termName.sv))} · <span class="la">${esc(m.termName.la)}</span></p></div></header>`;
-  const tool=['periferias','reflexek','gerinc','kisagy-agytorzs'].includes(id)?`<a class="tool-link" href="#gyokterkep"><span class="tool-link-ic">${REGION_IC.nervous}</span><span><b>${u('Gyökök térképe','Rotkarta')}</b><span class="small muted">${u('Dermatómák, kulcsizmok és reflexek egy testtérképen, lézió-keresővel','Dermatom, nyckelmuskler och reflexer på en kroppskarta, med lesionssökare')}</span></span><span class="chev">›</span></a>`:'';
+  const TL={gyokterkep:[u('Gyökök térképe','Rotkarta'),u('Dermatómák, kulcsizmok és reflexek egy testtérképen, lézió-keresővel','Dermatom, nyckelmuskler och reflexer på en kroppskarta, med lesionssökare')],
+    lezio:[u('Lézió-szimulátor','Lesionssimulator'),u('Válassz sérülést: mely pályák szakadnak meg, és milyen kiesés lesz','Välj en skada: vilka banor avbryts och vilket bortfall blir det')]};
+  const TOOLS_FOR={periferias:['gyokterkep','lezio'],reflexek:['gyokterkep','lezio'],gerinc:['gyokterkep'],'kisagy-agytorzs':['lezio','gyokterkep'],palyak:['lezio'],nagyagy:['lezio']};
+  const tool=(TOOLS_FOR[id]||[]).length?`<div class="tool-links">${TOOLS_FOR[id].map(k=>`<a class="tool-link" href="#${k}"><span class="tool-link-ic">${REGION_IC.nervous}</span><span><b>${TL[k][0]}</b><span class="small muted">${TL[k][1]}</span></span><span class="chev">›</span></a>`).join('')}</div>`:'';
   const main=tool+`<div class="tabs" role="tablist" id="modTabs">${tabs.map(([k,l])=>`<button role="tab" data-tab="${k}" aria-selected="${st.tab===k}">${l}</button>`).join('')}</div>
   <section class="card">${body}</section>`;
   if(!m3)return head+main;
@@ -973,9 +981,9 @@ function rmPath(){ // smooth closed outline: left half + mirrored right half (Ca
   return d+'Z';
 }
 let RM_PATH='';
-function rmFigure(back){
+function rmFigure(back,plain){
   RM_PATH=RM_PATH||rmPath();
-  const sel=rmState.mode==='explore'&&SEG_BY[rmState.sel],band=sel&&/^T([3-9]|1[0-2])$/.test(sel.root)?sel.sensory.xy[1]:null,cid='rmclip'+(back?'b':'f');
+  const sel=!plain&&rmState.mode==='explore'&&SEG_BY[rmState.sel],band=sel&&/^T([3-9]|1[0-2])$/.test(sel.root)?sel.sensory.xy[1]:null,cid='rmclip'+(back?'b':'f');
   return `<defs><clipPath id="${cid}"><path d="${RM_PATH||rmPath()}"/></clipPath></defs><g class="rm-body"><path d="${RM_PATH}"/>${band!==null?`<rect class="rm-band ${segRegion(sel.root)}" clip-path="url(#${cid})" x="40" y="${band-6}" width="120" height="12"/>`:''}<ellipse cx="100" cy="32" rx="18" ry="22"/>
     ${back?'<path class="rm-line" d="M100 64 V206"/><path class="rm-line" d="M74 226 Q88 236 99 228 M101 228 Q112 236 126 226"/><path class="rm-line" d="M72 92 Q80 112 88 116 M128 92 Q120 112 112 116"/>'
       :'<path class="rm-line" d="M74 74 Q88 80 97 76 M103 76 Q112 80 126 74"/><circle class="rm-line" cx="100" cy="176" r="1.8"/><path class="rm-line" d="M74 200 Q86 212 98 226 M126 200 Q114 212 102 226"/>'}</g>`;
@@ -1095,8 +1103,180 @@ function bindRootMap(){
     mount3d(box,null,{model:m,sel:ms.filter(x=>MODEL_OF[x]===m),label:`${s.root} · ${ms.map(x=>SHEETS[x].la).join(', ')}`})}
 }
 
+/* ============================== LESION SIMULATOR ==============================
+   Phase 2: pick a lesion (content/lesions.json) with side and level; a simple deficit model shows the cut tracts
+   on a neuraxis diagram and the deficits on the root-map body figure. Modalities: m = motor (umn/lmn),
+   dc = vibration and position sense (dorsal columns), st = pain and temperature (spinothalamic). 0 normal, 1 reduced, 2 lost. */
+let LESIONS=[],LZ_BY={};
+const lzState={mode:'sim',id:'lz.hemisectio',side:'R',level:'T10',layer:'m',case:null,answered:null,score:[0,0]};
+const opp=s=>s==='R'?'L':'R';
+const segIdx=r=>SEGS.findIndex(s=>s.root===r);
+function lzModel(z,side,level){
+  const D={R:{},L:{},face:{R:{},L:{}}},n=SEGS.length,ix=level?segIdx(level):-1;
+  const put=(sd,i,k,v,mt)=>{const r=SEGS[i].root,o=D[sd][r]||(D[sd][r]={m:0,dc:0,st:0});if(v>o[k]){o[k]=v;if(k==='m')o.mt=mt}};
+  const range=(a,b,f)=>{for(let i=Math.max(0,a);i<=Math.min(n-1,b);i++)f(i)};
+  const arm=[0,segIdx('T2')],trunk=[segIdx('T3'),segIdx('T12')],leg=[segIdx('L1'),n-1];
+  const both=f=>['R','L'].forEach(f);
+  switch(z.model){
+    case 'cortex-arm':{const c=opp(side);range(...arm,i=>{put(c,i,'m',2,'umn');put(c,i,'dc',2);put(c,i,'st',1)});range(...leg,i=>put(c,i,'m',1,'umn'));Object.assign(D.face[c],{m:2,st:1,dc:1});break}
+    case 'cortex-leg':{const c=opp(side);range(...leg,i=>{put(c,i,'m',2,'umn');put(c,i,'dc',2);put(c,i,'st',1)});break}
+    case 'capsule':{const c=opp(side);range(0,n-1,i=>{put(c,i,'m',2,'umn');put(c,i,'dc',1);put(c,i,'st',1)});Object.assign(D.face[c],{m:2,st:1,dc:1});break}
+    case 'wallenberg':range(0,n-1,i=>put(opp(side),i,'st',2));Object.assign(D.face[side],{st:2});break;
+    case 'medial-medulla':range(0,n-1,i=>{put(opp(side),i,'m',2,'umn');put(opp(side),i,'dc',2)});break;
+    case 'hemisection':range(ix,ix,i=>{put(side,i,'m',2,'lmn');put(side,i,'dc',2);put(side,i,'st',2)});
+      range(ix+1,n-1,i=>{put(side,i,'m',2,'umn');put(side,i,'dc',2)});range(ix+2,n-1,i=>put(opp(side),i,'st',2));break;
+    case 'complete':both(sd=>{range(ix,ix,i=>{put(sd,i,'m',2,'lmn');put(sd,i,'dc',2);put(sd,i,'st',2)});range(ix+1,n-1,i=>{put(sd,i,'m',2,'umn');put(sd,i,'dc',2);put(sd,i,'st',2)})});break;
+    case 'anterior':both(sd=>{range(ix,ix,i=>{put(sd,i,'m',2,'lmn');put(sd,i,'st',2)});range(ix+1,n-1,i=>{put(sd,i,'m',2,'umn');put(sd,i,'st',2)})});break;
+    case 'posterior':both(sd=>range(ix,n-1,i=>put(sd,i,'dc',2)));break;
+    case 'central':both(sd=>range(ix,ix+3,i=>{put(sd,i,'st',2);put(sd,i,'m',1,'lmn')}));break;
+    case 'root':{const s=SEG_BY[level];put(side,ix,'dc',1);put(side,ix,'st',1);if(s.myotome&&s.myotome.key)put(side,ix,'m',1,'lmn');break}
+    case 'cauda':both(sd=>{range(segIdx('L2'),segIdx('L4'),i=>{put(sd,i,'m',1,'lmn');put(sd,i,'st',1);put(sd,i,'dc',1)});
+      range(segIdx('L5'),segIdx('S1'),i=>{put(sd,i,'m',2,'lmn');put(sd,i,'st',1);put(sd,i,'dc',1)});range(segIdx('S2'),n-1,i=>{put(sd,i,'st',2);put(sd,i,'dc',2)})});break;
+  }
+  return D;
+}
+const LZ_REFLEX=[['rx.bicipitalis',['C5']],['rx.brachioradialis',['C6']],['rx.tricipitalis',['C7']],['rx.patellaris',['L3','L4']],['rx.tendinis-calcanei',['S1']]];
+function lzSigns(D,sd){
+  const rs=Object.values(D[sd]),umn=rs.some(r=>r.m&&r.mt==='umn'),lmn=rs.some(r=>r.m&&r.mt==='lmn');
+  const at=root=>D[sd][root]||{};
+  const refl=LZ_REFLEX.map(([id,roots])=>[id,roots.some(r=>at(r).m&&at(r).mt==='lmn')?'down':roots.some(r=>at(r).m&&at(r).mt==='umn')?'up':'norm']);
+  return {umn,lmn,refl,babinski:at('S1').mt==='umn'&&at('S1').m>0,hoffmann:at('C8').mt==='umn'&&at('C8').m>0};
+}
+// neuraxis diagram (coronal schematic, seen from the front: the patient's right is on the viewer's left)
+const NX_Y=i=>212+i*12.4;
+function nxTracts(){ // tracts serving the patient's RIGHT body; the left body is mirrored (x → 300 − x)
+  return {m:[[212,48],[176,100],[166,130],[164,175],[160,196],[136,210],[136,560]],
+    dc:[[147,560],[147,196],[156,188],[158,150],[166,112],[198,64]],
+    st:[[141,560],[141,548],[159,536],[159,205],[161,175],[164,140],[170,114],[206,74]]};
+}
+function nxShape(z,side,level){
+  const L=side==='R',ix=level?segIdx(level):0,y=NX_Y(ix);
+  switch(z.model){
+    case 'cortex-arm':return {c:[L?82:218,56,17]};
+    case 'cortex-leg':return {c:[L?134:166,26,12]};
+    case 'capsule':return {c:[L?124:176,100,9]};
+    case 'wallenberg':return {c:[L?134:166,190,6]};
+    case 'medial-medulla':return {c:[L?146:154,192,5]};
+    case 'hemisection':return {r:[L?130:150,y-5,20,10]};
+    case 'complete':return {r:[130,y-5,40,10]};
+    case 'anterior':return {r:[130,y-5,15,10],r2:[155,y-5,15,10]};
+    case 'posterior':return {r:[144,y-5,12,10]};
+    case 'central':return {r:[139,y-4,22,NX_Y(ix+3)-y+8]};
+    case 'root':return {c:[L?117:183,y,6]};
+    case 'cauda':return {r:[128,566,44,30]};
+  }
+  return {};
+}
+// which tracts a lesion interrupts, from the anatomy (not from the drawing): k-rb / k-lb = tract k serving the right / left body
+function nxCuts(z,side){
+  const S=side==='R'?'rb':'lb',O=side==='R'?'lb':'rb',all=b=>['m','dc','st'].map(k=>k+'-'+b);
+  switch(z.model){
+    case 'cortex-arm':case 'cortex-leg':case 'capsule':return all(O);
+    case 'wallenberg':return ['st-'+O];
+    case 'medial-medulla':return ['m-'+O,'dc-'+O];
+    case 'hemisection':return ['m-'+S,'dc-'+S,'st-'+O];
+    case 'complete':return [...all('rb'),...all('lb')];
+    case 'anterior':return ['m-rb','st-rb','m-lb','st-lb'];
+    case 'posterior':return ['dc-rb','dc-lb'];
+    case 'central':return ['st-rb','st-lb'];
+  }
+  return [];
+}
+function nxSvg(z,side,level,hide){
+  const T=nxTracts(),mir=p=>p.map(([x,y])=>[300-x,y]),sh=hide?{}:nxShape(z,side,level);
+  const cuts=hide?[]:nxCuts(z,side),line=(pts,k,body)=>{const cut=cuts.includes(k+'-'+body);
+    return `<polyline class="nx-tr ${k} ${body}${cut?' cut':''}" points="${pts.map(p=>p.join(',')).join(' ')}"/>`};
+  const ticks=SEGS.map((s,i)=>/^(C2|C5|C8|T1|T6|T12|L1|L5|S1|S4-5)$/.test(s.root)?`<line class="nx-tick" x1="126" x2="130" y1="${NX_Y(i)}" y2="${NX_Y(i)}"/><text class="nx-lv" x="122" y="${NX_Y(i)+3}" text-anchor="end">${s.root}</text>`:'').join('');
+  const mark=sh.c?`<circle class="nx-les" cx="${sh.c[0]}" cy="${sh.c[1]}" r="${sh.c[2]}"/>`:sh.r?[sh.r,sh.r2].filter(Boolean).map(r=>`<rect class="nx-les" x="${r[0]}" y="${r[1]}" width="${r[2]}" height="${r[3]}" rx="2"/>`).join(''):'';
+  const lab=(x,y,t)=>`<text class="nx-lab" x="${x}" y="${y}">${t}</text>`;
+  return `<svg class="nx-svg" viewBox="0 0 300 610" role="img" aria-label="${u('A pályák sémája','Banornas schema')}">
+    <g class="nx-anat"><ellipse cx="96" cy="60" rx="58" ry="44"/><ellipse cx="204" cy="60" rx="58" ry="44"/>
+      <ellipse class="nx-th" cx="138" cy="110" rx="12" ry="8"/><ellipse class="nx-th" cx="162" cy="110" rx="12" ry="8"/>
+      <path d="M126 122 H174 L176 146 Q186 160 176 176 L170 206 H130 L124 176 Q114 160 124 146 Z"/>
+      <rect x="130" y="204" width="40" height="358" rx="14"/>
+      <path class="nx-cauda" d="M140 560 L130 600 M146 560 L142 602 M150 560 L150 604 M154 560 L158 602 M160 560 L170 600"/></g>
+    ${lab(236,118,'thalamus')}${lab(186,134,'mesencephalon')}${lab(192,162,'pons')}${lab(182,192,'medulla obl.')}${lab(178,250,'medulla spinalis')}${lab(176,594,'cauda equina')}
+    <text class="nx-side" x="40" y="14">${u('J','H')}</text><text class="nx-side" x="252" y="14">${u('B','V')}</text>
+    ${ticks}
+    ${['m','dc','st'].map(k=>line(mir(T[k]),k,'lb')).join('')}${['m','dc','st'].map(k=>line(T[k],k,'rb')).join('')}
+    ${mark}</svg>`;
+}
+const LZ_LAYERS=[['m',()=>u('Mozgás','Motorik')],['dc',()=>u('Vibráció, helyzetérzés','Vibration, lägessinne')],['st',()=>u('Fájdalom, hőérzés','Smärta, temperatur')]];
+function lzBody(D,layer){
+  const pts=back=>{const side=x=>back?(x<100?'L':'R'):(x<100?'R':'L');
+    let face='';if(!back)face=['R','L'].map(sd=>{const v=(D.face[sd]||{})[layer]||0,x=sd==='R'?91:109;return `<g class="lz-pt v${v}"><circle cx="${x}" cy="38" r="${v?6:3.5}"/></g>`}).join('');
+    return face+SEGS.filter(s=>(s.sensory.view==='back')===back).map(s=>{const [x,y]=s.sensory.xy,xs=Math.abs(x-100)<4?[x]:[x,200-x];
+      return xs.map(px=>{const r=D[side(px)][s.root]||{},v=r[layer]||0;
+        return `<g class="lz-pt v${v}${layer==='m'&&v?' '+r.mt:''}"><title>${s.root} ${side(px)}</title><circle cx="${px}" cy="${y}" r="${v?6:3.5}"/></g>`}).join('')}).join('')};
+  const lab=(x,t)=>`<text class="rm-cap" x="${x}" y="470" text-anchor="middle">${esc(t)}</text>`,sl=(x,t)=>`<text class="rm-side" x="${x}" y="16" text-anchor="middle">${t}</text>`;
+  return `<svg class="rm-svg lz-body" viewBox="0 0 430 480" role="img" aria-label="${u('A kiesések a testen','Bortfallen på kroppen')}">
+    <g>${rmFigure(false,true)}${pts(false)}${sl(18,u('J','H'))}${sl(182,u('B','V'))}${lab(100,u('Elölről','Framifrån'))}</g>
+    <g transform="translate(230 0)">${rmFigure(true,true)}${pts(true)}${sl(18,u('B','V'))}${sl(182,u('J','H'))}${lab(100,u('Hátulról','Bakifrån'))}</g></svg>`;
+}
+function lzSignsHtml(D){
+  const arrow={up:['↑',u('fokozott','stegrad')],down:['↓',u('csökkent','nedsatt')],norm:['–',u('ép','normal')]};
+  const S={R:lzSigns(D,'R'),L:lzSigns(D,'L')};
+  const tone=s=>s.umn?`<span class="lz-ar up">↑</span> ${u('spasztikus','spastisk')}`:s.lmn?`<span class="lz-ar down">↓</span> ${u('petyhüdt','slapp')}`:u('ép','normal');
+  const yn=b=>b?`<b class="lz-pos">${u('pozitív','positivt')}</b>`:u('negatív','negativt');
+  const row=(l,f)=>`<tr><th>${l}</th><td>${f(S.R)}</td><td>${f(S.L)}</td></tr>`;
+  return `<div class="tbl"><table class="lz-signs"><thead><tr><th></th><th>${u('Jobb','Höger')}</th><th>${u('Bal','Vänster')}</th></tr></thead><tbody>
+    ${row(u('Tónus','Tonus'),tone)}
+    ${LZ_REFLEX.map(([id],j)=>row(`<a class="la" href="#a-${id}">${esc(SHEETS[id].la.replace(/^reflexus /,''))}</a>`,s=>{const a=arrow[s.refl[j][1]];return `<span class="lz-ar ${s.refl[j][1]}" title="${esc(a[1])}">${a[0]}</span>`})).join('')}
+    ${row(`<a href="#a-rx.babinski">Babinski</a>`,s=>yn(s.babinski))}${row(`<a href="#a-rx.hoffmann">Hoffmann</a>`,s=>yn(s.hoffmann))}</tbody></table></div>`+(S.R.umn||S.L.umn?`<p class="small muted">${u('Centrális bénulásnál az akut szakban (spinális sokk) a tónus és a reflexek csökkentek is lehetnek; a spaszticitás napok–hetek alatt alakul ki.','Vid central förlamning kan tonus och reflexer vara nedsatta i akutskedet (spinal chock); spasticiteten utvecklas under dagar–veckor.')}</p>`:'');
+}
+function lzPicker(sel,practice){
+  const G=[['brain',u('Agy','Hjärna')],['brainstem',u('Agytörzs','Hjärnstam')],['cord',u('Gerincvelő','Ryggmärg')],['peripheral',u('Gyök, cauda','Rot, cauda')]];
+  const ans=practice&&lzState.answered;
+  return `<div class="lz-pick">${G.map(([g,l])=>`<div class="lz-grp"><span class="eyebrow">${esc(l)}</span><div class="lz-chips">${LESIONS.filter(z=>z.group===g).map(z=>{
+    const cls=ans?(z.id===lzState.case.id?' ok':z.id===ans?' no':''):'';
+    return `<button type="button" data-lz="${z.id}" aria-pressed="${!practice&&sel===z.id}" class="${cls}">${esc(lang==='la'?z.name.la:u(z.name.hu,z.name.sv))}</button>`}).join('')}</div></div>`).join('')}</div>`;
+}
+function lzNewCase(){const z=LESIONS[Math.floor(Math.random()*LESIONS.length)];lzState.case={id:z.id,side:Math.random()<.5?'R':'L',level:z.levels?z.levels[Math.floor(Math.random()*z.levels.length)]:null};lzState.answered=null}
+function viewLesion(){
+  const st=lzState,prac=st.mode==='practice';
+  if(prac&&!st.case)lzNewCase();
+  const id=prac?st.case.id:st.id,z=LZ_BY[id],side=prac?st.case.side:st.side;
+  let level=prac?st.case.level:st.level;if(z.levels&&!z.levels.includes(level))level=z.levels[Math.floor(z.levels.length/2)];if(!z.levels)level=null;
+  if(!prac)st.level=level||st.level;
+  const D=lzModel(z,side,level),reveal=!prac||st.answered;
+  const ctrl=prac?'':`<div class="row lz-ctrl">${z.needsSide?`<div class="seg" id="lzSide">${[['R',u('Jobb oldal','Höger sida')],['L',u('Bal oldal','Vänster sida')]].map(([k,l])=>`<button data-side="${k}" aria-pressed="${side===k}">${l}</button>`).join('')}</div>`:''}
+    ${z.levels?`<label class="lz-lv">${u('Szint','Nivå')} <select id="lzLevel">${z.levels.map(l=>`<option ${l===level?'selected':''}>${l}</option>`).join('')}</select></label>`:''}</div>`;
+  const info=reveal?`<div class="stack lz-info"><h2>${lang==='la'?`<span class="la">${esc(z.name.la)}</span>`:bi(z.name.hu,z.name.sv)}${z.needsSide?` <span class="chip">${side==='R'?u('jobb','höger'):u('bal','vänster')}</span>`:''}${level?` <span class="seg-badge tnum">${level}</span>`:''}</h2>
+      ${lang!=='la'?`<p class="small muted la">${esc(z.name.la)}</p>`:''}<p>${bi(z.summary.hu,z.summary.sv)}</p>
+      <ul class="lz-notes">${z.notes.map(n=>`<li>${bi(n.hu,n.sv)}</li>`).join('')}</ul>
+      <p class="small"><b>${u('Gyakori okok','Vanliga orsaker')}:</b> ${bi(z.causes.hu,z.causes.sv)}</p>
+      <div class="row rm-chips">${z.links.map(rmChip).join('')}${z.model==='root'?`<a class="chip rm-chip" href="#gyokterkep">${u('Gyökök térképe','Rotkarta')} →</a>`:''}</div>${draftBadge(z.id)}</div>`
+    :`<div class="rm-case"><span class="eyebrow">${u('Eset','Fall')} · ${st.score[0]}/${st.score[1]}</span><p><b>${u('Nézd meg a kieséseket és a jeleket, majd válaszd ki a lézió típusát fent.','Titta på bortfallen och tecknen och välj sedan lesionstyp ovan.')}</b></p></div>`;
+  const fb=prac&&st.answered?`<div class="rm-fb ${st.answered===st.case.id?'good':'bad'}">${st.answered===st.case.id?u('Helyes!','Rätt!'):u('Nem talált.','Fel.')}</div><button type="button" class="btn primary" id="lzNext">${u('Következő eset','Nästa fall')}</button>`:'';
+  return `${crumbs([[esc(u('Tananyag','Kursinnehåll')),'tananyag'],[esc(u('Idegrendszer','Nervsystemet')),'tananyag'],[esc(u('Lézió-szimulátor','Lesionssimulator')),null]])}
+  <header class="page-head mod-hero" style="--c:var(--nerve)"><span class="mod-ic">${REGION_IC.nervous}</span><div class="stack" style="gap:4px">${H1('Lézió-szimulátor','Lesionssimulator','simulatio laesionum')}
+    <p class="muted">${u('Válassz sérülést, oldalt és szintet: a pályasémán látod, mely pályák szakadnak meg, a testtérképen pedig a mozgás- és érzéskiesést, mellette a tónust és a reflexeket.','Välj skada, sida och nivå: banschemat visar vilka banor som avbryts och kroppskartan visar bortfallet av motorik och känsel, med tonus och reflexer.')}</p></div></header>
+  <div class="tabs" role="tablist" id="lzModes">${[['sim',u('Szimuláció','Simulering')],['practice',u('Gyakorlás','Öva')]].map(([k,l])=>`<button role="tab" data-mode="${k}" aria-selected="${st.mode===k}">${l}</button>`).join('')}</div>
+  ${lzPicker(id,prac)}${ctrl}
+  <div class="lz-grid">
+    <section class="card lz-nx"><h3 class="eyebrow">${u('Pályák','Banor')}</h3>${nxSvg(z,side,level,!reveal)}
+      <div class="lz-legend small"><span><i class="m"></i>${u('corticospinalis (mozgás)','kortikospinal (motorik)')}</span><span><i class="dc"></i>${u('hátsó kötél (vibráció, helyzet)','bakstrång (vibration, läge)')}</span><span><i class="st"></i>${u('spinothalamicus (fájdalom, hő)','spinotalamisk (smärta, temp.)')}</span><span><i class="cutk"></i>${u('megszakadt','avbruten')}</span></div>
+      <p class="small muted">${u('Erős vonal: a jobb testfél pályái, halvány: a bal testfélé.','Kraftig linje: banor för höger kroppshalva, ljus: för vänster.')}</p></section>
+    <section class="card lz-bodyc"><div class="seg lz-layers" id="lzLayer">${LZ_LAYERS.map(([k,l])=>`<button data-layer="${k}" aria-pressed="${st.layer===k}">${l()}</button>`).join('')}</div>
+      ${lzBody(D,st.layer)}<div class="lz-legend small"><span><i class="v2"></i>${u('kiesett','bortfallen')}</span><span><i class="v1"></i>${u('csökkent','nedsatt')}</span>${st.layer==='m'?`<span><i class="umn"></i>${u('centrális (UMN)','central (UMN)')}</span><span><i class="lmn"></i>${u('perifériás (LMN)','perifer (LMN)')}</span>`:''}</div>
+      ${lzSignsHtml(D)}</section>
+    <section class="card lz-side">${info}${fb}</section></div>
+  <p class="small muted">${u('Egyszerűsített oktatási modell: a valódi sérülések ritkán ennyire tiszták, és a tünetek az időben változnak.','Förenklad undervisningsmodell: verkliga skador är sällan så renodlade, och symtomen förändras över tid.')}</p>`;
+}
+function bindLesion(){
+  const st=lzState,rer=()=>{const y=scrollY;render();scrollTo(0,y)};
+  $('#lzModes').onclick=e=>{const b=e.target.closest('[data-mode]');if(!b)return;st.mode=b.dataset.mode;rer()};
+  document.querySelectorAll('[data-lz]').forEach(b=>b.onclick=()=>{
+    if(st.mode==='practice'){if(st.answered)return;st.answered=b.dataset.lz;st.score[1]++;if(st.answered===st.case.id)st.score[0]++;rer();return}
+    st.id=b.dataset.lz;rer()});
+  const sd=$('#lzSide');if(sd)sd.onclick=e=>{const b=e.target.closest('[data-side]');if(b){st.side=b.dataset.side;rer()}};
+  const lv=$('#lzLevel');if(lv)lv.onchange=()=>{st.level=lv.value;rer()};
+  $('#lzLayer').onclick=e=>{const b=e.target.closest('[data-layer]');if(b){st.layer=b.dataset.layer;rer()}};
+  const nx=$('#lzNext');if(nx)nx.onclick=()=>{lzNewCase();rer()};
+}
+
 /* ============================== ROUTER ============================== */
-const VIEWS={gyokterkep:[viewRootMap,bindRootMap],tananyag:[viewLibrary,bindLibrary],haladas:[viewStats,bindStats],modulok:[viewHub,bindLibrary],attekintes:[viewHome,bindHome],szotar:[viewDict,bindDict],plexus:[viewPlexus,bindPlexus],agyidegek:[viewCN,bindCN],'ki-utvonal':[viewKI],kviz:[viewQuiz,bindQuiz],statisztika:[viewStats,bindStats]};
+const VIEWS={lezio:[viewLesion,bindLesion],gyokterkep:[viewRootMap,bindRootMap],tananyag:[viewLibrary,bindLibrary],haladas:[viewStats,bindStats],modulok:[viewHub,bindLibrary],attekintes:[viewHome,bindHome],szotar:[viewDict,bindDict],plexus:[viewPlexus,bindPlexus],agyidegek:[viewCN,bindCN],'ki-utvonal':[viewKI],kviz:[viewQuiz,bindQuiz],statisztika:[viewStats,bindStats]};
 function render(){
   const id=(location.hash||'').slice(1);
   const modId=id.startsWith('modul-')?id.slice(6):(id==='vall'?'vall':null);
@@ -1172,6 +1352,7 @@ function hydrate(b){
   sv.pxRoots=(plex.rootExam||[]).map(r=>[r.root,r.dermatome.sv,r.myotome.sv,r.reflex.sv]);
   PX_BRANCHES=(plex.proximalBranches||[]).map(r=>[r.origin.hu,r.nerve,r.area.hu]);
   sv.pxBranches=(plex.proximalBranches||[]).map(r=>[r.origin.sv,r.nerve,r.area.sv]);
+  LESIONS=b.lesions||[];LZ_BY={};LESIONS.forEach(z=>{LZ_BY[z.id]=z;rv(z.id,z.review)});
   SEGS=(b.segments&&b.segments.segments)||[];SEG_BY={};SEGS.forEach(s=>{SEG_BY[s.root]=s;rv(s.id,s.review)});
   // cranial nerves
   CN=b.cranialNerves.map(c=>{const o={n:c.number,la:c.name.la,hu:c.name.hu,sv:c.name.sv,type:MODALITY_KEY[c.modality]},v={};

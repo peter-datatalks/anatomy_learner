@@ -66,6 +66,16 @@ class ContentChecks(unittest.TestCase):
             d['segments.json']['segments'][0]['sensory']['point']['sv'] = ''
         self.assertTrue(any('segments/' in e and 'Swedish' in e for e in run_with(m)))
 
+    def test_lesion_with_unknown_model_fails(self):
+        def m(d):
+            d['lesions.json']['lesions'][0]['model'] = 'nonsense'
+        self.assertTrue(any('unknown model' in e for e in run_with(m)))
+
+    def test_lesion_level_must_be_a_root(self):
+        def m(d):
+            next(z for z in d['lesions.json']['lesions'] if z.get('levels'))['levels'].append('X9')
+        self.assertTrue(any('"X9" is not a root' in e for e in run_with(m)))
+
     def test_duplicate_ids_fail(self):
         def m(d):
             t = d['terms.json']['terms']

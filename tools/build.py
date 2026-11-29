@@ -22,7 +22,7 @@ CONTENT = ROOT / 'content'
 APP = ROOT / 'app'
 DIST = ROOT / 'dist'
 
-VIEWS = {'gyokterkep', 'attekintes', 'szotar', 'modulok', 'vall', 'plexus', 'agyidegek', 'ki-utvonal', 'kviz', 'statisztika'}
+VIEWS = {'lezio', 'gyokterkep', 'attekintes', 'szotar', 'modulok', 'vall', 'plexus', 'agyidegek', 'ki-utvonal', 'kviz', 'statisztika'}
 # every module also has a page at 'modul-<module id>'
 REVIEW_STATUSES = {'draft', 'in-review', 'reviewed'}
 STRUCT_FIELDS = {
@@ -60,6 +60,8 @@ EXERCISE_TYPES = {'strengthening', 'stretching', 'mobility', 'motor-control', 'f
 CN_FIELDS = ['nuclei', 'brainstemOrigin', 'skullExit', 'function', 'innervates', 'examination', 'lesion']
 MODALITIES = {'sensory', 'motor', 'motor+parasympathetic', 'mixed'}
 ALLOWED_LICENSES = {'CC0 1.0', 'public domain', 'CC BY 4.0', 'CC BY-SA 4.0', 'MIT'}
+LESION_MODELS = {'cortex-arm', 'cortex-leg', 'capsule', 'wallenberg', 'medial-medulla', 'hemisection', 'complete',
+                 'anterior', 'posterior', 'central', 'root', 'cauda'}
 ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII']
 
 
@@ -232,6 +234,29 @@ def validate():
             if x not in struct_ids or not x.startswith('rx.'):
                 c.err(w, f'reflex "{x}" does not exist')
         c.review(w, s.get('review'))
+
+    # lesion simulator presets (the deficit model itself lives in app.js, keyed by "model")
+    lesions = load('lesions.json').get('lesions', [])
+    seg_roots = {s.get('root') for s in segments}
+    c.unique('lesions', [z.get('id') for z in lesions])
+    for z in lesions:
+        w = f'lesions/{z.get("id")}'
+        c.name3(w, z.get('name'))
+        if z.get('model') not in LESION_MODELS:
+            c.err(w, f'unknown model "{z.get("model")}"')
+        if z.get('group') not in ('brain', 'brainstem', 'cord', 'peripheral'):
+            c.err(w, f'unknown group "{z.get("group")}"')
+        for f in ('summary', 'causes'):
+            c.pair(w, z.get(f), f)
+        for i, n in enumerate(z.get('notes', [])):
+            c.pair(w, n, f'notes[{i}]')
+        for lv in z.get('levels') or []:
+            if lv not in seg_roots:
+                c.err(w, f'level "{lv}" is not a root in segments.json')
+        for x in z.get('links', []):
+            if x not in struct_ids:
+                c.err(w, f'link "{x}" does not exist')
+        c.review(w, z.get('review'))
     c.unique('questions', [q.get('id') for q in questions])
     for q in questions:
         w = f'questions/{q.get("id")}'
@@ -380,12 +405,12 @@ def validate():
                          'sourceName': src.get('name'), 'sourceUrl': src.get('url'), 'license': src.get('license'),
                          'licenseUrl': src.get('licenseUrl'), 'attribution': src.get('attribution')})
 
-    bundle = {'terms': terms, 'structures': structures, 'cranialNerves': cranial, 'segments': segfile, 'questions': questions,
+    bundle = {'terms': terms, 'structures': structures, 'cranialNerves': cranial, 'segments': segfile, 'lesions': lesions, 'questions': questions,
               'ki': ki, 'modules': modules, 'taxonomy': taxonomy, 'models3d': models3d}
-    counts = {'terms': len(terms), 'structures': len(structures), 'cranial nerves': len(cranial), 'spinal roots': len(segments),
+    counts = {'terms': len(terms), 'structures': len(structures), 'cranial nerves': len(cranial), 'spinal roots': len(segments), 'lesion presets': len(lesions),
               'questions': len(questions), 'KI courses': len(ki.get('courses', [])), 'modules': len(modules),
               '3D-mapped structures': sum(len(m['structures']) for m in models3d)}
-    records = terms + structures + cranial + segments + questions + modules
+    records = terms + structures + cranial + segments + lesions + questions + modules
     reviewed = sum(1 for r in records if (r.get('review') or {}).get('status') == 'reviewed')
     return c.errors, bundle, counts, (reviewed, len(records))
 

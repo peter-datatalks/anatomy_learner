@@ -169,3 +169,14 @@ Based on the ISNCSCI 2019 key sensory points and key muscles. Please check:
 - Reflex ↔ root links are simplified: biceps C5 (+C6), brachioradialis C6, triceps C7, finger flexor C8, patellar L3–L4, adductor L2–L3, Achilles and plantar S1 (+S2), abdominal T7–T12, cremasteric L1, anal S2–S4-5.
 - Body-map positions are schematic; C6–C8 sit on the dorsal fingers in the back view, as ISNCSCI tests the dorsal proximal phalanges.
 - The lesion finder's scoring (sensation 2, key muscle 2, reflex 1 point) and its cord rule (at least 4 consecutive caudal points, ≥80 % affected) are teaching heuristics, not a clinical algorithm.
+
+## Lézió-szimulátor (content/lesions.json, model in app.js `lzModel`)
+
+A deliberately simplified teaching model. Please check:
+
+- Deficit grades are 0/1/2 (normal/reduced/lost). Middle cerebral artery: arm and face 2, leg 1; anterior cerebral artery: leg only. Internal capsule: full contralateral hemiparesis, sensation reduced (1).
+- Brown-Séquard: contralateral pain/temperature loss starts two segments below the level; at the level all modalities are lost on the lesion side with lower motor neuron weakness.
+- Central cord: pain/temperature lost bilaterally over the lesion level plus three segments, with mild lower motor neuron weakness; long-tract signs are not modelled.
+- Cauda equina: L2–L4 reduced, L5–S1 weakness 2, S2–S4-5 sensation lost; asymmetry is not modelled.
+- Tone/reflex rules: any upper motor neuron deficit on a side → spastic tone; a reflex is ↓ if its root has a lower motor neuron deficit, ↑ if upper; Babinski if S1 is upper motor neuron, Hoffmann if C8 is. Spinal shock is mentioned as a note only.
+- The neuraxis diagram is schematic; which tracts show as interrupted is defined per lesion type (`nxCuts`), not computed from the drawing.
