@@ -12,6 +12,7 @@ import hashlib
 import os
 import http.server
 import json
+import re
 import pathlib
 import shutil
 import socketserver
@@ -22,7 +23,7 @@ CONTENT = ROOT / 'content'
 APP = ROOT / 'app'
 DIST = ROOT / 'dist'
 
-VIEWS = {'nyomatek', 'jaras', 'lezio', 'gyokterkep', 'attekintes', 'szotar', 'modulok', 'vall', 'plexus', 'agyidegek', 'ki-utvonal', 'kviz', 'statisztika'}
+VIEWS = {'meres', 'esetek', 'nyomatek', 'jaras', 'lezio', 'gyokterkep', 'attekintes', 'szotar', 'modulok', 'vall', 'plexus', 'agyidegek', 'ki-utvonal', 'kviz', 'statisztika'}
 # every module also has a page at 'modul-<module id>'
 REVIEW_STATUSES = {'draft', 'in-review', 'reviewed'}
 STRUCT_FIELDS = {
@@ -62,6 +63,7 @@ MODALITIES = {'sensory', 'motor', 'motor+parasympathetic', 'mixed'}
 ALLOWED_LICENSES = {'CC0 1.0', 'public domain', 'CC BY 4.0', 'CC BY-SA 4.0', 'MIT'}
 LESION_MODELS = {'cortex-arm', 'cortex-leg', 'capsule', 'wallenberg', 'medial-medulla', 'hemisection', 'complete',
                  'anterior', 'posterior', 'central', 'root', 'cauda'}
+CASE_TAGS = {'p', 'b', 'i', 'em', 'strong', 'ul', 'ol', 'li', 'br'}
 ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII']
 
 
@@ -284,6 +286,86 @@ def validate():
     for m in gait.get('muscles', []):
         if m.get('id') not in struct_ids:
             c.err('gait', f'muscle "{m.get("id")}" does not exist')
+
+    # outcome measures (the scoring logic is in app.js, keyed by "kind")
+    msfile = load('measures.json')
+    measures = msfile.get('measures', [])
+    c.pair('measures', msfile.get('source'), 'source')
+    c.unique('measures', [m.get('id') for m in measures])
+    for m in measures:
+        w = f'measures/{m.get("id")}'
+        for lang in ('en', 'hu', 'sv'):
+            c.text(w, (m.get('name') or {}).get(lang), f'name.{lang}')
+        if m.get('kind') not in ('items', 'time', 'speed', 'distance', 'ordinal'):
+            c.err(w, f'unknown kind "{m.get("kind")}"')
+        c.pair(w, m.get('purpose'), 'purpose')
+        c.pair(w, m.get('change'), 'change')
+        for i, s in enumerate(m.get('procedure', [])):
+            c.pair(w, s, f'procedure[{i}]')
+        for i, s in enumerate(m.get('items', [])):
+            c.pair(w, s, f'items[{i}]')
+        for i, b in enumerate(m.get('bands', [])):
+            c.pair(w, b.get('label'), f'bands[{i}].label')
+        for g in m.get('grades', []):
+            c.pair(w, g.get('d'), f'grades[{g.get("g")}]')
+        for g in m.get('groups', []):
+            c.pair(w, g.get('label'), 'groups.label')
+            if g.get('id') not in struct_ids:
+                c.err(w, f'muscle group "{g.get("id")}" does not exist')
+        for x in m.get('links', []):
+            if x not in struct_ids:
+                c.err(w, f'link "{x}" does not exist')
+        c.review(w, m.get('review'))
+    measure_ids = {m.get('id') for m in measures}
+
+    # clinical cases for the case player
+    casefile = load('cases.json') if (CONTENT / 'cases.json').exists() else {'cases': []}
+    cases = casefile.get('cases', [])
+    c.unique('cases', [x.get('id') for x in cases])
+    for x in cases:
+        w = f'cases/{x.get("id")}'
+        if not str(x.get('id', '')).startswith('case.'):
+            c.err(w, 'case ids start with "case."')
+        c.pair(w, x.get('title'), 'title')
+        c.pair(w, x.get('setting'), 'setting')
+        c.name3(w, x.get('diagnosis'))
+        if x.get('area') not in ('neuro', 'msk', 'paed'):
+            c.err(w, f'unknown area "{x.get("area")}"')
+        for l in x.get('links', []):
+            if l not in struct_ids:
+                c.err(w, f'link "{l}" does not exist')
+        for m in x.get('measures', []):
+            if m not in measure_ids:
+                c.err(w, f'unknown outcome measure "{m}"')
+        steps = x.get('steps', [])
+        if len(steps) < 3:
+            c.err(w, 'a case needs at least 3 steps')
+        for i, s in enumerate(steps):
+            ws = f'{w}/step{i + 1}'
+            if s.get('kind') not in ('history', 'exam', 'assessment', 'goals', 'plan', 'follow-up'):
+                c.err(ws, f'unknown kind "{s.get("kind")}"')
+            c.pair(ws, s.get('title'), 'title')
+            c.pair(ws, s.get('text'), 'text')
+            texts = [s.get('text'), (s.get('question') or {}).get('prompt')] + [f.get('value') for f in s.get('findings', [])]
+            texts += [o.get(k) for o in (s.get('question') or {}).get('options', []) for k in ('text', 'feedback')]
+            for tx in texts:
+                for v in (tx or {}).values():
+                    bad = set(re.findall(r'</?([a-zA-Z][a-zA-Z0-9]*)', v)) - CASE_TAGS
+                    if bad:
+                        c.err(ws, f'tags not allowed in case texts: {sorted(bad)}')
+            for f in s.get('findings', []):
+                c.pair(ws, f.get('label'), 'findings.label')
+                c.pair(ws, f.get('value'), 'findings.value')
+            q = s.get('question')
+            if q:
+                c.pair(ws, q.get('prompt'), 'question.prompt')
+                opts = q.get('options', [])
+                if not 2 <= len(opts) <= 5 or sum(1 for o in opts if o.get('correct') is True) != 1:
+                    c.err(ws, 'a decision needs 2–5 options with exactly one correct')
+                for o in opts:
+                    c.pair(ws, o.get('text'), 'option.text')
+                    c.pair(ws, o.get('feedback'), 'option.feedback')
+        c.review(w, x.get('review'))
     c.unique('questions', [q.get('id') for q in questions])
     for q in questions:
         w = f'questions/{q.get("id")}'
@@ -432,12 +514,12 @@ def validate():
                          'sourceName': src.get('name'), 'sourceUrl': src.get('url'), 'license': src.get('license'),
                          'licenseUrl': src.get('licenseUrl'), 'attribution': src.get('attribution')})
 
-    bundle = {'terms': terms, 'structures': structures, 'cranialNerves': cranial, 'segments': segfile, 'lesions': lesions, 'gait': gait, 'questions': questions,
+    bundle = {'terms': terms, 'structures': structures, 'cranialNerves': cranial, 'segments': segfile, 'lesions': lesions, 'gait': gait, 'measures': msfile, 'cases': casefile, 'questions': questions,
               'ki': ki, 'modules': modules, 'taxonomy': taxonomy, 'models3d': models3d}
-    counts = {'terms': len(terms), 'structures': len(structures), 'cranial nerves': len(cranial), 'spinal roots': len(segments), 'lesion presets': len(lesions),
+    counts = {'terms': len(terms), 'structures': len(structures), 'cranial nerves': len(cranial), 'spinal roots': len(segments), 'lesion presets': len(lesions), 'outcome measures': len(measures), 'clinical cases': len(cases),
               'questions': len(questions), 'KI courses': len(ki.get('courses', [])), 'modules': len(modules),
               '3D-mapped structures': sum(len(m['structures']) for m in models3d)}
-    records = terms + structures + cranial + segments + lesions + questions + modules
+    records = terms + structures + cranial + segments + lesions + cases + questions + modules
     reviewed = sum(1 for r in records if (r.get('review') or {}).get('status') == 'reviewed')
     return c.errors, bundle, counts, (reviewed, len(records))
 

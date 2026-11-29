@@ -205,3 +205,30 @@ the patella; deltoid moment arm fixed at 3 cm. Single-leg stance problem: 5/6 of
 
 Gait cycle (`content/gait.json`): joint-angle keyframes and muscle activity windows are rounded textbook values for healthy adults;
 the foot-drop variant (ankle ≤ −14° in swing, +14° hip and +22° knee flexion) is illustrative only.
+
+## neurorehab (Neurológiai rehabilitáció)
+
+Drafted module (10 conditions, 3 topics, 52 questions, 31 terms). kiCourses set to 1FY060/1FY061 because the semester-4
+neurology courses have no code yet; swap them when the codes exist. TBI Latin is "trauma craniocerebrale" (id stays
+dx.trauma-cranii-cerebri). Facts to check: Brunnstrom six stages; CIMT eligibility (≈10–20° wrist, 10° finger extension);
+AVERT summary; thrombolysis ≈4.5 h; spastic CP ≈3/4; RRMS ≈85 % at onset, 2–3× female; GBS (≈80 % walk at 6 months,
+20–30 % ventilated, VC <≈20 ml/kg, CIDP if >8 weeks); ALS (median 3–5 years, ≈10 % familial, 30-minute fatigue rule);
+BPPV (posterior canal 80–90 %); SCI functional levels; ISNCSCI key muscles named as single muscles in a match question;
+Pető 1893–1967 and conductor training at Semmelweis University; the conductive-education evidence summary; GMFCS 6–12 paraphrase;
+MS ↔ "substantia alba" and CP ↔ "cerebrum immaturum" simplifications.
+
+## Clinical cases (content/cases.json)
+
+8 cases, 52 steps, 51 decisions. L5 radiculopathy and ACL cases have no outcome measure from the current five (ODI, hop
+tests and ACL-RSI would fit; consider adding them). Facts to check: normal gait speed ≈1.2–1.3 m/s (stroke case); pull test
+→ H&Y 3 (Parkinson); predicted 6MWT ≈680 m and a 27 % minute-1→6 drop as walking fatigue (MS); autonomic dysreflexia at
+T6 and above and Beevor's sign at T10 (SCI); CP typical values and GMFCS II paraphrase; Pető terms (konduktor, ritmikus
+intenció, bordásszék/stegstol, ortofunkció) in Swedish; L5 timelines; ACL milestones (hamstring graft 6–8 weeks, running
+≈12 weeks at LSI ≥70–80 %, OKC 90–45° from week 6, RTS ≥9 months at LSI ≥90 %); THA posterior precautions, weight
+bearing with a cemented stem, sciatic fibular division, orthostatic drop ≥20 mmHg, stairs rule.
+
+## Outcome measures (content/measures.json)
+
+Short paraphrases, not the manuals. Bands: Berg 0–20 / 21–40 / 41–45 (≤45 fall risk) / 46–56; TUG ≤10 / ≤13.5 / ≤20 / ≤30 /
+>30 s; 10MWT <0.4 / 0.4–0.8 / 0.8–1.2 / >1.2 m/s; 6MWT % of the Enright–Sherrill (1998) predicted value with LLN = predicted
+− 153 m (men) / − 139 m (women), flagged below 80 %; MAS grades 0, 1, 1+, 2, 3, 4 paraphrased.

@@ -26514,6 +26514,702 @@
       "sources": [
         "claude-draft-2026-11"
       ]
+    },
+    {
+      "id": "dx.apoplexia-cerebri",
+      "type": "condition",
+      "module": "neurorehab",
+      "name": {
+        "la": "apoplexia cerebri",
+        "hu": "agyi érkatasztrófa (stroke, szélütés)",
+        "sv": "stroke (slaganfall)"
+      },
+      "fields": {
+        "definition": {
+          "hu": "Hirtelen kialakuló, 24 óránál tovább tartó vagy halálhoz vezető gócos agyi tünetegyüttes, amelyet keringési zavar okoz: kb. 85%-ban agyi infarktus (ischaemia), kb. 15%-ban agyvérzés (állományi vagy subarachnoidealis). A tranziens ischaemiás attak (TIA) tünetei 24 órán belül visszafejlődnek, de nagy a stroke kockázata utána.",
+          "sv": "Plötsligt insättande fokala neurologiska symtom som varar mer än 24 timmar eller leder till döden och som orsakas av en cirkulationsstörning: ca 85 % hjärninfarkt (ischemi), ca 15 % hjärnblödning (intracerebral eller subaraknoidal). Vid transitorisk ischemisk attack (TIA) går symtomen tillbaka inom 24 timmar, men risken för stroke efteråt är hög."
+        },
+        "causes": {
+          "hu": "Érelmeszesedés és thrombosis, szívből eredő embólia (pitvarfibrilláció), kisérbetegség (lacunaris infarktus), magas vérnyomás okozta érruptura, aneurysma. Kockázati tényezők: hypertonia, dohányzás, diabetes, pitvarfibrilláció, magas koleszterin, inaktivitás, életkor.",
+          "sv": "Ateroskleros och trombos, kardiell emboli (förmaksflimmer), småkärlssjukdom (lakunär infarkt), kärlruptur vid högt blodtryck, aneurysm. Riskfaktorer: hypertoni, rökning, diabetes, förmaksflimmer, höga blodfetter, inaktivitet, ålder."
+        },
+        "symptoms": {
+          "hu": "A sérült terület szerint: ellenoldali hemiparesis és érzészavar (a középső agyi artéria – a. cerebri media – területén a kar és az arc érintettebb, az elülső agyi artéria – a. cerebri anterior – területén a láb), aphasia (domináns, többnyire bal félteke), neglectus (többnyire jobb félteke), hemianopsia, dysarthria, dysphagia, ataxia (kisagy – cerebellum – vagy agytörzs – truncus encephali). Később spaszticitás, fáradékonyság, depresszió, kognitív zavar, vállfájdalom.",
+          "sv": "Beror på det skadade området: kontralateral hemipares och känselnedsättning (i arteria cerebri medias område – a. cerebri media – drabbas arm och ansikte mer, i arteria cerebri anteriors område – a. cerebri anterior – benet), afasi (dominant, oftast vänster hemisfär), neglekt (oftast höger hemisfär), hemianopsi, dysartri, dysfagi, ataxi (lillhjärnan – cerebellum – eller hjärnstammen – truncus encephali). Senare spasticitet, fatigue, depression, kognitiv nedsättning, skuldersmärta."
+        },
+        "examination": {
+          "hu": "Motoros funkció (Fugl-Meyer, izomerő, Brunnstrom-stádium), tónus (módosított Ashworth-skála), érzés és propriocepció, egyensúly (Berg-skála), transzfer és járás (TUG, 10 méteres járásteszt, 6 perces járásteszt), felső végtag funkció (pl. Box and Block), neglectus és kognitív szűrés, a váll (subluxatio) vizsgálata, ADL (Barthel-index). A tesztek normái és határértékei forrásonként eltérnek.",
+          "sv": "Motorisk funktion (Fugl-Meyer, muskelstyrka, Brunnstromstadium), tonus (modifierad Ashworthskala), känsel och proprioception, balans (Bergs balansskala), förflyttning och gång (TUG, 10 meter gångtest, 6 minuters gångtest), armfunktion (t.ex. Box and Block), screening för neglekt och kognition, undersökning av axeln (subluxation), ADL (Barthel index). Normer och gränsvärden varierar mellan källor."
+        },
+        "diagnosis": {
+          "hu": "Klinikai kép és sürgős képalkotás (CT, MR) az infarktus és a vérzés elkülönítésére; érvizsgálat (CT-angiográfia, nyaki ultrahang), EKG pitvarfibrillációra.",
+          "sv": "Klinisk bild och akut bilddiagnostik (DT, MR) för att skilja infarkt från blödning; kärlutredning (DT-angiografi, ultraljud halskärl), EKG för förmaksflimmer."
+        },
+        "treatment": {
+          "hu": "Fizioterápia: korai, rövid és gyakori mobilizáció a stroke-osztályon (az első 24 órában nem nagy dózisú), pozicionálás és a paretikus váll védelme, feladatorientált, sok ismétléses gyakorlás (felállás, átülés, nyúlás, járás), kényszerindukált mozgásterápia (CIMT) a felső végtagra, ha van minimális aktív csukló- és ujjextensio, járásedzés (futópad, testsúly-tehermentesítés), egyensúly- és erőedzés, aerob edzés, spaszticitás kezelése (nyújtás, ortézis, botulinum toxin után célzott edzés), edukáció és másodlagos prevenció (fizikai aktivitás). Orvosi kezelés: ischaemiánál thrombolysis (kb. 4,5 órán belül) vagy thrombectomia, majd vérlemezke-gátló vagy antikoaguláns, vérnyomáskezelés.",
+          "sv": "Fysioterapi: tidig, kort och frekvent mobilisering på strokeenheten (inte högdoserad inom de första 24 timmarna), positionering och skydd av den paretiska axeln, uppgiftsorienterad träning med många repetitioner (uppresning, förflyttning, räckrörelser, gång), constraint-induced movement therapy (CIMT) för armen om minimal aktiv handleds- och fingerextension finns, gångträning (gångband, viktavlastning), balans- och styrketräning, konditionsträning, behandling av spasticitet (töjning, ortos, riktad träning efter botulinumtoxin), information och sekundärprevention (fysisk aktivitet). Medicinsk behandling: vid ischemi trombolys (inom ca 4,5 timmar) eller trombektomi, sedan trombocythämmare eller antikoagulantia, blodtrycksbehandling."
+        },
+        "prognosis": {
+          "hu": "A spontán javulás nagy része az első 3 hónapban történik, de célzott edzéssel később is van fejlődés. Jó prognosztikai jel a korai aktív ujjextensio és vállabductio (az első napokban), valamint a korai önálló ülés.",
+          "sv": "Den största delen av den spontana förbättringen sker under de första 3 månaderna, men med riktad träning sker framsteg även senare. Gott prognostiskt tecken är tidig aktiv fingerextension och axelabduktion (de första dagarna) samt tidig självständig sittbalans."
+        },
+        "redFlags": {
+          "hu": "Új vagy romló tünetek (arc, kar, beszéd – FAST): azonnali mentőhívás. Hirtelen, „élete legrosszabb” fejfájása (subarachnoidealis vérzés), csökkenő tudatállapot, nyelési zavarnál aspiráció, vádlifájdalom és duzzanat (mélyvénás thrombosis).",
+          "sv": "Nya eller förvärrade symtom (ansikte, arm, tal – AKUT/FAST): larma 112 direkt. Plötslig, ”värsta huvudvärken i livet” (subaraknoidalblödning), sjunkande medvetandegrad, aspiration vid sväljningssvårighet, vadsmärta och svullnad (djup ventrombos)."
+        }
+      },
+      "kiCourses": [
+        "1FY060",
+        "1FY061"
+      ],
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "sources": [
+        "claude-draft-2026-11"
+      ]
+    },
+    {
+      "id": "dx.morbus-parkinson",
+      "type": "condition",
+      "module": "neurorehab",
+      "name": {
+        "la": "morbus Parkinson",
+        "hu": "Parkinson-kór",
+        "sv": "Parkinsons sjukdom"
+      },
+      "fields": {
+        "definition": {
+          "hu": "Lassan progrediáló neurodegeneratív betegség, amelyben a középagyi fekete állomány (substantia nigra, pars compacta) dopaminerg neuronjai pusztulnak, így a bazális ganglionok (nuclei basales) kör működése zavart szenved. A második leggyakoribb neurodegeneratív betegség.",
+          "sv": "Långsamt progredierande neurodegenerativ sjukdom där dopaminerga neuron i mittelhjärnans svarta substans (substantia nigra, pars compacta) dör, så att funktionen i basala gangliernas (nuclei basales) kretsar störs. Den näst vanligaste neurodegenerativa sjukdomen."
+        },
+        "causes": {
+          "hu": "Többnyire ismeretlen (idiopathiás); életkor, genetikai tényezők (pl. LRRK2, GBA), környezeti tényezők. Elkülönítendő a gyógyszer okozta és az atípusos parkinsonizmus.",
+          "sv": "Oftast okänd (idiopatisk); ålder, genetiska faktorer (t.ex. LRRK2, GBA), miljöfaktorer. Läkemedelsutlöst och atypisk parkinsonism ska skiljas ut."
+        },
+        "symptoms": {
+          "hu": "Fő tünetek: bradykinesia (lassú, egyre kisebb amplitúdójú mozgás), rigor, nyugalmi tremor (4–6 Hz, „pénzolvasó”), később posturalis instabilitás. Járás: kis, csoszogó lépések, csökkent karlendítés, en bloc fordulás, festinatio és lefagyás (freezing), főleg ajtóban, fordulásnál, kettős feladatnál. Nem motoros tünetek: szaglászavar, székrekedés, alvászavar, depresszió, ortosztatikus hypotonia, kognitív zavar, halk beszéd (hypophonia), apró írás (micrographia).",
+          "sv": "Huvudsymtom: bradykinesi (långsamma rörelser med allt mindre amplitud), rigiditet, vilotremor (4–6 Hz, ”pillerrullande”), senare postural instabilitet. Gång: korta, hasande steg, minskad armpendling, en bloc-vändning, festination och frysning (freezing), särskilt i dörröppningar, vid vändning och vid dubbeluppgift. Icke-motoriska symtom: nedsatt luktsinne, förstoppning, sömnstörning, depression, ortostatisk hypotension, kognitiv nedsättning, svag röst (hypofoni), liten handstil (mikrografi)."
+        },
+        "examination": {
+          "hu": "Hoehn–Yahr-stádium (1–5), MDS-UPDRS motoros rész (orvosi), járás: 10 méteres járásteszt (lépéshossz, ütem), TUG kettős feladattal, Mini-BESTest vagy Berg-skála, egyensúly és hátrahúzásos próba (pull test), lefagyás kérdőív, esésnapló, ülésből felállás (pl. 30 mp-es felállásteszt), 6 perces járásteszt. Fontos rögzíteni, hogy a vizsgálat „on” vagy „off” fázisban történt.",
+          "sv": "Hoehn & Yahr-stadium (1–5), MDS-UPDRS motorisk del (läkare), gång: 10 meter gångtest (steglängd, kadens), TUG med dubbeluppgift, Mini-BESTest eller Bergs balansskala, balans och retropulsionstest (pull test), frågeformulär om frysning, fallkalender, uppresning från stol (t.ex. 30 s uppresningstest), 6 minuters gångtest. Notera om undersökningen gjordes i ”on”- eller ”off”-fas."
+        },
+        "diagnosis": {
+          "hu": "Klinikai diagnózis: bradykinesia plusz rigor vagy nyugalmi tremor, jó levodopa-válasz; szükség esetén DaT-SPECT.",
+          "sv": "Klinisk diagnos: bradykinesi plus rigiditet eller vilotremor, god effekt av levodopa; vid behov DaT-SPECT."
+        },
+        "treatment": {
+          "hu": "Fizioterápia: rendszeres, intenzív edzés minden stádiumban (aerob edzés, erőedzés, egyensúlyedzés), nagy amplitúdójú mozgások gyakorlása (pl. LSVT BIG-elv), külső jelzések (cueing) – vizuális (csíkok a padlón, lépésjelek), auditív (metronóm, zene ritmusa), taktilis – és figyelmi stratégiák a járásindításhoz és a lefagyás feloldásához, összetett mozgások részekre bontása (pl. felállás az ágyból), kettős feladat gyakorlása, esésmegelőzés, táncedzés vagy tai chi. Az edzés a gyógyszer „on” fázisában a leghatékonyabb. Egyéb kezelés: levodopa, dopaminagonisták, MAO-B-gátlók, előrehaladott esetben mély agyi stimuláció (DBS).",
+          "sv": "Fysioterapi: regelbunden, intensiv träning i alla stadier (konditions-, styrke- och balansträning), träning av rörelser med stor amplitud (t.ex. enligt LSVT BIG), yttre signaler (cueing) – visuella (linjer på golvet, stegmarkeringar), auditiva (metronom, rytm i musik), taktila – och uppmärksamhetsstrategier för gångstart och för att bryta frysning, uppdelning av komplexa rörelser i delmoment (t.ex. att resa sig ur sängen), dubbeluppgiftsträning, fallprevention, dans eller tai chi. Träning är mest effektiv i läkemedlets ”on”-fas. Övrig behandling: levodopa, dopaminagonister, MAO-B-hämmare, i sena skeden djup hjärnstimulering (DBS)."
+        },
+        "prognosis": {
+          "hu": "Lassan progrediál; évek múlva motoros fluktuációk („on–off”), dyskinesia, esések és kognitív hanyatlás jelenhet meg. A rendszeres edzés javítja a járást, az egyensúlyt és az életminőséget.",
+          "sv": "Långsamt progredierande; efter flera år kan motoriska fluktuationer (”on–off”), dyskinesier, fall och kognitiv försämring uppträda. Regelbunden träning förbättrar gång, balans och livskvalitet."
+        },
+        "redFlags": {
+          "hu": "Gyors progresszió, korai esések és demencia, gyenge levodopa-válasz (atípusos parkinsonizmus), ismételt esések fejsérüléssel, ájulás (ortosztatikus hypotonia), nyelési zavar és félrenyelés, hirtelen zavartság (pl. gyógyszer, fertőzés).",
+          "sv": "Snabb progress, tidiga fall och demens, dålig levodopaeffekt (atypisk parkinsonism), upprepade fall med huvudskada, svimning (ortostatisk hypotension), sväljningssvårighet och aspiration, plötslig förvirring (t.ex. läkemedel, infektion)."
+        }
+      },
+      "kiCourses": [
+        "1FY060",
+        "1FY061"
+      ],
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "sources": [
+        "claude-draft-2026-11"
+      ]
+    },
+    {
+      "id": "dx.sclerosis-multiplex",
+      "type": "condition",
+      "module": "neurorehab",
+      "name": {
+        "la": "sclerosis multiplex",
+        "hu": "sclerosis multiplex (SM)",
+        "sv": "multipel skleros (MS)"
+      },
+      "fields": {
+        "definition": {
+          "hu": "A központi idegrendszer (agy – encephalon – és gerincvelő – medulla spinalis) krónikus, immunmediált gyulladásos és demyelinizáló betegsége, időben és térben szóródó gócokkal (plakkokkal), amely axonvesztéssel is jár. Leggyakrabban fiatal felnőttkorban (20–40 év) kezdődik, nőkben 2–3-szor gyakoribb.",
+          "sv": "Kronisk, immunmedierad inflammatorisk och demyeliniserande sjukdom i centrala nervsystemet (hjärnan – encephalon – och ryggmärgen – medulla spinalis) med härdar (plack) spridda i tid och rum, som även leder till axonförlust. Debuterar oftast i ung vuxen ålder (20–40 år) och är 2–3 gånger vanligare hos kvinnor."
+        },
+        "causes": {
+          "hu": "Genetikai hajlam és környezeti tényezők (Epstein–Barr-vírus-fertőzés, alacsony D-vitamin-szint, dohányzás, serdülőkori elhízás). Formák: relapszusos-remittáló (kezdetben a leggyakoribb, kb. 85%), szekunder progresszív és primer progresszív.",
+          "sv": "Genetisk predisposition och miljöfaktorer (Epstein–Barr-virusinfektion, lågt D-vitamin, rökning, övervikt i tonåren). Former: skovvis förlöpande (vanligast vid debut, ca 85 %), sekundärprogressiv och primärprogressiv."
+        },
+        "symptoms": {
+          "hu": "Látóideg-gyulladás (homályos látás, szemmozgatási fájdalom), érzészavarok (zsibbadás, Lhermitte-jel), gyengeség és spaszticitás (főleg a lábakban), ataxia és tremor, egyensúlyzavar, fáradékonyság (fatigue; a betegek többségénél, gyakran a legzavaróbb tünet), hőérzékenység (Uhthoff-jelenség: meleg vagy terhelés hatására átmeneti tünetrosszabbodás), hólyagzavar, kognitív zavar, depresszió.",
+          "sv": "Synnervsinflammation (dimsyn, smärta vid ögonrörelser), känselstörningar (stickningar, Lhermittes tecken), svaghet och spasticitet (främst i benen), ataxi och tremor, balansstörning, fatigue (hos de flesta, ofta det mest besvärande symtomet), värmekänslighet (Uhthoffs fenomen: övergående symtomförsämring vid värme eller ansträngning), blåsstörning, kognitiv nedsättning, depression."
+        },
+        "examination": {
+          "hu": "EDSS (0–10, neurológus), járás: 10 méteres vagy 25 lábas időzített járás, 6 perces járásteszt (a járás romlása a teszt alatt fáradásra utal), TUG, Berg-skála vagy Mini-BESTest, izomerő, spaszticitás (módosított Ashworth-skála), koordináció, fáradékonyság-kérdőív (pl. Fatigue Severity Scale vagy MFIS), MSWS-12. A vizsgálatot hűvös helyiségben, lehetőleg a nap azonos szakában végezzük.",
+          "sv": "EDSS (0–10, neurolog), gång: 10 meter gångtest eller timed 25-foot walk, 6 minuters gångtest (försämrad gång under testet tyder på uttröttbarhet), TUG, Bergs balansskala eller Mini-BESTest, muskelstyrka, spasticitet (modifierad Ashworthskala), koordination, formulär om fatigue (t.ex. Fatigue Severity Scale eller MFIS), MSWS-12. Undersök i svalt rum och helst vid samma tid på dagen."
+        },
+        "diagnosis": {
+          "hu": "McDonald-kritériumok: klinikai relapszusok és MR-gócok térbeli és időbeli szóródása; liquorban oligoklonális sávok.",
+          "sv": "McDonaldkriterierna: kliniska skov och MR-förändringar spridda i rum och tid; oligoklonala band i likvor."
+        },
+        "treatment": {
+          "hu": "Fizioterápia: rendszeres aerob és progresszív erőedzés (csökkenti a fáradékonyságot és javítja a járást), egyensúly- és járásedzés, a fáradékonyság kezelése (energiabeosztás, pacing, pihenők tervezése, a legfontosabb tevékenységek a nap „jó” szakaszára), hűtés (hűvös terem, hűtőmellény, hideg ital, medencében hűvös víz), spaszticitás kezelése (nyújtás, álló helyzet, ortézis), segédeszközök (bot, peroneus-ortézis), relapszus alatt kíméletes, utána fokozatos újrakezdés. Orvosi kezelés: betegségmódosító immunterápia, relapszusnál nagy dózisú kortikoszteroid, tüneti szerek (pl. baclofen).",
+          "sv": "Fysioterapi: regelbunden konditionsträning och progressiv styrketräning (minskar fatigue och förbättrar gången), balans- och gångträning, hantering av fatigue (energibesparing, pacing, planerade pauser, de viktigaste aktiviteterna till dagens ”bra” tid), nedkylning (svalt rum, kylväst, kall dryck, svalt vatten i bassäng), behandling av spasticitet (töjning, stående, ortos), hjälpmedel (käpp, fotledsortos), under skov skonsam träning och därefter gradvis återgång. Medicinsk behandling: sjukdomsmodifierande immunterapi, högdos kortikosteroider vid skov, symtomlindrande läkemedel (t.ex. baklofen)."
+        },
+        "prognosis": {
+          "hu": "Nagyon változó; a modern immunterápia jelentősen lassította a rokkantság kialakulását. A hő vagy terhelés okozta tünetrosszabbodás pihenés és lehűlés után órákon belül elmúlik, nem okoz maradandó kárt.",
+          "sv": "Mycket varierande; modern immunterapi har avsevärt bromsat utvecklingen av funktionsnedsättning. Symtomförsämring av värme eller ansträngning går över inom timmar efter vila och nedkylning och orsakar ingen bestående skada."
+        },
+        "redFlags": {
+          "hu": "Új neurológiai tünet, amely 24 óránál tovább tart láz nélkül (relapszus – neurológushoz), hirtelen látásvesztés, vizeletretenció, hólyaghurut lázzal (pszeudorelapszust okozhat), gyors funkcióromlás, depresszió és öngyilkossági gondolatok.",
+          "sv": "Nytt neurologiskt symtom som varar mer än 24 timmar utan feber (skov – kontakta neurolog), plötslig synförlust, urinretention, urinvägsinfektion med feber (kan ge pseudoskov), snabb funktionsförsämring, depression och suicidtankar."
+        }
+      },
+      "kiCourses": [
+        "1FY060",
+        "1FY061"
+      ],
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "sources": [
+        "claude-draft-2026-11"
+      ]
+    },
+    {
+      "id": "dx.laesio-medullae-spinalis",
+      "type": "condition",
+      "module": "neurorehab",
+      "name": {
+        "la": "laesio medullae spinalis",
+        "hu": "gerincvelő-sérülés",
+        "sv": "ryggmärgsskada"
+      },
+      "fields": {
+        "definition": {
+          "hu": "A gerincvelő (medulla spinalis) vagy a lófarok (cauda equina) traumás vagy nem traumás károsodása, amely a sérülés szintje alatt mozgás-, érzés- és vegetatív zavart okoz. Nyaki sérülésnél tetraplegia (tetraparesis), háti, ágyéki vagy keresztcsonti sérülésnél paraplegia (paraparesis) alakul ki.",
+          "sv": "Traumatisk eller icke-traumatisk skada på ryggmärgen (medulla spinalis) eller hästsvansen (cauda equina) som ger motoriska, sensoriska och autonoma störningar nedanför skadenivån. Cervikal skada ger tetraplegi (tetrapares), torakal, lumbal eller sakral skada ger paraplegi (parapares)."
+        },
+        "causes": {
+          "hu": "Traumás: közlekedési baleset, esés (idősekben egyre gyakoribb), sport (fejesugrás sekély vízbe), erőszak. Nem traumás: daganat, gerinccsatorna-szűkület, porckorongsérv, infekció, ischaemia, gyulladás.",
+          "sv": "Traumatisk: trafikolyckor, fall (allt vanligare hos äldre), idrott (dykning på grunt vatten), våld. Icke-traumatisk: tumör, spinal stenos, diskbråck, infektion, ischemi, inflammation."
+        },
+        "symptoms": {
+          "hu": "Akut szakban spinalis shock (petyhüdt bénulás, areflexia), később felső motoneuron jelek (spaszticitás, clonus) a szint alatt; érzészavar, hólyag-, bél- és szexuális zavar, légzési elégtelenség (C3–C5: rekeszizom – diaphragma – a n. phrenicus útján), ortosztatikus hypotonia, hőszabályozási zavar, T6 vagy afölötti sérülésnél autonóm dysreflexia, nyomási fekély, osteoporosis, fájdalom. Inkomplett szindrómák: centrális (karok érintettebbek), Brown-Séquard (hemisectio), elülső gerincvelői szindróma.",
+          "sv": "I akut fas spinal chock (slapp förlamning, areflexi), senare tecken på övre motorneuronskada (spasticitet, klonus) nedanför nivån; känselbortfall, blås-, tarm- och sexuell dysfunktion, andningssvikt (C3–C5: diafragma – diaphragma – via n. phrenicus), ortostatisk hypotension, störd temperaturreglering, autonom dysreflexi vid skada på T6 eller högre, trycksår, osteoporos, smärta. Inkompletta syndrom: centralt (armarna mer drabbade), Brown-Séquard (hemisektion), främre ryggmärgssyndrom."
+        },
+        "examination": {
+          "hu": "ISNCSCI (ASIA) vizsgálat: 28 dermatoma kulcspontjainak könnyű érintés és szúrás érzése, 10 kulcsizom ereje (C5 könyökhajlítók, C6 csuklófeszítők, C7 könyökfeszítők, C8 középső ujj mélyhajlítója, T1 kisujj-távolító, L2 csípőhajlítók, L3 térdfeszítők, L4 bokadorsalflexorok, L5 nagylábujj-feszítő, S1 plantarflexorok), anális érzés és akaratlagos záróizom-összehúzás. Ebből: neurológiai szint és AIS A–E. Funkcionálisan: SCIM, ülésegyensúly, átülés, kerekesszék-készségek, inkomplett sérültnél 10 méteres járásteszt és WISCI, légzésfunkció (vitálkapacitás, köhögési erő), bőr.",
+          "sv": "ISNCSCI-undersökning (ASIA): lätt beröring och stick i 28 dermatomers nyckelpunkter, styrka i 10 nyckelmuskler (C5 armbågsflexorer, C6 handledsextensorer, C7 armbågsextensorer, C8 långfingrets djupa flexor, T1 lillfingrets abduktor, L2 höftflexorer, L3 knäextensorer, L4 dorsalflexorer i fotleden, L5 stortåns extensor, S1 plantarflexorer), anal känsel och viljemässig sfinkterkontraktion. Därav: neurologisk nivå och AIS A–E. Funktionellt: SCIM, sittbalans, förflyttningar, rullstolsfärdigheter, vid inkomplett skada 10 meter gångtest och WISCI, andningsfunktion (vitalkapacitet, hostkraft), hud."
+        },
+        "diagnosis": {
+          "hu": "MR és CT a gerincről, ISNCSCI szerinti osztályozás 72 óra után megbízhatóbb (a spinalis shock oldódása után).",
+          "sv": "MR och DT av ryggraden, klassifikation enligt ISNCSCI är mer tillförlitlig efter 72 timmar (när spinal chock har gått över)."
+        },
+        "treatment": {
+          "hu": "Fizioterápia: akut szakban légzésterápia (köhögéssegítés, légzőizom-edzés), pozicionálás, kontraktúra-megelőzés, fokozatos felültetés (ortosztatikus hypotonia ellen hasi kötő, harisnya, billenőasztal). Rehabilitációs szakban a szint szerinti célok: C4 – elektromos kerekesszék áll- vagy fejvezérléssel, légzés; C5 – könyökhajlítás, elektromos vagy könnyű kézi kerekesszék kiegészítéssel; C6 – tenodesis-fogás (a csuklóextensio passzívan zárja az ujjakat, ezért az ujjhajlítókat nem nyújtjuk túl), kézi kerekesszék, csúszódeszkás átülés; C7–C8 – önálló átülés, kézi kerekesszék; háti szintek – teljes kerekesszékes önállóság, törzskontroll; L2–L4 – rövid távú járás ortézissel. Erő-, kondíció- és állóedzés, inkomplett sérültnél intenzív járásedzés (testsúly-tehermentesítés, robot). Orvosi kezelés: stabilizáló műtét, spaszticitás-csillapítók, hólyag- és bélprogram.",
+          "sv": "Fysioterapi: i akut fas andningsträning (hosthjälp, andningsmuskelträning), positionering, kontrakturprevention, gradvis uppsittning (mot ortostatisk hypotension bukbindning, kompressionsstrumpor, tippbräda). I rehabiliteringsfasen mål enligt nivå: C4 – elrullstol med hak- eller huvudstyrning, andning; C5 – armbågsflexion, elrullstol eller lätt manuell rullstol med tillsats; C6 – tenodesgrepp (handledsextension sluter fingrarna passivt, därför töjs fingerflexorerna inte maximalt), manuell rullstol, förflyttning med glidbräda; C7–C8 – självständiga förflyttningar, manuell rullstol; torakala nivåer – full självständighet i rullstol, bålkontroll; L2–L4 – kortare gång med ortoser. Styrke-, konditions- och ståträning, vid inkomplett skada intensiv gångträning (viktavlastning, robot). Medicinsk behandling: stabiliserande kirurgi, spasmolytika, blås- och tarmprogram."
+        },
+        "prognosis": {
+          "hu": "Az AIS-fokozat a legfontosabb előrejelző: AIS A-ban kicsi az esély a szint alatti járásra, AIS C-ben és D-ben jóval nagyobb. A legtöbb javulás az első 6–12 hónapban következik be.",
+          "sv": "AIS-graden är den viktigaste prognostiska faktorn: vid AIS A är chansen att gå liten, vid AIS C och D betydligt större. Störst förbättring sker under de första 6–12 månaderna."
+        },
+        "redFlags": {
+          "hu": "Autonóm dysreflexia (T6 vagy afölött): hirtelen vérnyomás-emelkedés, lüktető fejfájás, verejtékezés és kipirulás a szint felett, bradycardia – azonnal felültetni, a szoros ruhát lazítani, a kiváltó okot (telt hólyag, elzáródott katéter, székrekedés, nyomás) megszüntetni, orvost hívni. Légzési elégtelenség, mélyvénás thrombosis, nyomási fekély, újonnan romló neurológiai tünetek (syringomyelia).",
+          "sv": "Autonom dysreflexi (T6 eller högre): plötsligt högt blodtryck, bultande huvudvärk, svettning och rodnad ovanför nivån, bradykardi – sätt upp personen direkt, lossa åtsittande kläder, åtgärda utlösande orsak (full blåsa, stopp i kateter, förstoppning, tryck), kontakta läkare. Andningssvikt, djup ventrombos, trycksår, nytillkomna försämrade neurologiska symtom (syringomyeli)."
+        }
+      },
+      "kiCourses": [
+        "1FY060",
+        "1FY061"
+      ],
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "sources": [
+        "claude-draft-2026-11"
+      ]
+    },
+    {
+      "id": "dx.paralysis-cerebralis-infantilis",
+      "type": "condition",
+      "module": "neurorehab",
+      "name": {
+        "la": "paralysis cerebralis infantilis",
+        "hu": "infantilis cerebrális parézis (CP)",
+        "sv": "cerebral pares (CP)"
+      },
+      "fields": {
+        "definition": {
+          "hu": "A mozgás és a testtartás fejlődésének tartós, nem progresszív zavara, amely a fejlődő magzati vagy csecsemőkori agy (cerebrum) károsodásából ered; gyakran érzékelési, kognitív, kommunikációs, viselkedési zavarokkal, epilepsziával és másodlagos mozgásszervi problémákkal jár. Az agyi sérülés nem progrediál, de a mozgásszervi következmények a növekedéssel változnak.",
+          "sv": "En bestående, icke-progressiv störning i utvecklingen av rörelse och hållning som beror på en skada i den omogna hjärnan (cerebrum) under foster- eller spädbarnstiden; åtföljs ofta av sensoriska, kognitiva, kommunikativa och beteendemässiga svårigheter, epilepsi och sekundära muskuloskeletala problem. Hjärnskadan progredierar inte, men de muskuloskeletala följderna förändras med tillväxten."
+        },
+        "causes": {
+          "hu": "Koraszülés (periventricularis leukomalacia), hypoxiás-ischaemiás encephalopathia, magzati vagy újszülöttkori stroke, fertőzés, agyfejlődési rendellenesség, újszülöttkori sárgaság (kernicterus).",
+          "sv": "För tidig födsel (periventrikulär leukomalaci), hypoxisk-ischemisk encefalopati, perinatal stroke, infektion, hjärnmissbildning, nyföddhetsgulsot (kärnikterus)."
+        },
+        "symptoms": {
+          "hu": "Típusok: spasztikus (a leggyakoribb, kb. 3/4), diszkinetikus (dystonia, choreoathetosis; bazális ganglionok – nuclei basales), ataxiás (kisagy – cerebellum). Eloszlás: egyoldali (hemiplegia) vagy kétoldali (diplegia – főleg a lábak; tetraplegia – mind a négy végtag). Késői mozgásfejlődés, perzisztáló primitív reflexek, spaszticitás, izomrövidülés (m. triceps surae, csípőadductorok, combhajlítók), lábujjhegyen járás vagy „guggoló” járás, csípő subluxatio, scoliosis.",
+          "sv": "Typer: spastisk (vanligast, ca 3/4), dyskinetisk (dystoni, koreoatetos; basala ganglierna – nuclei basales), ataktisk (lillhjärnan – cerebellum). Utbredning: unilateral (hemiplegi) eller bilateral (diplegi – främst benen; tetraplegi – alla fyra extremiteter). Försenad motorisk utveckling, kvarstående primitiva reflexer, spasticitet, muskelförkortning (m. triceps surae, höftadduktorer, hamstrings), tågång eller ”crouch”-gång, höftsubluxation, skolios."
+        },
+        "examination": {
+          "hu": "GMFCS I–V (nagymozgás-funkció), MACS (kézhasználat), GMFM-66/88 (nagymozgás-felmérés), ízületi mozgásterjedelem (pl. popliteális szög, bokadorsalflexio nyújtott és hajlított térddel – Silfverskiöld-próba), spaszticitás (módosított Ashworth- vagy Tardieu-skála), szelektív motoros kontroll, járáselemzés, csípőröntgen (migrációs százalék) a felülvizsgálati program szerint, 6 perces járásteszt, 1 perces járás.",
+          "sv": "GMFCS I–V (grovmotorisk funktion), MACS (manuell förmåga), GMFM-66/88 (grovmotorisk mätning), ledrörlighet (t.ex. popliteavinkel, dorsalflexion i fotleden med sträckt och böjt knä – Silfverskiölds test), spasticitet (modifierad Ashworth- eller Tardieuskala), selektiv motorisk kontroll, gånganalys, höftröntgen (migrationsprocent) enligt uppföljningsprogrammet, 6 minuters gångtest, 1 minuts gångtest."
+        },
+        "diagnosis": {
+          "hu": "Klinikai: késői mozgásfejlődés és kóros neurológiai jelek, MR az agyi sérülés kimutatására; korai felismerés (3–5 hónapos korban) az általános mozgások (General Movements) vizsgálatával és a HINE-vel.",
+          "sv": "Klinisk: försenad motorisk utveckling och avvikande neurologiska fynd, MR för att påvisa hjärnskadan; tidig upptäckt (vid 3–5 månaders ålder) med bedömning av General Movements och HINE."
+        },
+        "treatment": {
+          "hu": "Fizioterápia: célorientált, funkcionális edzés a gyermek és a család céljai szerint (GMFCS-szinthez igazítva), korai intervenció, erőedzés, nyújtás és pozicionálás, álló helyzet (állítóasztal) a csípő és a csontok védelmére, ortézisek (AFO), járás- és egyensúlyedzés, CIMT vagy kétkezes intenzív edzés (HABIT) egyoldali CP-ben, segédeszközök, fizikai aktivitás és sport, konduktív pedagógia (Pető) mint csoportos tanulási megközelítés. Svédországban a CPUP-program rendszeresen követi a csípőt és a mozgásterjedelmet. Egyéb: botulinum toxin, orális vagy intrathecalis baclofen, szelektív dorsalis rhizotomia, ortopédiai műtét.",
+          "sv": "Fysioterapi: målinriktad, funktionell träning utifrån barnets och familjens mål (anpassad till GMFCS-nivå), tidig intervention, styrketräning, töjning och positionering, stående (ståskal) för att skydda höften och skelettet, ortoser (AFO), gång- och balansträning, CIMT eller intensiv bimanuell träning (HABIT) vid unilateral CP, hjälpmedel, fysisk aktivitet och idrott, konduktiv pedagogik (Petö) som gruppbaserad inlärningsmetod. I Sverige följer CPUP regelbundet höfter och ledrörlighet. Övrigt: botulinumtoxin, oral eller intratekal baklofen, selektiv dorsal rizotomi, ortopedisk kirurgi."
+        },
+        "prognosis": {
+          "hu": "A GMFCS-szint 2 éves kor után viszonylag stabil, és előre jelzi a nagymozgás-fejlődést; a GMFM-görbék szerint a nagymozgás-képesség 5–7 éves korig nő, a magasabb szinteken később romolhat.",
+          "sv": "GMFCS-nivån är relativt stabil efter 2 års ålder och förutsäger den grovmotoriska utvecklingen; enligt GMFM-kurvorna ökar den grovmotoriska förmågan fram till 5–7 års ålder och kan försämras senare på högre nivåer."
+        },
+        "redFlags": {
+          "hu": "Fokozódó csípőfájdalom vagy migrációs százalék növekedése (csípőficam veszélye), új funkcióvesztés (nem jellemző a CP-re – progresszív betegség gyanúja), gyorsan romló scoliosis, nyelési zavar és aspiráció, epilepsziás roham, intrathecalis baclofen-pumpa hirtelen leállása (elvonási tünetek).",
+          "sv": "Ökande höftsmärta eller ökande migrationsprocent (risk för höftluxation), ny funktionsförlust (inte typiskt för CP – misstänk progressiv sjukdom), snabbt förvärrad skolios, sväljningssvårigheter och aspiration, epileptiskt anfall, plötsligt avbrott i intratekal baklofenpump (abstinenssymtom)."
+        }
+      },
+      "kiCourses": [
+        "1FY060",
+        "1FY061"
+      ],
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "sources": [
+        "claude-draft-2026-11"
+      ]
+    },
+    {
+      "id": "dx.trauma-cranii-cerebri",
+      "type": "condition",
+      "module": "neurorehab",
+      "name": {
+        "la": "trauma craniocerebrale",
+        "hu": "traumás agysérülés (koponya-agy sérülés)",
+        "sv": "traumatisk hjärnskada"
+      },
+      "fields": {
+        "definition": {
+          "hu": "Külső erő (ütés, gyorsulás–lassulás) okozta agyi (encephalon) funkciózavar vagy szerkezeti károsodás. Súlyosság a Glasgow-kóma-skála (GCS) szerint: enyhe (13–15, ide tartozik az agyrázkódás), középsúlyos (9–12), súlyos (3–8). Fokális (contusio, haematoma) és diffúz (diffúz axonsérülés) formák.",
+          "sv": "Störd funktion eller strukturell skada i hjärnan (encephalon) orsakad av yttre våld (slag, acceleration–deceleration). Svårighetsgrad enligt Glasgow Coma Scale (GCS): lätt (13–15, inkluderar hjärnskakning), medelsvår (9–12), svår (3–8). Fokala (kontusion, hematom) och diffusa (diffus axonal skada) former."
+        },
+        "causes": {
+          "hu": "Esés (gyermekekben és idősekben a leggyakoribb), közlekedési baleset, sport, erőszak, robbanás.",
+          "sv": "Fall (vanligast hos barn och äldre), trafikolyckor, idrott, våld, explosion."
+        },
+        "symptoms": {
+          "hu": "Tudatzavar, poszttraumás amnézia (PTA), fejfájás, szédülés, fáradékonyság, figyelem-, memória- és végrehajtó funkció zavara, viselkedés- és személyiségváltozás (homloklebeny – lobus frontalis), motoros zavarok (hemiparesis, ataxia, spaszticitás), egyensúlyzavar, látászavar, fény- és zajérzékenység. Agyrázkódás után a tünetek többnyire napok-hetek alatt rendeződnek.",
+          "sv": "Medvetandepåverkan, posttraumatisk amnesi (PTA), huvudvärk, yrsel, fatigue, nedsatt uppmärksamhet, minne och exekutiva funktioner, beteende- och personlighetsförändring (pannloben – lobus frontalis), motoriska störningar (hemipares, ataxi, spasticitet), balansstörning, synstörning, ljus- och ljudkänslighet. Efter hjärnskakning går symtomen oftast över inom dagar till veckor."
+        },
+        "examination": {
+          "hu": "GCS, PTA-időtartam, Rancho Los Amigos-szintek (kognitív-viselkedési felépülés), motoros és tónusvizsgálat, egyensúly (Berg-skála, HiMAT magasabb szintű mozgásra), járás (10 méteres, 6 perces járásteszt), vestibularis és szemmozgás-vizsgálat, kognitív szűrés, fáradékonyság. Agyrázkódásnál tünetlista és fokozatos terheléses vizsgálat.",
+          "sv": "GCS, PTA-längd, Rancho Los Amigos-nivåer (kognitiv-beteendemässig återhämtning), motorisk undersökning och tonus, balans (Bergs balansskala, HiMAT för högre motorisk nivå), gång (10 meter och 6 minuters gångtest), vestibulär undersökning och ögonmotorik, kognitiv screening, fatigue. Vid hjärnskakning symtomskattning och gradvis belastningsprövning."
+        },
+        "diagnosis": {
+          "hu": "Anamnézis, GCS, CT (vérzés, törés), szükség esetén MR (diffúz axonsérülés).",
+          "sv": "Anamnes, GCS, DT (blödning, fraktur), vid behov MR (diffus axonal skada)."
+        },
+        "treatment": {
+          "hu": "Fizioterápia: akut szakban légzés, pozicionálás, kontraktúra-megelőzés, korai mobilizáció és szenzoros stimuláció; rehabilitációban feladatorientált motoros edzés, egyensúly- és járásedzés, magasabb szintű mozgáskészségek (futás, ugrás), vestibularis rehabilitáció, kondicionálás, strukturált, kiszámítható környezet, egyszerű utasítások és ismétlés a kognitív zavar miatt, csapatmunka (neuropszichológus, ergoterapeuta). Agyrázkódás után 24–48 óra relatív pihenés, majd fokozatos, tünetvezérelt visszatérés a fizikai aktivitáshoz és sporthoz. Orvosi kezelés: idegsebészet (haematoma), intracranialis nyomás kontrollja.",
+          "sv": "Fysioterapi: i akut fas andning, positionering, kontrakturprevention, tidig mobilisering och sensorisk stimulering; i rehabiliteringen uppgiftsorienterad motorisk träning, balans- och gångträning, högre motoriska färdigheter (löpning, hopp), vestibulär rehabilitering, konditionsträning, strukturerad och förutsägbar miljö, enkla instruktioner och repetition på grund av kognitiv nedsättning, teamarbete (neuropsykolog, arbetsterapeut). Efter hjärnskakning 24–48 timmars relativ vila och sedan gradvis, symtomstyrd återgång till fysisk aktivitet och idrott. Medicinsk behandling: neurokirurgi (hematom), kontroll av intrakraniellt tryck."
+        },
+        "prognosis": {
+          "hu": "A GCS, a kóma és a PTA hossza, az életkor és a képalkotó lelet a fő előrejelzők; súlyos sérülésnél a javulás évekig tarthat, gyakran tartós kognitív és viselkedési következményekkel.",
+          "sv": "GCS, längden på koma och PTA, ålder och bildfynd är de viktigaste prognostiska faktorerna; vid svår skada kan förbättring pågå i flera år, ofta med bestående kognitiva och beteendemässiga följder."
+        },
+        "redFlags": {
+          "hu": "Romló tudatállapot, ismétlődő hányás, erősödő fejfájás, egyenlőtlen pupillák, görcsroham, új gyengeség vagy beszédzavar, liquorcsorgás orrból vagy fülből, antikoaguláns kezelés idős betegnél (késői subduralis vérzés) – sürgős orvosi vizsgálat.",
+          "sv": "Försämrad medvetandegrad, upprepade kräkningar, tilltagande huvudvärk, olika stora pupiller, kramper, ny svaghet eller talstörning, likvorläckage från näsa eller öra, antikoagulantia hos äldre (sen subduralblödning) – akut läkarbedömning."
+        }
+      },
+      "kiCourses": [
+        "1FY060",
+        "1FY061"
+      ],
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "sources": [
+        "claude-draft-2026-11"
+      ]
+    },
+    {
+      "id": "dx.syndroma-guillain-barre",
+      "type": "condition",
+      "module": "neurorehab",
+      "name": {
+        "la": "syndroma Guillain–Barré",
+        "hu": "Guillain–Barré-szindróma",
+        "sv": "Guillain–Barrés syndrom"
+      },
+      "fields": {
+        "definition": {
+          "hu": "Akut, immunmediált polyradiculoneuropathia: az ideggyökök (radices) és a perifériás idegek (nervi periferici) gyulladásos, többnyire demyelinizáló (AIDP), ritkábban axonális (AMAN) károsodása. A tünetek legfeljebb 4 hét alatt érik el a mélypontot, majd plató és lassú javulás következik.",
+          "sv": "Akut, immunmedierad polyradikuloneuropati: inflammatorisk, oftast demyeliniserande (AIDP), mer sällan axonal (AMAN) skada på nervrötterna (radices) och de perifera nerverna (nervi periferici). Symtomen når sin botten inom högst 4 veckor, följt av en platå och långsam förbättring."
+        },
+        "causes": {
+          "hu": "Gyakran 1–4 héttel légúti vagy gyomor-bél fertőzés után (pl. Campylobacter jejuni, CMV, EBV, Zika); molekuláris mimikri: az antitestek a myelint vagy az axont támadják.",
+          "sv": "Ofta 1–4 veckor efter luftvägs- eller mag-tarminfektion (t.ex. Campylobacter jejuni, CMV, EBV, Zika); molekylär mimikry: antikroppar angriper myelinet eller axonet."
+        },
+        "symptoms": {
+          "hu": "Gyorsan kialakuló, többnyire szimmetrikus, alulról felfelé terjedő petyhüdt gyengeség (alsó motoneuron típus), csökkent vagy hiányzó ínreflexek, distalis zsibbadás, hát- és végtagfájdalom, arcidegbénulás, nyelési zavar, légzőizom-gyengeség; autonóm zavarok (ingadozó vérnyomás, ritmuszavar). Miller Fisher-változat: ophthalmoplegia, ataxia, areflexia.",
+          "sv": "Snabbt insättande, oftast symmetrisk, nerifrån uppåtstigande slapp svaghet (nedre motorneurontyp), nedsatta eller utslagna senreflexer, distala parestesier, rygg- och extremitetssmärta, facialispares, sväljningssvårighet, andningsmuskelsvaghet; autonoma störningar (svängande blodtryck, arytmier). Miller Fisher-varianten: oftalmoplegi, ataxi, areflexi."
+        },
+        "examination": {
+          "hu": "Izomerő (MRC-összpontszám), reflexek, érzés, légzésfunkció (vitálkapacitás, maximális be- és kilégzési nyomás, köhögési erő), nyelés, autonóm paraméterek, fájdalom; funkcionális szint: GBS Disability Score, ülés- és állásegyensúly, járás (10 méteres járásteszt, 6 perces járásteszt), fáradékonyság.",
+          "sv": "Muskelstyrka (MRC-summa), reflexer, känsel, andningsfunktion (vitalkapacitet, maximalt in- och utandningstryck, hostkraft), sväljning, autonoma parametrar, smärta; funktionsnivå: GBS Disability Score, sitt- och stående balans, gång (10 meter och 6 minuters gångtest), fatigue."
+        },
+        "diagnosis": {
+          "hu": "Klinikai kép, idegvezetési vizsgálat (lassult vezetés, vezetési blokk), liquor: albumin–citológiai disszociáció (magas fehérje, normális sejtszám).",
+          "sv": "Klinisk bild, neurografi (sänkt ledningshastighet, ledningsblock), likvor: albuminocytologisk dissociation (högt protein, normalt celltal)."
+        },
+        "treatment": {
+          "hu": "Fizioterápia: akut szakban légzésterápia és váladékürítés, pozicionálás, passzív átmozgatás és kontraktúra-megelőzés, nyomási fekély és thrombosis megelőzése, fájdalomcsillapító pozíciók; javuló szakban fokozatos, nem kimerítő erő- és állóképesség-edzés (a túlterhelés és a túlzott fáradás kerülése a reinnerváció alatt), egyensúly- és járásedzés, ortézisek (pl. peroneus-ortézis), segédeszközök, a fáradékonyság kezelése. Orvosi kezelés: intravénás immunglobulin (IVIG) vagy plazmaferezis, intenzív megfigyelés, szükség esetén lélegeztetés.",
+          "sv": "Fysioterapi: i akut fas andningsvård och sekretmobilisering, positionering, passiva rörelser och kontrakturprevention, prevention av trycksår och trombos, smärtlindrande lägen; i förbättringsfasen gradvis, icke uttröttande styrke- och uthållighetsträning (undvik överbelastning och kraftig uttröttning under reinnervationen), balans- och gångträning, ortoser (t.ex. fotledsortos), hjälpmedel, hantering av fatigue. Medicinsk behandling: intravenöst immunglobulin (IVIG) eller plasmaferes, intensiv övervakning, vid behov respiratorvård."
+        },
+        "prognosis": {
+          "hu": "A betegek többsége (kb. 80%) 6 hónap után önállóan jár, de sokuknál maradványgyengeség és fáradékonyság marad; kb. 20–30% átmenetileg lélegeztetésre szorul, a halálozás néhány százalék.",
+          "sv": "De flesta (ca 80 %) går självständigt efter 6 månader, men många har kvarstående svaghet och fatigue; ca 20–30 % behöver tillfälligt respiratorvård, dödligheten är några procent."
+        },
+        "redFlags": {
+          "hu": "Csökkenő vitálkapacitás (kb. 20 ml/kg alatt), gyenge köhögés, nyelési zavar, gyors progresszió, ritmuszavar vagy nagy vérnyomás-ingadozás – intenzív osztályos megfigyelés. Ha a gyengeség 8 hétnél tovább progrediál, krónikus forma (CIDP) gyanúja.",
+          "sv": "Sjunkande vitalkapacitet (under ca 20 ml/kg), svag hosta, sväljningssvårighet, snabb progress, arytmi eller kraftiga blodtryckssvängningar – intensivvårdsövervakning. Om svagheten progredierar mer än 8 veckor misstänks kronisk form (CIDP)."
+        }
+      },
+      "kiCourses": [
+        "1FY060",
+        "1FY061"
+      ],
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "sources": [
+        "claude-draft-2026-11"
+      ]
+    },
+    {
+      "id": "dx.sclerosis-lateralis-amyotrophica",
+      "type": "condition",
+      "module": "neurorehab",
+      "name": {
+        "la": "sclerosis lateralis amyotrophica",
+        "hu": "amiotrófiás laterálszklerózis (ALS)",
+        "sv": "amyotrofisk lateralskleros (ALS)"
+      },
+      "fields": {
+        "definition": {
+          "hu": "Progresszív neurodegeneratív motoneuron-betegség, amely egyszerre pusztítja a felső motoneuronokat (motoros kéreg, tractus corticospinalis) és az alsó motoneuronokat (agytörzsi motoros magok és a gerincvelő mellső szarva – cornu anterius medullae spinalis). Az érzés, a szemmozgások és a záróizmok általában sokáig megkímélt.",
+          "sv": "Progressiv neurodegenerativ motorneuronsjukdom som samtidigt förstör övre motorneuron (motoriska barken, tractus corticospinalis) och nedre motorneuron (motoriska kärnor i hjärnstammen och ryggmärgens framhorn – cornu anterius medullae spinalis). Känsel, ögonrörelser och sfinktrar är oftast länge bevarade."
+        },
+        "causes": {
+          "hu": "Többnyire sporadikus; kb. 10% familiáris (pl. C9orf72, SOD1 mutáció). A betegség többnyire 50–70 éves korban kezdődik.",
+          "sv": "Oftast sporadisk; ca 10 % familjär (t.ex. C9orf72-, SOD1-mutation). Debuterar oftast vid 50–70 års ålder."
+        },
+        "symptoms": {
+          "hu": "Végtagi kezdet (kb. 2/3): aszimmetrikus distalis gyengeség (pl. kézügyetlenség, lábejtés), izomsorvadás, fasciculatio, izomgörcs, ugyanakkor élénk reflexek és spaszticitás. Bulbaris kezdet: dysarthria, dysphagia, nyelvsorvadás és fasciculatio. Később légzőizom-gyengeség, fogyás, fáradékonyság; egy részüknél frontotemporalis kognitív és viselkedési zavar.",
+          "sv": "Extremitetsdebut (ca 2/3): asymmetrisk distal svaghet (t.ex. klumpig hand, droppfot), muskelatrofi, fascikulationer, kramper, samtidigt livliga reflexer och spasticitet. Bulbär debut: dysartri, dysfagi, tungatrofi och fascikulationer. Senare andningsmuskelsvaghet, viktnedgång, fatigue; hos en del frontotemporal kognitiv och beteendemässig påverkan."
+        },
+        "examination": {
+          "hu": "Felső és alsó motoneuron jelek keresése régiónként (bulbaris, nyaki, háti, ágyéki), izomerő, ALSFRS-R (funkcionális skála), légzésfunkció (vitálkapacitás álló és fekvő helyzetben, köhögési csúcsáramlás, éjszakai hypoventilatio jelei), nyelés, járás és egyensúly (10 méteres járásteszt, TUG, Berg-skála), esésveszély, kontraktúrák és fájdalom.",
+          "sv": "Sök efter tecken på övre och nedre motorneuronskada per region (bulbär, cervikal, torakal, lumbal), muskelstyrka, ALSFRS-R (funktionsskala), andningsfunktion (vitalkapacitet sittande och liggande, peak cough flow, tecken på nattlig hypoventilation), sväljning, gång och balans (10 meter gångtest, TUG, Bergs balansskala), fallrisk, kontrakturer och smärta."
+        },
+        "diagnosis": {
+          "hu": "Klinikai kép, EMG (kiterjedt denerváció), más okok kizárása (pl. nyaki myelopathia, multifokális motoros neuropathia); Gold Coast- vagy El Escorial-kritériumok.",
+          "sv": "Klinisk bild, EMG (utbredd denervation), uteslutning av andra orsaker (t.ex. cervikal myelopati, multifokal motorisk neuropati); Gold Coast- eller El Escorial-kriterierna."
+        },
+        "treatment": {
+          "hu": "Fizioterápia: a funkció és az önállóság megőrzése, mérsékelt intenzitású aerob és erőedzés a még erős izmokra (a kimerítő, főleg excentrikus túlterhelés kerülése), nyújtás és passzív mozgatás a kontraktúrák és fájdalom ellen, energiatakarékosság, esésmegelőzés, időben biztosított segédeszközök (ortézis, nyaktámasz, kerekesszék, emelő), légzésterápia (légzőtorna, köhögéssegítő – mechanikus insufflatio–exsufflatio), a családdal közös, előre tervezett ellátás, palliatív szemlélet. Egyéb: riluzol, nem invazív lélegeztetés (NIV), PEG-szonda, multiprofesszionális ALS-csapat.",
+          "sv": "Fysioterapi: bevara funktion och självständighet, konditions- och styrketräning med måttlig intensitet för ännu starka muskler (undvik uttröttande, särskilt excentrisk överbelastning), töjning och passiva rörelser mot kontrakturer och smärta, energibesparing, fallprevention, hjälpmedel i god tid (ortos, nackkrage, rullstol, lyft), andningsvård (andningsövningar, hosthjälp – mekanisk insufflation–exsufflation), planering i förväg tillsammans med familjen, palliativt förhållningssätt. Övrigt: riluzol, non-invasiv ventilation (NIV), PEG, multiprofessionellt ALS-team."
+        },
+        "prognosis": {
+          "hu": "Progresszív; a medián túlélés a tünetek kezdetétől kb. 3–5 év, a halál többnyire légzési elégtelenség miatt következik be. A lefolyás nagyon változó, egy kisebb rész 10 évnél tovább él.",
+          "sv": "Progressiv; medianöverlevnaden från symtomdebut är ca 3–5 år, döden orsakas oftast av andningssvikt. Förloppet varierar mycket och en mindre andel lever mer än 10 år."
+        },
+        "redFlags": {
+          "hu": "Fekvő helyzetben jelentkező nehézlégzés (orthopnoe), reggeli fejfájás, nappali aluszékonyság (hypoventilatio), gyenge köhögés és félrenyelés (aspirációs pneumonia), gyors fogyás, esések – sürgős jelzés az ALS-csapatnak.",
+          "sv": "Andfåddhet i liggande (ortopné), morgonhuvudvärk, dagtrötthet (hypoventilation), svag hosta och felsväljning (aspirationspneumoni), snabb viktnedgång, fall – kontakta ALS-teamet skyndsamt."
+        }
+      },
+      "kiCourses": [
+        "1FY060",
+        "1FY061"
+      ],
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "sources": [
+        "claude-draft-2026-11"
+      ]
+    },
+    {
+      "id": "dx.polyneuropathia",
+      "type": "condition",
+      "module": "neurorehab",
+      "name": {
+        "la": "polyneuropathia",
+        "hu": "polyneuropathia (többszörös idegkárosodás)",
+        "sv": "polyneuropati"
+      },
+      "fields": {
+        "definition": {
+          "hu": "Több perifériás ideg (nervi periferici) diffúz, többnyire szimmetrikus károsodása. A leggyakoribb a hosszfüggő (length-dependent), distalis, szenzomotoros forma: a leghosszabb axonok érintődnek először, ezért a tünetek a lábujjaknál kezdődnek („zokni–kesztyű” eloszlás).",
+          "sv": "Diffus, oftast symmetrisk skada på flera perifera nerver (nervi periferici). Vanligast är den längdberoende (length-dependent) distala sensorimotoriska formen: de längsta axonen drabbas först, därför börjar symtomen i tårna (”strumpa–handske”-utbredning)."
+        },
+        "causes": {
+          "hu": "Diabetes (a leggyakoribb), alkohol, B12-vitamin-hiány, kemoterápia (pl. platina, taxánok, vinkrisztin), vesebetegség, hypothyreosis, öröklött (Charcot–Marie–Tooth), gyulladásos (CIDP), paraproteinaemia; sok esetben idiopathiás.",
+          "sv": "Diabetes (vanligast), alkohol, B12-brist, cytostatika (t.ex. platinum, taxaner, vinkristin), njursjukdom, hypotyreos, ärftlig (Charcot–Marie–Tooth), inflammatorisk (CIDP), paraproteinemi; i många fall idiopatisk."
+        },
+        "symptoms": {
+          "hu": "Distalis zsibbadás, bizsergés, égő vagy szúró neuropathiás fájdalom (főleg éjjel), csökkent vibráció- és helyzetérzés, egyensúlyzavar sötétben vagy egyenetlen talajon, distalis izomgyengeség (lábujj- és bokadorsalflexorok – lábejtés), a láb kis izmainak sorvadása, csökkent vagy hiányzó Achilles-ín-reflex, a talp bőrének sérülékenysége (diabeteses láb), autonóm tünetek.",
+          "sv": "Distala domningar, stickningar, brännande eller huggande neuropatisk smärta (främst nattetid), nedsatt vibrations- och lägessinne, balansstörning i mörker eller på ojämnt underlag, distal muskelsvaghet (tå- och dorsalflexorer i fotleden – droppfot), atrofi av fotens små muskler, nedsatt eller utsläckt hälsenereflex (akillesreflex), sårbar fotsulehud (diabetesfot), autonoma symtom."
+        },
+        "examination": {
+          "hu": "Monofilament-vizsgálat (protektív érzés), vibrációérzés 128 Hz-es hangvillával, helyzetérzés, hideg–meleg, ínreflexek, distalis izomerő (sarok- és lábujjhegyjárás), Romberg-próba (pozitív szenzoros ataxiában), egyensúly (Berg-skála, Mini-BESTest), járás (10 méteres járásteszt), TUG, esésanamnézis, láb- és bőrvizsgálat, cipő.",
+          "sv": "Monofilamenttest (skyddande känsel), vibrationssinne med 128 Hz stämgaffel, lägessinne, kalla–varma, senreflexer, distal muskelstyrka (häl- och tågång), Rombergs test (positivt vid sensorisk ataxi), balans (Bergs balansskala, Mini-BESTest), gång (10 meter gångtest), TUG, fallanamnes, undersökning av fötter och hud, skor."
+        },
+        "diagnosis": {
+          "hu": "Klinikai kép, laborvizsgálat (vércukor, HbA1c, B12, vese- és pajzsmirigyfunkció, paraprotein), idegvezetési vizsgálat (axonális vagy demyelinizáló forma).",
+          "sv": "Klinisk bild, laboratorieprover (glukos, HbA1c, B12, njur- och sköldkörtelfunktion, paraprotein), neurografi (axonal eller demyeliniserande form)."
+        },
+        "treatment": {
+          "hu": "Fizioterápia: progresszív egyensúlyedzés (szűkített alátámasztás, csukott szem, egyenetlen talaj, kettős feladat), erőedzés (boka, csípő), aerob edzés (javíthatja a neuropathiás tüneteket), járásedzés, esésmegelőzés, peroneus-ortézis lábejtésnél, megfelelő cipő és bot, edukáció a láb ápolásáról és a kompenzáló stratégiákról (látás használata, világítás). Orvosi kezelés: az ok kezelése (vércukor, B12, alkohol), neuropathiás fájdalomcsillapítók (pl. amitriptilin, gabapentinoidok, duloxetin).",
+          "sv": "Fysioterapi: progressiv balansträning (smal stödyta, slutna ögon, ojämnt underlag, dubbeluppgift), styrketräning (fotled, höft), konditionsträning (kan förbättra neuropatiska symtom), gångträning, fallprevention, fotledsortos vid droppfot, lämpliga skor och käpp, information om fotvård och kompensatoriska strategier (använda synen, belysning). Medicinsk behandling: behandla orsaken (blodsocker, B12, alkohol), läkemedel mot neuropatisk smärta (t.ex. amitriptylin, gabapentinoider, duloxetin)."
+        },
+        "prognosis": {
+          "hu": "Az ok kezelésével a progresszió lassítható; a már kialakult axonkárosodás lassan vagy nem javul. Az egyensúlyedzés csökkenti az esések kockázatát.",
+          "sv": "Med behandling av orsaken kan progressen bromsas; redan uppkommen axonskada förbättras långsamt eller inte alls. Balansträning minskar fallrisken."
+        },
+        "redFlags": {
+          "hu": "Gyorsan (napok-hetek alatt) progrediáló vagy proximális gyengeség (Guillain–Barré-szindróma, CIDP), aszimmetrikus tünetek (mononeuritis multiplex – vasculitis), fogyás (malignitás), seb vagy fertőzés a lábon (diabeteses láb), Charcot-láb (meleg, duzzadt láb).",
+          "sv": "Snabbt (dagar–veckor) progredierande eller proximal svaghet (Guillain–Barrés syndrom, CIDP), asymmetriska symtom (mononeuritis multiplex – vaskulit), viktnedgång (malignitet), sår eller infektion på foten (diabetesfot), Charcotfot (varm, svullen fot)."
+        }
+      },
+      "kiCourses": [
+        "1FY060",
+        "1FY061"
+      ],
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "sources": [
+        "claude-draft-2026-11"
+      ]
+    },
+    {
+      "id": "dx.vertigo-paroxysmalis-positionalis-benigna",
+      "type": "condition",
+      "module": "neurorehab",
+      "name": {
+        "la": "vertigo paroxysmalis positionalis benigna",
+        "hu": "jóindulatú paroxizmális helyzeti szédülés (BPPV)",
+        "sv": "godartad lägesyrsel (BPPV)"
+      },
+      "fields": {
+        "definition": {
+          "hu": "A belső fül (auris interna) leggyakoribb perifériás vestibularis betegsége: a tömlőcskéből (utriculus) levált otoconiák (fülkövek) egy félkörös ívjáratba (canalis semicircularis) kerülnek, és a fej helyzetváltoztatásakor kóros endolympha-áramlást és rövid forgó szédülést okoznak. Leggyakrabban a hátsó ívjárat (canalis semicircularis posterior, kb. 80–90%), ritkábban a vízszintes (canalis semicircularis lateralis) érintett.",
+          "sv": "Den vanligaste perifera vestibulära sjukdomen i innerörat (auris interna): otokonier (öronstenar) som lossnat från utriculus hamnar i en båggång (canalis semicircularis) och ger vid ändrat huvudläge ett onormalt endolymfflöde och kortvarig rotatorisk yrsel. Oftast drabbas den bakre båggången (canalis semicircularis posterior, ca 80–90 %), mer sällan den horisontella (canalis semicircularis lateralis)."
+        },
+        "causes": {
+          "hu": "Többnyire idiopathiás (életkor, főleg 50 év felett és nőkben gyakoribb); fejsérülés, hosszú fekvés, belsőfül-betegség (pl. vestibularis neuritis), D-vitamin-hiány és osteoporosis után gyakoribb.",
+          "sv": "Oftast idiopatisk (ålder, vanligare efter 50 år och hos kvinnor); efter skallskada, långvarigt sängläge, innerörasjukdom (t.ex. vestibularisneurit), vanligare vid D-vitaminbrist och osteoporos."
+        },
+        "symptoms": {
+          "hu": "Rövid (általában 1 percnél rövidebb), heves forgó szédülés a fej helyzetének változásakor: lefekvés, átfordulás az ágyban, felnézés, előrehajlás. Hányinger lehet, de halláscsökkenés, fülzúgás és neurológiai tünet nincs. A rohamok között bizonytalanságérzés maradhat.",
+          "sv": "Kortvarig (oftast under 1 minut), kraftig rotatorisk yrsel vid ändrat huvudläge: lägga sig ner, vända sig i sängen, titta upp, böja sig framåt. Illamående kan förekomma, men ingen hörselnedsättning, tinnitus eller neurologiska symtom. Mellan attackerna kan ostadighet kvarstå."
+        },
+        "examination": {
+          "hu": "Dix–Hallpike-próba (hátsó ívjárat): ülésből gyorsan hanyatt fektetés, a fej 45°-ban az érintett oldalra fordítva és kissé hátrahajtva; pozitív, ha néhány másodperces latencia után felfelé verő, torziós (a lent lévő fül felé forduló) nystagmus és szédülés jelentkezik, amely 1 percen belül lecseng és ismétléskor gyengül. Supine roll test (vízszintes ívjárat): hanyatt fekve a fej oldalra fordítása, vízszintes nystagmus. A HINTS-vizsgálat és a neurológiai szűrés a centrális okok kizárására szolgál. Egyensúly: Berg-skála vagy Mini-BESTest, DHI (szédülési kérdőív).",
+          "sv": "Dix–Hallpikes test (bakre båggången): från sittande snabbt till ryggliggande med huvudet roterat 45° mot den testade sidan och något bakåtböjt; positivt om uppåtslående, torsionell (mot det nedre örat riktad) nystagmus och yrsel kommer efter några sekunders latens, klingar av inom 1 minut och avtar vid upprepning. Supine roll test (horisontella båggången): huvudet vrids åt sidan i ryggläge, horisontell nystagmus. HINTS och neurologisk screening används för att utesluta centrala orsaker. Balans: Bergs balansskala eller Mini-BESTest, DHI (yrselformulär)."
+        },
+        "diagnosis": {
+          "hu": "Klinikai: jellemző anamnézis és pozitív helyzeti próba a jellemző nystagmusszal; képalkotás csak atípusos esetben vagy centrális jelek esetén.",
+          "sv": "Klinisk: typisk anamnes och positivt lägestest med typisk nystagmus; bilddiagnostik endast vid atypiskt förlopp eller centrala tecken."
+        },
+        "treatment": {
+          "hu": "Fizioterápia: repozíciós manőver az érintett ívjárat szerint – hátsó ívjáratnál Epley-manőver (a fej lépésenkénti forgatása, amely az otoconiákat visszagörgeti a tömlőcskébe) vagy Sémont-manőver, vízszintes ívjáratnál Lempert (barbecue) forgatás vagy Gufoni-manőver; egy alkalommal gyakran 1–2 ismétlés kell, és a próbát kezelés után megismételjük. Maradó bizonytalanságnál vestibularis rehabilitáció és egyensúlyedzés, edukáció a kiújulásról és önkezelésről. Gyógyszer (antivertiginosum) nem kezeli az okot, legfeljebb rövid ideig enyhíti a hányingert.",
+          "sv": "Fysioterapi: repositionsmanöver efter drabbad båggång – för bakre båggången Epleys manöver (stegvis rotation av huvudet som rullar tillbaka otokonierna till utriculus) eller Sémonts manöver, för horisontella båggången Lemperts (barbecue) rullning eller Gufonis manöver; ofta krävs 1–2 upprepningar vid samma tillfälle och testet upprepas efter behandlingen. Vid kvarstående ostadighet vestibulär rehabilitering och balansträning, information om återfall och egenbehandling. Läkemedel mot yrsel behandlar inte orsaken och lindrar högst tillfälligt illamåendet."
+        },
+        "prognosis": {
+          "hu": "Jó: a repozíciós manőver a legtöbb betegnél 1–3 kezelés után megszünteti a tüneteket, de gyakori a kiújulás (évek alatt akár a betegek fele).",
+          "sv": "God: repositionsmanövern tar bort symtomen hos de flesta efter 1–3 behandlingar, men återfall är vanliga (över flera år hos upp till hälften)."
+        },
+        "redFlags": {
+          "hu": "Centrális jelek: kettőslátás, dysarthria, nyelési zavar, végtag- vagy törzsataxia, zsibbadás vagy gyengeség, irányt váltó vagy tisztán függőleges (lefelé verő) nystagmus latencia nélkül és kifáradás nélkül, folyamatos szédülés, új erős fej- vagy nyakfájdalom (stroke, vertebralis dissectio) – sürgős orvosi vizsgálat. Hirtelen halláscsökkenés. A manőver előtt a nyaki gerinc (columna cervicalis) mozgásbeszűkülését és az érrendszeri kockázatot fel kell mérni.",
+          "sv": "Centrala tecken: dubbelseende, dysartri, sväljningssvårighet, extremitets- eller bålataxi, domningar eller svaghet, riktningsväxlande eller rent vertikal (nedåtslående) nystagmus utan latens och utan uttröttning, ihållande yrsel, ny kraftig huvud- eller nackvärk (stroke, vertebralisdissektion) – akut läkarbedömning. Plötslig hörselnedsättning. Före manövern ska nedsatt rörlighet i halsryggen (columna cervicalis) och vaskulär risk bedömas."
+        }
+      },
+      "kiCourses": [
+        "1FY060",
+        "1FY061"
+      ],
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "sources": [
+        "claude-draft-2026-11"
+      ]
+    },
+    {
+      "id": "ph.neuroplasticitas",
+      "type": "topic",
+      "module": "neurorehab",
+      "name": {
+        "la": "neuroplasticitas",
+        "hu": "neuroplaszticitás és a motoros újratanulás elvei",
+        "sv": "neuroplasticitet och principer för motorisk återinlärning"
+      },
+      "fields": {
+        "definition": {
+          "hu": "A neuroplaszticitás az idegrendszer azon képessége, hogy szerkezetét és működését a tapasztalat, a tanulás vagy a sérülés hatására megváltoztassa. Sérülés után a funkció visszatérése részben valódi felépülés (az eredeti mozgásminta visszatérése), részben kompenzáció (új stratégiák, más testrészek használata).",
+          "sv": "Neuroplasticitet är nervsystemets förmåga att förändra sin struktur och funktion som svar på erfarenhet, inlärning eller skada. Efter skada beror återkommen funktion dels på verklig återhämtning (det ursprungliga rörelsemönstret återkommer), dels på kompensation (nya strategier, användning av andra kroppsdelar)."
+        },
+        "mechanism": {
+          "hu": "<b>1. Korai szakasz:</b> a penumbra megmentése, az ödéma és a diaschisis (távoli, működési gátlás) oldódása – ez magyarázza a spontán javulás egy részét. <b>2. Szinaptikus szint:</b> hosszú távú potenciáció és depresszió (LTP, LTD), meglévő, de elnyomott kapcsolatok leleplezése (unmasking), dendrit- és axonsarjadzás (sprouting), új szinapszisok. <b>3. Hálózati szint:</b> a motoros kéreg (cortex motorius) térképeinek átszerveződése a sérülés körül, a premotoros és kiegészítő területek, illetve az ép félteke bevonása. <b>4. Tapasztalatfüggő plaszticitás (Kleim és Jones elvei):</b> használd vagy elveszíted; használd és fejleszd; specifikusság; az ismétlés számít; az intenzitás számít; az időzítés számít; a jelentőség (salience) számít; az életkor számít; átvitel; interferencia. A tanult nem-használat (learned non-use, Taub) a paretikus végtag elhanyagolásával rontja a térképet.",
+          "sv": "<b>1. Tidig fas:</b> räddning av penumbran, minskat ödem och tillbakagång av diaskis (avlägsen funktionell hämning) – förklarar en del av den spontana förbättringen. <b>2. Synaptisk nivå:</b> långtidspotentiering och -depression (LTP, LTD), avmaskering av befintliga men undertryckta förbindelser (unmasking), utväxt av dendriter och axon (sprouting), nya synapser. <b>3. Nätverksnivå:</b> omorganisation av de motoriska kartorna i motoriska barken (cortex motorius) runt skadan, rekrytering av premotoriska och supplementära områden samt den friska hemisfären. <b>4. Erfarenhetsberoende plasticitet (Kleim och Jones principer):</b> use it or lose it; use it and improve it; specificitet; repetition spelar roll; intensitet spelar roll; tidpunkt spelar roll; betydelse (salience) spelar roll; ålder spelar roll; transfer; interferens. Inlärd icke-användning (learned non-use, Taub) försämrar kartan när den paretiska extremiteten inte används."
+        },
+        "regulation": {
+          "hu": "Elősegíti: nagy ismétlésszám (feladatonként akár több száz ismétlés), kihívást jelentő, de teljesíthető nehézség, változatos gyakorlás, visszajelzés (eredményről és kivitelezésről), külső figyelmi fókusz, motiváció, aerob edzés (BDNF), alvás. Gátolja: inaktivitás, depresszió, rossz kompenzációs minták rögzülése (interferencia), túl korai túlterhelés.",
+          "sv": "Främjas av: många repetitioner (upp till hundratals per uppgift), utmanande men möjlig svårighetsgrad, varierad övning, återkoppling (om resultat och utförande), externt uppmärksamhetsfokus, motivation, konditionsträning (BDNF), sömn. Hämmas av: inaktivitet, depression, inlärda kompensatoriska mönster (interferens), för tidig överbelastning."
+        },
+        "physiotherapyRelevance": {
+          "hu": "Ez az alapja a modern neurológiai fizioterápiának: a <b>feladatorientált edzés</b> (valódi, a beteg számára fontos feladatok gyakorlása – felállás, nyúlás, járás – változatos környezetben, sok ismétléssel) és a <b>kényszerindukált mozgásterápia (CIMT)</b> a használatfüggő plaszticitást aknázza ki. A fizioterapeuta a dózist (ismétlés, intenzitás, idő), a kihívás szintjét és a visszajelzést tervezi, és mérlegeli, mikor fogadja el a kompenzációt (pl. krónikus szakban a biztonságos önállóság érdekében).",
+          "sv": "Detta är grunden för modern neurologisk fysioterapi: <b>uppgiftsorienterad träning</b> (övning av verkliga uppgifter som är viktiga för personen – resa sig, sträcka sig, gå – i varierad miljö med många repetitioner) och <b>constraint-induced movement therapy (CIMT)</b> utnyttjar användningsberoende plasticitet. Fysioterapeuten planerar dosen (repetitioner, intensitet, tid), utmaningsnivån och återkopplingen och väger när kompensation ska accepteras (t.ex. i kronisk fas för säker självständighet)."
+        },
+        "clinicalRelevance": {
+          "hu": "Stroke után a legtöbb spontán javulás az első 3 hónapban történik („érzékeny periódus”), ezért a korai, intenzív, de nem túl korai nagy dózisú edzés fontos; krónikus szakban is van tanulási képesség. A CIMT feltétele a minimális aktív csukló- (kb. 10–20°) és ujjextensio, valamint a megfelelő kognitív állapot.",
+          "sv": "Efter stroke sker den största spontana förbättringen under de första 3 månaderna (”känslig period”), därför är tidig och intensiv – men inte alltför tidig högdoserad – träning viktig; även i kronisk fas finns inlärningsförmåga. Förutsättningar för CIMT är minimal aktiv handleds- (ca 10–20°) och fingerextension samt tillräcklig kognitiv förmåga."
+        }
+      },
+      "kiCourses": [
+        "1FY060",
+        "1FY061"
+      ],
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "sources": [
+        "claude-draft-2026-11"
+      ]
+    },
+    {
+      "id": "ph.spasticitas",
+      "type": "topic",
+      "module": "neurorehab",
+      "name": {
+        "la": "spasticitas",
+        "hu": "spaszticitás, rigor és dystonia",
+        "sv": "spasticitet, rigiditet och dystoni"
+      },
+      "fields": {
+        "definition": {
+          "hu": "A <b>spaszticitás</b> a felső motoneuron szindróma része: a tónusos nyújtási reflexek sebességfüggő fokozódása fokozott ínreflexekkel (Lance, 1980). A <b>rigor</b> sebességtől független, a mozgás teljes terjedelmében egyenletes ellenállás agonistákban és antagonistákban egyaránt, a bazális ganglionok (nuclei basales) betegségében. A <b>dystonia</b> tartós vagy ismétlődő akaratlan izom-összehúzódás, amely csavaró mozgást, kóros testtartást okoz.",
+          "sv": "<b>Spasticitet</b> är en del av övre motorneuronsyndromet: en hastighetsberoende ökning av de toniska sträckreflexerna med stegrade senreflexer (Lance, 1980). <b>Rigiditet</b> är ett hastighetsoberoende, jämnt motstånd genom hela rörelsebanan i både agonister och antagonister, vid sjukdom i basala ganglierna (nuclei basales). <b>Dystoni</b> är ihållande eller återkommande ofrivilliga muskelkontraktioner som ger vridande rörelser och onormala ställningar."
+        },
+        "mechanism": {
+          "hu": "<b>Spaszticitás:</b> a leszálló pályák (tractus corticospinalis, reticulospinalis) sérülése után csökken a gerincvelői gátlás (praesynapticus gátlás, reciprok gátlás, Renshaw-gátlás), így az alfa-motoneuronok ingerlékenyebbek, és a nyújtási reflex küszöbe csökken; gyors nyújtásra erősebb a válasz („bicskazsebkés” jelenség: kezdeti erős ellenállás, majd hirtelen engedés). Az izom- és kötőszöveti változások (rövidülés, merevség) hetek-hónapok alatt hozzáadódnak (nem neurális komponens). <b>Rigor:</b> a bazális ganglionok kimeneti zavara fokozott hosszú latenciájú nyújtási reflexet és tartós ko-kontrakciót okoz; „ólomcső” jellegű, tremorral „fogaskerék”. <b>Dystonia:</b> kóros szenzomotoros integráció és a gátló körök zavara (bazális ganglionok, kisagy – cerebellum).",
+          "sv": "<b>Spasticitet:</b> efter skada på nedåtstigande banor (tractus corticospinalis, reticulospinalis) minskar den spinala hämningen (presynaptisk hämning, reciprok hämning, Renshawhämning), så att alfamotorneuronen blir mer retbara och sträckreflexens tröskel sjunker; snabb sträckning ger starkare svar (fällknivsfenomen: initialt kraftigt motstånd som plötsligt släpper). Förändringar i muskel och bindväv (förkortning, stelhet) tillkommer under veckor–månader (icke-neural komponent). <b>Rigiditet:</b> störd utsignal från basala ganglierna ger ökade sträckreflexer med lång latens och ihållande samkontraktion; ”blyrör”, med tremor ”kugghjul”. <b>Dystoni:</b> störd sensorimotorisk integration och hämmande kretsar (basala ganglier, lillhjärnan – cerebellum)."
+        },
+        "normalValues": {
+          "hu": "<b>Módosított Ashworth-skála (MAS):</b> 0 – nincs tónusfokozódás; 1 – enyhe, a mozgás végén „megakadás”; 1+ – enyhe, megakadás és minimális ellenállás a terjedelem kisebbik felében; 2 – kifejezettebb tónusfokozódás a terjedelem nagy részében, de a végtag könnyen mozgatható; 3 – jelentős, a passzív mozgatás nehéz; 4 – a végtag merev hajlított vagy nyújtott helyzetben. <b>Tardieu-skála:</b> lassú (V1) és gyors (V3) nyújtás; R1 – a megakadás szöge gyors nyújtásnál, R2 – a teljes passzív terjedelem; a nagy R2–R1 különbség dinamikus (reflexes) komponensre, a kis különbség kontraktúrára utal.",
+          "sv": "<b>Modifierad Ashworthskala (MAS):</b> 0 – ingen tonusökning; 1 – lätt, ”catch” i slutet av rörelsen; 1+ – lätt, catch och minimalt motstånd i mindre än halva rörelsebanan; 2 – tydligare tonusökning i större delen av rörelsebanan men lätt att röra extremiteten; 3 – betydande, passiv rörelse är svår; 4 – extremiteten är stel i flexion eller extension. <b>Tardieuskalan:</b> långsam (V1) och snabb (V3) sträckning; R1 – vinkeln för catch vid snabb sträckning, R2 – full passiv rörelsebana; stor skillnad R2–R1 talar för en dynamisk (reflexmässig) komponent, liten skillnad för kontraktur."
+        },
+        "examination": {
+          "hu": "Nyugodt, standard testhelyzet, azonos napszak és hőmérséklet; lassú és gyors passzív nyújtás összehasonlítása; clonus (bokaclonus), ínreflexek, Babinski-jel; mozgásterjedelem a kontraktúra elkülönítésére; aktív mozgás és funkció (a tónus nem azonos a funkciózavarral). A MAS megbízhatósága közepes, nem különíti el a neurális és nem neurális komponenst.",
+          "sv": "Lugnt, standardiserat testläge, samma tid på dagen och temperatur; jämför långsam och snabb passiv sträckning; klonus (fotklonus), senreflexer, Babinskis tecken; ledrörlighet för att skilja ut kontraktur; aktiv rörelse och funktion (tonus är inte detsamma som funktionsnedsättning). MAS har måttlig reliabilitet och skiljer inte neural från icke-neural komponent."
+        },
+        "physiotherapyRelevance": {
+          "hu": "A spaszticitást csak akkor kezeljük, ha zavarja a funkciót, a gondozást, fájdalmat vagy kontraktúra-veszélyt okoz; néha segít (pl. a láb extensor tónusa az állásban). Eszközök: aktív, feladatorientált edzés és erőedzés (nem fokozza a spaszticitást), tartós nyújtás és pozicionálás, álló helyzet, sínek és ortézisek, botulinum toxin injekció utáni célzott edzés és nyújtás, a kiváltó tényezők (fájdalom, telt hólyag, fertőzés, nyomási fekély) kezelése. Rigornál nagy amplitúdójú, ritmikus mozgás és cueing; dystoniánál szenzoros trükkök, testtartás- és feladatspecifikus edzés.",
+          "sv": "Spasticitet behandlas bara när den stör funktion eller omvårdnad, ger smärta eller risk för kontraktur; ibland hjälper den (t.ex. extensortonus i benet vid stående). Verktyg: aktiv uppgiftsorienterad träning och styrketräning (ökar inte spasticiteten), långvarig töjning och positionering, stående, skenor och ortoser, riktad träning och töjning efter botulinumtoxininjektion, åtgärd av utlösande faktorer (smärta, full blåsa, infektion, trycksår). Vid rigiditet rörelser med stor amplitud, rytm och cueing; vid dystoni sensoriska trick samt hållnings- och uppgiftsspecifik träning."
+        },
+        "clinicalRelevance": {
+          "hu": "Hemiplegiában jellemző a Wernicke–Mann-tartás: a karon hajlító (váll adductio és befelé forgatás, könyök-, csukló- és ujjflexio), a lábon feszítő (csípőextensio és adductio, térdextensio, boka plantarflexio és inversio) túlsúly, körző (circumductiós) járással. Gyógyszerek: orális baclofen, tizanidin, intrathecalis baclofen-pumpa, CP-ben szelektív dorsalis rhizotomia.",
+          "sv": "Vid hemiplegi är Wernicke–Manns hållning typisk: i armen flexionsdominans (adduktion och inåtrotation i axeln, flexion i armbåge, handled och fingrar), i benet extensionsdominans (extension och adduktion i höften, extension i knät, plantarflexion och inversion i fotleden), med cirkumduktionsgång. Läkemedel: oral baklofen, tizanidin, intratekal baklofenpump, vid CP selektiv dorsal rizotomi."
+        }
+      },
+      "kiCourses": [
+        "1FY060",
+        "1FY061"
+      ],
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "sources": [
+        "claude-draft-2026-11"
+      ]
+    },
+    {
+      "id": "ph.educatio-conductiva",
+      "type": "topic",
+      "module": "neurorehab",
+      "name": {
+        "la": "educatio conductiva",
+        "hu": "konduktív pedagógia (Pető-módszer)",
+        "sv": "konduktiv pedagogik (Petömetoden)"
+      },
+      "fields": {
+        "definition": {
+          "hu": "Pető András (1893–1967) által Budapesten, az 1940-es évektől kidolgozott komplex nevelési-tanulási rendszer központi idegrendszeri sérült (főleg CP-s) gyermekek és felnőttek (pl. stroke, Parkinson-kór, SM) számára. Alapgondolata, hogy a mozgászavar tanulási probléma: a cél az <b>ortofunkció</b> – az a képesség, hogy a személy a sérülése ellenére, segédeszköz nélkül vagy minimális segítséggel, aktívan alkalmazkodjon a mindennapi élet követelményeihez.",
+          "sv": "Ett komplext pedagogiskt system för inlärning som utvecklades av András Petö (1893–1967) i Budapest från 1940-talet för barn och vuxna med skador i centrala nervsystemet (främst CP, även t.ex. stroke, Parkinsons sjukdom, MS). Grundtanken är att rörelsestörningen är ett inlärningsproblem: målet är <b>ortofunktion</b> – förmågan att trots skadan, utan hjälpmedel eller med minimal hjälp, aktivt anpassa sig till vardagens krav."
+        },
+        "mechanism": {
+          "hu": "<b>1. A konduktor:</b> egyetlen, speciálisan képzett szakember (a pedagógus és a terapeuta szerepét egyesíti) vezeti a csoportot és az egész napot, így nincs szétaprózott terápia. <b>2. Csoport:</b> a csoport motivál, mintát ad, a tagok egymástól is tanulnak. <b>3. Feladatsorok:</b> egymásra épülő mozgásfeladatok (fekvés, ülés, állás, járás, kézfunkció), amelyek a napirend valódi tevékenységeibe (öltözés, evés, tisztálkodás, játék) épülnek be. <b>4. Ritmikus intenció:</b> a résztvevő kimondja a szándékát („felemelem a karomat”), majd számolásra vagy dalra, ritmusban végzi a mozgást – a beszéd és a ritmus segíti a mozgás tervezését, indítását és időzítését. <b>5. Eszközök:</b> bordás asztal (léces ágy), létraszékek, botok, gyűrűk – kapaszkodásra, nem passzív megtámasztásra. <b>6. Facilitáció:</b> csak annyi segítség, amennyi a sikerhez kell, és fokozatosan csökken.",
+          "sv": "<b>1. Konduktorn:</b> en enda särskilt utbildad yrkesperson (förenar pedagogens och terapeutens roll) leder gruppen och hela dagen, så att terapin inte splittras. <b>2. Grupp:</b> gruppen motiverar, ger förebilder och deltagarna lär av varandra. <b>3. Uppgiftsserier:</b> uppbyggda rörelseuppgifter (liggande, sittande, stående, gång, handfunktion) som integreras i dagens verkliga aktiviteter (påklädning, måltider, hygien, lek). <b>4. Rytmisk intention:</b> deltagaren säger sin avsikt (”jag lyfter min arm”) och utför sedan rörelsen i rytm till räkning eller sång – tal och rytm hjälper planering, igångsättning och timing av rörelsen. <b>5. Utrustning:</b> spjälbrits (ribbsäng), stegstolar, käppar, ringar – att greppa i, inte för passivt stöd. <b>6. Facilitering:</b> bara så mycket hjälp som behövs för att lyckas, och den minskas gradvis."
+        },
+        "regulation": {
+          "hu": "Formák: bentlakásos és nappali csoportok, szülő–gyermek csoportok csecsemőknek, iskolai integráció, felnőtt csoportok (stroke, Parkinson-kór, SM). A konduktorképzés Budapesten a Semmelweis Egyetem Pető András Karán folyik; Svédországban is működnek konduktív pedagógiai programok.",
+          "sv": "Former: internat- och dagverksamhet, förälder–barngrupper för små barn, skolintegrering, vuxengrupper (stroke, Parkinsons sjukdom, MS). Konduktorer utbildas i Budapest vid Semmelweis universitets Petö András-fakultet; konduktiv pedagogik finns även i Sverige."
+        },
+        "physiotherapyRelevance": {
+          "hu": "A fizioterapeuta számára fontos megérteni a megközelítés elveit, mert sok család választja, és jól kiegészíthető a fizioterápiával: az aktív részvétel, a sok ismétlés, a valódi feladatok és a csoportmotiváció megfelel a motoros tanulás elveinek. A ritmikus intenció rokon a Parkinson-kórban használt auditív és verbális cueinggal. Az evidencia azonban korlátozott: a szisztematikus áttekintések kevés, kis és vegyes minőségű vizsgálatot találtak, és nem igazoltak egyértelmű előnyt más intenzív, célorientált programokkal szemben.",
+          "sv": "För fysioterapeuten är det viktigt att förstå principerna, eftersom många familjer väljer metoden och den kan kombineras väl med fysioterapi: aktivt deltagande, många repetitioner, verkliga uppgifter och gruppmotivation stämmer med principerna för motorisk inlärning. Rytmisk intention liknar den auditiva och verbala cueing som används vid Parkinsons sjukdom. Evidensen är dock begränsad: systematiska översikter har funnit få, små studier av blandad kvalitet och inte visat någon tydlig fördel jämfört med andra intensiva, målinriktade program."
+        },
+        "clinicalRelevance": {
+          "hu": "Előny: integrált, egész napos, élethelyzetekbe ágyazott tanulás, önállóságra és részvételre nevel. Korlát: intenzív (időigényes) program, nem minden gyermeknek megfelelő; az eredményt GMFM-mel, célelérési skálával (GAS) és részvételi mutatókkal érdemes mérni.",
+          "sv": "Fördel: integrerad inlärning hela dagen i verkliga situationer som tränar självständighet och delaktighet. Begränsning: intensivt (tidskrävande) program som inte passar alla barn; resultatet bör mätas med GMFM, målskala (GAS) och mått på delaktighet."
+        }
+      },
+      "kiCourses": [
+        "1FY060",
+        "1FY061"
+      ],
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "sources": [
+        "claude-draft-2026-11"
+      ]
     }
   ]
 }

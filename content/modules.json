@@ -1843,6 +1843,98 @@
       }
     },
     {
+      "id": "neurorehab",
+      "region": "neurorehab",
+      "order": 1,
+      "title": {
+        "hu": "Neurológiai rehabilitáció",
+        "sv": "Neurologisk rehabilitering"
+      },
+      "latin": "rehabilitatio neurologica",
+      "termName": {
+        "hu": "neurológiai rehabilitáció",
+        "sv": "neurologisk rehabilitering",
+        "la": "rehabilitatio neurologica"
+      },
+      "kiCourses": [
+        "1FY060",
+        "1FY061"
+      ],
+      "lessons": {
+        "basic": {
+          "hu": "<p>A neurológiai rehabilitáció azoknak az embereknek segít, akiknek az idegrendszere megsérült: az agy (<span class=\"la\">cerebrum</span>), a gerincvelő (<span class=\"la\">medulla spinalis</span>) vagy a perifériás idegek (<span class=\"la\">nervi periferici</span>). A cél nem csak az izomerő, hanem az, hogy a beteg újra fel tudjon állni, járni, öltözni, dolgozni és részt venni a mindennapi életben.</p><ul><li><b>Felső és alsó motoneuron:</b> ha a mozgatópálya az agyban vagy a gerincvelőben sérül (felső motoneuron), az izom gyenge, de merev, a reflexek élénkek. Ha az izmot közvetlenül ellátó ideg sérül (alsó motoneuron), az izom petyhüdt, sorvad, a reflexek gyengék vagy hiányoznak.</li><li><b>Spaszticitás és rigor:</b> a spasztikus izom annál jobban ellenáll, minél gyorsabban nyújtjuk (pl. stroke után). A rigor (Parkinson-kór) egyenletes, „ólomcsőszerű” merevség, amely nem függ a sebességtől.</li><li><b>Az agy tanulni tud:</b> a neuroplaszticitás miatt sok, ismételt, értelmes feladat gyakorlása (pl. felállás, nyúlás, járás) új idegi kapcsolatokat épít. Ezért gyakorolunk sokat és konkrét feladatokat.</li><li><b>Gyakori kórképek:</b> stroke, Parkinson-kór, sclerosis multiplex (SM), gerincvelő-sérülés, cerebrális parézis (CP), traumás agysérülés, Guillain–Barré-szindróma, ALS, polyneuropathia és a jóindulatú helyzeti szédülés (BPPV).</li><li><b>Mérni kell:</b> a fizioterapeuta egyszerű, ismételhető tesztekkel követi a fejlődést – egyensúly (Berg-skála), felállás és járás (TUG), járássebesség (10 méteres járásteszt), állóképesség (6 perces járásteszt) és izomtónus (módosított Ashworth-skála).</li><li><b>Pető-módszer:</b> a Budapestről indult konduktív pedagógia csoportban, ritmikus beszéddel kísért feladatsorokkal tanítja a mozgássérült gyermekeket és felnőtteket a mindennapi tevékenységekre.</li></ul>",
+          "sv": "<p>Neurologisk rehabilitering hjälper personer vars nervsystem har skadats: hjärnan (<span class=\"la\">cerebrum</span>), ryggmärgen (<span class=\"la\">medulla spinalis</span>) eller de perifera nerverna (<span class=\"la\">nervi periferici</span>). Målet är inte bara muskelstyrka utan att personen åter ska kunna resa sig, gå, klä sig, arbeta och delta i vardagslivet.</p><ul><li><b>Övre och nedre motorneuron:</b> om motorbanan skadas i hjärnan eller ryggmärgen (övre motorneuron) blir muskeln svag men stram och reflexerna livliga. Om nerven som direkt försörjer muskeln skadas (nedre motorneuron) blir muskeln slapp, atrofierar och reflexerna blir svaga eller försvinner.</li><li><b>Spasticitet och rigiditet:</b> en spastisk muskel gör mer motstånd ju snabbare den sträcks (t.ex. efter stroke). Rigiditet (Parkinsons sjukdom) är en jämn, ”blyrörsliknande” stelhet som inte beror på hastigheten.</li><li><b>Hjärnan kan lära om:</b> tack vare neuroplasticitet bygger mycket upprepad träning av meningsfulla uppgifter (t.ex. resa sig, sträcka sig, gå) nya nervförbindelser. Därför tränar vi mycket och uppgiftsspecifikt.</li><li><b>Vanliga tillstånd:</b> stroke, Parkinsons sjukdom, multipel skleros (MS), ryggmärgsskada, cerebral pares (CP), traumatisk hjärnskada, Guillain–Barrés syndrom, ALS, polyneuropati och godartad lägesyrsel (BPPV).</li><li><b>Mät för att veta:</b> fysioterapeuten följer utvecklingen med enkla, upprepbara tester – balans (Bergs balansskala), uppresning och gång (TUG), gånghastighet (10 meter gångtest), uthållighet (6 minuters gångtest) och muskeltonus (modifierad Ashworthskala).</li><li><b>Petömetoden:</b> konduktiv pedagogik, som utvecklades i Budapest, lär barn och vuxna med rörelsehinder vardagsaktiviteter i grupp, med uppgiftsserier som ackompanjeras av rytmiskt tal.</li></ul>"
+        },
+        "university": {
+          "hu": "<p><b>Felső vs. alsó motoneuron (UMN vs. LMN).</b> A felső motoneuron (a <span class=\"la\">tractus corticospinalis</span> és a többi leszálló pálya) sérülése után a gyengeség „piramisos” eloszlású (karon az extensorok, lábon a flexorok gyengébbek), megjelenik a spaszticitás, a fokozott ínreflex, a clonus és a Babinski-jel; az izomsorvadás csak inaktivitás miatt, később alakul ki. Az alsó motoneuron (a gerincvelő mellső szarva – <span class=\"la\">cornu anterius</span> –, az ideggyök – <span class=\"la\">radix anterior</span> – vagy a perifériás ideg) sérülésénél petyhüdt bénulás, gyenge vagy hiányzó reflex, kifejezett sorvadás és fasciculatio látható, myotomális vagy ideg szerinti eloszlásban. Az ALS mindkét típus jeleit egyszerre mutatja.</p><ul><li><b>Spaszticitás, rigor, dystonia:</b> a spaszticitás (Lance, 1980) a tónusos nyújtási reflex sebességfüggő fokozódása; a „bicskazsebkés” tünetben a kezdeti ellenállás hirtelen enged. A rigor a bazális ganglionok (<span class=\"la\">nuclei basales</span>) betegségében sebességtől független, agonistákban és antagonistákban egyaránt jelen van (ólomcső; tremorral fogaskerék). A dystonia tartós vagy ismétlődő akaratlan összehúzódás, amely csavaró mozgást vagy kóros testtartást okoz.</li><li><b>Neuroplaszticitás:</b> a felépülés a perilaesionális kéreg átszerveződéséből, rejtett kapcsolatok „leleplezéséből” (unmasking), axonsarjadzásból és a diaschisis oldódásából ered. A tapasztalatfüggő plaszticitás elvei: használd vagy elveszíted; specifikusság; ismétlés; intenzitás; időzítés; a feladat jelentősége (salience); életkor; átvitel és interferencia. A <b>feladatorientált edzés</b> valódi, funkcionális célokat gyakoroltat változatos környezetben, sok ismétléssel és visszajelzéssel.</li><li><b>Motoros felépülés stroke után:</b> a Brunnstrom-stádiumok (1. petyhüdtség; 2. megjelenő szinergiák és spaszticitás; 3. akaratlagos szinergiák, legerősebb spaszticitás; 4. egyes mozgások szinergián kívül; 5. összetettebb, szinergiától független mozgások; 6. izolált ízületi mozgások, közel normális koordináció) leírják a jellegzetes sorrendet. A legtöbb spontán javulás az első 3 hónapban történik. A <b>kényszerindukált mozgásterápia (CIMT)</b> az ép kart kesztyűvel korlátozza, és a paretikus kart intenzív, fokozatos feladatgyakorlással dolgoztatja; feltétele a minimális aktív csukló- és ujjextensio. A tanult nem-használat (learned non-use) ellen hat.</li><li><b>Gerincvelő-sérülés szintjei (ISNCSCI/AIS):</b> a neurológiai szint a legalsó szegmentum, ahol az érzés és a mozgás mindkét oldalon ép. AIS A – komplett (S4–S5-ben sincs érzés vagy mozgás); B – szenzoros inkomplett; C – motoros inkomplett, a szint alatti kulcsizmok több mint fele 3-as erő alatti; D – legalább a fele ≥3; E – normális. Funkcionálisan: C4 – rekeszizom (<span class=\"la\">diaphragma</span>), elektromos kerekesszék fej- vagy állvezérléssel; C5 – könyökhajlítás; C6 – csuklóextensio, tenodesis-fogás; C7 – könyökfeszítés, önálló átülés; T1 – teljes kézfunkció; lumbális szintek – járás ortézissel.</li><li><b>CP-osztályozás:</b> típus (spasztikus, diszkinetikus, ataxiás), eloszlás (egyoldali/kétoldali) és funkció: GMFCS I–V a nagymozgásokra (I – korlátozás nélkül jár; II – korlátokkal jár; III – kézi járássegédeszközzel jár; IV – önálló helyváltoztatás korlátozott, gyakran elektromos kerekesszék; V – kézi kerekesszékben tolják), MACS a kézhasználatra.</li></ul>",
+          "sv": "<p><b>Övre vs. nedre motorneuron (UMN vs. LMN).</b> Efter skada på övre motorneuron (<span class=\"la\">tractus corticospinalis</span> och övriga nedåtstigande banor) har svagheten en ”pyramidal” fördelning (i armen svagare extensorer, i benet svagare flexorer), och spasticitet, stegrade senreflexer, klonus och Babinskis tecken tillkommer; atrofi uppstår först senare av inaktivitet. Vid skada på nedre motorneuron (ryggmärgens framhorn – <span class=\"la\">cornu anterius</span> –, nervroten – <span class=\"la\">radix anterior</span> – eller den perifera nerven) ses slapp pares, svaga eller utslagna reflexer, tydlig atrofi och fascikulationer, med myotom- eller nervutbredning. ALS visar tecken på båda typerna samtidigt.</p><ul><li><b>Spasticitet, rigiditet, dystoni:</b> spasticitet (Lance, 1980) är en hastighetsberoende ökning av de toniska sträckreflexerna; vid fällknivsfenomenet släpper det initiala motståndet plötsligt. Rigiditet vid sjukdom i basala ganglierna (<span class=\"la\">nuclei basales</span>) är hastighetsoberoende och finns i både agonister och antagonister (blyrör; med tremor kugghjul). Dystoni är ihållande eller återkommande ofrivilliga kontraktioner som ger vridande rörelser eller onormala ställningar.</li><li><b>Neuroplasticitet:</b> återhämtningen beror på omorganisation av perilesionell cortex, ”avmaskering” av latenta förbindelser (unmasking), axonal utväxt (sprouting) och att diaskis går tillbaka. Principerna för erfarenhetsberoende plasticitet: use it or lose it; specificitet; repetition; intensitet; tidpunkt; uppgiftens betydelse (salience); ålder; transfer och interferens. <b>Uppgiftsorienterad träning</b> övar verkliga, funktionella mål i varierad miljö, med många repetitioner och återkoppling.</li><li><b>Motorisk återhämtning efter stroke:</b> Brunnstroms stadier (1. slapphet; 2. synergier och spasticitet uppträder; 3. viljemässiga synergier, mest uttalad spasticitet; 4. vissa rörelser utanför synergin; 5. mer komplexa, synergioberoende rörelser; 6. isolerade ledrörelser, nästan normal koordination) beskriver det typiska förloppet. Mest spontan förbättring sker under de första 3 månaderna. <b>Constraint-induced movement therapy (CIMT)</b> begränsar den friska armen med en vante och låter den paretiska armen arbeta med intensiv, gradvis uppgiftsträning; förutsättning är minimal aktiv handleds- och fingerextension. Den motverkar inlärd icke-användning (learned non-use).</li><li><b>Ryggmärgsskadans nivåer (ISNCSCI/AIS):</b> den neurologiska nivån är det lägsta segment där känsel och motorik är intakta på båda sidor. AIS A – komplett (ingen känsel eller motorik ens i S4–S5); B – sensoriskt inkomplett; C – motoriskt inkomplett, mer än hälften av nyckelmusklerna under nivån har styrka under 3; D – minst hälften ≥3; E – normal. Funktionellt: C4 – diafragma (<span class=\"la\">diaphragma</span>), elrullstol med huvud- eller hakstyrning; C5 – armbågsflexion; C6 – handledsextension, tenodesgrepp; C7 – armbågsextension, självständiga förflyttningar; T1 – full handfunktion; lumbala nivåer – gång med ortoser.</li><li><b>Klassifikation av CP:</b> typ (spastisk, dyskinetisk, ataktisk), utbredning (unilateral/bilateral) och funktion: GMFCS I–V för grovmotorik (I – går utan begränsningar; II – går med begränsningar; III – går med handhållet gånghjälpmedel; IV – begränsad självständig förflyttning, ofta elrullstol; V – körs i manuell rullstol), MACS för handfunktion.</li></ul>"
+        },
+        "clinical": {
+          "hu": "<p>A fizioterápiás folyamat a neurológiában: anamnézis és célok (ICF: testfunkció, aktivitás, részvétel), standardizált vizsgálat, feladatorientált, intenzív edzés, majd újramérés. A vörös zászlók felismerése a fizioterapeuta felelőssége is.</p><ul><li><b>Mérőeszközök (név és felhasználás):</b> <b>Berg-féle egyensúlyskála</b> – 14 statikus és dinamikus feladat, 0–56 pont, ≤45 pont körül fokozott esésveszély; <b>Timed Up and Go (TUG)</b> – felállás, 3 m járás, fordulás, visszaülés; idősekben >13,5 s esésveszélyre utal; <b>10 méteres járásteszt (10MWT)</b> – járássebesség (m/s): <0,4 lakáson belüli, 0,4–0,8 korlátozott közösségi, >0,8 közösségi járó; <b>6 perces járásteszt (6MWT)</b> – megtett távolság, állóképesség; <b>módosított Ashworth-skála (MAS)</b> – a passzív nyújtással szembeni ellenállás 0, 1, 1+, 2, 3, 4 fokozatban. Kiegészítők: Fugl-Meyer-vizsgálat, Mini-BESTest, Tardieu-skála.</li><li><b>Stroke:</b> rövid, gyakori mobilizáció az első napoktól (a nagyon korai, nagy dózisú mobilizáció az első 24 órában nem előnyös), felső végtagra CIMT vagy ismétléses feladatgyakorlás, járásra intenzív, magas ismétlésszámú járásedzés. Vörös zászló: új arc-, kar- vagy beszédzavar – azonnali hívás (FAST / AKUT).</li><li><b>Parkinson-kór:</b> a külső jelzések (<b>cueing</b>) – vizuális (csíkok a padlón), auditív (metronóm, ritmus), taktilis – és a figyelmi stratégiák segítik a járásindítást és a lefagyás (freezing) feloldását; a nagy amplitúdójú mozgások gyakorlása, egyensúly- és kettős feladat edzés. Az edzést a gyógyszer „on” fázisában érdemes végezni.</li><li><b>Sclerosis multiplex:</b> a fáradékonyság (fatigue) kezelése – energiabeosztás, pihenőszünetek, aerob és erőedzés megfelelő dózisban; a hőérzékenység (Uhthoff-jelenség) miatt hűvös környezet, hűtőmellény. A hőre jelentkező átmeneti tünetrosszabbodás nem relapszus.</li><li><b>Gerincvelő-sérülés:</b> légzésterápia, nyomási fekély megelőzése, átülések, kerekesszék-készségek; T6 vagy afölötti sérülésnél autonóm dysreflexia veszélye (hirtelen vérnyomás-emelkedés, fejfájás) – felültetni, a kiváltó okot (pl. telt hólyag) megszüntetni.</li><li><b>CP és Pető-módszer:</b> GMFCS szerinti célok, csípő-felülvizsgálat (Svédországban CPUP-program), ortézisek, állás- és járásedzés; a konduktív pedagógia csoportos, ritmikus intencióval kísért tanulási program, bizonyítéka vegyes.</li><li><b>BPPV:</b> Dix–Hallpike-próba, majd Epley-manőver a hátsó ívjáratra (<span class=\"la\">canalis semicircularis posterior</span>). Centrális jelek (kettőslátás, dysarthria, ataxia, irányt váltó nystagmus) esetén sürgős orvosi vizsgálat.</li></ul><p class=\"note\">Oktatási célú összefoglaló; nem helyettesíti a szakmai irányelveket és az egyéni klinikai döntést.</p>",
+          "sv": "<p>Fysioterapiprocessen inom neurologi: anamnes och mål (ICF: kroppsfunktion, aktivitet, delaktighet), standardiserad undersökning, uppgiftsorienterad intensiv träning och sedan ny mätning. Att känna igen röda flaggor är också fysioterapeutens ansvar.</p><ul><li><b>Utfallsmått (namn och användning):</b> <b>Bergs balansskala</b> – 14 statiska och dynamiska uppgifter, 0–56 poäng, omkring ≤45 poäng ökad fallrisk; <b>Timed Up and Go (TUG)</b> – resa sig, gå 3 m, vända och sätta sig; hos äldre talar >13,5 s för fallrisk; <b>10 meter gångtest (10MWT)</b> – gånghastighet (m/s): <0,4 gång inomhus, 0,4–0,8 begränsad gång i samhället, >0,8 gång i samhället; <b>6 minuters gångtest (6MWT)</b> – gångsträcka, uthållighet; <b>modifierad Ashworthskala (MAS)</b> – motståndet mot passiv sträckning i graderna 0, 1, 1+, 2, 3, 4. Komplement: Fugl-Meyer, Mini-BESTest, Tardieuskalan.</li><li><b>Stroke:</b> korta, frekventa mobiliseringar från de första dagarna (mycket tidig, högdoserad mobilisering inom 24 timmar är inte fördelaktig), för armen CIMT eller repetitiv uppgiftsträning, för gången intensiv gångträning med många repetitioner. Röd flagga: nytillkommen ansikts-, arm- eller talpåverkan – ring 112 direkt (AKUT/FAST).</li><li><b>Parkinsons sjukdom:</b> yttre signaler (<b>cueing</b>) – visuella (linjer på golvet), auditiva (metronom, rytm), taktila – och uppmärksamhetsstrategier underlättar gångstart och att bryta frysning (freezing); träning av rörelser med stor amplitud, balans- och dubbeluppgiftsträning. Träna helst i läkemedlets ”on”-fas.</li><li><b>Multipel skleros:</b> hantering av fatigue – energibesparing, planerade pauser, aerob träning och styrketräning i lämplig dos; värmekänslighet (Uhthoffs fenomen) – sval miljö, kylväst. Övergående symtomförsämring av värme är inte ett skov.</li><li><b>Ryggmärgsskada:</b> andningsträning, prevention av trycksår, förflyttningar, rullstolsfärdigheter; vid skada på T6 eller högre risk för autonom dysreflexi (plötsligt högt blodtryck, huvudvärk) – sätt personen upp och åtgärda utlösande orsak (t.ex. full urinblåsa).</li><li><b>CP och Petömetoden:</b> mål enligt GMFCS, höftövervakning (i Sverige CPUP), ortoser, ståträning och gångträning; konduktiv pedagogik är ett gruppbaserat inlärningsprogram med rytmisk intention, med blandad evidens.</li><li><b>BPPV:</b> Dix–Hallpikes test och sedan Epleys manöver för den bakre båggången (<span class=\"la\">canalis semicircularis posterior</span>). Vid centrala tecken (dubbelseende, dysartri, ataxi, riktningsväxlande nystagmus) krävs akut läkarbedömning.</li></ul><p class=\"note\">Sammanfattning för utbildningssyfte; ersätter inte professionella riktlinjer eller individuell klinisk bedömning.</p>"
+        }
+      },
+      "structureGroups": [
+        {
+          "title": {
+            "hu": "Agyi és gerincvelői kórképek",
+            "sv": "Hjärn- och ryggmärgssjukdomar"
+          },
+          "structures": [
+            "dx.apoplexia-cerebri",
+            "dx.morbus-parkinson",
+            "dx.sclerosis-multiplex",
+            "dx.laesio-medullae-spinalis",
+            "dx.paralysis-cerebralis-infantilis",
+            "dx.trauma-cranii-cerebri"
+          ]
+        },
+        {
+          "title": {
+            "hu": "Perifériás és neuromuszkuláris kórképek",
+            "sv": "Perifera och neuromuskulära sjukdomar"
+          },
+          "structures": [
+            "dx.syndroma-guillain-barre",
+            "dx.sclerosis-lateralis-amyotrophica",
+            "dx.polyneuropathia",
+            "dx.vertigo-paroxysmalis-positionalis-benigna"
+          ]
+        },
+        {
+          "title": {
+            "hu": "Alapelvek",
+            "sv": "Principer"
+          },
+          "structures": [
+            "ph.neuroplasticitas",
+            "ph.spasticitas",
+            "ph.educatio-conductiva"
+          ]
+        }
+      ],
+      "structures": [
+        "dx.apoplexia-cerebri",
+        "dx.morbus-parkinson",
+        "dx.sclerosis-multiplex",
+        "dx.laesio-medullae-spinalis",
+        "dx.paralysis-cerebralis-infantilis",
+        "dx.trauma-cranii-cerebri",
+        "dx.syndroma-guillain-barre",
+        "dx.sclerosis-lateralis-amyotrophica",
+        "dx.polyneuropathia",
+        "dx.vertigo-paroxysmalis-positionalis-benigna",
+        "ph.neuroplasticitas",
+        "ph.spasticitas",
+        "ph.educatio-conductiva"
+      ],
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
       "id": "orto-felso-gerinc",
       "region": "orthopaedics",
       "order": 1,

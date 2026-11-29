@@ -36917,6 +36917,2952 @@
         "by": null,
         "date": null
       }
+    },
+    {
+      "id": "nr1",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy 68 éves férfi a térdprotézis utáni edzés közben hirtelen nem tudja felemelni a jobb karját, a jobb szájzuga lecsüng, és a beszéde elmosódott. A tünetek 10 perce kezdődtek. Mi a helyes lépés?",
+        "sv": "En 68-årig man får under träning efter knäprotes plötsligt svårt att lyfta höger arm, höger mungipa hänger och talet är sluddrigt. Symtomen började för 10 minuter sedan. Vad är rätt åtgärd?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Pihenni hagyja, és 2 óra múlva újra megvizsgálja",
+            "sv": "Låter honom vila och undersöker igen om 2 timmar"
+          },
+          "whyWrong": {
+            "hu": "A trombolízis és a thrombectomia időablakhoz kötött; a várakozás agyszövetvesztéssel jár.",
+            "sv": "Trombolys och trombektomi är tidsberoende; att vänta innebär förlust av hjärnvävnad."
+          }
+        },
+        {
+          "text": {
+            "hu": "Folytatja az edzést, de könnyebb terheléssel",
+            "sv": "Fortsätter träningen men med lättare belastning"
+          },
+          "whyWrong": {
+            "hu": "Új gócos neurológiai tünet akut stroke-ra utal; az edzés folytatása veszélyes és késlelteti a kezelést.",
+            "sv": "Nya fokala neurologiska symtom talar för akut stroke; att fortsätta träna är farligt och fördröjer behandlingen."
+          }
+        },
+        {
+          "text": {
+            "hu": "Azonnal mentőt hív (112), és rögzíti a tünetek kezdetének idejét",
+            "sv": "Larmar 112 direkt och noterar när symtomen började"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Időpontot kér a háziorvoshoz a következő hétre",
+            "sv": "Bokar tid hos husläkaren nästa vecka"
+          },
+          "whyWrong": {
+            "hu": "Az arc–kar–beszéd tünetek (FAST/AKUT) sürgősségi esetet jelentenek, nem tervezett vizsgálatot.",
+            "sv": "Ansikte–arm–tal-symtom (AKUT/FAST) är ett akutfall, inte en planerad undersökning."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "A hirtelen arc-, kar- és beszédzavar a FAST (svédül AKUT) tünetegyüttes, akut stroke gyanúja. Ischaemiás stroke-ban a thrombolysis kb. 4,5 órán belül, a thrombectomia kiválasztott betegeknél később is adható, ezért a tünetkezdet ideje döntő. A fizioterapeuta felelőssége a vörös zászló felismerése és az azonnali riasztás.",
+        "sv": "Plötslig ansikts-, arm- och talpåverkan är AKUT (FAST) och väcker misstanke om akut stroke. Vid ischemisk stroke kan trombolys ges inom ca 4,5 timmar och trombektomi även senare hos utvalda patienter, därför är tidpunkten för symtomdebut avgörande. Fysioterapeutens ansvar är att känna igen den röda flaggan och larma direkt."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.apoplexia-cerebri"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr2",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "Bal oldali középső agyi artéria (a. cerebri media) területi infarktus után melyik tünetkép a legvalószínűbb egy jobbkezes betegnél?",
+        "sv": "Vilken symtombild är mest sannolik hos en högerhänt patient efter infarkt i vänster arteria cerebri medias (a. cerebri media) område?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Bal oldali hemiparesis, a láb erősebben érintett, mint a kar",
+            "sv": "Vänstersidig hemipares med benet mer drabbat än armen"
+          },
+          "whyWrong": {
+            "hu": "A tünetek az ellenoldalon jelentkeznek, és a láb túlsúlya az elülső agyi artéria (a. cerebri anterior) területére jellemző.",
+            "sv": "Symtomen uppträder kontralateralt, och bendominans är typisk för arteria cerebri anteriors (a. cerebri anterior) område."
+          }
+        },
+        {
+          "text": {
+            "hu": "Bal oldali neglectus és bal hemianopsia",
+            "sv": "Vänstersidigt neglekt och vänstersidig hemianopsi"
+          },
+          "whyWrong": {
+            "hu": "A neglectus többnyire a jobb (nem domináns) félteke sérülésére jellemző.",
+            "sv": "Neglekt är oftast typiskt för skada i höger (icke-dominant) hemisfär."
+          }
+        },
+        {
+          "text": {
+            "hu": "Kétoldali törzsataxia és nystagmus érzészavar nélkül",
+            "sv": "Bilateral bålataxi och nystagmus utan känselnedsättning"
+          },
+          "whyWrong": {
+            "hu": "Ez a kisagy (cerebellum) vagy az agytörzs (truncus encephali) érintettségére utal, a hátsó keringés területére.",
+            "sv": "Det talar för påverkan på lillhjärnan (cerebellum) eller hjärnstammen (truncus encephali), det bakre kärlområdet."
+          }
+        },
+        {
+          "text": {
+            "hu": "Jobb oldali, karon és arcon kifejezettebb hemiparesis és aphasia",
+            "sv": "Högersidig hemipares, mest uttalad i arm och ansikte, samt afasi"
+          },
+          "whyWrong": null
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "hu": "A középső agyi artéria ellátja a motoros és szenzoros kéreg (gyrus praecentralis et postcentralis) kar- és arcterületét, valamint a domináns féltekében a beszédközpontokat. Ezért bal oldali elzáródásnál jobb oldali, kar- és arcdomináns hemiparesis és aphasia alakul ki. A láb kéregterülete a félteke belső felszínén, az elülső agyi artéria területén van.",
+        "sv": "Arteria cerebri media försörjer arm- och ansiktsområdet i den motoriska och sensoriska barken (gyrus praecentralis et postcentralis) samt talområdena i den dominanta hemisfären. Därför ger vänstersidig ocklusion högersidig, arm- och ansiktsdominerad hemipares och afasi. Benets kortikala område ligger på hemisfärens mediala yta, i arteria cerebri anteriors område."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.apoplexia-cerebri"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr3",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "A stroke-osztályon mikor és hogyan érdemes a mobilizációt kezdeni a jelenlegi tudás szerint?",
+        "sv": "När och hur bör mobiliseringen på strokeenheten påbörjas enligt nuvarande kunskap?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Az első 24 órában nagy dózisú, hosszú járásgyakorlással",
+            "sv": "Inom de första 24 timmarna med högdoserad, lång gångträning"
+          },
+          "whyWrong": {
+            "hu": "Az AVERT-vizsgálatban a nagyon korai, nagy dózisú mobilizáció kedvezőtlenebb kimenetelt adott.",
+            "sv": "I AVERT-studien gav mycket tidig, högdoserad mobilisering sämre utfall."
+          }
+        },
+        {
+          "text": {
+            "hu": "24 óra után rövid, gyakori mobilizációs alkalmakkal, a beteg állapotához igazítva",
+            "sv": "Efter 24 timmar med korta, frekventa mobiliseringstillfällen anpassade efter patientens tillstånd"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Csak 2 hét ágynyugalom után, hogy az agy „pihenjen”",
+            "sv": "Först efter 2 veckors sängläge så att hjärnan får ”vila”"
+          },
+          "whyWrong": {
+            "hu": "A hosszú ágynyugalom thrombosist, pneumoniát, dekondicionálást okoz, és elszalasztja a korai plaszticitás időszakát.",
+            "sv": "Långt sängläge ger trombos, pneumoni och dekonditionering och missar den tidiga plasticitetsperioden."
+          }
+        },
+        {
+          "text": {
+            "hu": "Csak a spaszticitás megjelenése után",
+            "sv": "Först när spasticiteten har uppträtt"
+          },
+          "whyWrong": {
+            "hu": "A mobilizáció nem a tónus megjelenéséhez kötött; a spaszticitásra várni felesleges késlekedés.",
+            "sv": "Mobiliseringen är inte knuten till att tonus uppträder; att vänta på spasticitet är en onödig fördröjning."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "Az AVERT-vizsgálat szerint a nagyon korai (24 órán belüli), nagy dózisú mobilizáció nem előnyös. Ma a rövid, gyakori alkalmakat ajánlják, ha a beteg stabil, a vérnyomás, az oxigénszaturáció és a tudatállapot figyelésével. A korai aktivitás csökkenti a szövődményeket és kihasználja a plaszticitás érzékeny időszakát.",
+        "sv": "Enligt AVERT-studien är mycket tidig (inom 24 timmar) högdoserad mobilisering inte fördelaktig. I dag rekommenderas korta, frekventa tillfällen när patienten är stabil, med övervakning av blodtryck, syremättnad och medvetandegrad. Tidig aktivitet minskar komplikationer och utnyttjar plasticitetens känsliga period."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.apoplexia-cerebri"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr4",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "Stroke után 4 hónappal a beteg jobb karja paretikus: aktívan kb. 20°-ban tudja feszíteni a csuklóját és 10°-ban az ujjait, de a mindennapokban szinte csak a bal kezét használja. Melyik beavatkozás illik leginkább?",
+        "sv": "Fyra månader efter stroke är patientens högra arm paretisk: hon kan aktivt extendera handleden ca 20° och fingrarna 10°, men i vardagen använder hon nästan bara vänster hand. Vilken intervention passar bäst?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Passzív átmozgatás naponta, a bal kéz további erősítésével",
+            "sv": "Passiva rörelser dagligen och fortsatt styrketräning av vänster hand"
+          },
+          "whyWrong": {
+            "hu": "Ez erősíti a kompenzációt és a tanult nem-használatot, nem a paretikus kar felépülését.",
+            "sv": "Det förstärker kompensationen och den inlärda icke-användningen, inte återhämtningen i den paretiska armen."
+          }
+        },
+        {
+          "text": {
+            "hu": "Csak elektromos izomstimuláció a csuklófeszítőkre",
+            "sv": "Enbart elektrisk muskelstimulering av handledsextensorerna"
+          },
+          "whyWrong": {
+            "hu": "Az elektrostimuláció kiegészítő lehet, de önmagában nem ad feladatspecifikus, sok ismétléses gyakorlást.",
+            "sv": "Elstimulering kan vara ett komplement men ger ensamt ingen uppgiftsspecifik träning med många repetitioner."
+          }
+        },
+        {
+          "text": {
+            "hu": "Kényszerindukált mozgásterápia (CIMT): az ép kéz korlátozása és intenzív, fokozatos feladatgyakorlás a paretikus karral",
+            "sv": "Constraint-induced movement therapy (CIMT): begränsning av den friska handen och intensiv, gradvis uppgiftsträning med den paretiska armen"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Várakozás, mert 3 hónap után már nincs javulás",
+            "sv": "Avvakta, eftersom ingen förbättring sker efter 3 månader"
+          },
+          "whyWrong": {
+            "hu": "A spontán javulás nagy része az első 3 hónapban zajlik, de célzott edzéssel krónikus szakban is van fejlődés.",
+            "sv": "Den största delen av den spontana förbättringen sker under de första 3 månaderna, men med riktad träning sker framsteg även i kronisk fas."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "A beteg teljesíti a CIMT feltételét (minimális aktív csukló- és ujjextensio), és tanult nem-használatot mutat. A CIMT az ép kéz korlátozásával (kesztyű) és sok ismétléses, fokozatos nehézségű feladatgyakorlással (shaping) kihasználja a használatfüggő plaszticitást. A hatás a mindennapi kézhasználatban is megjelenik.",
+        "sv": "Patienten uppfyller förutsättningen för CIMT (minimal aktiv handleds- och fingerextension) och visar inlärd icke-användning. CIMT utnyttjar användningsberoende plasticitet genom att begränsa den friska handen (vante) och träna uppgifter med många repetitioner och gradvis ökad svårighet (shaping). Effekten syns även i vardagens handanvändning."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "ph.neuroplasticitas"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr5",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "A stroke után a beteg karján hajlító szinergiák vannak, de már a kezét a háta mögé tudja vinni, és vállflexióban 90°-ig emeli a nyújtott karját; a spaszticitás csökken. Melyik Brunnstrom-stádium ez?",
+        "sv": "Efter stroke har patienten flexionssynergier i armen, men kan nu föra handen bakom ryggen och lyfta den sträckta armen till 90° axelflexion; spasticiteten minskar. Vilket Brunnstromstadium är detta?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "2. stádium",
+            "sv": "Stadium 2"
+          },
+          "whyWrong": {
+            "hu": "A 2. stádiumban csak most jelennek meg a szinergiák és a spaszticitás, akaratlagos szinergián kívüli mozgás nincs.",
+            "sv": "I stadium 2 börjar synergier och spasticitet just uppträda, och viljemässig rörelse utanför synergin saknas."
+          }
+        },
+        {
+          "text": {
+            "hu": "3. stádium",
+            "sv": "Stadium 3"
+          },
+          "whyWrong": {
+            "hu": "A 3. stádiumban a mozgás akaratlagos, de csak a szinergiákban lehetséges, és a spaszticitás a legerősebb.",
+            "sv": "I stadium 3 är rörelsen viljemässig men bara möjlig i synergier, och spasticiteten är som mest uttalad."
+          }
+        },
+        {
+          "text": {
+            "hu": "4. stádium",
+            "sv": "Stadium 4"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "6. stádium",
+            "sv": "Stadium 6"
+          },
+          "whyWrong": {
+            "hu": "A 6. stádiumban izolált ízületi mozgások és közel normális koordináció van, a spaszticitás gyakorlatilag eltűnik.",
+            "sv": "I stadium 6 finns isolerade ledrörelser och nästan normal koordination, och spasticiteten har i stort sett försvunnit."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "A Brunnstrom 4. stádiumában néhány mozgás már kiválik a szinergiából (kéz a háta mögé, karemelés előre 90°-ig nyújtott könyökkel, pronatio–supinatio hajlított könyökkel), és a spaszticitás csökken. A stádiumok leírják a felépülés jellegzetes sorrendjét, de nem minden beteg halad végig rajtuk.",
+        "sv": "I Brunnstroms stadium 4 kan vissa rörelser utföras utanför synergin (handen bakom ryggen, lyfta armen framåt till 90° med sträckt armbåge, pronation–supination med böjd armbåge), och spasticiteten minskar. Stadierna beskriver återhämtningens typiska ordning, men alla patienter går inte igenom alla."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.apoplexia-cerebri"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr6",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy betegnél a könyök passzív nyújtásakor az ellenállás lassú és gyors mozgatásnál egyforma, a teljes terjedelemben egyenletes, és a hajlítókban és feszítőkben is jelen van. Mi ez, és melyik betegségre jellemző?",
+        "sv": "Hos en patient är motståndet vid passiv extension av armbågen lika vid långsam och snabb rörelse, jämnt genom hela rörelsebanan och finns i både flexorer och extensorer. Vad är detta och vilken sjukdom är det typiskt för?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Spaszticitás – stroke",
+            "sv": "Spasticitet – stroke"
+          },
+          "whyWrong": {
+            "hu": "A spaszticitás sebességfüggő: gyors nyújtásra erősebb, és gyakran „bicskazsebkés” jellegű.",
+            "sv": "Spasticitet är hastighetsberoende: starkare vid snabb sträckning och ofta av fällknivstyp."
+          }
+        },
+        {
+          "text": {
+            "hu": "Rigor – Parkinson-kór",
+            "sv": "Rigiditet – Parkinsons sjukdom"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Petyhüdtség – Guillain–Barré-szindróma",
+            "sv": "Slapphet – Guillain–Barrés syndrom"
+          },
+          "whyWrong": {
+            "hu": "Petyhüdt bénulásban az ellenállás csökkent, nem fokozott.",
+            "sv": "Vid slapp pares är motståndet minskat, inte ökat."
+          }
+        },
+        {
+          "text": {
+            "hu": "Kontraktúra – sclerosis multiplex",
+            "sv": "Kontraktur – multipel skleros"
+          },
+          "whyWrong": {
+            "hu": "A kontraktúra a terjedelem végén jelent rögzített korlátot, nem egyenletes ellenállást a teljes terjedelemben.",
+            "sv": "Kontraktur ger en fast begränsning i slutet av rörelsebanan, inte ett jämnt motstånd genom hela banan."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "A sebességtől független, egyenletes („ólomcső”) ellenállás agonistákban és antagonistákban a rigor jele, amely a bazális ganglionok (nuclei basales) zavarára, leggyakrabban Parkinson-kórra utal. Ha tremor is van, „fogaskerék” jelenség érezhető. A spaszticitás ezzel szemben a felső motoneuron sérülésének sebességfüggő jele.",
+        "sv": "Hastighetsoberoende, jämnt (”blyrör”) motstånd i agonister och antagonister är tecken på rigiditet, som talar för störning i basala ganglierna (nuclei basales), oftast Parkinsons sjukdom. Om tremor finns känns ett ”kugghjul”. Spasticitet är däremot ett hastighetsberoende tecken på skada på övre motorneuron."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "ph.spasticitas"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr7",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "A könyökhajlítók passzív nyújtásakor „megakadás” érezhető, majd minimális ellenállás a mozgásterjedelem kisebbik felében. Melyik a módosított Ashworth-skála (MAS) szerinti fokozat?",
+        "sv": "Vid passiv sträckning av armbågsflexorerna känns ett ”catch” följt av minimalt motstånd i mindre än halva rörelsebanan. Vilken grad enligt modifierad Ashworthskala (MAS) är det?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "1",
+            "sv": "1"
+          },
+          "whyWrong": {
+            "hu": "Az 1-es fokozatban csak a mozgás végén van enyhe megakadás vagy minimális ellenállás.",
+            "sv": "Vid grad 1 finns bara ett lätt catch eller minimalt motstånd i slutet av rörelsen."
+          }
+        },
+        {
+          "text": {
+            "hu": "2",
+            "sv": "2"
+          },
+          "whyWrong": {
+            "hu": "A 2-es fokozatban kifejezettebb a tónusfokozódás a terjedelem nagy részében.",
+            "sv": "Vid grad 2 är tonusökningen tydligare genom större delen av rörelsebanan."
+          }
+        },
+        {
+          "text": {
+            "hu": "3",
+            "sv": "3"
+          },
+          "whyWrong": {
+            "hu": "A 3-as fokozatban a passzív mozgatás már nehéz.",
+            "sv": "Vid grad 3 är passiv rörelse redan svår."
+          }
+        },
+        {
+          "text": {
+            "hu": "1+",
+            "sv": "1+"
+          },
+          "whyWrong": null
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "hu": "A MAS hat fokozatú (0, 1, 1+, 2, 3, 4); az 1+ a megakadás és az azt követő minimális ellenállás a terjedelem kevesebb mint felében. A skála a passzív nyújtással szembeni ellenállást méri, és nem különíti el a reflexes (neurális) és a lágyrész (nem neurális) komponenst. Ehhez a Tardieu-skála lassú és gyors nyújtása ad több információt.",
+        "sv": "MAS har sex grader (0, 1, 1+, 2, 3, 4); 1+ är catch följt av minimalt motstånd i mindre än halva rörelsebanan. Skalan mäter motståndet mot passiv sträckning och skiljer inte den reflexmässiga (neurala) från mjukdelskomponenten (icke-neurala). Tardieuskalans långsamma och snabba sträckning ger mer information om detta."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "ph.spasticitas"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr8",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "CP-s gyermeknél a vádliizom (m. triceps surae) gyors nyújtásakor 10° plantarflexiónál megakadás jelentkezik (R1), lassú nyújtással a boka 15° dorsalflexióig mozgatható (R2). Mire utal a nagy R2–R1 különbség?",
+        "sv": "Hos ett barn med CP uppstår vid snabb sträckning av vadmuskeln (m. triceps surae) ett catch vid 10° plantarflexion (R1), och vid långsam sträckning kan fotleden föras till 15° dorsalflexion (R2). Vad talar den stora skillnaden R2–R1 för?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Jelentős dinamikus (spasztikus, reflexes) komponensre",
+            "sv": "En betydande dynamisk (spastisk, reflexmässig) komponent"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Rögzült kontraktúrára spaszticitás nélkül",
+            "sv": "En fixerad kontraktur utan spasticitet"
+          },
+          "whyWrong": {
+            "hu": "Kontraktúránál R1 és R2 közel azonos, mert a korlát mechanikai, nem sebességfüggő.",
+            "sv": "Vid kontraktur är R1 och R2 nästan lika, eftersom begränsningen är mekanisk och inte hastighetsberoende."
+          }
+        },
+        {
+          "text": {
+            "hu": "Rigorra",
+            "sv": "Rigiditet"
+          },
+          "whyWrong": {
+            "hu": "A rigor sebességtől független, ezért nem ad nagy különbséget lassú és gyors nyújtás között.",
+            "sv": "Rigiditet är hastighetsoberoende och ger därför ingen stor skillnad mellan långsam och snabb sträckning."
+          }
+        },
+        {
+          "text": {
+            "hu": "Normális izomtónusra",
+            "sv": "Normal muskeltonus"
+          },
+          "whyWrong": {
+            "hu": "Normális tónusnál gyors nyújtásra nincs korai megakadás.",
+            "sv": "Vid normal tonus uppstår inget tidigt catch vid snabb sträckning."
+          }
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "hu": "A Tardieu-skálán R1 a gyors nyújtásnál jelentkező megakadás szöge, R2 a lassú, teljes passzív terjedelem. Nagy különbség a sebességfüggő, reflexes komponenst jelzi, amely jól reagálhat botulinum toxinra és ezt követő nyújtásra, edzésre. Kis különbségnél a rövidült izom (kontraktúra) dominál, ott nyújtás, sorozatgipsz vagy műtét jön szóba.",
+        "sv": "På Tardieuskalan är R1 vinkeln för catch vid snabb sträckning och R2 den långsamma, fulla passiva rörelsebanan. En stor skillnad visar en hastighetsberoende, reflexmässig komponent som kan svara bra på botulinumtoxin följt av töjning och träning. Vid liten skillnad dominerar förkortad muskel (kontraktur), och då övervägs töjning, seriegipsning eller kirurgi."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "ph.spasticitas"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr9",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy stroke-on átesett beteg hozzátartozója attól tart, hogy az erőedzés fokozza a spaszticitást. Mit mondasz a jelenlegi evidencia alapján?",
+        "sv": "En anhörig till en patient med stroke är rädd att styrketräning ska öka spasticiteten. Vad säger du utifrån nuvarande evidens?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Igaza van, a paretikus oldalon tilos az erőedzés",
+            "sv": "Hen har rätt, styrketräning är förbjuden på den paretiska sidan"
+          },
+          "whyWrong": {
+            "hu": "Ez a régi, Bobath-korszakbeli feltevés nem igazolódott; az erőedzés javítja az erőt és a funkciót.",
+            "sv": "Detta gamla antagande från Bobath-eran har inte bekräftats; styrketräning förbättrar styrka och funktion."
+          }
+        },
+        {
+          "text": {
+            "hu": "Az erőedzés nem fokozza mérhetően a spaszticitást, és javítja az erőt és a funkciót",
+            "sv": "Styrketräning ökar inte spasticiteten mätbart och förbättrar styrka och funktion"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Csak izometriás edzés engedhető meg",
+            "sv": "Endast isometrisk träning är tillåten"
+          },
+          "whyWrong": {
+            "hu": "Nincs bizonyíték arra, hogy csak izometriás edzés lenne biztonságos; a dinamikus, funkcionális erőedzés hatékony.",
+            "sv": "Det finns inget belägg för att endast isometrisk träning är säker; dynamisk, funktionell styrketräning är effektiv."
+          }
+        },
+        {
+          "text": {
+            "hu": "Erőedzés csak botulinum toxin injekció mellett végezhető",
+            "sv": "Styrketräning får bara utföras i kombination med botulinumtoxin"
+          },
+          "whyWrong": {
+            "hu": "A botulinum toxin célzott fokális spaszticitásra való, nem feltétele az erőedzésnek.",
+            "sv": "Botulinumtoxin är avsett för fokal spasticitet och är ingen förutsättning för styrketräning."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "Szisztematikus áttekintések szerint a progresszív erőedzés stroke és CP után növeli az erőt és a funkciót, és nem fokozza a spaszticitást. A gyengeség gyakran nagyobb funkcionális akadály, mint a tónus. A spaszticitást akkor kezeljük célzottan, ha fájdalmat, gondozási nehézséget vagy kontraktúra-veszélyt okoz.",
+        "sv": "Enligt systematiska översikter ökar progressiv styrketräning styrka och funktion efter stroke och vid CP, utan att öka spasticiteten. Svaghet är ofta ett större funktionellt hinder än tonus. Spasticitet behandlas riktat när den ger smärta, svårigheter i omvårdnad eller risk för kontraktur."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "ph.spasticitas"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr10",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy 58 éves férfinél a bal kéz kis izmai sorvadtak, a vállon és a combon fasciculatio látható, ugyanakkor az ínreflexek élénkek és a Babinski-jel pozitív. Az érzés ép. Melyik kórkép a legvalószínűbb?",
+        "sv": "En 58-årig man har atrofi av vänster hands små muskler och fascikulationer över axel och lår, samtidigt som senreflexerna är livliga och Babinskis tecken är positivt. Känseln är intakt. Vilket tillstånd är mest sannolikt?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Polyneuropathia",
+            "sv": "Polyneuropati"
+          },
+          "whyWrong": {
+            "hu": "Polyneuropathiában distalis érzészavar és csökkent reflexek vannak, felső motoneuron jelek nélkül.",
+            "sv": "Vid polyneuropati finns distal känselnedsättning och nedsatta reflexer, utan tecken på övre motorneuronskada."
+          }
+        },
+        {
+          "text": {
+            "hu": "Guillain–Barré-szindróma",
+            "sv": "Guillain–Barrés syndrom"
+          },
+          "whyWrong": {
+            "hu": "A Guillain–Barré-szindróma gyors, areflexiás, petyhüdt gyengeséget okoz, nem élénk reflexeket.",
+            "sv": "Guillain–Barrés syndrom ger snabb, areflexisk, slapp svaghet, inte livliga reflexer."
+          }
+        },
+        {
+          "text": {
+            "hu": "Amiotrófiás laterálszklerózis (ALS)",
+            "sv": "Amyotrofisk lateralskleros (ALS)"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Sclerosis multiplex",
+            "sv": "Multipel skleros"
+          },
+          "whyWrong": {
+            "hu": "SM-ben felső motoneuron jelek lehetnek, de a kiterjedt sorvadás és fasciculatio (alsó motoneuron) nem jellemző.",
+            "sv": "Vid MS kan tecken på övre motorneuronskada finnas, men utbredd atrofi och fascikulationer (nedre motorneuron) är inte typiska."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "Az alsó motoneuron jelek (sorvadás, fasciculatio) és a felső motoneuron jelek (élénk reflex, Babinski) együttes jelenléte ép érzés mellett az ALS-re jellemző, mert a betegség a mellső szarvat (cornu anterius) és a tractus corticospinalist is érinti. A diagnózist EMG és más okok kizárása erősíti meg.",
+        "sv": "Samtidiga tecken på nedre motorneuronskada (atrofi, fascikulationer) och övre motorneuronskada (livliga reflexer, Babinski) med intakt känsel är typiskt för ALS, eftersom sjukdomen drabbar både framhornet (cornu anterius) och tractus corticospinalis. Diagnosen stärks med EMG och uteslutning av andra orsaker."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.sclerosis-lateralis-amyotrophica"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr11",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "Melyik edzési elv a legmegfelelőbb korai ALS-ben, amikor a beteg még önállóan jár?",
+        "sv": "Vilken träningsprincip är mest lämplig vid tidig ALS när patienten fortfarande går självständigt?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Maximális, kimerítő excentrikus erőedzés a gyenge izmokra",
+            "sv": "Maximal, uttröttande excentrisk styrketräning för de svaga musklerna"
+          },
+          "whyWrong": {
+            "hu": "A kimerítő, főleg excentrikus túlterhelés a sérült motoneuronok miatt tartós fáradást és fájdalmat okozhat.",
+            "sv": "Uttröttande, särskilt excentrisk överbelastning kan ge långvarig uttröttning och smärta på grund av de skadade motorneuronen."
+          }
+        },
+        {
+          "text": {
+            "hu": "Teljes pihenés az izmok kímélésére",
+            "sv": "Fullständig vila för att skona musklerna"
+          },
+          "whyWrong": {
+            "hu": "Az inaktivitás dekondicionálást, kontraktúrát és fájdalmat okoz, és gyorsítja a funkcióvesztést.",
+            "sv": "Inaktivitet ger dekonditionering, kontrakturer och smärta och påskyndar funktionsförlusten."
+          }
+        },
+        {
+          "text": {
+            "hu": "Mérsékelt intenzitású aerob és erőedzés a még erős izmokra, a fáradás figyelésével, nyújtással és időben biztosított segédeszközökkel",
+            "sv": "Konditions- och styrketräning med måttlig intensitet för ännu starka muskler, med uppmärksamhet på uttröttning, töjning och hjälpmedel i god tid"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Csak légzőtorna, végtagedzés nélkül",
+            "sv": "Enbart andningsövningar utan träning av extremiteterna"
+          },
+          "whyWrong": {
+            "hu": "A légzésterápia fontos, de a végtagok mozgatása és a funkció megőrzése is a kezelés része.",
+            "sv": "Andningsvård är viktigt, men även rörelse av extremiteterna och bevarad funktion ingår i behandlingen."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "ALS-ben a mérsékelt edzés megőrizheti a funkciót és javíthatja a közérzetet, de a túlzott fáradást kerülni kell: ha az edzés után 30 percnél tovább tart a kimerültség, csökkenteni kell a dózist. A segédeszközöket (ortézis, kerekesszék) és a légzéstámogatást előre kell tervezni, mert a betegség progrediál.",
+        "sv": "Vid ALS kan måttlig träning bevara funktion och förbättra välbefinnandet, men kraftig uttröttning ska undvikas: om utmattningen efter träning varar mer än 30 minuter bör dosen minskas. Hjälpmedel (ortos, rullstol) och andningsstöd ska planeras i förväg, eftersom sjukdomen progredierar."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.sclerosis-lateralis-amyotrophica"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr12",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy 35 éves nőnél két héttel egy hasmenéses fertőzés után 4 nap alatt mindkét lábán, majd a karjain gyengeség alakult ki, az ínreflexek hiányoznak. Az akut szakban melyik mérés a legfontosabb a biztonság szempontjából?",
+        "sv": "En 35-årig kvinna har två veckor efter en diarréinfektion under 4 dagar utvecklat svaghet i båda benen och sedan armarna, och senreflexerna saknas. Vilken mätning är viktigast för säkerheten i akut fas?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "6 perces járásteszt",
+            "sv": "6 minuters gångtest"
+          },
+          "whyWrong": {
+            "hu": "A járásteszt állóképességet mér; akut, progrediáló gyengeségnél nem ez a biztonsági prioritás, és a beteg valószínűleg nem is tudja elvégezni.",
+            "sv": "Gångtestet mäter uthållighet; vid akut progredierande svaghet är det inte säkerhetsprioriteten, och patienten klarar det troligen inte."
+          }
+        },
+        {
+          "text": {
+            "hu": "Vitálkapacitás és köhögési erő ismételt mérése",
+            "sv": "Upprepad mätning av vitalkapacitet och hostkraft"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Módosított Ashworth-skála",
+            "sv": "Modifierad Ashworthskala"
+          },
+          "whyWrong": {
+            "hu": "A Guillain–Barré-szindróma petyhüdt bénulást okoz, a spaszticitás mérése itt nem releváns.",
+            "sv": "Guillain–Barrés syndrom ger slapp pares; att mäta spasticitet är inte relevant här."
+          }
+        },
+        {
+          "text": {
+            "hu": "Berg-féle egyensúlyskála",
+            "sv": "Bergs balansskala"
+          },
+          "whyWrong": {
+            "hu": "Az egyensúlyvizsgálat a javuló szakban hasznos, az akut veszély a légzőizmok gyengülése.",
+            "sv": "Balansbedömning är användbar i förbättringsfasen; den akuta faran är svaghet i andningsmusklerna."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "A felszálló, areflexiás, petyhüdt gyengeség fertőzés után Guillain–Barré-szindrómára utal. A rekeszizom (diaphragma) és a többi légzőizom érintettsége miatt a betegek egy része lélegeztetésre szorul; a csökkenő vitálkapacitás (kb. 20 ml/kg alatt) és a gyenge köhögés jelzi a veszélyt. Az autonóm zavarok miatt a vérnyomást és a szívritmust is figyelni kell.",
+        "sv": "Uppstigande, areflexisk, slapp svaghet efter infektion talar för Guillain–Barrés syndrom. Eftersom diafragma (diaphragma) och övriga andningsmuskler kan drabbas behöver en del patienter respiratorvård; sjunkande vitalkapacitet (under ca 20 ml/kg) och svag hosta signalerar fara. På grund av autonoma störningar ska även blodtryck och hjärtrytm övervakas."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.syndroma-guillain-barre"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr13",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "A Guillain–Barré-szindrómás beteg 6 hete javul, most kezd felállni. Melyik edzésadagolás a legmegfelelőbb?",
+        "sv": "En patient med Guillain–Barrés syndrom har förbättrats i 6 veckor och börjar nu resa sig. Vilken träningsdosering är mest lämplig?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Fokozatos, rövid, nem kimerítő alkalmak sok pihenővel, a fáradás és fájdalom figyelésével",
+            "sv": "Gradvisa, korta, icke uttröttande pass med många pauser och uppmärksamhet på uttröttning och smärta"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Napi egy hosszú, kimerülésig tartó edzés a gyors erőnövelésért",
+            "sv": "Ett långt pass per dag till utmattning för snabb styrkeökning"
+          },
+          "whyWrong": {
+            "hu": "A reinnerváció alatt a túlzott fáradás átmeneti gyengüléshez vezethet; a dózist óvatosan kell emelni.",
+            "sv": "Under reinnervationen kan kraftig uttröttning leda till tillfällig försvagning; dosen ska ökas försiktigt."
+          }
+        },
+        {
+          "text": {
+            "hu": "Edzés csak a teljes felépülés után",
+            "sv": "Träning först efter full återhämtning"
+          },
+          "whyWrong": {
+            "hu": "A várakozás dekondicionálást és kontraktúrát okoz; a korai, adagolt aktivitás javítja a kimenetelt.",
+            "sv": "Att vänta ger dekonditionering och kontrakturer; tidig, doserad aktivitet förbättrar utfallet."
+          }
+        },
+        {
+          "text": {
+            "hu": "Csak passzív átmozgatás, hogy a reinnervációt ne zavarja",
+            "sv": "Enbart passiva rörelser för att inte störa reinnervationen"
+          },
+          "whyWrong": {
+            "hu": "A passzív mozgatás a korai szakban fontos, de a javuló szakban aktív, progresszív edzés kell.",
+            "sv": "Passiva rörelser är viktiga tidigt, men i förbättringsfasen behövs aktiv, progressiv träning."
+          }
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "hu": "A Guillain–Barré-szindróma javuló szakában az axonok és a myelin lassan regenerálódnak, a motoros egységek száma kevés, ezért a túlterhelés könnyen fáradást és visszaesést okoz. Rövid, ismételt alkalmak, fokozatos terhelésemelés és a fáradékonyság kezelése ajánlott; sokaknál hónapokig tartó maradványfáradás van.",
+        "sv": "I förbättringsfasen vid Guillain–Barrés syndrom regenereras axon och myelin långsamt och antalet motoriska enheter är litet, så överbelastning ger lätt uttröttning och bakslag. Korta, upprepade pass, gradvis ökad belastning och hantering av fatigue rekommenderas; många har kvarstående fatigue i flera månader."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.syndroma-guillain-barre"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr14",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy 72 éves, 20 éve cukorbeteg férfi sötétben bizonytalanul jár. Zokni-eloszlású érzéscsökkenés, csökkent vibrációérzés a nagylábujjon, hiányzó Achilles-ín-reflex és pozitív Romberg-próba van. Melyik fizioterápiás beavatkozás a legfontosabb?",
+        "sv": "En 72-årig man med diabetes sedan 20 år går ostadigt i mörker. Han har strumpformad känselnedsättning, nedsatt vibrationssinne vid stortån, utsläckt akillesreflex och positivt Rombergs test. Vilken fysioterapeutisk intervention är viktigast?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Vestibularis repozíciós manőver",
+            "sv": "Vestibulär repositionsmanöver"
+          },
+          "whyWrong": {
+            "hu": "A repozíciós manőver BPPV-ben hatásos; itt szenzoros (proprioceptív) ataxia van, nem vestibularis.",
+            "sv": "Repositionsmanöver är effektiv vid BPPV; här föreligger sensorisk (proprioceptiv) ataxi, inte vestibulär."
+          }
+        },
+        {
+          "text": {
+            "hu": "Ágynyugalom és kerekesszék",
+            "sv": "Sängläge och rullstol"
+          },
+          "whyWrong": {
+            "hu": "Az inaktivitás tovább gyengíti az izmokat és az egyensúlyt, növeli az esésveszélyt.",
+            "sv": "Inaktivitet försvagar muskler och balans ytterligare och ökar fallrisken."
+          }
+        },
+        {
+          "text": {
+            "hu": "Csak a felső végtag erősítése",
+            "sv": "Enbart styrketräning av armarna"
+          },
+          "whyWrong": {
+            "hu": "A probléma az alsó végtag érzése és az egyensúly; a kar edzése ezt nem befolyásolja.",
+            "sv": "Problemet är känsel i benen och balans; armträning påverkar inte detta."
+          }
+        },
+        {
+          "text": {
+            "hu": "Progresszív egyensúlyedzés, bokaerősítés, esésmegelőzés és lábápolási edukáció",
+            "sv": "Progressiv balansträning, styrketräning för fotleden, fallprevention och information om fotvård"
+          },
+          "whyWrong": null
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "hu": "A hosszfüggő diabeteses polyneuropathia csökkenti a talp és a boka proprioceptív bemenetét, ezért a beteg a látásra hagyatkozik (pozitív Romberg, rosszabb sötétben). A progresszív egyensúlyedzés és az erőedzés csökkenti az esésveszélyt, a jó világítás és a bot kompenzál. A sérülékeny talp miatt a láb napi ellenőrzése és a megfelelő cipő is fontos.",
+        "sv": "Längdberoende diabetespolyneuropati minskar den proprioceptiva informationen från fotsula och fotled, så personen förlitar sig på synen (positivt Romberg, sämre i mörker). Progressiv balansträning och styrketräning minskar fallrisken, och god belysning och käpp kompenserar. Eftersom fotsulan är sårbar är daglig fotinspektion och lämpliga skor också viktiga."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.polyneuropathia"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr15",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "Ismert enyhe polyneuropathiás betegnél 10 nap alatt a gyengeség a combokra és a karokra is kiterjedt, és nehezen nyel. Mit teszel?",
+        "sv": "En patient med känd lindrig polyneuropati har under 10 dagar fått svaghet som spridit sig till låren och armarna, och har svårt att svälja. Vad gör du?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Folytatod az egyensúlyedzést, és 4 hét múlva újramérsz",
+            "sv": "Fortsätter balansträningen och mäter igen om 4 veckor"
+          },
+          "whyWrong": {
+            "hu": "A gyors, proximális progresszió és a nyelési zavar nem illik a lassú, hosszfüggő polyneuropathiához; késlekedni veszélyes.",
+            "sv": "Snabb, proximal progress och sväljningssvårighet passar inte en långsam, längdberoende polyneuropati; att vänta är farligt."
+          }
+        },
+        {
+          "text": {
+            "hu": "Sürgős orvosi vizsgálatra küldöd (Guillain–Barré-szindróma vagy CIDP gyanúja)",
+            "sv": "Remitterar akut för läkarbedömning (misstanke om Guillain–Barrés syndrom eller CIDP)"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Peroneus-ortézist ajánlasz",
+            "sv": "Föreslår en fotledsortos"
+          },
+          "whyWrong": {
+            "hu": "Az ortézis a lábejtést kompenzálja, de nem kezeli a gyorsan terjedő gyengeség okát.",
+            "sv": "Ortosen kompenserar droppfot men behandlar inte orsaken till den snabbt spridda svagheten."
+          }
+        },
+        {
+          "text": {
+            "hu": "Növeled az erőedzés intenzitását",
+            "sv": "Ökar intensiteten i styrketräningen"
+          },
+          "whyWrong": {
+            "hu": "Akut, progrediáló neuropathiában az intenzív edzés nem megoldás, és a légzési veszélyt sem kezeli.",
+            "sv": "Vid akut progredierande neuropati är intensiv träning ingen lösning och hanterar inte andningsrisken."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "A napok-hetek alatt terjedő, proximális gyengeség és a bulbaris tünetek vörös zászlók: akut gyulladásos neuropathiára (Guillain–Barré-szindróma vagy CIDP) utalnak, amely immunterápiát és a légzés figyelését igényli. A tipikus polyneuropathia lassan, distalisan halad.",
+        "sv": "Proximal svaghet som sprids under dagar–veckor och bulbära symtom är röda flaggor: de talar för akut inflammatorisk neuropati (Guillain–Barrés syndrom eller CIDP), som kräver immunterapi och övervakning av andningen. Typisk polyneuropati progredierar långsamt och distalt."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.polyneuropathia"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr16",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "Jobb oldali Dix–Hallpike-próbánál 3 másodperces latencia után felfelé verő, a jobb (lent lévő) fül felé forduló torziós nystagmus és erős szédülés jelentkezik, amely 20 másodperc alatt lecseng. Mi a legvalószínűbb diagnózis és kezelés?",
+        "sv": "Vid Dix–Hallpikes test åt höger kommer efter 3 sekunders latens en uppåtslående, torsionell nystagmus mot höger (nedre) öra och kraftig yrsel, som klingar av inom 20 sekunder. Vilken är den mest sannolika diagnosen och behandlingen?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Bal vízszintes ívjárat (canalis semicircularis lateralis) BPPV – Gufoni-manőver",
+            "sv": "BPPV i vänster horisontella båggång (canalis semicircularis lateralis) – Gufonis manöver"
+          },
+          "whyWrong": {
+            "hu": "A vízszintes ívjárat BPPV-je vízszintes nystagmust ad a supine roll testnél, nem torziós, felfelé verőt a Dix–Hallpike-próbánál.",
+            "sv": "BPPV i horisontella båggången ger horisontell nystagmus vid supine roll test, inte torsionell uppåtslående vid Dix–Hallpike."
+          }
+        },
+        {
+          "text": {
+            "hu": "Jobb hátsó ívjárat (canalis semicircularis posterior) BPPV – Epley-manőver jobbra",
+            "sv": "BPPV i höger bakre båggång (canalis semicircularis posterior) – Epleys manöver åt höger"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Vestibularis neuritis – ágynyugalom és szédülés elleni gyógyszer",
+            "sv": "Vestibularisneurit – sängläge och läkemedel mot yrsel"
+          },
+          "whyWrong": {
+            "hu": "A vestibularis neuritis napokig tartó, folyamatos szédülést és spontán nystagmust okoz, nem rövid helyzeti rohamokat.",
+            "sv": "Vestibularisneurit ger ihållande yrsel i flera dagar och spontan nystagmus, inte korta lägesutlösta attacker."
+          }
+        },
+        {
+          "text": {
+            "hu": "Kisagyi (cerebellum) stroke – azonnali hívás",
+            "sv": "Stroke i lillhjärnan (cerebellum) – larma direkt"
+          },
+          "whyWrong": {
+            "hu": "A latencia, a rövid időtartam és a kifáradás a perifériás BPPV-re jellemző; centrális nystagmus latencia nélkül, tartósan jelentkezik.",
+            "sv": "Latens, kort duration och uttröttning är typiska för perifer BPPV; central nystagmus uppträder utan latens och kvarstår."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "A hátsó ívjárat BPPV-jében a Dix–Hallpike-próba néhány másodperces latenciával, felfelé verő, torziós nystagmust vált ki, amely 1 percen belül lecseng és ismétléskor gyengül. Az Epley-manőver lépésenkénti fejforgatással visszagörgeti az otoconiákat a tömlőcskébe (utriculus). A legtöbb beteg 1–3 kezelés után tünetmentes.",
+        "sv": "Vid BPPV i bakre båggången ger Dix–Hallpikes test efter några sekunders latens en uppåtslående, torsionell nystagmus som klingar av inom 1 minut och avtar vid upprepning. Epleys manöver rullar med stegvisa huvudrotationer tillbaka otokonierna till utriculus. De flesta blir symtomfria efter 1–3 behandlingar."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.vertigo-paroxysmalis-positionalis-benigna"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr17",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "Helyzeti szédülés miatt érkező betegnél melyik lelet a vörös zászló, amely centrális okra utal?",
+        "sv": "Vilket fynd hos en patient med lägesyrsel är en röd flagga som talar för central orsak?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Néhány másodperces latencia a nystagmus kezdetéig",
+            "sv": "Några sekunders latens innan nystagmus börjar"
+          },
+          "whyWrong": {
+            "hu": "A latencia a perifériás BPPV jellemzője.",
+            "sv": "Latens är typiskt för perifer BPPV."
+          }
+        },
+        {
+          "text": {
+            "hu": "A szédülés ismételt próbánál gyengül",
+            "sv": "Yrseln avtar vid upprepat test"
+          },
+          "whyWrong": {
+            "hu": "A kifáradás (fatigabilitás) a BPPV jellemzője.",
+            "sv": "Uttröttbarhet är typiskt för BPPV."
+          }
+        },
+        {
+          "text": {
+            "hu": "Tisztán lefelé verő nystagmus latencia nélkül, kettőslátással és beszédzavarral",
+            "sv": "Rent nedåtslående nystagmus utan latens, med dubbelseende och talstörning"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Hányinger a roham alatt",
+            "sv": "Illamående under attacken"
+          },
+          "whyWrong": {
+            "hu": "A hányinger perifériás szédülésnél is gyakori, önmagában nem centrális jel.",
+            "sv": "Illamående är vanligt även vid perifer yrsel och är inget centralt tecken i sig."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "A latencia nélküli, nem kifáradó, tisztán függőleges vagy irányt váltó nystagmus, valamint az agytörzsi (truncus encephali) vagy kisagyi (cerebellum) tünetek (kettőslátás, dysarthria, ataxia, nyelési zavar) centrális okra, pl. hátsó keringési stroke-ra utalnak. Ilyenkor nem végzünk manővert, hanem sürgős orvosi vizsgálatot kérünk.",
+        "sv": "Nystagmus utan latens som inte tröttas ut och är rent vertikal eller riktningsväxlande, samt symtom från hjärnstammen (truncus encephali) eller lillhjärnan (cerebellum) (dubbelseende, dysartri, ataxi, sväljningssvårighet) talar för central orsak, t.ex. stroke i bakre cirkulationen. Då görs ingen manöver utan akut läkarbedömning begärs."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.vertigo-paroxysmalis-positionalis-benigna"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr18",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy 34 éves, relapszusos-remittáló SM-es nő elmondja, hogy forró zuhany után 30 percig a lábai gyengébbek és homályosabban lát, majd lehűlés után minden rendbe jön. Mi ennek a magyarázata?",
+        "sv": "En 34-årig kvinna med skovvis förlöpande MS berättar att benen blir svagare och synen dimmigare i 30 minuter efter en varm dusch, men att allt blir bra efter nedkylning. Vad är förklaringen?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Új relapszus, azonnal szteroidkezelés kell",
+            "sv": "Ett nytt skov som kräver omedelbar steroidbehandling"
+          },
+          "whyWrong": {
+            "hu": "A relapszus legalább 24 óráig tartó új tünet; a hő okozta, percek-órák alatt elmúló rosszabbodás nem az.",
+            "sv": "Ett skov är ett nytt symtom som varar minst 24 timmar; en värmeutlöst försämring som går över inom minuter–timmar är inte det."
+          }
+        },
+        {
+          "text": {
+            "hu": "Uhthoff-jelenség: a hő átmenetileg rontja a demyelinizált rostok vezetését",
+            "sv": "Uhthoffs fenomen: värme försämrar tillfälligt ledningen i demyeliniserade fibrer"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Ortosztatikus hypotonia",
+            "sv": "Ortostatisk hypotension"
+          },
+          "whyWrong": {
+            "hu": "Az ortosztatikus hypotonia felálláskor szédülést okoz, nem a hőhöz kötött, gócos tünetrosszabbodást.",
+            "sv": "Ortostatisk hypotension ger yrsel vid uppresning, inte en värmebunden, fokal symtomförsämring."
+          }
+        },
+        {
+          "text": {
+            "hu": "Szorongás, nincs szervi oka",
+            "sv": "Ångest utan organisk orsak"
+          },
+          "whyWrong": {
+            "hu": "A hőérzékenység jól ismert élettani jelenség SM-ben, nem pszichés eredetű.",
+            "sv": "Värmekänslighet är ett välkänt fysiologiskt fenomen vid MS och inte psykiskt betingat."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "A demyelinizált axonokon a testhőmérséklet kis emelkedése is vezetési blokkot okoz, ezért átmenetileg visszatérnek vagy rosszabbodnak a tünetek (Uhthoff-jelenség). Ez nem okoz maradandó kárt, és lehűlés után elmúlik. Edzésnél hűvös terem, hűtőmellény, hideg ital és pihenők segítenek, a beteg ne kerülje emiatt a fizikai aktivitást.",
+        "sv": "I demyeliniserade axon räcker en liten ökning av kroppstemperaturen för att ge ledningsblock, så symtomen återkommer eller förvärras tillfälligt (Uhthoffs fenomen). Det ger ingen bestående skada och går över efter nedkylning. Vid träning hjälper svalt rum, kylväst, kall dryck och pauser; personen ska inte undvika fysisk aktivitet av detta skäl."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.sclerosis-multiplex"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr19",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "Az SM-es beteg legnagyobb panasza a fáradékonyság (fatigue), amely délutánra fokozódik. Melyik megközelítés a legjobban alátámasztott?",
+        "sv": "Den största besvären för en patient med MS är fatigue som ökar under eftermiddagen. Vilket förhållningssätt har bäst stöd?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "A fizikai aktivitás teljes kerülése az energia megőrzésére",
+            "sv": "Undvika all fysisk aktivitet för att spara energi"
+          },
+          "whyWrong": {
+            "hu": "Az inaktivitás dekondicionáláshoz vezet, és fokozza a fáradékonyságot.",
+            "sv": "Inaktivitet leder till dekonditionering och ökar fatigue."
+          }
+        },
+        {
+          "text": {
+            "hu": "Nagy intenzitású edzés a nap legmelegebb szakában",
+            "sv": "Högintensiv träning under dagens varmaste del"
+          },
+          "whyWrong": {
+            "hu": "A meleg és a túlterhelés rontja a tüneteket; az időzítés és a hűtés fontos.",
+            "sv": "Värme och överbelastning förvärrar symtomen; tidpunkt och nedkylning är viktiga."
+          }
+        },
+        {
+          "text": {
+            "hu": "Rendszeres aerob és erőedzés megfelelő dózisban, energiabeosztással (pacing) és a fontos tevékenységek délelőttre tervezésével",
+            "sv": "Regelbunden konditions- och styrketräning i lämplig dos, energifördelning (pacing) och planering av viktiga aktiviteter till förmiddagen"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Csak gyógyszeres kezelés, a fizioterápia nem befolyásolja a fáradékonyságot",
+            "sv": "Enbart läkemedel, fysioterapi påverkar inte fatigue"
+          },
+          "whyWrong": {
+            "hu": "Szisztematikus áttekintések szerint az edzés és az energiabeosztási programok csökkentik a fáradékonyságot.",
+            "sv": "Enligt systematiska översikter minskar träning och program för energibesparing fatigue."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "Az SM-es fáradékonyság a leggyakoribb és gyakran a legzavaróbb tünet. A rendszeres, adagolt aerob és erőedzés, valamint az energiabeosztás (pihenők tervezése, prioritások, a nap „jó” szakaszának kihasználása) csökkenti. A hűtés és a megfelelő alvás is segít; a depressziót és az alvászavart ki kell zárni mint másodlagos okot.",
+        "sv": "Fatigue vid MS är det vanligaste och ofta mest besvärande symtomet. Regelbunden, doserad konditions- och styrketräning samt energibesparing (planerade pauser, prioriteringar, utnyttja dagens ”bra” tid) minskar den. Nedkylning och god sömn hjälper också; depression och sömnstörning ska uteslutas som sekundära orsaker."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.sclerosis-multiplex"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr20",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "Parkinson-kóros betegnél ajtón áthaladáskor a lábak „a padlóhoz ragadnak” (freezing). Melyik stratégia segít a legjobban?",
+        "sv": "En patient med Parkinsons sjukdom får vid passage genom dörröppningar fötterna att ”fastna i golvet” (freezing). Vilken strategi hjälper bäst?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Gyorsabb, kisebb lépésekre biztatás",
+            "sv": "Uppmana till snabbare och kortare steg"
+          },
+          "whyWrong": {
+            "hu": "A gyors, apró lépések (festinatio) éppen fokozzák a lefagyást és az esésveszélyt.",
+            "sv": "Snabba, korta steg (festination) ökar just frysning och fallrisk."
+          }
+        },
+        {
+          "text": {
+            "hu": "A karok erősítése súlyzókkal",
+            "sv": "Styrketräning av armarna med hantlar"
+          },
+          "whyWrong": {
+            "hu": "Az erőedzés hasznos, de nem oldja fel a lefagyást az adott helyzetben.",
+            "sv": "Styrketräning är användbar men bryter inte frysning i situationen."
+          }
+        },
+        {
+          "text": {
+            "hu": "Kerekesszék használata minden ajtónál",
+            "sv": "Använda rullstol vid varje dörr"
+          },
+          "whyWrong": {
+            "hu": "Ez szükségtelenül korlátozza az önállóságot; a cueing a legtöbb betegnél hatásos.",
+            "sv": "Det begränsar självständigheten i onödan; cueing är effektiv för de flesta."
+          }
+        },
+        {
+          "text": {
+            "hu": "Külső jelzés: keresztcsík a padlón, amelyre rá kell lépni, vagy ritmusos számolás / metronóm, és tudatos nagy lépés",
+            "sv": "Yttre signal: en tvärlinje på golvet att kliva över eller rytmisk räkning / metronom, och ett medvetet stort steg"
+          },
+          "whyWrong": null
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "hu": "Parkinson-kórban a bazális ganglionok (nuclei basales) nem tudják automatikusan indítani és skálázni a mozgást. A külső vizuális, auditív vagy taktilis jelzések (cueing) és a tudatos figyelem a kéreg (cortex) és a kisagy (cerebellum) útvonalait használják, így megkerülik a hibás automatizmust. A cueinget a valós helyzetekben (ajtó, fordulás) kell gyakorolni.",
+        "sv": "Vid Parkinsons sjukdom kan basala ganglierna (nuclei basales) inte automatiskt starta och skala rörelser. Yttre visuella, auditiva eller taktila signaler (cueing) och medveten uppmärksamhet använder banor via hjärnbarken (cortex) och lillhjärnan (cerebellum) och går därmed förbi den bristande automatiken. Cueing ska tränas i verkliga situationer (dörr, vändning)."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.morbus-parkinson"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr21",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "Parkinson-kóros betegnél reggel 9-kor a gyógyszer bevétele előtt végzett TUG 22 s, délben 13 s. Mit vonsz le ebből az edzéstervezéshez?",
+        "sv": "Hos en patient med Parkinsons sjukdom är TUG kl. 9 före läkemedelsintag 22 s och vid lunch 13 s. Vilken slutsats drar du för träningsplaneringen?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "A teszt megbízhatatlan, nem kell használni",
+            "sv": "Testet är otillförlitligt och ska inte användas"
+          },
+          "whyWrong": {
+            "hu": "A különbség a motoros fluktuációt tükrözi, nem a teszt hibáját; a mérés idejét rögzíteni kell.",
+            "sv": "Skillnaden speglar motoriska fluktuationer, inte ett fel i testet; tidpunkten för mätningen ska noteras."
+          }
+        },
+        {
+          "text": {
+            "hu": "Az edzést lehetőleg az „on” fázisba kell tervezni, és az ismételt méréseket azonos gyógyszerállapotban végezni",
+            "sv": "Träningen bör planeras till ”on”-fasen och upprepade mätningar göras i samma läkemedelsläge"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Csak reggel szabad edzeni, mert akkor a legnagyobb a kihívás",
+            "sv": "Träna bara på morgonen eftersom utmaningen då är störst"
+          },
+          "whyWrong": {
+            "hu": "„Off” állapotban nagyobb az esésveszély és kisebb a tanulási hatékonyság; a stratégiák gyakorlása ott is lehet indokolt, de nem ez az alap.",
+            "sv": "I ”off” är fallrisken större och inlärningen sämre; att öva strategier där kan ibland vara motiverat men är inte grunden."
+          }
+        },
+        {
+          "text": {
+            "hu": "A gyógyszer adagját kell emelni",
+            "sv": "Läkemedelsdosen ska höjas"
+          },
+          "whyWrong": {
+            "hu": "A gyógyszerelés az orvos döntése; a fizioterapeuta jelzi a fluktuációt, de nem módosítja az adagot.",
+            "sv": "Läkemedelsbehandling är läkarens beslut; fysioterapeuten rapporterar fluktuationer men ändrar inte dosen."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "A levodopa hatása ingadozik („on–off”), ezért ugyanaz a beteg egy napon belül nagyon eltérő funkciót mutathat. Az edzés a legbiztonságosabb és leghatékonyabb „on” fázisban, és az eredmények összehasonlíthatósága miatt a mérés napszakát és gyógyszerállapotát dokumentálni kell. A 13,5 s feletti TUG esésveszélyre utal.",
+        "sv": "Levodopans effekt fluktuerar (”on–off”), så samma patient kan ha mycket olika funktion under en dag. Träning är säkrast och mest effektiv i ”on”-fas, och för att resultaten ska vara jämförbara ska tidpunkt och läkemedelsläge dokumenteras. TUG över 13,5 s talar för fallrisk."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.morbus-parkinson"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr22",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "Melyik edzéselem célozza leginkább a Parkinson-kórra jellemző hypokinesiát (egyre kisebb amplitúdójú mozgást)?",
+        "sv": "Vilket träningsinslag riktar sig mest mot hypokinesin (allt mindre rörelseamplitud) vid Parkinsons sjukdom?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Nagy amplitúdójú, tudatosan „nagy” mozgások ismételt gyakorlása (pl. LSVT BIG-elv)",
+            "sv": "Upprepad träning av rörelser med stor amplitud, medvetet ”stora” rörelser (t.ex. enligt LSVT BIG)"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Lassú, kis terjedelmű passzív átmozgatás",
+            "sv": "Långsamma passiva rörelser med liten rörelsebana"
+          },
+          "whyWrong": {
+            "hu": "A passzív, kis mozgás nem tanítja meg a beteget a mozgás skálázására.",
+            "sv": "Passiva, små rörelser lär inte patienten att skala sina rörelser."
+          }
+        },
+        {
+          "text": {
+            "hu": "Csak izometriás törzsizom-edzés",
+            "sv": "Enbart isometrisk bålmuskelträning"
+          },
+          "whyWrong": {
+            "hu": "Az izometriás edzés nem foglalkozik a mozgás amplitúdójával és sebességével.",
+            "sv": "Isometrisk träning påverkar inte rörelsens amplitud och hastighet."
+          }
+        },
+        {
+          "text": {
+            "hu": "Pihenés a mozgások között, hogy ne fáradjon",
+            "sv": "Vila mellan rörelserna för att undvika uttröttning"
+          },
+          "whyWrong": {
+            "hu": "A pihenő fontos, de önmagában nem kezeli a hypokinesiát.",
+            "sv": "Vila är viktigt men behandlar inte hypokinesi i sig."
+          }
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "hu": "Parkinson-kórban a beteg belső mozgásérzete „kalibrálatlan”: a kis mozgást normálisnak érzi. A nagy amplitúdójú, intenzív, sok ismétléses gyakorlás (az LSVT BIG elve) újrakalibrálja ezt, és javítja a lépéshosszt és a járássebességet. A gyakorlást valódi feladatokba (felállás, fordulás, öltözés) kell átvinni.",
+        "sv": "Vid Parkinsons sjukdom är den inre rörelseuppfattningen ”felkalibrerad”: små rörelser upplevs som normala. Intensiv träning med stor amplitud och många repetitioner (principen i LSVT BIG) kalibrerar om detta och förbättrar steglängd och gånghastighet. Övningen ska överföras till verkliga uppgifter (uppresning, vändning, påklädning)."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.morbus-parkinson"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr23",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "Azt szeretnéd megtudni, hogy a stroke-on átesett beteg elég gyorsan jár-e ahhoz, hogy a lakásán kívül, a közösségben közlekedjen. Melyik mérőeszközt választod?",
+        "sv": "Du vill veta om en patient efter stroke går tillräckligt snabbt för att förflytta sig utanför hemmet, i samhället. Vilket mått väljer du?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Módosított Ashworth-skála",
+            "sv": "Modifierad Ashworthskala"
+          },
+          "whyWrong": {
+            "hu": "A MAS az izomtónust méri, nem a járássebességet.",
+            "sv": "MAS mäter muskeltonus, inte gånghastighet."
+          }
+        },
+        {
+          "text": {
+            "hu": "10 méteres járásteszt (járássebesség m/s-ban)",
+            "sv": "10 meter gångtest (gånghastighet i m/s)"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Berg-féle egyensúlyskála",
+            "sv": "Bergs balansskala"
+          },
+          "whyWrong": {
+            "hu": "A Berg-skála az egyensúlyt és az esésveszélyt méri, a járássebességet nem.",
+            "sv": "Bergs balansskala mäter balans och fallrisk, inte gånghastighet."
+          }
+        },
+        {
+          "text": {
+            "hu": "Fugl-Meyer felső végtagi rész",
+            "sv": "Fugl-Meyer, övre extremitet"
+          },
+          "whyWrong": {
+            "hu": "Ez a kar motoros felépülését méri.",
+            "sv": "Den mäter armens motoriska återhämtning."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "A 10 méteres járásteszt a középső 10 m-en (gyorsító és lassító szakasszal) méri a kényelmes és a gyors járássebességet. Gyakran használt határértékek: <0,4 m/s lakáson belüli, 0,4–0,8 m/s korlátozott közösségi, >0,8 m/s közösségi járó. A járássebesség egyszerű, megbízható és a funkcióval jól összefüggő mérőszám.",
+        "sv": "10 meter gångtest mäter bekväm och snabb gånghastighet över de mittersta 10 m (med accelerations- och decelerationssträcka). Vanliga gränsvärden: <0,4 m/s gång inomhus, 0,4–0,8 m/s begränsad gång i samhället, >0,8 m/s gång i samhället. Gånghastighet är ett enkelt, reliabelt mått som hänger nära samman med funktion."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.apoplexia-cerebri"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr24",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy betegnél a 10 méteres járásteszt kényelmes sebessége 0,6 m/s. Hogyan értelmezed a gyakori határértékek alapján?",
+        "sv": "En patient har en bekväm gånghastighet på 0,6 m/s i 10 meter gångtest. Hur tolkar du det utifrån vanliga gränsvärden?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Csak lakáson belüli járó",
+            "sv": "Går endast inomhus"
+          },
+          "whyWrong": {
+            "hu": "Ez a <0,4 m/s tartomány.",
+            "sv": "Det motsvarar intervallet <0,4 m/s."
+          }
+        },
+        {
+          "text": {
+            "hu": "Teljes értékű közösségi járó",
+            "sv": "Fullt ut går i samhället"
+          },
+          "whyWrong": {
+            "hu": "Ehhez általában >0,8 m/s kell.",
+            "sv": "Det kräver i regel >0,8 m/s."
+          }
+        },
+        {
+          "text": {
+            "hu": "Korlátozott közösségi járó",
+            "sv": "Begränsad gång i samhället"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "A járás normális egészséges felnőtthöz képest",
+            "sv": "Gången är normal jämfört med en frisk vuxen"
+          },
+          "whyWrong": {
+            "hu": "Egészséges felnőttek kényelmes járássebessége kb. 1,2–1,4 m/s.",
+            "sv": "Friska vuxnas bekväma gånghastighet är ca 1,2–1,4 m/s."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "A 0,4–0,8 m/s közötti sebesség korlátozott közösségi járást jelent: a beteg rövid távokat megtesz a lakáson kívül, de pl. egy forgalmas úttesten a zöld jelzés alatt nehezen kel át. A járássebesség 0,1 m/s körüli javulása klinikailag jelentős lehet, ezért jó célmérték.",
+        "sv": "En hastighet på 0,4–0,8 m/s innebär begränsad gång i samhället: patienten klarar korta sträckor utanför hemmet men har t.ex. svårt att hinna över en trafikerad gata på grön gubbe. En förbättring på omkring 0,1 m/s kan vara kliniskt betydelsefull och är därför ett bra mål."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.apoplexia-cerebri"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr25",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "Melyik mérőeszköz méri legjobban a járási állóképességet (kapacitást), pl. pulmonális vagy szívrehabilitációban, de SM-ben és stroke után is?",
+        "sv": "Vilket mått mäter bäst gånguthållighet (kapacitet), t.ex. inom lung- och hjärtrehabilitering men även vid MS och efter stroke?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "6 perces járásteszt",
+            "sv": "6 minuters gångtest"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Timed Up and Go",
+            "sv": "Timed Up and Go"
+          },
+          "whyWrong": {
+            "hu": "A TUG rövid funkcionális mobilitási teszt (felállás, fordulás, leülés), nem állóképesség.",
+            "sv": "TUG är ett kort test av funktionell mobilitet (uppresning, vändning, sätta sig), inte uthållighet."
+          }
+        },
+        {
+          "text": {
+            "hu": "Módosított Ashworth-skála",
+            "sv": "Modifierad Ashworthskala"
+          },
+          "whyWrong": {
+            "hu": "A MAS az izomtónus mérése.",
+            "sv": "MAS mäter muskeltonus."
+          }
+        },
+        {
+          "text": {
+            "hu": "Romberg-próba",
+            "sv": "Rombergs test"
+          },
+          "whyWrong": {
+            "hu": "A Romberg-próba a propriocepció és az állási egyensúly szűrővizsgálata.",
+            "sv": "Rombergs test screenar proprioception och stående balans."
+          }
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "hu": "A 6 perces járásteszt azt méri, hány métert tesz meg a beteg 6 perc alatt egy egyenes folyosón (pl. 30 m), saját tempóban, pihenők megengedésével. Az eredményt az életkor, nem, magasság és testsúly szerinti várt értékhez lehet viszonyítani. SM-ben a teszt alatti lassulás a motoros fáradékonyságot is mutatja.",
+        "sv": "6 minuters gångtest mäter hur många meter patienten går på 6 minuter i en rak korridor (t.ex. 30 m) i egen takt, med tillåtna pauser. Resultatet kan jämföras med förväntat värde utifrån ålder, kön, längd och vikt. Vid MS visar en inbromsning under testet även motorisk uttröttbarhet."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.sclerosis-multiplex"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr26",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy 78 éves stroke-on átesett nő Berg-skálán 41 pontot ér el, TUG-ideje 17 s. Mit jelent ez?",
+        "sv": "En 78-årig kvinna efter stroke får 41 poäng på Bergs balansskala och TUG-tiden är 17 s. Vad innebär det?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Alacsony esésveszély, nincs teendő",
+            "sv": "Låg fallrisk, inga åtgärder behövs"
+          },
+          "whyWrong": {
+            "hu": "Mindkét érték a gyakori határértékek rossz oldalán van.",
+            "sv": "Båda värdena ligger på fel sida om vanliga gränsvärden."
+          }
+        },
+        {
+          "text": {
+            "hu": "A Berg-skála normális, csak a TUG kóros",
+            "sv": "Bergs balansskala är normal, bara TUG är avvikande"
+          },
+          "whyWrong": {
+            "hu": "A ≤45 pont körüli Berg-érték már fokozott esésveszélyt jelez (maximum 56).",
+            "sv": "Ett Bergvärde omkring ≤45 poäng visar redan ökad fallrisk (maximum 56)."
+          }
+        },
+        {
+          "text": {
+            "hu": "A TUG normális, mert 20 s alatt van",
+            "sv": "TUG är normal eftersom den är under 20 s"
+          },
+          "whyWrong": {
+            "hu": "Idősekben a >13,5 s-os TUG esésveszélyre utal; a 20 s inkább a mobilitási függőség határa.",
+            "sv": "Hos äldre talar TUG >13,5 s för fallrisk; 20 s är snarare en gräns för beroende i mobilitet."
+          }
+        },
+        {
+          "text": {
+            "hu": "Fokozott esésveszély; egyensúly- és erőedzés, valamint esésmegelőző intézkedések indokoltak",
+            "sv": "Ökad fallrisk; balans- och styrketräning samt fallpreventiva åtgärder är motiverade"
+          },
+          "whyWrong": null
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "hu": "A Berg-skála 14 feladatból áll, 0–56 pont; ≤45 pont körül fokozott az esésveszély. Idősekben a 13,5 s feletti TUG szintén esésveszélyre utal. A határértékek forrásonként és betegcsoportonként eltérnek, ezért az eredményt az anamnézissel (korábbi esések) együtt értelmezzük, és egyéni esésmegelőző tervet készítünk.",
+        "sv": "Bergs balansskala består av 14 uppgifter, 0–56 poäng; omkring ≤45 poäng är fallrisken ökad. Hos äldre talar även TUG över 13,5 s för fallrisk. Gränsvärden varierar mellan källor och patientgrupper, så resultatet tolkas tillsammans med anamnesen (tidigare fall) och en individuell fallpreventiv plan görs."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.apoplexia-cerebri"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr27",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "ISNCSCI-vizsgálatnál a betegnek az S4–S5 szegmentumban sincs semmilyen érzése, és nincs akaratlagos anális záróizom-összehúzódása. Melyik AIS-fokozat ez?",
+        "sv": "Vid ISNCSCI-undersökning har patienten ingen känsel alls i segment S4–S5 och ingen viljemässig anal sfinkterkontraktion. Vilken AIS-grad är det?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "AIS B",
+            "sv": "AIS B"
+          },
+          "whyWrong": {
+            "hu": "AIS B-ben a szint alatt, az S4–S5-ben is megmarad valamilyen érzés.",
+            "sv": "Vid AIS B finns viss känsel bevarad under nivån, även i S4–S5."
+          }
+        },
+        {
+          "text": {
+            "hu": "AIS C",
+            "sv": "AIS C"
+          },
+          "whyWrong": {
+            "hu": "AIS C-ben a szint alatt motoros funkció is megmarad.",
+            "sv": "Vid AIS C finns även motorisk funktion bevarad under nivån."
+          }
+        },
+        {
+          "text": {
+            "hu": "AIS A",
+            "sv": "AIS A"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "AIS E",
+            "sv": "AIS E"
+          },
+          "whyWrong": {
+            "hu": "AIS E-ben az érzés és a mozgás normális.",
+            "sv": "Vid AIS E är känsel och motorik normala."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "Az AIS A komplett sérülést jelent: a legalsó keresztcsonti szegmentumokban (S4–S5) sincs érzés vagy mozgás („sacral sparing” hiánya). Ha akár csak a mély anális nyomásérzés megmarad, a sérülés inkomplett (legalább AIS B). A megkímélt keresztcsonti funkció jobb prognózist jelez.",
+        "sv": "AIS A innebär komplett skada: ingen känsel eller motorik ens i de nedersta sakrala segmenten (S4–S5) (inget ”sacral sparing”). Om ens djup anal tryckkänsel finns kvar är skadan inkomplett (minst AIS B). Bevarad sakral funktion talar för bättre prognos."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.laesio-medullae-spinalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr28",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "Motoros inkomplett gerincvelő-sérülésnél a neurológiai szint alatti kulcsizmok több mint felének ereje legalább 3-as (MRC). Melyik AIS-fokozat ez?",
+        "sv": "Vid motoriskt inkomplett ryggmärgsskada har mer än hälften av nyckelmusklerna under den neurologiska nivån styrka minst 3 (MRC). Vilken AIS-grad är det?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "AIS B",
+            "sv": "AIS B"
+          },
+          "whyWrong": {
+            "hu": "AIS B-ben a szint alatt nincs motoros funkció, csak érzés.",
+            "sv": "Vid AIS B finns ingen motorik under nivån, endast känsel."
+          }
+        },
+        {
+          "text": {
+            "hu": "AIS C",
+            "sv": "AIS C"
+          },
+          "whyWrong": {
+            "hu": "AIS C-ben a kulcsizmok több mint fele 3-as erő alatti.",
+            "sv": "Vid AIS C har mer än hälften av nyckelmusklerna styrka under 3."
+          }
+        },
+        {
+          "text": {
+            "hu": "AIS E",
+            "sv": "AIS E"
+          },
+          "whyWrong": {
+            "hu": "AIS E-ben a funkció normális; itt még vannak gyenge izmok.",
+            "sv": "Vid AIS E är funktionen normal; här finns fortfarande svaga muskler."
+          }
+        },
+        {
+          "text": {
+            "hu": "AIS D",
+            "sv": "AIS D"
+          },
+          "whyWrong": null
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "hu": "Az AIS C és D közötti különbség a szint alatti kulcsizmok erején múlik: ha legalább a felük ≥3 (gravitáció ellen mozgat), az AIS D. Az AIS D-s betegek nagy része járóképes lesz, ezért náluk az intenzív járásedzés központi cél. A 10 méteres járásteszt és a WISCI jól követi a fejlődést.",
+        "sv": "Skillnaden mellan AIS C och D avgörs av styrkan i nyckelmusklerna under nivån: om minst hälften har ≥3 (rör sig mot tyngdkraften) är det AIS D. En stor del av personerna med AIS D blir gående, så intensiv gångträning är ett centralt mål. 10 meter gångtest och WISCI följer utvecklingen väl."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.laesio-medullae-spinalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr29",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy komplett C6-os tetraplegiás beteg aktívan tudja feszíteni a csuklóját, de az ujjait nem tudja hajlítani. Melyik funkcionális cél reális, és mire figyelsz az ujjhajlítók nyújtásakor?",
+        "sv": "En person med komplett tetraplegi på nivå C6 kan aktivt extendera handleden men inte böja fingrarna. Vilket funktionellt mål är realistiskt och vad tänker du på vid töjning av fingerflexorerna?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Önálló járás ortézissel; az ujjhajlítókat maximálisan nyújtani kell",
+            "sv": "Självständig gång med ortoser; fingerflexorerna ska töjas maximalt"
+          },
+          "whyWrong": {
+            "hu": "C6-os komplett sérülésnél a járás nem reális, és a túlnyújtás tönkreteszi a tenodesis-fogást.",
+            "sv": "Vid komplett C6-skada är gång inte realistiskt, och övertöjning förstör tenodesgreppet."
+          }
+        },
+        {
+          "text": {
+            "hu": "Csak elektromos kerekesszék állvezérléssel; kézfunkció nem várható",
+            "sv": "Endast elrullstol med hakstyrning; ingen handfunktion kan förväntas"
+          },
+          "whyWrong": {
+            "hu": "Az állvezérlés C4-es szintre jellemző; C6-on a csuklóextensio már funkcionális fogást tesz lehetővé.",
+            "sv": "Hakstyrning är typiskt för nivå C4; vid C6 möjliggör handledsextension redan ett funktionellt grepp."
+          }
+        },
+        {
+          "text": {
+            "hu": "Tenodesis-fogás, kézi kerekesszék, csúszódeszkás átülés; az ujjhajlítókat nem nyújtjuk túl feszített csuklónál",
+            "sv": "Tenodesgrepp, manuell rullstol, förflyttning med glidbräda; fingerflexorerna töjs inte maximalt med extenderad handled"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Teljes, finom ujjmozgások; nincs különleges szempont",
+            "sv": "Fullständiga, fina fingerrörelser; inget särskilt att tänka på"
+          },
+          "whyWrong": {
+            "hu": "A finom ujjmozgásokhoz C8–T1 működés kell.",
+            "sv": "Fina fingerrörelser kräver C8–T1-funktion."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "C6-os szinten a csuklófeszítők (pl. m. extensor carpi radialis longus) működnek. Csuklóextensióban a rövidebb ujjhajlítók passzívan zárják az ujjakat (tenodesis-fogás), ezért az ujjhajlítókat nem nyújtjuk ki teljesen egyszerre feszített csuklóval. A legtöbb beteg kézi kerekesszéket hajt, és csúszódeszkával át tud ülni.",
+        "sv": "På nivå C6 fungerar handledsextensorerna (t.ex. m. extensor carpi radialis longus). Vid handledsextension sluter de något korta fingerflexorerna fingrarna passivt (tenodesgrepp), därför töjs fingerflexorerna inte fullt samtidigt med extenderad handled. De flesta kör manuell rullstol och kan förflytta sig med glidbräda."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.laesio-medullae-spinalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr30",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "T4-es komplett gerincvelő-sérült beteg edzés közben hirtelen lüktető fejfájásra panaszkodik, az arca kipirult és verejtékes, a vérnyomása 195/110 Hgmm, a pulzusa 52/perc. Mi az első teendő?",
+        "sv": "En person med komplett ryggmärgsskada på nivå T4 klagar under träning plötsligt på bultande huvudvärk, ansiktet är rött och svettigt, blodtrycket är 195/110 mmHg och pulsen 52/min. Vad gör du först?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Hanyatt fektetés, a lábak felpolcolása",
+            "sv": "Lägger personen i ryggläge med benen högt"
+          },
+          "whyWrong": {
+            "hu": "Ez tovább emeli a vérnyomást; autonóm dysreflexiában ültetni kell.",
+            "sv": "Det höjer blodtrycket ytterligare; vid autonom dysreflexi ska personen sitta upp."
+          }
+        },
+        {
+          "text": {
+            "hu": "Felültetés, a szoros ruha lazítása, a hólyag és a katéter ellenőrzése, orvos riasztása",
+            "sv": "Sätter upp personen, lossar åtsittande kläder, kontrollerar blåsa och kateter och larmar läkare"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Az edzés folytatása, mert a magas vérnyomás edzéskor normális",
+            "sv": "Fortsätter träningen eftersom högt blodtryck är normalt vid träning"
+          },
+          "whyWrong": {
+            "hu": "A bradycardiával járó hirtelen magas vérnyomás és fejfájás T6 fölötti sérülésnél életveszélyes autonóm dysreflexia.",
+            "sv": "Plötsligt högt blodtryck med bradykardi och huvudvärk vid skada ovanför T6 är livshotande autonom dysreflexi."
+          }
+        },
+        {
+          "text": {
+            "hu": "Hideg borogatás a homlokra és pihenés fekve",
+            "sv": "Kall kompress på pannan och vila i liggande"
+          },
+          "whyWrong": {
+            "hu": "Ez nem szünteti meg a kiváltó okot, és a fekvés rontja a helyzetet.",
+            "sv": "Det åtgärdar inte orsaken, och liggande förvärrar situationen."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "T6 vagy afölötti sérülésnél a szint alatti ingerre (leggyakrabban telt hólyag, megtört katéter, székrekedés, szoros ruha, nyomás) túlzott sympathicus válasz alakul ki, a szint feletti kompenzáló paraszimpatikus válasz bradycardiát és kipirulást okoz. Az ültetés csökkenti a vérnyomást, és a kiváltó okot gyorsan meg kell szüntetni; kezeletlenül agyvérzés is lehet a következmény.",
+        "sv": "Vid skada på T6 eller högre ger ett stimulus nedanför nivån (oftast full blåsa, knickad kateter, förstoppning, åtsittande kläder, tryck) en överdriven sympatisk reaktion, och den kompenserande parasympatiska reaktionen ovanför nivån ger bradykardi och rodnad. Att sitta upp sänker blodtrycket, och orsaken ska snabbt åtgärdas; obehandlat kan det leda till hjärnblödning."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.laesio-medullae-spinalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr31",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "Melyik a legmagasabb neurológiai szint, amelyen egy komplett tetraplegiás beteg általában már önállóan át tud ülni kerekesszékből ágyba, mert a könyökfeszítője (m. triceps brachii) működik?",
+        "sv": "Vilken är den högsta neurologiska nivå där en person med komplett tetraplegi i regel kan förflytta sig självständigt mellan rullstol och säng, eftersom armbågsextensorn (m. triceps brachii) fungerar?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "C4",
+            "sv": "C4"
+          },
+          "whyWrong": {
+            "hu": "C4-en csak a rekeszizom (diaphragma) és a nyakizmok működnek, a felső végtag gyakorlatilag nem.",
+            "sv": "Vid C4 fungerar bara diafragma (diaphragma) och halsmusklerna, armarna i princip inte."
+          }
+        },
+        {
+          "text": {
+            "hu": "C5",
+            "sv": "C5"
+          },
+          "whyWrong": {
+            "hu": "C5-ön a könyökhajlítás működik, de könyökfeszítés nélkül az átülés általában segítséget igényel.",
+            "sv": "Vid C5 fungerar armbågsflexion, men utan armbågsextension kräver förflyttning i regel hjälp."
+          }
+        },
+        {
+          "text": {
+            "hu": "C7",
+            "sv": "C7"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "T6",
+            "sv": "T6"
+          },
+          "whyWrong": {
+            "hu": "T6-on a felső végtag teljesen ép, de nem ez a legmagasabb szint, ahol az önálló átülés lehetséges.",
+            "sv": "Vid T6 är armarna helt intakta, men det är inte den högsta nivån där självständig förflyttning är möjlig."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "A C7 kulcsizma a könyökfeszítő (m. triceps brachii), amely lehetővé teszi a test felemelését a karokkal (depresszós átülés, nyomástehermentesítés). Ezért C7-es szinten a legtöbb beteg önállóan átül és kézi kerekesszéket hajt. C6-on csúszódeszkával is sikerülhet, de gyakran segítséggel.",
+        "sv": "Nyckelmuskel för C7 är armbågsextensorn (m. triceps brachii), som gör det möjligt att lyfta kroppen med armarna (depressionsförflyttning, tryckavlastning). Därför kan de flesta med nivå C7 förflytta sig självständigt och köra manuell rullstol. Vid C6 kan det gå med glidbräda, men ofta med hjälp."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.laesio-medullae-spinalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr32",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy 8 éves CP-s gyermek beltérben és kültéren is segédeszköz nélkül jár, de egyenetlen talajon, lejtőn és tömegben bizonytalan, lépcsőn korlátba kapaszkodik, futni és ugrani alig tud. Melyik GMFCS-szint ez?",
+        "sv": "Ett 8-årigt barn med CP går utan hjälpmedel både inomhus och utomhus, men är ostadigt på ojämnt underlag, i backar och i folkmassor, håller i ledstång i trappor och kan knappt springa eller hoppa. Vilken GMFCS-nivå är det?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "GMFCS I",
+            "sv": "GMFCS I"
+          },
+          "whyWrong": {
+            "hu": "GMFCS I-ben a gyermek korlátozás nélkül jár, fut és ugrik, csak sebesség, egyensúly és koordináció tekintetében gyengébb.",
+            "sv": "Vid GMFCS I går barnet utan begränsningar och kan springa och hoppa, men hastighet, balans och koordination är nedsatta."
+          }
+        },
+        {
+          "text": {
+            "hu": "GMFCS II",
+            "sv": "GMFCS II"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "GMFCS III",
+            "sv": "GMFCS III"
+          },
+          "whyWrong": {
+            "hu": "GMFCS III-ban a járáshoz kézi járássegédeszköz (pl. rollátor) kell.",
+            "sv": "Vid GMFCS III krävs ett handhållet gånghjälpmedel (t.ex. rollator) för att gå."
+          }
+        },
+        {
+          "text": {
+            "hu": "GMFCS IV",
+            "sv": "GMFCS IV"
+          },
+          "whyWrong": {
+            "hu": "GMFCS IV-ben az önálló helyváltoztatás korlátozott, gyakran elektromos kerekesszéket használ.",
+            "sv": "Vid GMFCS IV är självständig förflyttning begränsad och barnet använder ofta elrullstol."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "A GMFCS a gyermek szokásos nagymozgás-teljesítményét írja le öt szinten, életkori sávok szerint. A II. szint: segédeszköz nélkül jár, de korlátokkal (hosszabb táv, egyenetlen talaj, lépcső kapaszkodással), a futás és ugrás minimális. A szint előre jelzi a várható fejlődést, és segít reális célokat kitűzni.",
+        "sv": "GMFCS beskriver barnets vanliga grovmotoriska förmåga i fem nivåer, per åldersintervall. Nivå II: går utan hjälpmedel men med begränsningar (längre sträckor, ojämnt underlag, trappor med stöd), och springer och hoppar minimalt. Nivån förutsäger den förväntade utvecklingen och hjälper att sätta realistiska mål."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.paralysis-cerebralis-infantilis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr33",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy CP-s gyermek járáshoz hátsó rollátort használ, hosszabb távon kerekesszékben tolják, és ülésben a kezével meg kell támaszkodnia. Melyik GMFCS-szint ez, és mi a fizioterápia egyik fő feladata?",
+        "sv": "Ett barn med CP använder en bakåtvänd rollator för att gå, körs i rullstol längre sträckor och behöver stödja med händerna när det sitter. Vilken GMFCS-nivå är det och vad är en av fysioterapins huvuduppgifter?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "GMFCS I – sportspecifikus edzés",
+            "sv": "GMFCS I – idrottsspecifik träning"
+          },
+          "whyWrong": {
+            "hu": "GMFCS I-ben a gyermek segédeszköz nélkül, korlátozás nélkül jár.",
+            "sv": "Vid GMFCS I går barnet utan hjälpmedel och utan begränsningar."
+          }
+        },
+        {
+          "text": {
+            "hu": "GMFCS V – kizárólag pozicionálás",
+            "sv": "GMFCS V – enbart positionering"
+          },
+          "whyWrong": {
+            "hu": "GMFCS V-ben a gyermek nem tud önállóan járni vagy fejét-törzsét kontrollálni; ez a gyermek rollátorral jár.",
+            "sv": "Vid GMFCS V kan barnet inte gå eller kontrollera huvud och bål självständigt; detta barn går med rollator."
+          }
+        },
+        {
+          "text": {
+            "hu": "GMFCS II – a rollátor elhagyása",
+            "sv": "GMFCS II – avveckla rollatorn"
+          },
+          "whyWrong": {
+            "hu": "GMFCS II-ben nincs szükség kézi járássegédeszközre.",
+            "sv": "Vid GMFCS II behövs inget handhållet gånghjälpmedel."
+          }
+        },
+        {
+          "text": {
+            "hu": "GMFCS III – járásedzés rollátorral, álló helyzet, csípő-felülvizsgálat és kontraktúra-megelőzés",
+            "sv": "GMFCS III – gångträning med rollator, stående, höftövervakning och kontrakturprevention"
+          },
+          "whyWrong": null
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "hu": "A GMFCS III-as gyermek kézi járássegédeszközzel jár, hosszabb távon kerekesszéket használ. Nála a csípő subluxatio kockázata jelentős, ezért rendszeres csípőröntgen (migrációs százalék) és mozgásterjedelem-mérés kell, ahogy a svéd CPUP-program előírja. Az állás és a járás edzése a csontok és a részvétel szempontjából is fontos.",
+        "sv": "Ett barn på GMFCS III går med handhållet gånghjälpmedel och använder rullstol längre sträckor. Risken för höftsubluxation är betydande, så regelbunden höftröntgen (migrationsprocent) och mätning av ledrörlighet behövs, som i det svenska CPUP-programmet. Stå- och gångträning är viktigt både för skelettet och för delaktigheten."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.paralysis-cerebralis-infantilis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr34",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy CP-s gyermeknél ingadozó izomtónus és akaratlan, csavaró mozgások figyelhetők meg, amelyek szándékos mozgáskor és izgalomra fokozódnak. Melyik CP-típus ez, és hol van a sérülés?",
+        "sv": "Ett barn med CP har växlande muskeltonus och ofrivilliga, vridande rörelser som ökar vid viljemässig rörelse och vid upprymdhet. Vilken CP-typ är det och var sitter skadan?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Spasztikus CP – motoros kéreg és fehérállomány (substantia alba)",
+            "sv": "Spastisk CP – motoriska barken och vita substansen (substantia alba)"
+          },
+          "whyWrong": {
+            "hu": "A spasztikus típusban sebességfüggő tónusfokozódás van, nem ingadozó tónus és akaratlan mozgás.",
+            "sv": "Vid spastisk typ finns hastighetsberoende tonusökning, inte växlande tonus och ofrivilliga rörelser."
+          }
+        },
+        {
+          "text": {
+            "hu": "Diszkinetikus CP – bazális ganglionok (nuclei basales) és thalamus",
+            "sv": "Dyskinetisk CP – basala ganglierna (nuclei basales) och thalamus"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Ataxiás CP – kisagy (cerebellum)",
+            "sv": "Ataktisk CP – lillhjärnan (cerebellum)"
+          },
+          "whyWrong": {
+            "hu": "Az ataxiás típusban koordinációs zavar, tremor és egyensúlyzavar dominál, nem a csavaró mozgás.",
+            "sv": "Vid ataktisk typ dominerar koordinationsstörning, tremor och balansstörning, inte vridande rörelser."
+          }
+        },
+        {
+          "text": {
+            "hu": "Perifériás neuropathia",
+            "sv": "Perifer neuropati"
+          },
+          "whyWrong": {
+            "hu": "A CP definíció szerint a fejlődő agy sérülése, nem perifériás idegbetegség.",
+            "sv": "CP är per definition en skada i den omogna hjärnan, inte en perifer nervsjukdom."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "A diszkinetikus CP (dystonia és choreoathetosis) a bazális ganglionok és a thalamus sérüléséből ered, gyakran érett újszülött súlyos szülés körüli hypoxiája után. A tónus ingadozik, és a mozgás szándékos indításkor fokozódik. A kezelésben a stabil testtartás, a pozicionálás, a kommunikációs és ülőeszközök, valamint a funkcionális, nyugodt gyakorlás a fontos.",
+        "sv": "Dyskinetisk CP (dystoni och koreoatetos) beror på skada i basala ganglierna och thalamus, ofta efter svår hypoxi vid fullgången födsel. Tonus växlar och rörelserna ökar vid viljemässig start. I behandlingen är stabil hållning, positionering, kommunikations- och sitthjälpmedel och funktionell, lugn övning viktiga."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.paralysis-cerebralis-infantilis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr35",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "Mit jelent a „ritmikus intenció” a konduktív pedagógiában (Pető-módszer)?",
+        "sv": "Vad innebär ”rytmisk intention” i konduktiv pedagogik (Petömetoden)?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "A résztvevő kimondja, mit fog csinálni, majd számolásra vagy dalra, ritmusban végzi a mozgást",
+            "sv": "Deltagaren säger vad hen ska göra och utför sedan rörelsen i rytm till räkning eller sång"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "A terapeuta passzívan, ritmusosan átmozgatja a végtagokat",
+            "sv": "Terapeuten rör passivt och rytmiskt extremiteterna"
+          },
+          "whyWrong": {
+            "hu": "A módszer lényege az aktív részvétel; a passzív átmozgatás nem része a ritmikus intenciónak.",
+            "sv": "Metodens kärna är aktivt deltagande; passiva rörelser ingår inte i rytmisk intention."
+          }
+        },
+        {
+          "text": {
+            "hu": "Elektromos stimuláció zenei ütemre",
+            "sv": "Elektrisk stimulering i takt med musik"
+          },
+          "whyWrong": {
+            "hu": "A konduktív pedagógia nem használ elektrostimulációt; a ritmust a beszéd és az ének adja.",
+            "sv": "Konduktiv pedagogik använder inte elstimulering; rytmen ges av tal och sång."
+          }
+        },
+        {
+          "text": {
+            "hu": "A reflexek kiváltása ritmikus ütögetéssel",
+            "sv": "Att utlösa reflexer med rytmisk knackning"
+          },
+          "whyWrong": {
+            "hu": "Ez reflexfacilitáció, nem tanulási stratégia; a ritmikus intenció a tudatos szándékot használja.",
+            "sv": "Det är reflexfacilitering, inte en inlärningsstrategi; rytmisk intention bygger på medveten avsikt."
+          }
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "hu": "A ritmikus intencióban a szándék kimondása (pl. „felállok”) és a ritmusos számolás vagy ének segíti a mozgás megtervezését, indítását és időzítését. A beszéd így a mozgás „belső vezérlőjévé” válik. Ez rokon a Parkinson-kórban használt auditív és verbális cueinggal.",
+        "sv": "Vid rytmisk intention hjälper det uttalade syftet (t.ex. ”jag reser mig”) och den rytmiska räkningen eller sången till att planera, starta och tajma rörelsen. Talet blir på så sätt rörelsens ”inre styrning”. Det liknar den auditiva och verbala cueing som används vid Parkinsons sjukdom."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "ph.educatio-conductiva"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr36",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "Melyik állítás írja le legjobban a konduktor szerepét és a konduktív pedagógia evidenciáját?",
+        "sv": "Vilket påstående beskriver bäst konduktorns roll och evidensen för konduktiv pedagogik?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "A konduktor csak orvosi felügyeletet lát el; az evidencia erős, nagy randomizált vizsgálatokból",
+            "sv": "Konduktorn står bara för medicinsk övervakning; evidensen är stark från stora randomiserade studier"
+          },
+          "whyWrong": {
+            "hu": "A konduktor pedagógus-terapeuta, nem orvos, és nagy, jó minőségű RCT-k hiányoznak.",
+            "sv": "Konduktorn är pedagog-terapeut, inte läkare, och stora RCT av god kvalitet saknas."
+          }
+        },
+        {
+          "text": {
+            "hu": "Több különálló terapeuta dolgozik egymástól függetlenül; az evidencia egyértelműen negatív",
+            "sv": "Flera separata terapeuter arbetar oberoende av varandra; evidensen är entydigt negativ"
+          },
+          "whyWrong": {
+            "hu": "A módszer lényege éppen az, hogy egy konduktor integrálja a napot; az evidencia nem negatív, hanem korlátozott és vegyes.",
+            "sv": "Metodens kärna är just att en konduktor integrerar dagen; evidensen är inte negativ utan begränsad och blandad."
+          }
+        },
+        {
+          "text": {
+            "hu": "Egy konduktor egyesíti a pedagógus és a terapeuta szerepét, és csoportban, a napirendbe építve tanít; az evidencia korlátozott és vegyes minőségű",
+            "sv": "En konduktor förenar pedagogens och terapeutens roll och undervisar i grupp integrerat i dagens rutiner; evidensen är begränsad och av blandad kvalitet"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "A konduktor egyéni masszázst végez; a módszer csak felnőtteknek való",
+            "sv": "Konduktorn ger individuell massage; metoden är bara för vuxna"
+          },
+          "whyWrong": {
+            "hu": "A módszer aktív, csoportos tanulás, és elsősorban gyermekeknek (CP) fejlesztették ki.",
+            "sv": "Metoden är aktiv inlärning i grupp och utvecklades främst för barn (CP)."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "Pető András koncepciójában egyetlen, speciálisan képzett konduktor vezeti a csoportot és az egész napot, a mozgástanulást a valós tevékenységekbe (öltözés, evés, játék) építve, az ortofunkció céljával. Az elvek egybevágnak a motoros tanulás elméletével, de a szisztematikus áttekintések kevés, kis és vegyes minőségű vizsgálatot találtak, és nem igazoltak egyértelmű előnyt más intenzív programokkal szemben.",
+        "sv": "I András Petös koncept leder en enda särskilt utbildad konduktor gruppen och hela dagen och bygger in motorisk inlärning i verkliga aktiviteter (påklädning, måltider, lek), med ortofunktion som mål. Principerna stämmer med teorin om motorisk inlärning, men systematiska översikter har funnit få, små studier av blandad kvalitet och ingen tydlig fördel jämfört med andra intensiva program."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "ph.educatio-conductiva"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr37",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy kerékpáros baleset után a beteg Glasgow-kóma-skála (GCS) értéke 10. Hogyan osztályozzuk a sérülést?",
+        "sv": "Efter en cykelolycka har patienten 10 poäng på Glasgow Coma Scale (GCS). Hur klassificeras skadan?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Enyhe (agyrázkódás)",
+            "sv": "Lätt (hjärnskakning)"
+          },
+          "whyWrong": {
+            "hu": "Az enyhe sérülés GCS 13–15.",
+            "sv": "Lätt skada motsvarar GCS 13–15."
+          }
+        },
+        {
+          "text": {
+            "hu": "Középsúlyos",
+            "sv": "Medelsvår"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Súlyos",
+            "sv": "Svår"
+          },
+          "whyWrong": {
+            "hu": "A súlyos sérülés GCS 3–8.",
+            "sv": "Svår skada motsvarar GCS 3–8."
+          }
+        },
+        {
+          "text": {
+            "hu": "Nem osztályozható, mert a GCS csak stroke-ban használatos",
+            "sv": "Kan inte klassificeras eftersom GCS bara används vid stroke"
+          },
+          "whyWrong": {
+            "hu": "A GCS-t éppen traumás agysérülés súlyosságának meghatározására fejlesztették ki.",
+            "sv": "GCS utvecklades just för att gradera svårighetsgraden vid traumatisk hjärnskada."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "A GCS a szemnyitást (1–4), a verbális (1–5) és a motoros választ (1–6) pontozza, összesen 3–15 pont. 13–15 enyhe, 9–12 középsúlyos, 3–8 súlyos sérülés. A prognózishoz a poszttraumás amnézia hossza is fontos; a rehabilitációban a kognitív és viselkedési zavarok miatt strukturált, kiszámítható környezet kell.",
+        "sv": "GCS poängsätter ögonöppning (1–4), verbalt svar (1–5) och motoriskt svar (1–6), totalt 3–15 poäng. 13–15 är lätt, 9–12 medelsvår och 3–8 svår skada. För prognosen är även längden på posttraumatisk amnesi viktig; i rehabiliteringen behövs en strukturerad och förutsägbar miljö på grund av kognitiva och beteendemässiga störningar."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.trauma-cranii-cerebri"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr38",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy 17 éves focista agyrázkódás után 2 nappal tünetmentes nyugalomban, de futáskor fejfájása lesz. Mi a helyes megközelítés?",
+        "sv": "En 17-årig fotbollsspelare är 2 dagar efter hjärnskakning symtomfri i vila men får huvudvärk vid löpning. Vilket förhållningssätt är rätt?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Azonnali visszatérés a mérkőzéshez",
+            "sv": "Omedelbar återgång till match"
+          },
+          "whyWrong": {
+            "hu": "A tünetet kiváltó terhelés jelzi, hogy az agy még nem állt helyre; a korai kontaktsport újabb, súlyosabb sérülés kockázatával jár.",
+            "sv": "Att belastning utlöser symtom visar att hjärnan inte har återhämtat sig; tidig kontaktidrott innebär risk för ny, svårare skada."
+          }
+        },
+        {
+          "text": {
+            "hu": "Teljes sötét szobás pihenés hetekig",
+            "sv": "Fullständig vila i mörkt rum i flera veckor"
+          },
+          "whyWrong": {
+            "hu": "A hosszú, szigorú pihenés nem előnyös, sőt elhúzhatja a tüneteket.",
+            "sv": "Lång, strikt vila är inte fördelaktig och kan till och med förlänga symtomen."
+          }
+        },
+        {
+          "text": {
+            "hu": "Fokozatos, tünetvezérelt visszatérés: könnyű aerob aktivitás a tünetküszöb alatt, majd lépcsőzetes terhelésemelés, kontaktsport csak tünetmentesen és orvosi engedéllyel",
+            "sv": "Gradvis, symtomstyrd återgång: lätt aerob aktivitet under symtomtröskeln, sedan stegvis ökad belastning, kontaktidrott först när symtomfri och efter läkarens klartecken"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Csak erőedzés súlyzókkal, futás nélkül, a következő meccsig",
+            "sv": "Enbart styrketräning med vikter utan löpning fram till nästa match"
+          },
+          "whyWrong": {
+            "hu": "Ez nem követi a lépcsőzetes visszatérési elvet, és a nehéz erőedzés is kiválthat tüneteket.",
+            "sv": "Det följer inte principen om stegvis återgång, och tung styrketräning kan också utlösa symtom."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "Agyrázkódás után rövid (24–48 órás) relatív pihenés, majd fokozatos, tünetvezérelt aktivitás ajánlott. A tünetküszöb alatti könnyű aerob edzés gyorsíthatja a felépülést. A sporthoz lépcsőzetesen térünk vissza; ha egy lépcsőn tünetek jelentkeznek, visszalépünk az előzőre, és a kontaktsporthoz orvosi engedély kell.",
+        "sv": "Efter hjärnskakning rekommenderas kort (24–48 timmar) relativ vila och sedan gradvis, symtomstyrd aktivitet. Lätt aerob träning under symtomtröskeln kan påskynda återhämtningen. Återgången till idrott sker stegvis; om symtom uppträder i ett steg går man tillbaka till föregående, och kontaktidrott kräver läkarens klartecken."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.trauma-cranii-cerebri"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr39",
+      "topic": "neurorehab",
+      "type": "tf",
+      "prompt": {
+        "hu": "SM-ben, ha edzés közben a melegtől átmenetileg erősödik a lábgyengeség, az mindig új relapszust jelent, és az edzést végleg abba kell hagyni.",
+        "sv": "Om bensvagheten vid MS tillfälligt ökar av värme under träning betyder det alltid ett nytt skov, och träningen ska avbrytas för gott."
+      },
+      "answer": false,
+      "explanation": {
+        "hu": "Hamis. Ez az Uhthoff-jelenség: a hő a demyelinizált rostokban átmeneti vezetési blokkot okoz, és lehűlés után órákon belül elmúlik. Relapszusról akkor beszélünk, ha új tünet legalább 24 óráig tart láz nélkül. A beteg hűtéssel és pihenőkkel folytathatja az edzést.",
+        "sv": "Falskt. Det är Uhthoffs fenomen: värme ger tillfälligt ledningsblock i demyeliniserade fibrer och går över inom timmar efter nedkylning. Ett skov är ett nytt symtom som varar minst 24 timmar utan feber. Personen kan fortsätta träna med nedkylning och pauser."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.sclerosis-multiplex"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr40",
+      "topic": "neurorehab",
+      "type": "tf",
+      "prompt": {
+        "hu": "A hátsó ívjárat (canalis semicircularis posterior) BPPV-jében a Dix–Hallpike-próba által kiváltott nystagmus néhány másodperces latencia után indul, 1 percen belül lecseng, és ismétléskor gyengül.",
+        "sv": "Vid BPPV i bakre båggången (canalis semicircularis posterior) börjar nystagmus som utlöses av Dix–Hallpikes test efter några sekunders latens, klingar av inom 1 minut och avtar vid upprepning."
+      },
+      "answer": true,
+      "explanation": {
+        "hu": "Igaz. A latencia, a rövid időtartam és a kifáradás az otoconiák mozgásából és az endolympha áramlásából adódik, és a perifériás eredetet támasztja alá. Ha ezek hiányoznak, vagy a nystagmus iránya atípusos, centrális okra kell gondolni.",
+        "sv": "Sant. Latens, kort duration och uttröttning beror på otokoniernas rörelse och endolymfflödet och stöder perifer orsak. Om de saknas eller nystagmusriktningen är atypisk ska central orsak misstänkas."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.vertigo-paroxysmalis-positionalis-benigna"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr41",
+      "topic": "neurorehab",
+      "type": "tf",
+      "prompt": {
+        "hu": "ALS-ben a korai kifejezett érzéskiesés a betegség jellegzetes tünete.",
+        "sv": "Tidig uttalad känselnedsättning är ett typiskt symtom vid ALS."
+      },
+      "answer": false,
+      "explanation": {
+        "hu": "Hamis. Az ALS tisztán motoros betegség: a felső és alsó motoneuronokat érinti, az érzés jellemzően ép. Kifejezett érzészavarnál más diagnózisra (pl. nyaki myelopathia, polyneuropathia) kell gondolni.",
+        "sv": "Falskt. ALS är en rent motorisk sjukdom som drabbar övre och nedre motorneuron, och känseln är typiskt intakt. Vid uttalad känselnedsättning ska annan diagnos (t.ex. cervikal myelopati, polyneuropati) övervägas."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.sclerosis-lateralis-amyotrophica"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr42",
+      "topic": "neurorehab",
+      "type": "tf",
+      "prompt": {
+        "hu": "Akut gerincvelő-sérülés után a sérülés szintje alatt kezdetben petyhüdt bénulás és areflexia (spinalis shock) jellemző, és a spaszticitás csak később alakul ki.",
+        "sv": "Efter akut ryggmärgsskada är slapp förlamning och areflexi (spinal chock) typiskt nedanför skadenivån i början, och spasticiteten utvecklas först senare."
+      },
+      "answer": true,
+      "explanation": {
+        "hu": "Igaz. A spinalis shock napokig-hetekig tart; ezalatt a gerincvelő (medulla spinalis) reflexei kiesnek. Ezután a gátlás elvesztése miatt felső motoneuron jelek (fokozott reflexek, clonus, spaszticitás) jelennek meg. Az ISNCSCI-osztályozás ezért 72 óra után megbízhatóbb.",
+        "sv": "Sant. Spinal chock varar dagar–veckor, och under tiden är ryggmärgens (medulla spinalis) reflexer utslagna. Därefter uppträder tecken på övre motorneuronskada (stegrade reflexer, klonus, spasticitet) på grund av bortfall av hämning. ISNCSCI-klassifikationen är därför mer tillförlitlig efter 72 timmar."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.laesio-medullae-spinalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr43",
+      "topic": "neurorehab",
+      "type": "tf",
+      "prompt": {
+        "hu": "A cerebrális parézisben (CP) az agyi sérülés progrediál, ezért a gyermek nagymozgás-funkciója óhatatlanul évről évre romlik.",
+        "sv": "Vid cerebral pares (CP) progredierar hjärnskadan, och därför försämras barnets grovmotoriska funktion oundvikligen år för år."
+      },
+      "answer": false,
+      "explanation": {
+        "hu": "Hamis. A CP-ben az agyi (cerebrum) sérülés nem progresszív. A másodlagos mozgásszervi problémák (kontraktúra, csípő subluxatio, scoliosis) a növekedéssel súlyosbodhatnak, és serdülőkorban a funkció romolhat, de ez megelőzhető vagy mérsékelhető. Új funkcióvesztés esetén más, progresszív betegséget kell kizárni.",
+        "sv": "Falskt. Vid CP är hjärnskadan (cerebrum) inte progressiv. Sekundära muskuloskeletala problem (kontrakturer, höftsubluxation, skolios) kan förvärras med tillväxten och funktionen kan försämras i tonåren, men det kan förebyggas eller lindras. Vid ny funktionsförlust ska annan, progressiv sjukdom uteslutas."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.paralysis-cerebralis-infantilis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr44",
+      "topic": "neurorehab",
+      "type": "tf",
+      "prompt": {
+        "hu": "A neuroplaszticitás elvei szerint a funkcionális javuláshoz kevés, de tökéletesen kivitelezett ismétlés többet ér, mint sok, változatos, feladatspecifikus gyakorlás.",
+        "sv": "Enligt neuroplasticitetens principer ger få men perfekt utförda repetitioner mer funktionell förbättring än mycket varierad, uppgiftsspecifik träning."
+      },
+      "answer": false,
+      "explanation": {
+        "hu": "Hamis. A tapasztalatfüggő plaszticitáshoz specifikus, intenzív és sok ismétléses gyakorlás kell („repetition matters”, „intensity matters”), lehetőleg változatos körülmények között és a beteg számára jelentős feladatokkal. A minőség fontos, de a kevés ismétlés nem elég a tartós idegi változáshoz.",
+        "sv": "Falskt. Erfarenhetsberoende plasticitet kräver specifik, intensiv träning med många repetitioner (”repetition matters”, ”intensity matters”), helst under varierade förhållanden och med uppgifter som är viktiga för personen. Kvalitet är viktigt, men få repetitioner räcker inte för bestående neural förändring."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "ph.neuroplasticitas"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr45",
+      "topic": "neurorehab",
+      "type": "match",
+      "prompt": {
+        "hu": "Párosítsd a mérőeszközt a pontozásával / mértékegységével és a mért területtel!",
+        "sv": "Para ihop utfallsmåttet med dess poängskala / enhet och vad det mäter!"
+      },
+      "rows": [
+        [
+          "Berg Balance Scale",
+          "0–56",
+          "aequilibrium"
+        ],
+        [
+          "Timed Up and Go (TUG)",
+          "s",
+          "mobilitas functionalis"
+        ],
+        [
+          "10MWT",
+          "m/s",
+          "velocitas gressus"
+        ],
+        [
+          "6MWT",
+          "m",
+          "capacitas ambulandi"
+        ],
+        [
+          "Modified Ashworth Scale",
+          "0, 1, 1+, 2, 3, 4",
+          "tonus muscularis"
+        ]
+      ],
+      "heads": {
+        "hu": [
+          "MÉRŐESZKÖZ",
+          "PONTOZÁS / EGYSÉG",
+          "MÉRT TERÜLET"
+        ],
+        "sv": [
+          "MÅTT",
+          "SKALA / ENHET",
+          "MÄTER"
+        ]
+      },
+      "explanation": {
+        "hu": "A Berg-skála 14 feladattal méri az egyensúlyt (0–56 pont), a TUG másodpercben a felállás–járás–fordulás–leülés funkcionális mobilitását, a 10 méteres járásteszt a járássebességet m/s-ban, a 6 perces járásteszt a megtett távolságot méterben (állóképesség), a módosított Ashworth-skála pedig a passzív nyújtással szembeni ellenállást hat fokozatban. A megfelelő eszközt mindig a klinikai kérdés határozza meg.",
+        "sv": "Bergs balansskala mäter balans med 14 uppgifter (0–56 poäng), TUG mäter funktionell mobilitet (resa sig–gå–vända–sätta sig) i sekunder, 10 meter gångtest gånghastighet i m/s, 6 minuters gångtest gångsträcka i meter (uthållighet) och modifierad Ashworthskala motståndet mot passiv sträckning i sex grader. Den kliniska frågan avgör alltid vilket mått som är lämpligt."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.apoplexia-cerebri"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr46",
+      "topic": "neurorehab",
+      "type": "match",
+      "prompt": {
+        "hu": "Párosítsd a gerincvelői szintet az ISNCSCI-kulcsizommal és a fő mozgással!",
+        "sv": "Para ihop ryggmärgsnivån med ISNCSCI-nyckelmuskeln och huvudrörelsen!"
+      },
+      "rows": [
+        [
+          "C5",
+          "m. biceps brachii",
+          "flexio cubiti"
+        ],
+        [
+          "C6",
+          "m. extensor carpi radialis longus",
+          "extensio carpi (tenodesis)"
+        ],
+        [
+          "C7",
+          "m. triceps brachii",
+          "extensio cubiti"
+        ],
+        [
+          "C8",
+          "m. flexor digitorum profundus",
+          "flexio digitorum"
+        ],
+        [
+          "T1",
+          "m. abductor digiti minimi",
+          "abductio digiti minimi"
+        ],
+        [
+          "L3",
+          "m. quadriceps femoris",
+          "extensio genus"
+        ]
+      ],
+      "heads": {
+        "hu": [
+          "SZINT",
+          "KULCSIZOM",
+          "MOZGÁS"
+        ],
+        "sv": [
+          "NIVÅ",
+          "NYCKELMUSKEL",
+          "RÖRELSE"
+        ]
+      },
+      "explanation": {
+        "hu": "Az ISNCSCI 10 kulcsizomcsoportot vizsgál mindkét oldalon (C5–T1 és L2–S1). A motoros szint az a legalsó kulcsizom, amelynek ereje legalább 3, ha a felette lévők erő 5-ösek. Funkcionálisan a C6 a tenodesis-fogást, a C7 az önálló átülést, a T1 a teljes kézfunkciót, az L3 a térd stabilitását teszi lehetővé.",
+        "sv": "ISNCSCI undersöker 10 nyckelmuskelgrupper på båda sidor (C5–T1 och L2–S1). Den motoriska nivån är den lägsta nyckelmuskel som har styrka minst 3, om musklerna ovanför har styrka 5. Funktionellt möjliggör C6 tenodesgrepp, C7 självständig förflyttning, T1 full handfunktion och L3 stabilitet i knät."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.laesio-medullae-spinalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr47",
+      "topic": "neurorehab",
+      "type": "match",
+      "prompt": {
+        "hu": "Párosítsd a kórképet az osztályozó / funkcionális skálával és az elsődlegesen érintett struktúrával!",
+        "sv": "Para ihop tillståndet med klassifikations- / funktionsskalan och den främst drabbade strukturen!"
+      },
+      "rows": [
+        [
+          "morbus Parkinson",
+          "Hoehn & Yahr",
+          "substantia nigra"
+        ],
+        [
+          "sclerosis multiplex",
+          "EDSS",
+          "substantia alba (SNC)"
+        ],
+        [
+          "laesio medullae spinalis",
+          "AIS (ISNCSCI)",
+          "medulla spinalis"
+        ],
+        [
+          "paralysis cerebralis infantilis",
+          "GMFCS",
+          "cerebrum immaturum"
+        ],
+        [
+          "trauma craniocerebrale",
+          "GCS",
+          "encephalon"
+        ],
+        [
+          "sclerosis lateralis amyotrophica",
+          "ALSFRS-R",
+          "cornu anterius + tractus corticospinalis"
+        ]
+      ],
+      "heads": {
+        "hu": [
+          "KÓRKÉP",
+          "SKÁLA",
+          "STRUKTÚRA"
+        ],
+        "sv": [
+          "TILLSTÅND",
+          "SKALA",
+          "STRUKTUR"
+        ]
+      },
+      "explanation": {
+        "hu": "A Hoehn–Yahr-skála a Parkinson-kór stádiumát (1–5), az EDSS az SM okozta rokkantságot (0–10), az AIS a gerincvelő-sérülés teljességét (A–E), a GMFCS a CP-s gyermek nagymozgás-funkcióját (I–V), a GCS a traumás agysérülés súlyosságát (3–15), az ALSFRS-R az ALS-es beteg funkcióját méri. A skálák közös nyelvet adnak a csapatnak és segítik a célkitűzést.",
+        "sv": "Hoehn & Yahr anger stadium vid Parkinsons sjukdom (1–5), EDSS funktionsnedsättning vid MS (0–10), AIS hur komplett en ryggmärgsskada är (A–E), GMFCS grovmotorisk funktion hos barn med CP (I–V), GCS svårighetsgrad vid traumatisk hjärnskada (3–15) och ALSFRS-R funktion vid ALS. Skalorna ger teamet ett gemensamt språk och underlättar målsättning."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.morbus-parkinson"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr48",
+      "topic": "neurorehab",
+      "type": "match",
+      "prompt": {
+        "hu": "Párosítsd a tónus- vagy mozgászavart a lézió jellemző helyével és egy hozzá illő mérőeszközzel!",
+        "sv": "Para ihop tonus- eller rörelsestörningen med den typiska skadelokalisationen och ett passande mått!"
+      },
+      "rows": [
+        [
+          "spasticitas",
+          "tractus corticospinalis / reticulospinalis",
+          "Modified Ashworth / Tardieu"
+        ],
+        [
+          "rigiditas",
+          "nuclei basales (substantia nigra)",
+          "MDS-UPDRS"
+        ],
+        [
+          "ataxia",
+          "cerebellum",
+          "SARA"
+        ],
+        [
+          "paralysis flaccida",
+          "cornu anterius / nervus periphericus",
+          "MRC"
+        ],
+        [
+          "dystonia",
+          "nuclei basales / thalamus",
+          "Burke–Fahn–Marsden"
+        ]
+      ],
+      "heads": {
+        "hu": [
+          "ZAVAR",
+          "LÉZIÓ HELYE",
+          "MÉRŐESZKÖZ"
+        ],
+        "sv": [
+          "STÖRNING",
+          "SKADANS LÄGE",
+          "MÅTT"
+        ]
+      },
+      "explanation": {
+        "hu": "A spaszticitás a leszálló pályák (felső motoneuron) sérülésének sebességfüggő jele, a rigor a bazális ganglionok betegségének sebességtől független merevsége, az ataxia a kisagyi koordinációs zavar, a petyhüdt bénulás az alsó motoneuron (mellső szarv vagy perifériás ideg) sérülésének jele, a dystonia a bazális ganglionok és a thalamus zavarából eredő tartós akaratlan összehúzódás. A SARA a cerebellaris ataxia súlyosságát, az MRC-skála az izomerőt pontozza.",
+        "sv": "Spasticitet är ett hastighetsberoende tecken på skada på nedåtstigande banor (övre motorneuron), rigiditet en hastighetsoberoende stelhet vid sjukdom i basala ganglierna, ataxi en cerebellär koordinationsstörning, slapp pares ett tecken på skada på nedre motorneuron (framhorn eller perifer nerv) och dystoni ihållande ofrivilliga kontraktioner vid störning i basala ganglierna och thalamus. SARA graderar cerebellär ataxi och MRC-skalan muskelstyrka."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "ph.spasticitas"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr49",
+      "topic": "neurorehab",
+      "type": "order",
+      "prompt": {
+        "hu": "Állítsd sorrendbe a Brunnstrom-féle motoros felépülési stádiumokat stroke után!",
+        "sv": "Ordna Brunnstroms stadier för motorisk återhämtning efter stroke i rätt ordning!"
+      },
+      "items": [
+        {
+          "hu": "Petyhüdtség, nincs akaratlagos mozgás",
+          "sv": "Slapphet, ingen viljemässig rörelse"
+        },
+        {
+          "hu": "Megjelennek a szinergiák és a spaszticitás",
+          "sv": "Synergier och spasticitet börjar uppträda"
+        },
+        {
+          "hu": "Akaratlagos mozgás szinergiákban, a legerősebb spaszticitás",
+          "sv": "Viljemässig rörelse i synergier, mest uttalad spasticitet"
+        },
+        {
+          "hu": "Egyes mozgások szinergián kívül, csökkenő spaszticitás",
+          "sv": "Vissa rörelser utanför synergin, minskande spasticitet"
+        },
+        {
+          "hu": "Összetettebb, szinergiától független mozgáskombinációk",
+          "sv": "Mer komplexa, synergioberoende rörelsekombinationer"
+        },
+        {
+          "hu": "Izolált ízületi mozgások, közel normális koordináció",
+          "sv": "Isolerade ledrörelser, nästan normal koordination"
+        }
+      ],
+      "explanation": {
+        "hu": "A Brunnstrom-stádiumok a hemiparesis utáni motoros felépülés jellegzetes sorrendjét írják le: a petyhüdtségtől a szinergiákon át az izolált, koordinált mozgásig. A beteg bármelyik stádiumban megrekedhet, és a kar és a láb eltérő ütemben haladhat. Ma a felépülést inkább Fugl-Meyer-vizsgálattal mérjük, amely részben erre a koncepcióra épül.",
+        "sv": "Brunnstroms stadier beskriver den typiska ordningen för motorisk återhämtning efter hemipares: från slapphet via synergier till isolerade, koordinerade rörelser. Patienten kan stanna i vilket stadium som helst, och arm och ben kan återhämta sig i olika takt. I dag mäts återhämtningen hellre med Fugl-Meyer, som delvis bygger på detta koncept."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.apoplexia-cerebri"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr50",
+      "topic": "neurorehab",
+      "type": "order",
+      "prompt": {
+        "hu": "Állítsd sorrendbe az Epley-manőver lépéseit jobb oldali hátsó ívjárat (canalis semicircularis posterior) BPPV esetén!",
+        "sv": "Ordna stegen i Epleys manöver vid BPPV i höger bakre båggång (canalis semicircularis posterior) i rätt ordning!"
+      },
+      "items": [
+        {
+          "hu": "Ülés a vizsgálóágyon, a fej 45°-ban jobbra fordítva",
+          "sv": "Sittande på britsen med huvudet roterat 45° åt höger"
+        },
+        {
+          "hu": "Gyors hanyatt fektetés, a fej enyhén hátrahajtva (jobb Dix–Hallpike-helyzet), várakozás a nystagmus lecsengéséig",
+          "sv": "Snabbt till ryggläge med huvudet lätt bakåtböjt (höger Dix–Hallpike-läge), vänta tills nystagmus klingat av"
+        },
+        {
+          "hu": "A fej 90°-os elfordítása balra, várakozás",
+          "sv": "Huvudet vrids 90° åt vänster, vänta"
+        },
+        {
+          "hu": "Átfordulás a bal oldalra, az orr a padló felé néz, várakozás",
+          "sv": "Rulla över på vänster sida med näsan mot golvet, vänta"
+        },
+        {
+          "hu": "Felülés a bal oldalon át, az áll enyhén leszegve",
+          "sv": "Sätta sig upp över vänster sida med hakan lätt nedåtböjd"
+        }
+      ],
+      "explanation": {
+        "hu": "Az Epley-manőver a gravitációt használja: a fej lépésenkénti forgatásával az otoconiák a hátsó ívjáratból a közös száron át visszagörögnek a tömlőcskébe (utriculus). Minden helyzetben addig várunk, amíg a nystagmus és a szédülés lecseng (általában 30–60 s). A manőver előtt fel kell mérni a nyaki gerinc (columna cervicalis) mozgását, és ki kell zárni a centrális jeleket.",
+        "sv": "Epleys manöver utnyttjar tyngdkraften: genom stegvis rotation av huvudet rullar otokonierna från bakre båggången via den gemensamma skänkeln tillbaka till utriculus. I varje läge väntar man tills nystagmus och yrsel klingat av (oftast 30–60 s). Före manövern ska halsryggens (columna cervicalis) rörlighet bedömas och centrala tecken uteslutas."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.vertigo-paroxysmalis-positionalis-benigna"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr51",
+      "topic": "neurorehab",
+      "type": "order",
+      "prompt": {
+        "hu": "Állítsd sorrendbe az AIS-fokozatokat a legsúlyosabbtól a legenyhébbig!",
+        "sv": "Ordna AIS-graderna från den svåraste till den lindrigaste!"
+      },
+      "items": [
+        {
+          "hu": "AIS A – komplett: S4–S5-ben sincs érzés vagy mozgás",
+          "sv": "AIS A – komplett: ingen känsel eller motorik ens i S4–S5"
+        },
+        {
+          "hu": "AIS B – szenzoros inkomplett: érzés megmarad, mozgás nincs a szint alatt",
+          "sv": "AIS B – sensoriskt inkomplett: känsel bevarad, ingen motorik under nivån"
+        },
+        {
+          "hu": "AIS C – motoros inkomplett: a kulcsizmok több mint fele 3-as erő alatti",
+          "sv": "AIS C – motoriskt inkomplett: mer än hälften av nyckelmusklerna har styrka under 3"
+        },
+        {
+          "hu": "AIS D – motoros inkomplett: legalább a kulcsizmok fele ≥3",
+          "sv": "AIS D – motoriskt inkomplett: minst hälften av nyckelmusklerna ≥3"
+        },
+        {
+          "hu": "AIS E – normális érzés és mozgás",
+          "sv": "AIS E – normal känsel och motorik"
+        }
+      ],
+      "explanation": {
+        "hu": "Az ASIA Impairment Scale a sérülés teljességét írja le. A komplett és inkomplett sérülés határa a keresztcsonti megkímélés (S4–S5 érzés vagy akaratlagos anális összehúzás). AIS C-ben és D-ben a járóképesség esélye jóval nagyobb, ezért a besorolás a rehabilitációs célok alapja.",
+        "sv": "ASIA Impairment Scale beskriver hur komplett skadan är. Gränsen mellan komplett och inkomplett skada är sakral sparing (känsel i S4–S5 eller viljemässig anal kontraktion). Vid AIS C och D är chansen att bli gående betydligt större, så klassifikationen är grunden för rehabiliteringsmålen."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "dx.laesio-medullae-spinalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "nr52",
+      "topic": "neurorehab",
+      "type": "mc",
+      "prompt": {
+        "hu": "Melyik edzésprogram követi leginkább a feladatorientált edzés és a tapasztalatfüggő plaszticitás elveit egy stroke-on átesett beteg felállási képességének javításához?",
+        "sv": "Vilket träningsprogram följer bäst principerna för uppgiftsorienterad träning och erfarenhetsberoende plasticitet för att förbättra förmågan att resa sig hos en patient efter stroke?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Heti egy alkalommal 10 combfeszítés gépen",
+            "sv": "Tio knäextensioner i maskin en gång i veckan"
+          },
+          "whyWrong": {
+            "hu": "Ez kevés ismétlés, és nem maga a feladat; az átvitel a felállásra korlátozott.",
+            "sv": "Det är få repetitioner och inte själva uppgiften; överföringen till uppresning är begränsad."
+          }
+        },
+        {
+          "text": {
+            "hu": "Passzív átmozgatás és masszázs a paretikus lábon",
+            "sv": "Passiva rörelser och massage av det paretiska benet"
+          },
+          "whyWrong": {
+            "hu": "A passzív kezelés nem igényel aktív motoros tanulást.",
+            "sv": "Passiv behandling kräver ingen aktiv motorisk inlärning."
+          }
+        },
+        {
+          "text": {
+            "hu": "Naponta sok ismétléses felállás különböző magasságú székekből, a paretikus láb terhelésével és fokozatosan nehezedő feltételekkel",
+            "sv": "Daglig uppresning med många repetitioner från stolar med olika höjd, med belastning av det paretiska benet och gradvis svårare villkor"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Felállás csak a terapeuta teljes segítségével, hogy hibátlan legyen a mozgás",
+            "sv": "Uppresning endast med full hjälp av terapeuten för att rörelsen ska bli felfri"
+          },
+          "whyWrong": {
+            "hu": "A túl sok segítség csökkenti az aktív részvételt és a tanulást; a segítséget fokozatosan csökkenteni kell.",
+            "sv": "För mycket hjälp minskar det aktiva deltagandet och inlärningen; hjälpen ska gradvis minskas."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "A feladatorientált edzés magát a célfeladatot gyakoroltatja (specifikusság), sok ismétléssel és megfelelő intenzitással, változatos körülmények között (szék magassága, kartámasz nélkül, lábhelyzet). A paretikus láb terhelése a tanult nem-használat ellen hat. A kihívás akkor optimális, ha a beteg még sikeres, de erőfeszítést igényel.",
+        "sv": "Uppgiftsorienterad träning övar själva måluppgiften (specificitet), med många repetitioner och lämplig intensitet under varierade förhållanden (stolshöjd, utan armstöd, fotposition). Belastning av det paretiska benet motverkar inlärd icke-användning. Utmaningen är optimal när patienten fortfarande lyckas men måste anstränga sig."
+      },
+      "link": {
+        "view": "modul-neurorehab",
+        "item": "ph.neuroplasticitas"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
     }
   ]
 }

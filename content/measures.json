@@ -1,0 +1,507 @@
+{
+ "source": {
+  "hu": "Az eszközök rövid, saját szavas összefoglalása oktatási célra; a hivatalos kézikönyvek és normaértékek a mérvadók.",
+  "sv": "Korta sammanfattningar med egna ord för undervisning; de officiella manualerna och normvärdena gäller."
+ },
+ "measures": [
+  {
+   "id": "berg",
+   "abbr": "BBS",
+   "name": {
+    "en": "Berg Balance Scale",
+    "hu": "Berg-egyensúlyskála",
+    "sv": "Bergs balansskala"
+   },
+   "kind": "items",
+   "purpose": {
+    "hu": "Statikus és dinamikus egyensúly felmérése, az elesési kockázat becslése idősebb felnőtteknél és neurológiai betegeknél.",
+    "sv": "Bedömer statisk och dynamisk balans och uppskattar fallrisk hos äldre och personer med neurologisk sjukdom."
+   },
+   "procedure": [
+    {
+     "hu": "14 hétköznapi feladat (pl. felállás, állás csukott szemmel, fordulás, egy lábon állás).",
+     "sv": "14 vardagliga uppgifter (t.ex. resa sig, stå med slutna ögon, vända sig, stå på ett ben)."
+    },
+    {
+     "hu": "Minden feladat 0–4 pont: 4 = önállóan és biztonságosan végzi, 0 = nem tudja vagy segítség kell.",
+     "sv": "Varje uppgift ger 0–4 poäng: 4 = utför självständigt och säkert, 0 = klarar inte eller behöver hjälp."
+    },
+    {
+     "hu": "Eszköz: szék karfával és anélkül, stopper, zsámoly, vonalzó; kb. 15–20 perc.",
+     "sv": "Utrustning: stol med och utan armstöd, stoppur, pall, linjal; ca 15–20 minuter."
+    }
+   ],
+   "items": [
+    {
+     "hu": "Felállás ülésből",
+     "sv": "Från sittande till stående"
+    },
+    {
+     "hu": "Állás támasz nélkül",
+     "sv": "Stå utan stöd"
+    },
+    {
+     "hu": "Ülés háttámasz nélkül",
+     "sv": "Sitta utan ryggstöd"
+    },
+    {
+     "hu": "Leülés állásból",
+     "sv": "Från stående till sittande"
+    },
+    {
+     "hu": "Átülés (transzfer)",
+     "sv": "Förflyttning (transfer)"
+    },
+    {
+     "hu": "Állás csukott szemmel",
+     "sv": "Stå med slutna ögon"
+    },
+    {
+     "hu": "Állás zárt lábbal",
+     "sv": "Stå med fötterna ihop"
+    },
+    {
+     "hu": "Előrenyúlás kinyújtott karral",
+     "sv": "Sträcka sig framåt med utsträckt arm"
+    },
+    {
+     "hu": "Tárgy felvétele a földről",
+     "sv": "Plocka upp föremål från golvet"
+    },
+    {
+     "hu": "Hátrafordulás a vállak fölött",
+     "sv": "Vända sig och titta bakåt över axlarna"
+    },
+    {
+     "hu": "Körbefordulás 360°-ban",
+     "sv": "Vända sig 360°"
+    },
+    {
+     "hu": "Lábváltás zsámolyon",
+     "sv": "Växelvis sätta foten på en pall"
+    },
+    {
+     "hu": "Állás egyik láb a másik előtt (tandem)",
+     "sv": "Stå med en fot framför den andra (tandem)"
+    },
+    {
+     "hu": "Állás egy lábon",
+     "sv": "Stå på ett ben"
+    }
+   ],
+   "max": 56,
+   "unit": {
+    "hu": "pont",
+    "sv": "poäng"
+   },
+   "bands": [
+    {
+     "to": 20,
+     "label": {
+      "hu": "Magas elesési kockázat; jellemzően kerekesszékes",
+      "sv": "Hög fallrisk; oftast rullstolsburen"
+     },
+     "tone": "bad"
+    },
+    {
+     "to": 40,
+     "label": {
+      "hu": "Közepes kockázat; segítséggel jár",
+      "sv": "Måttlig risk; går med hjälp"
+     },
+     "tone": "warn"
+    },
+    {
+     "to": 45,
+     "label": {
+      "hu": "Fokozott elesési kockázat (≤45)",
+      "sv": "Ökad fallrisk (≤45)"
+     },
+     "tone": "warn"
+    },
+    {
+     "to": 56,
+     "label": {
+      "hu": "Alacsony elesési kockázat; önállóan jár",
+      "sv": "Låg fallrisk; går självständigt"
+     },
+     "tone": "good"
+    }
+   ],
+   "change": {
+    "hu": "Legkisebb kimutatható változás kb. 4–7 pont (a kiindulási értéktől függ).",
+    "sv": "Minsta mätbara förändring ca 4–7 poäng (beroende på utgångsvärdet)."
+   },
+   "links": [
+    "ph.aequilibrium",
+    "dx.osteoporosis"
+   ],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "tug",
+   "abbr": "TUG",
+   "name": {
+    "en": "Timed Up and Go",
+    "hu": "Timed Up and Go (Állj fel és menj)",
+    "sv": "Timed Up and Go"
+   },
+   "kind": "time",
+   "purpose": {
+    "hu": "Funkcionális mobilitás és elesési kockázat gyors szűrése.",
+    "sv": "Snabb screening av funktionell rörlighet och fallrisk."
+   },
+   "procedure": [
+    {
+     "hu": "A beteg karfás széken ül, háttal a támlának, saját lábbelijében és szokásos járássegédeszközével.",
+     "sv": "Personen sitter i en stol med armstöd, med ryggen mot ryggstödet, i egna skor och med sitt vanliga gånghjälpmedel."
+    },
+    {
+     "hu": "Jelre feláll, 3 métert megy szokásos tempóban, megfordul, visszamegy és leül.",
+     "sv": "På signal reser hen sig, går 3 meter i vanlig takt, vänder, går tillbaka och sätter sig."
+    },
+    {
+     "hu": "Az időt másodpercben mérjük a felállás kezdetétől a leülésig.",
+     "sv": "Tiden mäts i sekunder från att hen börjar resa sig tills hen sitter igen."
+    }
+   ],
+   "unit": {
+    "hu": "s",
+    "sv": "s"
+   },
+   "min": 4,
+   "maxIn": 60,
+   "bands": [
+    {
+     "to": 10,
+     "label": {
+      "hu": "Normál mobilitás",
+      "sv": "Normal rörlighet"
+     },
+     "tone": "good"
+    },
+    {
+     "to": 13.5,
+     "label": {
+      "hu": "Jó mobilitás, önálló",
+      "sv": "God rörlighet, självständig"
+     },
+     "tone": "good"
+    },
+    {
+     "to": 20,
+     "label": {
+      "hu": "Fokozott elesési kockázat (>13,5 s idős, otthon élő felnőttnél)",
+      "sv": "Ökad fallrisk (>13,5 s hos äldre hemmaboende)"
+     },
+     "tone": "warn"
+    },
+    {
+     "to": 30,
+     "label": {
+      "hu": "Járáshoz és átüléshez segítség kellhet",
+      "sv": "Kan behöva hjälp vid gång och förflyttning"
+     },
+     "tone": "warn"
+    },
+    {
+     "to": 999,
+     "label": {
+      "hu": "Jelentősen korlátozott mobilitás",
+      "sv": "Kraftigt begränsad rörlighet"
+     },
+     "tone": "bad"
+    }
+   ],
+   "change": {
+    "hu": "A határértékek populációnként eltérnek (pl. Parkinson-kórban >11,5 s, stroke után >14 s jelez kockázatot).",
+    "sv": "Gränsvärdena skiljer sig mellan grupper (t.ex. >11,5 s vid Parkinsons sjukdom, >14 s efter stroke)."
+   },
+   "links": [
+    "ph.aequilibrium",
+    "ph.cyclus-gressus"
+   ],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "10mwt",
+   "abbr": "10MWT",
+   "name": {
+    "en": "10-Metre Walk Test",
+    "hu": "10 méteres járásteszt",
+    "sv": "10 meter gångtest"
+   },
+   "kind": "speed",
+   "purpose": {
+    "hu": "Járássebesség mérése; a járássebességet „hatodik vitális jelként” is emlegetik.",
+    "sv": "Mäter gånghastighet, ibland kallad det ”sjätte vitala tecknet”."
+   },
+   "procedure": [
+    {
+     "hu": "A beteg 14 métert megy (vagy 10 m + 2–2 m gyorsulásra és lassulásra), kényelmes vagy maximális tempóban.",
+     "sv": "Personen går 14 meter (10 m plus 2 m för acceleration och 2 m för inbromsning), i bekväm eller maximal takt."
+    },
+    {
+     "hu": "Az időt csak a középső 10 méteren mérjük; általában 2–3 próba átlaga.",
+     "sv": "Tiden mäts bara på de mittersta 10 metrarna; oftast medelvärdet av 2–3 försök."
+    },
+    {
+     "hu": "Sebesség = 10 m / idő (s).",
+     "sv": "Hastighet = 10 m / tid (s)."
+    }
+   ],
+   "unit": {
+    "hu": "m/s",
+    "sv": "m/s"
+   },
+   "min": 2,
+   "maxIn": 120,
+   "bands": [
+    {
+     "to": 0.4,
+     "label": {
+      "hu": "Lakáson belüli járás (household)",
+      "sv": "Gång inomhus i hemmet"
+     },
+     "tone": "bad"
+    },
+    {
+     "to": 0.8,
+     "label": {
+      "hu": "Korlátozott közösségi járás",
+      "sv": "Begränsad gång i samhället"
+     },
+     "tone": "warn"
+    },
+    {
+     "to": 1.2,
+     "label": {
+      "hu": "Közösségi járás",
+      "sv": "Gång i samhället"
+     },
+     "tone": "good"
+    },
+    {
+     "to": 99,
+     "label": {
+      "hu": "Biztonságos átkelés a gyalogátkelőn is (>1,2 m/s)",
+      "sv": "Klarar även övergångsställen säkert (>1,2 m/s)"
+     },
+     "tone": "good"
+    }
+   ],
+   "change": {
+    "hu": "Klinikailag fontos változás kb. 0,1 m/s; idősebb felnőtteknél <1,0 m/s fokozott kockázatot jelez. A sávok (Perry) stroke utáni betegekre készültek.",
+    "sv": "Kliniskt viktig förändring ca 0,1 m/s; hos äldre tyder <1,0 m/s på ökad risk. Gränserna (Perry) togs fram för personer efter stroke."
+   },
+   "links": [
+    "ph.parametri-gressus",
+    "dx.apoplexia-cerebri"
+   ],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "6mwt",
+   "abbr": "6MWT",
+   "name": {
+    "en": "Six-Minute Walk Test",
+    "hu": "6 perces járásteszt",
+    "sv": "6 minuters gångtest"
+   },
+   "kind": "distance",
+   "purpose": {
+    "hu": "Submaximális terhelhetőség és állóképesség mérése (szív-, tüdő- és neurológiai betegek, idősek).",
+    "sv": "Mäter submaximal kapacitet och uthållighet (hjärt-, lung- och neurologiska patienter, äldre)."
+   },
+   "procedure": [
+    {
+     "hu": "30 méteres folyosón a beteg 6 percig a lehető legtöbbet megy, szükség esetén megállhat és pihenhet.",
+     "sv": "Personen går så långt som möjligt på 6 minuter i en 30 meter lång korridor och får stanna och vila vid behov."
+    },
+    {
+     "hu": "Szabványos biztatás percenként; mérjük a távolságot, előtte-utána pulzust, SpO₂-t és a Borg-skálát.",
+     "sv": "Standardiserad uppmuntran varje minut; mät sträckan och puls, SpO₂ och Borgskattning före och efter."
+    },
+    {
+     "hu": "Az eredményt a nemhez, korhoz, testmagassághoz és testsúlyhoz tartozó várt értékkel vetjük össze.",
+     "sv": "Resultatet jämförs med det förväntade värdet för kön, ålder, längd och vikt."
+    }
+   ],
+   "unit": {
+    "hu": "m",
+    "sv": "m"
+   },
+   "min": 0,
+   "maxIn": 900,
+   "bands": [
+    {
+     "to": 80,
+     "label": {
+      "hu": "A várt érték kevesebb mint 80 %-a: csökkent terhelhetőség",
+      "sv": "Under 80 % av förväntat: nedsatt kapacitet"
+     },
+     "tone": "warn"
+    },
+    {
+     "to": 999,
+     "label": {
+      "hu": "A várt érték 80 %-a vagy több",
+      "sv": "80 % av förväntat eller mer"
+     },
+     "tone": "good"
+    }
+   ],
+   "change": {
+    "hu": "Várt érték: Enright és Sherrill (1998) egyenlete egészséges felnőttekre. Klinikailag fontos változás kb. 30 m (betegcsoportonként 14–54 m).",
+    "sv": "Förväntat värde: Enrights och Sherrills (1998) ekvation för friska vuxna. Kliniskt viktig förändring ca 30 m (14–54 m beroende på grupp)."
+   },
+   "links": [
+    "ph.consumptio-oxygenii-maxima",
+    "dx.sclerosis-multiplex"
+   ],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  },
+  {
+   "id": "mas",
+   "abbr": "MAS",
+   "name": {
+    "en": "Modified Ashworth Scale",
+    "hu": "Módosított Ashworth-skála",
+    "sv": "Modifierad Ashworthskala"
+   },
+   "kind": "ordinal",
+   "purpose": {
+    "hu": "A passzív mozgatással szembeni ellenállás (izomtónus) fokozása spaszticitásban.",
+    "sv": "Graderar motståndet mot passiv rörelse (muskeltonus) vid spasticitet."
+   },
+   "procedure": [
+    {
+     "hu": "A beteg hanyatt fekszik, ellazul; az ízületet a teljes mozgástartományon kb. 1 másodperc alatt mozgatjuk át.",
+     "sv": "Personen ligger på rygg och är avslappnad; leden förs genom hela rörelseomfånget på ca 1 sekund."
+    },
+    {
+     "hu": "Az izomcsoportot mindkét oldalon külön fokozzuk; a gyors mozgatás a sebességfüggő ellenállást (spaszticitás) emeli ki.",
+     "sv": "Varje muskelgrupp graderas för sig på båda sidor; snabb rörelse framhäver det hastighetsberoende motståndet (spasticitet)."
+    }
+   ],
+   "grades": [
+    {
+     "g": "0",
+     "d": {
+      "hu": "Nincs tónusfokozódás",
+      "sv": "Ingen ökning av tonus"
+     }
+    },
+    {
+     "g": "1",
+     "d": {
+      "hu": "Enyhe fokozódás: „megakadás és elengedés” vagy minimális ellenállás a mozgás végén",
+      "sv": "Lätt ökning: ”hake och släpp” eller minimalt motstånd i slutet av rörelsen"
+     }
+    },
+    {
+     "g": "1+",
+     "d": {
+      "hu": "Enyhe fokozódás: megakadás, majd minimális ellenállás a mozgás kevesebb mint felében",
+      "sv": "Lätt ökning: hake följt av minimalt motstånd under mindre än halva rörelsen"
+     }
+    },
+    {
+     "g": "2",
+     "d": {
+      "hu": "Kifejezettebb fokozódás a mozgás nagy részében, de az ízület könnyen mozgatható",
+      "sv": "Tydligare ökning under större delen av rörelsen, men leden rörs lätt"
+     }
+    },
+    {
+     "g": "3",
+     "d": {
+      "hu": "Jelentős fokozódás, a passzív mozgatás nehéz",
+      "sv": "Betydande ökning, passiv rörelse är svår"
+     }
+    },
+    {
+     "g": "4",
+     "d": {
+      "hu": "Az ízület merev hajlított vagy feszített helyzetben",
+      "sv": "Leden är stel i flexion eller extension"
+     }
+    }
+   ],
+   "groups": [
+    {
+     "id": "m.biceps-brachii",
+     "label": {
+      "hu": "Könyökhajlítók",
+      "sv": "Armbågsflexorer"
+     }
+    },
+    {
+     "id": "m.flexor-digitorum-superficialis",
+     "label": {
+      "hu": "Csukló- és ujjhajlítók",
+      "sv": "Handleds- och fingerflexorer"
+     }
+    },
+    {
+     "id": "m.adductor-magnus",
+     "label": {
+      "hu": "Csípőadduktorok",
+      "sv": "Höftadduktorer"
+     }
+    },
+    {
+     "id": "m.rectus-femoris",
+     "label": {
+      "hu": "Térdfeszítők",
+      "sv": "Knäextensorer"
+     }
+    },
+    {
+     "id": "m.biceps-femoris",
+     "label": {
+      "hu": "Térdhajlítók",
+      "sv": "Knäflexorer"
+     }
+    },
+    {
+     "id": "m.soleus",
+     "label": {
+      "hu": "Plantarflexorok",
+      "sv": "Plantarflexorer"
+     }
+    }
+   ],
+   "change": {
+    "hu": "A MAS nem különíti el a spaszticitást a lágyrészek merevségétől; a sebességfüggés vizsgálatára a Tardieu-skála alkalmasabb. A megbízhatóság az alsó végtagon gyengébb.",
+    "sv": "MAS skiljer inte spasticitet från stelhet i mjukdelar; Tardieuskalan är bättre för att pröva hastighetsberoendet. Reliabiliteten är sämre i nedre extremiteten."
+   },
+   "links": [
+    "rx.clonus-pedis",
+    "rx.babinski",
+    "ph.spasticitas"
+   ],
+   "review": {
+    "status": "draft",
+    "by": null,
+    "date": null
+   }
+  }
+ ]
+}

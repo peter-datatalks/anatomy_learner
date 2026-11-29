@@ -178,7 +178,7 @@ const AREAS=[
   {id:'anatomia',hu:'Anatómia',sv:'Anatomi',regions:['upper-limb','lower-limb','trunk','head-neck'],topics:['term']},
   {id:'ideg',hu:'Idegrendszer',sv:'Nervsystemet',regions:['nervous'],topics:['agyideg','neuro']},
   {id:'elettan',hu:'Élettan',sv:'Fysiologi',regions:['physiology'],topics:[]},
-  {id:'klinikum',hu:'Ortopédia',sv:'Ortopedi',regions:['orthopaedics'],topics:[]},
+  {id:'klinikum',hu:'Klinika és rehabilitáció',sv:'Klinik och rehabilitering',regions:['neurorehab','orthopaedics'],topics:[]},
   {id:'gyakorlat',hu:'Mozgás és gyakorlatok',sv:'Rörelse och övningar',regions:['movement','exercise'],topics:[]}];
 const areaOfRegion=r=>AREAS.find(a=>a.regions.includes(r));
 const areaOfModule=id=>MODS[id]?areaOfRegion(MODS[id].region):null;
@@ -191,6 +191,8 @@ function routeContext(key){
   if(key==='plexus')return {section:'tananyag',area:AREAS[1],module:'plexus'};
   if(key==='agyidegek')return {section:'tananyag',area:AREAS[1],module:'agyidegek'};
   if(key==='gyokterkep')return {section:'tananyag',area:AREAS[1],module:'gyokterkep'};
+  if(key==='meres'||key.startsWith('meres-'))return {section:'tananyag',area:AREAS[3],module:'meres'};
+  if(key==='esetek'||key.startsWith('eset-'))return {section:'tananyag',area:AREAS[3],module:'esetek'};
   if(key==='nyomatek'||key==='jaras')return {section:'tananyag',area:AREAS[4],module:key};
   if(key==='lezio')return {section:'tananyag',area:AREAS[1],module:'lezio'};
   if(key==='tananyag'||key==='ki-utvonal')return {section:'tananyag'};
@@ -212,6 +214,7 @@ function renderNav(cur){
       const mods=modulesOfArea(a);let lastReg=null;
       inner=mods.map(m=>{const head=a.regions.length>1&&m.region!==lastReg?`<div class="subgrp">${esc(u(REGIONS[m.region].hu,REGIONS[m.region].sv))}</div>`:'';lastReg=m.region;
         return head+modLink(moduleRoute(m.id),m.navLabel||m.title,m.latin,ctx.module===m.id)}).join('');
+      if(a.id==='klinikum')inner=modLink('esetek',{hu:'Klinikai esetek',sv:'Kliniska fall'},'casus clinici',ctx.module==='esetek')+modLink('meres',{hu:'Mérőeszközök',sv:'Utfallsmått'},'instrumenta mensurae',ctx.module==='meres')+inner;
       if(a.id==='gyakorlat')inner=modLink('nyomatek',{hu:'Forgatónyomaték és emelők',sv:'Kraftmoment och hävstänger'},'momentum virium',ctx.module==='nyomatek')+modLink('jaras',{hu:'A járásciklus',sv:'Gångcykeln'},'cyclus gressus',ctx.module==='jaras')+inner;
       if(a.id==='ideg')inner+=modLink('agyidegek',{hu:'A 12 agyideg',sv:'De tolv kranialnerverna'},'nervi craniales',ctx.module==='agyidegek')+modLink('gyokterkep',{hu:'Gyökök térképe',sv:'Rotkarta'},'dermatomata et myotomata',ctx.module==='gyokterkep')+modLink('lezio',{hu:'Lézió-szimulátor',sv:'Lesionssimulator'},'simulatio laesionum',ctx.module==='lezio');
     }
@@ -242,6 +245,8 @@ function buildSearch(){
   SEARCH=[];
   Object.entries(SHEETS).forEach(([id,s])=>SEARCH.push({t:'sheet',id,la:s.la,hu:s.hu,sv:s.sv,kind:s.kind,href:'#a-'+id}));
   Object.values(MODS).forEach(m=>SEARCH.push({t:'module',id:m.id,la:m.latin,hu:m.title.hu,sv:m.title.sv,href:'#'+moduleRoute(m.id)}));
+  SEARCH.push({t:'module',id:'esetek',la:'casus clinici',hu:'Klinikai esetek',sv:'Kliniska fall',syn:'eset beteg patient fall klinikai',href:'#esetek'});
+  SEARCH.push({t:'module',id:'meres',la:'instrumenta mensurae',hu:'Mérőeszközök: Berg, TUG, 6MWT, 10MWT, Ashworth',sv:'Utfallsmått: Berg, TUG, 6MWT, 10MWT, Ashworth',syn:'Berg TUG 6MWT 10MWT Ashworth mérés teszt test',href:'#meres'});
   SEARCH.push({t:'module',id:'jaras',la:'cyclus gressus',hu:'A járásciklus',sv:'Gångcykeln',syn:'járás gait gång steppage támaszfázis lendítőfázis ståfas svingfas',href:'#jaras'});
   SEARCH.push({t:'module',id:'nyomatek',la:'momentum virium et vectes',hu:'Forgatónyomaték és emelők',sv:'Kraftmoment och hävstänger',syn:'nyomaték emelő erőkar torque lever hävarm momentarm biomechanika',href:'#nyomatek'});
   SEARCH.push({t:'module',id:'lezio',la:'simulatio laesionum',hu:'Lézió-szimulátor',sv:'Lesionssimulator',syn:'Brown-Séquard Wallenberg capsula interna cauda equina gerincvelő-sérülés',href:'#lezio'});
@@ -290,6 +295,12 @@ function modCard(href,title,latin,n,qn,seen,region,has3d){
 function toolCard(){return `<a class="mcard tool" href="#gyokterkep" style="--c:var(--nerve);--cs:var(--nerve-soft)"><span class="mcard-ic">${REGION_IC.nervous}</span>
     <span class="mcard-main"><b>${esc(lang==='la'?'dermatomata et myotomata':u('Gyökök térképe','Rotkarta'))}</b><span class="small muted la">${esc(lang==='la'?u('Gyökök térképe','Rotkarta'):'dermatomata et myotomata')}</span>
     <span class="small muted">${u('Interaktív testtérkép · lézió-kereső','Interaktiv kroppskarta · lesionssökare')}</span></span><span class="tag3d tool-tag">${u('Eszköz','Verktyg')}</span></a>`}
+function csCardLib(){return `<a class="mcard tool" href="#esetek" style="--c:var(--good);--cs:var(--good-soft)"><span class="mcard-ic">${REGION_IC.neurorehab}</span>
+    <span class="mcard-main"><b>${esc(lang==='la'?'casus clinici':u('Klinikai esetek','Kliniska fall'))}</b><span class="small muted la">${esc(lang==='la'?u('Klinikai esetek','Kliniska fall'):'casus clinici')}</span>
+    <span class="small muted tnum">${CASES.length} ${u('eset · anamnézistől a tervig','fall · från anamnes till plan')}</span></span><span class="tag3d tool-tag">${u('Eszköz','Verktyg')}</span></a>`}
+function msCardLib(){return `<a class="mcard tool" href="#meres" style="--c:var(--good);--cs:var(--good-soft)"><span class="mcard-ic">${REGION_IC.neurorehab}</span>
+    <span class="mcard-main"><b>${esc(lang==='la'?'instrumenta mensurae':u('Mérőeszközök','Utfallsmått'))}</b><span class="small muted la">${esc(lang==='la'?u('Mérőeszközök','Utfallsmått'):'instrumenta mensurae')}</span>
+    <span class="small muted">${MEASURES.map(m=>m.abbr).join(' · ')}</span></span><span class="tag3d tool-tag">${u('Eszköz','Verktyg')}</span></a>`}
 function gaCardLib(){return `<a class="mcard tool" href="#jaras" style="--c:var(--accent);--cs:var(--accent-soft)"><span class="mcard-ic">${REGION_IC.exercise}</span>
     <span class="mcard-main"><b>${esc(lang==='la'?'cyclus gressus':u('A járásciklus','Gångcykeln'))}</b><span class="small muted la">${esc(lang==='la'?u('A járásciklus','Gångcykeln'):'cyclus gressus')}</span>
     <span class="small muted">${u('Animáció · ízületi szögek · izomaktivitás 3D-ben','Animation · ledvinklar · muskelaktivitet i 3D')}</span></span><span class="tag3d">3D</span></a>`}
@@ -307,7 +318,7 @@ function viewLibrary(){
     const mods=modulesOfArea(a);let lastReg=null;
     const rows=mods.map(m=>{const [qn,seen]=moduleProgress(m);const head=a.regions.length>1&&m.region!==lastReg?`<h3 class="eyebrow list-head">${esc(u(REGIONS[m.region].hu,REGIONS[m.region].sv))}</h3>`:'';lastReg=m.region;
       return (head?'</div>'+head+'<div class="mgrid">':'')+modCard(moduleRoute(m.id),u(m.title.hu,m.title.sv),m.latin,m.structures.length,qn,seen,m.region,!!MOD3D[m.id])}).join('');
-    const extra=a.id==='ideg'?(()=>{const qs=Q.filter(q=>q.topic==='agyideg');return modCard('agyidegek',u('A 12 agyideg','De tolv kranialnerverna'),'nervi craniales',CN.length,qs.length,qs.filter(q=>srs[q.id]).length,'head-neck',false)})()+toolCard()+lzCard():a.id==='gyakorlat'?tqCard()+gaCardLib():'';
+    const extra=a.id==='ideg'?(()=>{const qs=Q.filter(q=>q.topic==='agyideg');return modCard('agyidegek',u('A 12 agyideg','De tolv kranialnerverna'),'nervi craniales',CN.length,qs.length,qs.filter(q=>srs[q.id]).length,'head-neck',false)})()+toolCard()+lzCard():a.id==='gyakorlat'?tqCard()+gaCardLib():a.id==='klinikum'?csCardLib()+msCardLib():'';
     return `<section class="card list-card" id="area-${a.id}"><h2 class="area-h"><span class="area-ic" style="--c:var(--${REGION_TINT[a.regions[0]]||'accent'})">${REGION_IC[a.regions[0]]}</span>${lb(a.hu,a.sv)}</h2><div class="mgrid">${rows}${extra}</div></section>`.replace('<div class="mgrid"></div>','');
   }).join('')}`;
 }
@@ -327,10 +338,11 @@ const REGION_IC={
   nervous:SV_('<path d="M24 9c-3-4-10-3-11 2-5 0-7 6-4 9-3 3-1 9 4 9 0 5 7 8 11 4 4 4 11 1 11-4 5 0 7-6 4-9 3-3 1-9-4-9-1-5-8-6-11-2z"/><path d="M24 9v24M18 17c2 0 4 2 4 4M30 17c-2 0-4 2-4 4M16 27c2-1 5 0 6 2"/><path d="M24 33v10"/>'),
   physiology:SV_('<path d="M24 41S8 31 8 19c0-5 4-9 9-9 3 0 5 2 7 4 2-2 4-4 7-4 5 0 9 4 9 9 0 12-16 22-16 22z"/><path d="M10 24h8l3-6 4 12 3-6h10"/>'),
   orthopaedics:SV_('<path d="M15 9c-3-3-8 0-6 4-4 0-5 6-1 7l3 1 15 15 1 3c1 4 7 3 7-1 4 2 7-3 4-6l-3-1L20 16l-1-3c-1-2-2-3-4-4z"/>'),
+  neurorehab:SV_('<circle cx="24" cy="8" r="4"/><path d="M24 13v13M16 18h16M24 26l-6 14M24 26l6 14"/><path d="M8 40h32"/><path d="M36 22c3 2 4 6 2 9"/>'),
   movement:SV_('<path d="M6 34h36"/><path d="M20 34l4-8 4 8z"/><path d="M10 34V22M38 34V14"/><path d="M10 22l-3 5h6zM38 14l-4 6h8z"/>'),
   exercise:SV_('<circle cx="28" cy="8" r="4"/><path d="M20 44l5-12 6 5v7M25 32l2-11-8 2-4 7M27 21l6 6 7-2"/>')
 };
-const REGION_TINT={'upper-limb':'muscle','lower-limb':'bone','trunk':'joint','head-neck':'joint',nervous:'nerve',physiology:'accent',orthopaedics:'bone',exercise:'joint',movement:'accent'};
+const REGION_TINT={'upper-limb':'muscle','lower-limb':'bone','trunk':'joint','head-neck':'joint',nervous:'nerve',physiology:'accent',orthopaedics:'bone',exercise:'joint',movement:'accent',neurorehab:'good'};
 function sheetBtn(k,pressed){const s=SHEETS[k],seg=s.kind==='reflex'&&s.fields.segment;return `<a class="srow" href="#a-${esc(k)}" data-k="${esc(k)}"><span class="dot" style="background:${CAT[s.kind].color}"></span><span class="srow-main"><span class="la">${esc(s.la)}</span><span class="small muted">${esc(s.hu)} · ${esc(s.sv)}</span></span><span class="srow-tags">${seg?`<span class="seg-badge tnum">${esc(seg.hu)}</span>`:''}${MODEL_OF[k]?'<span class="tag3d" title="3D">3D</span>':''}<span class="chip">${esc(kindLabel(s.kind))}</span></span><span class="chev">›</span></a>`}
 function sheetList(groups){return `<div class="stack" id="genBtns">${groups.map(g=>`<div class="stack" style="gap:6px"><h3 class="eyebrow list-head">${lb(g.title.hu,g.title.sv)}</h3><div class="slist">${g.structures.map(k=>SHEETS[k]?sheetBtn(k):'').join('')}</div></div>`).join('')}</div>`}
 function viewModule(id){
@@ -345,10 +357,12 @@ function viewModule(id){
   const m3=MOD3D[id];
   const head=`${moduleCrumbs(id)}<header class="page-head mod-hero" style="--c:var(--${REGION_TINT[m.region]||'accent'})"><span class="mod-ic">${REGION_IC[m.region]||''}</span><div class="stack" style="gap:4px">${H1(m.title.hu,m.title.sv,m.latin)}<p class="small muted">${esc(m.kiCourses.join(' · '))} · ${esc(u(m.termName.hu,m.termName.sv))} · <span class="la">${esc(m.termName.la)}</span></p></div></header>`;
   const TL={gyokterkep:[u('Gyökök térképe','Rotkarta'),u('Dermatómák, kulcsizmok és reflexek egy testtérképen, lézió-keresővel','Dermatom, nyckelmuskler och reflexer på en kroppskarta, med lesionssökare')],
+    esetek:[u('Klinikai esetek','Kliniska fall'),u('Anamnézistől a tervig, döntésekkel és magyarázattal','Från anamnes till plan, med beslut och förklaringar')],
+    meres:[u('Mérőeszközök','Utfallsmått'),u('Berg, TUG, 10MWT, 6MWT, Ashworth: pontozás és értelmezés','Berg, TUG, 10MWT, 6MWT, Ashworth: poängsättning och tolkning')],
     nyomatek:[u('Forgatónyomaték és emelők','Kraftmoment och hävstänger'),u('Interaktív kalkulátor és számolási feladatok lépésenkénti megoldással','Interaktiv kalkylator och räkneuppgifter med lösning steg för steg')],
     jaras:[u('A járásciklus','Gångcykeln'),u('Animáció ízületi szögekkel és izomaktivitással, 3D-ben','Animation med ledvinklar och muskelaktivitet, i 3D')],
     lezio:[u('Lézió-szimulátor','Lesionssimulator'),u('Válassz sérülést: mely pályák szakadnak meg, és milyen kiesés lesz','Välj en skada: vilka banor avbryts och vilket bortfall blir det')]};
-  const TOOLS_FOR={biomechanika:['nyomatek','jaras'],periferias:['gyokterkep','lezio'],reflexek:['gyokterkep','lezio'],gerinc:['gyokterkep'],'kisagy-agytorzs':['lezio','gyokterkep'],palyak:['lezio'],nagyagy:['lezio']};
+  const TOOLS_FOR={neurorehab:['esetek','meres','lezio'],'orto-also':['esetek','meres'],'orto-felso-gerinc':['esetek'],biomechanika:['nyomatek','jaras'],periferias:['gyokterkep','lezio'],reflexek:['gyokterkep','lezio'],gerinc:['gyokterkep'],'kisagy-agytorzs':['lezio','gyokterkep'],palyak:['lezio'],nagyagy:['lezio']};
   const tool=(TOOLS_FOR[id]||[]).length?`<div class="tool-links">${TOOLS_FOR[id].map(k=>`<a class="tool-link" href="#${k}"><span class="tool-link-ic">${REGION_IC.nervous}</span><span><b>${TL[k][0]}</b><span class="small muted">${TL[k][1]}</span></span><span class="chev">›</span></a>`).join('')}</div>`:'';
   const main=tool+`<div class="tabs" role="tablist" id="modTabs">${tabs.map(([k,l])=>`<button role="tab" data-tab="${k}" aria-selected="${st.tab===k}">${l}</button>`).join('')}</div>
   <section class="card">${body}</section>`;
@@ -594,6 +608,7 @@ function renderSheetInto(el,key){
   if(exs.length)body+=`<section class="stack"><h3>${lb('Gyakorlatok ehhez','Övningar för detta')}</h3><div class="row">${exs.map(id=>{const e=SHEETS[id],et=EXERCISE_TYPES[e.exerciseType];return `<a class="chip joint" href="#a-${esc(id)}">${esc(lang==='sv'?e.sv:e.hu)}${et?` · ${esc(u(et.hu,et.sv))}`:''}</a>`}).join('')}</div></section>`;
   const rxs=(REFLEXES_FOR[key]||[]).filter(id=>SHEETS[id]);
   if(rxs.length)body+=`<section class="stack"><h3>${lb('Reflexek ennél az izomnál','Reflexer i denna muskel')}</h3><div class="row">${rxs.map(id=>{const r=SHEETS[id],seg=r.fields.segment;return `<a class="chip nerve" href="#a-${esc(id)}"><span class="la">${esc(r.la)}</span>${seg?` · ${esc(seg.hu)}`:''}</a>`}).join('')}</div></section>`;
+  {const cs=CASES.filter(c=>c.links.includes(key));if(cs.length)body+=`<section class="stack"><h3>${lb('Klinikai esetek','Kliniska fall')}</h3><div class="row rm-chips">${cs.map(c=>`<a class="chip rm-chip" href="#eset-${esc(c.id)}">${esc(u(c.title.hu,c.title.sv))}</a>`).join('')}</div></section>`}
   const qs=Q.filter(q=>q.link&&q.link[1]===key);
   const main=`${reviewBadge(key)}${tri(s.hu,s.sv,s.la)}${body}
     ${qs.length?`<div class="row"><span class="small muted">${u('Kapcsolódó kérdések','Relaterade frågor')}: ${qs.length}</span><button class="btn" id="sheetQuiz">${u('Gyakorold ezt az adatlapot','Öva på detta faktablad')}</button></div>`:''}
@@ -1562,8 +1577,153 @@ function bindGait(){
   if(box){const m3=MODELS3D.find(m=>m.id==='lower-limb'),act=gaActive(st.t);mount3d(box,null,{model:m3,sel:act.length?act:['m.gluteus-maximus'],label:act.map(id=>SHEETS[id].la).join(', ')})}
 }
 
+/* ============================== OUTCOME MEASURES (Phase 5) ==============================
+   content/measures.json holds the texts and interpretation bands; the scoring per "kind" lives here. */
+let MEASURES=[],MS_BY={};
+const msState={cur:'berg',berg:Array(14).fill(null),tug:'',mwt10:'',six:{d:'',age:70,h:170,w:75,sex:'f'},mas:{}};
+const num=v=>{const x=parseFloat(String(v).replace(',','.'));return isFinite(x)?x:null};
+function msResult(m){
+  const st=msState;
+  switch(m.kind){
+    case 'items':{const done=st.berg.filter(v=>v!==null).length,sum=st.berg.reduce((a,v)=>a+(v||0),0);return {v:done===14?sum:null,partial:sum,done,text:`${sum} / 56`}}
+    case 'time':{const t=num(st.tug);return {v:t,text:t!==null?`${fmt(t)} s`:''}}
+    case 'speed':{const t=num(st.mwt10),s=t?10/t:null;return {v:s,text:s?`${fmt(s,2)} m/s`:'',calc:s?`10 m / ${fmt(t)} s = ${fmt(s,2)} m/s`:''}}
+    case 'distance':{const s=st.six,d=num(s.d),a=num(s.age),h=num(s.h),w=num(s.w);if(d===null||!a||!h||!w)return {v:null,text:''};
+      const pred=s.sex==='m'?7.57*h-5.02*a-1.76*w-309:2.11*h-2.29*w-5.78*a+667,lln=pred-(s.sex==='m'?153:139),pct=d/pred*100;
+      return {v:pct,text:`${fmt(d,0)} m · ${fmt(pct,0)} %`,calc:(s.sex==='m'?`7,57 × ${h} − 5,02 × ${a} − 1,76 × ${w} − 309`:`2,11 × ${h} − 2,29 × ${w} − 5,78 × ${a} + 667`)+` = ${fmt(pred,0)} m`,pred,lln,d}}
+  }
+  return {v:null,text:''};
+}
+function msBand(m,v){if(v===null)return null;return m.bands.find(b=>v<=b.to)||m.bands[m.bands.length-1]}
+function msScale(m,v){
+  const max={items:56,time:35,speed:1.6,distance:130}[m.kind],W=600,X=x=>Math.max(0,Math.min(W,x/max*W));let prev=0;
+  const segs=m.bands.map(b=>{const a=X(prev),e=X(Math.min(b.to,max));prev=b.to;return `<rect class="ms-seg ${b.tone}" x="${a}" y="10" width="${Math.max(0,e-a)}" height="16"/>`}).join('');
+  const ticks=m.bands.filter(b=>b.to<max).map(b=>`<text class="ms-tk" x="${X(b.to)}" y="44" text-anchor="middle">${fmt(b.to,b.to%1?1:0)}</text>`).join('');
+  return `<svg class="ms-scale" viewBox="-10 0 620 50" role="img" aria-label="${u('Értelmezési skála','Tolkningsskala')}">${segs}${ticks}
+    <text class="ms-tk" x="0" y="44" text-anchor="middle">0</text><text class="ms-tk" x="${W}" y="44" text-anchor="middle">${fmt(max,max%1?1:0)}${m.kind==='distance'?' %':''}</text>
+    ${v!==null?`<path class="ms-mark" d="M${X(v)} 30 l-7 -0 l7 -26 l7 26 z" transform="translate(0 0)"/><line class="ms-markl" x1="${X(v)}" x2="${X(v)}" y1="6" y2="30"/>`:''}</svg>`;
+}
+function msForm(m){
+  const st=msState;
+  if(m.kind==='items')return `<div class="ms-items">${m.items.map((it,i)=>`<div class="ms-item"><span class="ms-n tnum">${i+1}</span><span class="ms-il">${bi(it.hu,it.sv)}</span>
+      <div class="seg ms-pts">${[0,1,2,3,4].map(p=>`<button data-i="${i}" data-p="${p}" aria-pressed="${st.berg[i]===p}">${p}</button>`).join('')}</div></div>`).join('')}</div>
+    <div class="row" style="gap:8px"><button class="btn ghost" id="msFill">${u('Minden feladat 4 pont','Alla uppgifter 4 poäng')}</button><button class="btn ghost" id="msReset">${u('Törlés','Rensa')}</button></div>`;
+  if(m.kind==='time')return `<label class="ms-field">${u('Idő','Tid')} <input class="tq-in" id="msIn" inputmode="decimal" value="${esc(st.tug)}"> s</label>`;
+  if(m.kind==='speed')return `<label class="ms-field">${u('Idő a középső 10 méteren','Tid på de mittersta 10 metrarna')} <input class="tq-in" id="msIn" inputmode="decimal" value="${esc(st.mwt10)}"> s</label>`;
+  if(m.kind==='distance'){const s=st.six;return `<div class="ms-grid6">
+    <label class="ms-field">${u('Megtett táv','Gångsträcka')} <input class="tq-in" data-six="d" inputmode="numeric" value="${esc(s.d)}"> m</label>
+    <label class="ms-field">${u('Életkor','Ålder')} <input class="tq-in" data-six="age" inputmode="numeric" value="${esc(s.age)}"> ${u('év','år')}</label>
+    <label class="ms-field">${u('Testmagasság','Längd')} <input class="tq-in" data-six="h" inputmode="numeric" value="${esc(s.h)}"> cm</label>
+    <label class="ms-field">${u('Testsúly','Vikt')} <input class="tq-in" data-six="w" inputmode="numeric" value="${esc(s.w)}"> kg</label>
+    <div class="seg" id="msSex">${[['f',u('Nő','Kvinna')],['m',u('Férfi','Man')]].map(([k,l])=>`<button data-sex="${k}" aria-pressed="${s.sex===k}">${l}</button>`).join('')}</div></div>`}
+  if(m.kind==='ordinal')return `<div class="tbl"><table class="ms-mas"><thead><tr><th>${u('Izomcsoport','Muskelgrupp')}</th><th>${u('Jobb','Höger')}</th><th>${u('Bal','Vänster')}</th></tr></thead><tbody>
+    ${m.groups.map(g=>`<tr><th><a href="#a-${g.id}">${bi(g.label.hu,g.label.sv)}</a></th>${['R','L'].map(sd=>`<td><select data-g="${g.id}" data-sd="${sd}"><option value="">–</option>${m.grades.map(x=>`<option ${(st.mas[g.id+sd]||'')===x.g?'selected':''}>${x.g}</option>`).join('')}</select></td>`).join('')}</tr>`).join('')}</tbody></table></div>
+    <dl class="ms-grades">${m.grades.map(x=>`<dt>${x.g}</dt><dd>${bi(x.d.hu,x.d.sv)}</dd>`).join('')}</dl>`;
+  return '';
+}
+function msResultHtml(m){
+  if(m.kind==='ordinal'){const marked=Object.entries(msState.mas).filter(([,v])=>v&&v!=='0');
+    const rank=g=>['0','1','1+','2','3','4'].indexOf(g),worst=marked.sort((a,b)=>rank(b[1])-rank(a[1]))[0];
+    return `<div class="ms-res"><span class="eyebrow">${u('Összegzés','Sammanfattning')}</span><b>${marked.length?u(`${marked.length} izomcsoportban fokozott tónus`,`Ökad tonus i ${marked.length} muskelgrupper`):u('Nincs jelölt tónusfokozódás','Ingen ökad tonus markerad')}</b>
+      ${worst?`<span class="muted">${u('Legsúlyosabb','Högst')}: MAS ${worst[1]} · ${esc(u(m.groups.find(g=>g.id===worst[0].slice(0,-1)).label.hu,m.groups.find(g=>g.id===worst[0].slice(0,-1)).label.sv))} (${worst[0].slice(-1)==='R'?u('jobb','höger'):u('bal','vänster')})</span>`:''}</div>`}
+  const r=msResult(m),b=msBand(m,r.v);
+  return `<div class="ms-res ${b?b.tone:''}"><span class="eyebrow">${u('Eredmény','Resultat')}</span><b class="tnum">${r.text||(m.kind==='items'&&r.done?`${r.partial} / 56 · ${r.done}/14`:'—')}</b>
+    ${b?`<span>${bi(b.label.hu,b.label.sv)}</span>`:`<span class="muted small">${m.kind==='items'?u('Pontozd mind a 14 feladatot.','Poängsätt alla 14 uppgifter.'):u('Írd be a mért értéket.','Skriv in det uppmätta värdet.')}</span>`}
+    ${r.calc?`<span class="small muted">${m.kind==='distance'?u('Várt érték','Förväntat värde'):u('Számítás','Beräkning')}: ${esc(r.calc)}${r.lln?` · ${u('alsó határ','nedre gräns')} ${fmt(r.lln,0)} m${r.d<r.lln?` — <b>${u('alatta','under')}</b>`:''}`:''}</span>`:''}</div>
+    ${msScale(m,r.v)}`;
+}
+function viewMeasures(id){
+  if(id)msState.cur=id;const m=MS_BY[msState.cur];
+  return `${crumbs([[esc(u('Tananyag','Kursinnehåll')),'tananyag'],[esc(u('Klinika és rehabilitáció','Klinik och rehabilitering')),'tananyag'],[esc(u('Mérőeszközök','Utfallsmått')),null]])}
+  <header class="page-head mod-hero" style="--c:var(--good)"><span class="mod-ic">${REGION_IC.neurorehab||REGION_IC.orthopaedics}</span><div class="stack" style="gap:4px">${H1('Mérőeszközök','Utfallsmått','instrumenta mensurae')}
+    <p class="muted">${u('Gyakorold a gyakori klinikai tesztek pontozását és értelmezését: írd be az eredményt, és a skálán látod, mit jelent.','Öva på att poängsätta och tolka vanliga kliniska tester: skriv in resultatet och se på skalan vad det betyder.')}</p></div></header>
+  <div class="tabs" role="tablist" id="msTabs">${MEASURES.map(x=>`<button role="tab" data-m="${x.id}" aria-selected="${x.id===m.id}">${esc(x.abbr)}</button>`).join('')}</div>
+  <div class="ms-grid">
+    <section class="card stack"><div><h2>${bi(m.name.hu,m.name.sv)}</h2><p class="small muted">${esc(m.name.en)} (${esc(m.abbr)})</p></div>
+      <p>${bi(m.purpose.hu,m.purpose.sv)}</p>
+      <h3 class="eyebrow">${u('Kivitelezés','Genomförande')}</h3><ol class="tq-steps">${m.procedure.map(s=>`<li>${bi(s.hu,s.sv)}</li>`).join('')}</ol>
+      <h3 class="eyebrow">${u('Pontozás','Poängsättning')}</h3><div id="msForm">${msForm(m)}</div></section>
+    <section class="card stack ms-side"><div id="msOut">${msResultHtml(m)}</div>
+      <p class="small">${bi(m.change.hu,m.change.sv)}</p>
+      <div class="row rm-chips">${(m.links||[]).map(rmChip).join('')}</div>${draftBadge('ms.'+m.id)}
+      <p class="small muted">${bi(BUNDLE.measures.source.hu,BUNDLE.measures.source.sv)}</p></section></div>`;
+}
+function bindMeasures(){
+  const st=msState,m=MS_BY[st.cur],out=()=>{$('#msOut').innerHTML=msResultHtml(m)};
+  $('#msTabs').onclick=e=>{const b=e.target.closest('[data-m]');if(b)location.hash='meres-'+b.dataset.m};
+  document.querySelectorAll('.ms-pts button').forEach(b=>b.onclick=()=>{st.berg[+b.dataset.i]=+b.dataset.p;b.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));out()});
+  const fill=$('#msFill');if(fill)fill.onclick=()=>{st.berg=Array(14).fill(4);$('#msForm').innerHTML=msForm(m);bindMeasures()};
+  const rs=$('#msReset');if(rs)rs.onclick=()=>{st.berg=Array(14).fill(null);$('#msForm').innerHTML=msForm(m);bindMeasures()};
+  const inp=$('#msIn');if(inp)inp.oninput=()=>{if(m.kind==='time')st.tug=inp.value;else st.mwt10=inp.value;out()};
+  document.querySelectorAll('[data-six]').forEach(i=>i.oninput=()=>{st.six[i.dataset.six]=i.value;out()});
+  const sx=$('#msSex');if(sx)sx.onclick=e=>{const b=e.target.closest('[data-sex]');if(!b)return;st.six.sex=b.dataset.sex;sx.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));out()};
+  document.querySelectorAll('.ms-mas select').forEach(s=>s.onchange=()=>{st.mas[s.dataset.g+s.dataset.sd]=s.value;out()});
+}
+
+/* ============================== CLINICAL CASE PLAYER (Phase 5) ==============================
+   content/cases.json: history → examination → assessment → goals → plan → follow-up, with decision points. */
+let CASES=[],CASE_BY={};
+const csState={};// id -> {step, answers:{stepIndex: optionIndex}}
+const CASE_KIND={history:[u('Anamnézis','Anamnes'),'📋'],exam:[u('Vizsgálat','Undersökning'),'🔍'],assessment:[u('Értékelés','Bedömning'),'🧩'],goals:[u('Célok','Mål'),'🎯'],plan:[u('Terv','Plan'),'🗂'],'follow-up':[u('Utánkövetés','Uppföljning'),'📈']};
+const caseKind=k=>({history:u('Anamnézis','Anamnes'),exam:u('Vizsgálat','Undersökning'),assessment:u('Értékelés','Bedömning'),goals:u('Célok','Mål'),plan:u('Terv','Plan'),'follow-up':u('Utánkövetés','Uppföljning')})[k]||k;
+const CASE_AREA={neuro:['Neurológia','Neurologi','nerve'],msk:['Mozgásszervi','Muskuloskeletal','muscle'],paed:['Gyermek','Barn','joint']};
+function csSt(id){return csState[id]||(csState[id]={step:0,answers:{}})}
+function viewCases(){
+  const groups=['neuro','msk','paed'].map(a=>[a,CASES.filter(c=>c.area===a)]).filter(([,l])=>l.length);
+  return `${crumbs([[esc(u('Tananyag','Kursinnehåll')),'tananyag'],[esc(u('Klinika és rehabilitáció','Klinik och rehabilitering')),'tananyag'],[esc(u('Klinikai esetek','Kliniska fall')),null]])}
+  <header class="page-head mod-hero" style="--c:var(--good)"><span class="mod-ic">${REGION_IC.neurorehab||REGION_IC.orthopaedics}</span><div class="stack" style="gap:4px">${H1('Klinikai esetek','Kliniska fall','casus clinici')}
+    <p class="muted">${u('Vezesd végig a beteget: anamnézis, vizsgálat, értékelés, célok, terv és utánkövetés. Minden lépésnél döntened kell, és magyarázatot kapsz.','Följ patienten genom anamnes, undersökning, bedömning, mål, plan och uppföljning. Vid varje steg fattar du ett beslut och får en förklaring.')}</p></div></header>
+  ${groups.map(([a,l])=>`<section class="card list-card"><h2 class="area-h">${lb(CASE_AREA[a][0],CASE_AREA[a][1])}</h2><div class="mgrid">${l.map(c=>{const s=csSt(c.id),qn=c.steps.filter(x=>x.question).length,ok=Object.entries(s.answers).filter(([i,o])=>c.steps[i].question.options[o].correct).length,done=Object.keys(s.answers).length;
+    return `<a class="mcard" href="#eset-${esc(c.id)}" style="--c:var(--${CASE_AREA[a][2]});--cs:var(--${CASE_AREA[a][2]}-soft)"><span class="mcard-ic case-ic">${esc((c.title.hu.match(/\d+/)||[''])[0])}</span>
+      <span class="mcard-main"><b>${esc(u(c.title.hu,c.title.sv))}</b><span class="small muted la">${esc(c.diagnosis.la)}</span><span class="small muted">${esc(u(c.setting.hu,c.setting.sv))}</span>
+      <span class="small muted tnum">${c.steps.length} ${u('lépés','steg')} · ${qn} ${u('döntés','beslut')}${done?` · ${ok}/${done} ${u('helyes','rätt')}`:''}</span></span>
+      <span class="bar"><i style="width:${Math.round(done/qn*100)||0}%"></i></span></a>`}).join('')}</div></section>`).join('')}`;
+}
+// case texts may hold a few formatting tags (p, b, ul, li); the build allows nothing else
+function csHtml(hu,sv){
+  const w=x=>/^\s*</.test(x)?x:`<p>${x}</p>`;
+  if(lang==='hu'||!sv||sv===hu)return w(hu);if(lang==='sv')return `<div lang="sv">${w(sv)}</div>`;
+  return `<div class="cs-bi"><div class="cs-hu"><span class="lang-tag">HU</span>${w(hu)}</div><div class="cs-sv" lang="sv"><span class="lang-tag sv">SV</span>${w(sv)}</div></div>`;
+}
+function caseStepHtml(c,i,cur){
+  const s=c.steps[i],st=csSt(c.id),ans=st.answers[i],q=s.question;
+  return `<article class="cs-step ${i===cur?'cur':'past'}" id="cs-step-${i}"><div class="cs-head"><span class="cs-kind ${s.kind}">${esc(caseKind(s.kind))}</span><h3>${bi(s.title.hu,s.title.sv)}</h3></div>
+    <div class="cs-text">${csHtml(s.text.hu,s.text.sv)}</div>
+    ${s.findings&&s.findings.length?`<div class="tbl"><table class="cs-find"><tbody>${s.findings.map(f=>`<tr><th>${bi(f.label.hu,f.label.sv)}</th><td>${csHtml(f.value.hu,f.value.sv)}</td></tr>`).join('')}</tbody></table></div>`:''}
+    ${q?`<div class="cs-q"><div class="cs-prompt">${csHtml(q.prompt.hu,q.prompt.sv)}</div><div class="cs-opts">${q.options.map((o,k)=>{const cls=ans===undefined?'':o.correct?' ok':k===ans?' no':' dim';
+      return `<button type="button" class="cs-opt${cls}" data-step="${i}" data-o="${k}" ${ans!==undefined?'disabled':''}>${csHtml(o.text.hu,o.text.sv)}</button>${ans!==undefined&&(k===ans||o.correct)?`<div class="cs-fb ${o.correct?'good':'bad'} small">${csHtml(o.feedback.hu,o.feedback.sv)}</div>`:''}`}).join('')}</div></div>`:''}
+  </article>`;
+}
+function viewCase(id){
+  const c=CASE_BY[id],st=csSt(id),cur=Math.min(st.step,c.steps.length-1),n=c.steps.length;
+  const q=c.steps[cur].question,canNext=!q||st.answers[cur]!==undefined,qn=c.steps.filter(x=>x.question).length;
+  const ok=Object.entries(st.answers).filter(([i,o])=>c.steps[i].question.options[o].correct).length,finished=st.step>=n-1&&canNext;
+  const a=CASE_AREA[c.area];
+  return `${crumbs([[esc(u('Tananyag','Kursinnehåll')),'tananyag'],[esc(u('Klinikai esetek','Kliniska fall')),'esetek'],[esc(u(c.title.hu,c.title.sv)),null]])}
+  <header class="page-head mod-hero" style="--c:var(--${a[2]})"><span class="mod-ic case-ic">${esc((c.title.hu.match(/\d+/)||[''])[0])}</span><div class="stack" style="gap:4px">
+    <h1>${esc(u(c.title.hu,c.title.sv))}</h1>${lang==='both'?`<p class="h1-sv" lang="sv">${esc(c.title.sv)}</p>`:''}
+    <p class="muted"><span class="la">${esc(c.diagnosis.la)}</span> · ${esc(u(c.setting.hu,c.setting.sv))}</p></div></header>
+  <ol class="cs-track">${c.steps.map((s,i)=>`<li class="${i<cur?'done':i===cur?'cur':''}"><button type="button" data-go="${i}" ${i>st.step?'disabled':''}><span class="tnum">${i+1}</span>${esc(caseKind(s.kind))}</button></li>`).join('')}</ol>
+  <div class="cs-grid"><div class="stack">
+    ${c.steps.slice(0,cur+1).map((s,i)=>caseStepHtml(c,i,cur)).join('')}
+    <div class="row" style="gap:8px">${!finished?`<button class="btn primary" id="csNext" ${canNext?'':'disabled'}>${canNext?u('Következő lépés','Nästa steg'):u('Előbb válaszolj','Svara först')} →</button>`:
+      `<div class="rm-fb ${ok===qn?'good':'bad'}">${u(`Kész: ${ok}/${qn} döntés helyes.`,`Klart: ${ok}/${qn} beslut rätt.`)}</div><button class="btn ghost" id="csRestart">${u('Újrakezdés','Börja om')}</button><a class="btn primary" href="#esetek">${u('Többi eset','Fler fall')}</a>`}</div></div>
+    <aside class="card stack cs-side"><h3 class="eyebrow">${u('Diagnózis','Diagnos')}</h3><p>${bi(c.diagnosis.hu,c.diagnosis.sv)}<br><span class="small muted la">${esc(c.diagnosis.la)}</span></p>
+      ${c.measures.length?`<h3 class="eyebrow">${u('Mérőeszközök','Utfallsmått')}</h3><div class="row rm-chips">${c.measures.filter(m=>MS_BY[m]).map(m=>`<a class="chip rm-chip" href="#meres-${m}">${esc(MS_BY[m].abbr)} · ${esc(u(MS_BY[m].name.hu,MS_BY[m].name.sv))}</a>`).join('')}</div>`:''}
+      <h3 class="eyebrow">${u('Kapcsolódó adatlapok','Relaterade faktablad')}</h3><div class="row rm-chips">${c.links.map(rmChip).join('')}</div>
+      <p class="small muted tnum">${u('Döntések','Beslut')}: ${ok}/${Object.keys(st.answers).length} ${u('helyes','rätt')} · ${qn} ${u('összesen','totalt')}</p>${draftBadge(c.id)}</aside></div>`;
+}
+function bindCase(id){
+  const c=CASE_BY[id],st=csSt(id),rer=(scrollTo)=>{render();if(scrollTo!==undefined){const el=$('#cs-step-'+scrollTo);if(el)el.scrollIntoView({block:'start'});scrollBy(0,-12)}};
+  store.set('last',{t:'case',id});
+  document.querySelectorAll('.cs-opt').forEach(b=>b.onclick=()=>{st.answers[+b.dataset.step]=+b.dataset.o;const y=scrollY;render();window.scrollTo(0,y)});
+  const nx=$('#csNext');if(nx)nx.onclick=()=>{st.step=Math.min(st.step+1,c.steps.length-1);rer(st.step)};
+  const rs=$('#csRestart');if(rs)rs.onclick=()=>{csState[id]={step:0,answers:{}};rer(0)};
+  document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{const el=$('#cs-step-'+b.dataset.go);if(el){el.scrollIntoView({block:'start',behavior:'smooth'})}});
+}
+
 /* ============================== ROUTER ============================== */
-const VIEWS={jaras:[viewGait,bindGait],nyomatek:[viewTorque,bindTorque],lezio:[viewLesion,bindLesion],gyokterkep:[viewRootMap,bindRootMap],tananyag:[viewLibrary,bindLibrary],haladas:[viewStats,bindStats],modulok:[viewHub,bindLibrary],attekintes:[viewHome,bindHome],szotar:[viewDict,bindDict],plexus:[viewPlexus,bindPlexus],agyidegek:[viewCN,bindCN],'ki-utvonal':[viewKI],kviz:[viewQuiz,bindQuiz],statisztika:[viewStats,bindStats]};
+const VIEWS={meres:[()=>viewMeasures(),bindMeasures],esetek:[viewCases],jaras:[viewGait,bindGait],nyomatek:[viewTorque,bindTorque],lezio:[viewLesion,bindLesion],gyokterkep:[viewRootMap,bindRootMap],tananyag:[viewLibrary,bindLibrary],haladas:[viewStats,bindStats],modulok:[viewHub,bindLibrary],attekintes:[viewHome,bindHome],szotar:[viewDict,bindDict],plexus:[viewPlexus,bindPlexus],agyidegek:[viewCN,bindCN],'ki-utvonal':[viewKI],kviz:[viewQuiz,bindQuiz],statisztika:[viewStats,bindStats]};
 function render(){
   const id=(location.hash||'').slice(1);
   const modId=id.startsWith('modul-')?id.slice(6):(id==='vall'?'vall':null);
@@ -1639,6 +1799,8 @@ function hydrate(b){
   sv.pxRoots=(plex.rootExam||[]).map(r=>[r.root,r.dermatome.sv,r.myotome.sv,r.reflex.sv]);
   PX_BRANCHES=(plex.proximalBranches||[]).map(r=>[r.origin.hu,r.nerve,r.area.hu]);
   sv.pxBranches=(plex.proximalBranches||[]).map(r=>[r.origin.sv,r.nerve,r.area.sv]);
+  MEASURES=(b.measures&&b.measures.measures)||[];MS_BY={};MEASURES.forEach(m=>{MS_BY[m.id]=m;rv('ms.'+m.id,m.review);VIEWS['meres-'+m.id]=[()=>viewMeasures(m.id),bindMeasures]});
+  CASES=(b.cases&&b.cases.cases)||[];CASE_BY={};CASES.forEach(c=>{CASE_BY[c.id]=c;rv(c.id,c.review);VIEWS['eset-'+c.id]=[()=>viewCase(c.id),()=>bindCase(c.id)]});
   LESIONS=b.lesions||[];LZ_BY={};LESIONS.forEach(z=>{LZ_BY[z.id]=z;rv(z.id,z.review)});
   SEGS=(b.segments&&b.segments.segments)||[];SEG_BY={};SEGS.forEach(s=>{SEG_BY[s.root]=s;rv(s.id,s.review)});
   // cranial nerves

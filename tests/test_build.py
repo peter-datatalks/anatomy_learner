@@ -81,6 +81,23 @@ class ContentChecks(unittest.TestCase):
             d['gait.json']['phases'][3]['start'] += 2
         self.assertTrue(any('without gaps' in e for e in run_with(m)))
 
+    def test_case_decision_needs_exactly_one_correct(self):
+        def m(d):
+            q = next(s['question'] for s in d['cases.json']['cases'][0]['steps'] if s.get('question'))
+            for o in q['options']:
+                o['correct'] = True
+        self.assertTrue(any('exactly one correct' in e for e in run_with(m)))
+
+    def test_case_text_rejects_scripts(self):
+        def m(d):
+            d['cases.json']['cases'][0]['steps'][0]['text']['hu'] += '<script>x</script>'
+        self.assertTrue(any('tags not allowed' in e for e in run_with(m)))
+
+    def test_case_unknown_measure_fails(self):
+        def m(d):
+            d['cases.json']['cases'][0]['measures'].append('nope')
+        self.assertTrue(any('unknown outcome measure' in e for e in run_with(m)))
+
     def test_duplicate_ids_fail(self):
         def m(d):
             t = d['terms.json']['terms']

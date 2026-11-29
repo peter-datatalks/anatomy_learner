@@ -9975,6 +9975,440 @@
         "by": null,
         "date": null
       }
+    },
+    {
+      "id": "t.apoplexia-cerebri",
+      "category": "nervous",
+      "name": {
+        "hu": "agyi érkatasztrófa (stroke, szélütés)",
+        "sv": "stroke (slaganfall)",
+        "la": "apoplexia cerebri"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.morbus-parkinson",
+      "category": "nervous",
+      "name": {
+        "hu": "Parkinson-kór",
+        "sv": "Parkinsons sjukdom",
+        "la": "morbus Parkinson"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.sclerosis-multiplex",
+      "category": "nervous",
+      "name": {
+        "hu": "sclerosis multiplex (SM)",
+        "sv": "multipel skleros (MS)",
+        "la": "sclerosis multiplex"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.laesio-medullae-spinalis",
+      "category": "nervous",
+      "name": {
+        "hu": "gerincvelő-sérülés",
+        "sv": "ryggmärgsskada",
+        "la": "laesio medullae spinalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.trauma-craniocerebrale",
+      "category": "nervous",
+      "name": {
+        "hu": "traumás agysérülés (koponya-agy sérülés)",
+        "sv": "traumatisk hjärnskada",
+        "la": "trauma craniocerebrale"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.syndroma-guillain-barre",
+      "category": "nervous",
+      "name": {
+        "hu": "Guillain–Barré-szindróma",
+        "sv": "Guillain–Barrés syndrom",
+        "la": "syndroma Guillain–Barré"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.sclerosis-lateralis-amyotrophica",
+      "category": "nervous",
+      "name": {
+        "hu": "amiotrófiás laterálszklerózis (ALS)",
+        "sv": "amyotrofisk lateralskleros (ALS)",
+        "la": "sclerosis lateralis amyotrophica"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.polyneuropathia",
+      "category": "nervous",
+      "name": {
+        "hu": "polyneuropathia (többszörös idegkárosodás)",
+        "sv": "polyneuropati",
+        "la": "polyneuropathia"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.vertigo-paroxysmalis-positionalis-benigna",
+      "category": "nervous",
+      "name": {
+        "hu": "jóindulatú paroxizmális helyzeti szédülés (BPPV)",
+        "sv": "godartad lägesyrsel (BPPV)",
+        "la": "vertigo paroxysmalis positionalis benigna"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.neuroplasticitas",
+      "category": "nervous",
+      "name": {
+        "hu": "neuroplaszticitás és a motoros újratanulás elvei",
+        "sv": "neuroplasticitet och principer för motorisk återinlärning",
+        "la": "neuroplasticitas"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.educatio-conductiva",
+      "category": "nervous",
+      "name": {
+        "hu": "konduktív pedagógia (Pető-módszer)",
+        "sv": "konduktiv pedagogik (Petömetoden)",
+        "la": "educatio conductiva"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.rehabilitatio-neurologica",
+      "category": "basics",
+      "name": {
+        "hu": "neurológiai rehabilitáció",
+        "sv": "neurologisk rehabilitering",
+        "la": "rehabilitatio neurologica"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.ataxia",
+      "category": "nervous",
+      "name": {
+        "hu": "ataxia (koordinációs zavar)",
+        "sv": "ataxi",
+        "la": "ataxia"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.neglectus",
+      "category": "nervous",
+      "name": {
+        "hu": "neglect (féloldali figyelmetlenség)",
+        "sv": "neglekt",
+        "la": "neglectus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.aphasia",
+      "category": "nervous",
+      "name": {
+        "hu": "aphasia (beszédzavar)",
+        "sv": "afasi",
+        "la": "aphasia"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.dysarthria",
+      "category": "nervous",
+      "name": {
+        "hu": "dysarthria (beszédképzési zavar)",
+        "sv": "dysartri",
+        "la": "dysarthria"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.dysphagia",
+      "category": "nervous",
+      "name": {
+        "hu": "dysphagia (nyelési zavar)",
+        "sv": "dysfagi",
+        "la": "dysphagia"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.apraxia",
+      "category": "nervous",
+      "name": {
+        "hu": "apraxia",
+        "sv": "apraxi",
+        "la": "apraxia"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.hemianopsia",
+      "category": "nervous",
+      "name": {
+        "hu": "hemianopsia (féloldali látótérkiesés)",
+        "sv": "hemianopsi",
+        "la": "hemianopsia"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.hemiparesis",
+      "category": "nervous",
+      "name": {
+        "hu": "féloldali bénulás (hemiparesis)",
+        "sv": "hemipares",
+        "la": "hemiparesis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.hemiplegia",
+      "category": "nervous",
+      "name": {
+        "hu": "féloldali teljes bénulás (hemiplegia)",
+        "sv": "hemiplegi",
+        "la": "hemiplegia"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.paraplegia",
+      "category": "nervous",
+      "name": {
+        "hu": "alsó végtagi bénulás (paraplegia)",
+        "sv": "paraplegi",
+        "la": "paraplegia"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.tetraplegia",
+      "category": "nervous",
+      "name": {
+        "hu": "négyvégtagi bénulás (tetraplegia)",
+        "sv": "tetraplegi",
+        "la": "tetraplegia"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.dystonia",
+      "category": "nervous",
+      "name": {
+        "hu": "dystonia",
+        "sv": "dystoni",
+        "la": "dystonia"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.bradykinesia",
+      "category": "nervous",
+      "name": {
+        "hu": "meglassult mozgás (bradykinesia)",
+        "sv": "bradykinesi",
+        "la": "bradykinesia"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.tremor",
+      "category": "nervous",
+      "name": {
+        "hu": "remegés (tremor)",
+        "sv": "tremor",
+        "la": "tremor"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.festinatio",
+      "category": "nervous",
+      "name": {
+        "hu": "szaporázó járás (festinatio)",
+        "sv": "festination",
+        "la": "festinatio"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.nystagmus",
+      "category": "nervous",
+      "name": {
+        "hu": "szemtekerezgés (nystagmus)",
+        "sv": "nystagmus",
+        "la": "nystagmus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.dysreflexia-autonomica",
+      "category": "nervous",
+      "name": {
+        "hu": "autonóm dysreflexia",
+        "sv": "autonom dysreflexi",
+        "la": "dysreflexia autonomica"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.phaenomenon-uhthoff",
+      "category": "nervous",
+      "name": {
+        "hu": "Uhthoff-jelenség",
+        "sv": "Uhthoffs fenomen",
+        "la": "phaenomenon Uhthoff"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.otoconia",
+      "category": "nervous",
+      "name": {
+        "hu": "fülkövek (otoconiák)",
+        "sv": "otokonier (öronstenar)",
+        "la": "otoconia"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
     }
   ]
 }

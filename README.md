@@ -3,7 +3,7 @@
 A trilingual (Hungarian · Swedish · Latin) anatomy study app for physiotherapy students, aligned with
 the Karolinska Institutet Fysioterapeutprogrammet (1FY26). It installs on a phone and works offline.
 
-Status: Phase 0 (Foundation) is done, and 30 modules in draft form: musculoskeletal system (11 modules with 3D), nervous system (plexus brachialis, cranial nerves, cerebrum, cerebellum/brainstem/spinal cord, pathways, peripheral nervous system, reflexes and motor control), physiology (7 modules from the cell to exercise physiology), orthopaedics (2), movement science (biomechanics and gait) and exercises (3, including children's motor development). Latin names appear everywhere, and the language switch has an LA mode. All content is an unreviewed draft. Start reviewing with [docs/review-notes.md](docs/review-notes.md).
+Status: Phase 0 (Foundation) is done, and 31 modules in draft form: musculoskeletal system (11 modules with 3D), nervous system (plexus brachialis, cranial nerves, cerebrum, cerebellum/brainstem/spinal cord, pathways, peripheral nervous system, reflexes and motor control), physiology (7 modules from the cell to exercise physiology), neurological rehabilitation and orthopaedics (3), movement science (biomechanics and gait) and exercises (3, including children's motor development). Latin names appear everywhere, and the language switch has an LA mode. All content is an unreviewed draft. Start reviewing with [docs/review-notes.md](docs/review-notes.md).
 
 ## Run it
 
@@ -44,6 +44,8 @@ content/             the learning content — the source of truth
   segments.json      spinal roots C2–S4-5: ISNCSCI key sensory points, key muscles, reflexes (root map)
   lesions.json       lesion simulator presets (texts, side/levels, links); the deficit model is in app.js
   gait.json          gait cycle: Perry phases, hip/knee/ankle angle keyframes, muscle activity windows
+  measures.json      outcome measures (Berg, TUG, 10MWT, 6MWT, Modified Ashworth): texts and interpretation bands
+  cases.json         clinical cases for the case player (steps, findings, decision questions)
   modules.json       modules: body region, order, lessons, grouped datasheets
   questions.json     quiz questions with explanations
   ki-programme.json  KI 1FY26 courses, credits and topics
@@ -85,6 +87,14 @@ curve and the calculation step by step, explains the three lever classes, and ge
 worked solutions. **A járásciklus** (`#jaras`) animates a gait cycle with the eight Perry phases, hip/knee/ankle
 angle curves and muscle-activity bars on a draggable timeline, lights the active muscles up in 3D, and can show a
 foot-drop (steppage) pattern.
+
+The **Klinika és rehabilitáció** area (Phase 5) has the neurological rehabilitation module (10 conditions from stroke
+to BPPV, neuroplasticity, spasticity and Pető conductive education) and two tools. **Klinikai esetek** (`#esetek`,
+`#eset-<id>`) plays 8 clinical cases step by step (history → examination → assessment → goals → plan → follow-up) with
+decision points, feedback and links to datasheets and measures; condition datasheets list the cases that use them.
+**Mérőeszközök** (`#meres-<id>`) lets students score Berg, TUG, 10MWT, 6MWT (with the Enright–Sherrill predicted value)
+and the Modified Ashworth Scale and see the result on an interpretation scale. Case texts may only use p, b, i, em,
+strong, ul, ol, li and br; the build rejects anything else.
 
 ## Content rules
 

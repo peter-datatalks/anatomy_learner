@@ -157,6 +157,10 @@
     "biomechanika": {
       "hu": "Biomechanika és járás",
       "sv": "Biomekanik och gång"
+    },
+    "neurorehab": {
+      "hu": "Neurológiai rehabilitáció",
+      "sv": "Neurologisk rehabilitering"
     }
   },
   "regions": {
@@ -195,6 +199,10 @@
     "movement": {
       "hu": "Mozgástudomány",
       "sv": "Rörelsevetenskap"
+    },
+    "neurorehab": {
+      "hu": "Neurológiai rehabilitáció",
+      "sv": "Neurologisk rehabilitering"
     }
   },
   "fieldLabels": {
