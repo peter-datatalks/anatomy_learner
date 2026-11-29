@@ -6,6 +6,7 @@ const APP_SHELL = [
   './',
   'index.html',
   'css/app.css?v=__BUILD_VERSION__',
+  'js/fsrs.js?v=__BUILD_VERSION__',
   'js/app.js?v=__BUILD_VERSION__',
   'content.json?v=__BUILD_VERSION__',
   'manifest.webmanifest',

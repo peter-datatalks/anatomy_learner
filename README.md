@@ -93,6 +93,17 @@ To rebuild the meshes, download `isa_BP3D_4.0_obj_99.zip` (136 MB) and `isa_elem
 `build/bp3d/`, then run `python3 tools/build_3d.py`. The build refuses any 3D source whose licence is
 not on the allowed list (CC0, public domain, CC BY 4.0, CC BY-SA 4.0, MIT).
 
+## Spaced repetition and study plan
+
+Reviews are scheduled with **FSRS-4.5** (`app/js/fsrs.js`, default parameters, two grades: correct = Good,
+wrong = Again). Each question keeps a stability (days until recall drops to 90 %) and a difficulty; due
+questions are shown most-forgotten first. Progress saved with the old fixed 1-3-7-14-30 day boxes is
+converted automatically. Tests: `python3 -m unittest tests.test_fsrs` (macOS, uses `osascript`).
+
+On **Haladás** a student can set a study plan: a KI course and/or modules plus an exam date. The home page
+then shows *Mai terv*: the due reviews plus enough new questions to see everything about two days before
+the exam (5–40 a day), weakest topics first.
+
 ## Moving progress between devices
 
 Progress lives in the browser. Until account-based sync exists, use **Statistics → Save to file** on one

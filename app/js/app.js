@@ -67,12 +67,24 @@ const DAY=864e5;
 let favs=new Set(store.get('favs',[]));
 let srs=store.get('srs',{});
 const saveSrs=()=>store.set('srs',srs);
-const dueList=()=>Q.filter(q=>{const r=srs[q.id];return r&&r.due<=today()});
+// Scheduling uses FSRS (app/js/fsrs.js). Each record: {s, d, last, due, ok, no, first, box}.
+// "box" (0–4) is kept as a display level derived from stability, so older code and exports still work.
+function migrateSrs(){ // progress saved with the old fixed 1-3-7-14-30 day boxes
+  let n=0;Object.values(srs).forEach(r=>{if(r&&typeof r==='object'&&!r.s&&typeof r.box==='number'){
+    r.s=FSRS.fromBox(r.box);r.d=5;r.last=r.last||Math.max(0,(r.due||today())-FSRS.interval(r.s)*DAY);n++}});
+  if(n)saveSrs();
+}
+migrateSrs();
+// due questions, most-forgotten first
+const dueList=()=>{const now=Date.now();return Q.filter(q=>{const r=srs[q.id];return r&&r.due<=today()})
+  .sort((a,b)=>FSRS.retrievability(srs[a.id],now)-FSRS.retrievability(srs[b.id],now))};
 function grade(id,ok){
-  const r=srs[id]||{box:0,due:0,ok:0,no:0};
-  if(ok){r.ok++;r.box=Math.min(r.box+1,INTERVALS.length-1)}else{r.no++;r.box=0}
-  r.due=today()+(ok?INTERVALS[r.box-1>=0?r.box-1:0]:1)*DAY;
-  r.last=Date.now();srs[id]=r;saveSrs();
+  const r=srs[id]||{ok:0,no:0,first:Date.now()};
+  if(ok)r.ok++;else r.no++;
+  const nx=FSRS.review(r.s?{s:r.s,d:r.d,last:r.last}:null,ok,Date.now());
+  r.s=nx.s;r.d=nx.d;r.last=nx.last;r.due=today()+nx.days*DAY;r.box=FSRS.level(r.s);
+  if(!r.first)r.first=Date.now();
+  srs[id]=r;saveSrs();
 }
 
 /* ============================== HELPERS ============================== */
@@ -318,6 +330,62 @@ function viewSheet(id){
 function bindSheet(id){if(!SHEETS[id])return;store.set('last',{t:'sheet',id});renderSheetInto($('#sheetPage'),id)}
 
 /* ============================== VIEWS ============================== */
+/* ============================== STUDY PLAN ==============================
+   A plan = a KI course and/or modules plus an exam date. Each day it proposes the due reviews plus
+   enough new questions to see everything ~2 days before the exam; weakest topics come first. */
+let plan=store.get('plan',null); // {course:'1FY053'|'', modules:[ids], exam:'YYYY-MM-DD'|''}
+function planModules(p){p=p||plan;if(!p)return [];const set=new Set(p.modules||[]);
+  if(p.course)Object.values(MODS).forEach(m=>{if((m.kiCourses||[]).includes(p.course))set.add(m.id)});
+  return [...set].filter(id=>MODS[id])}
+function topicAccuracy(){const acc={},n={};
+  Q.forEach(q=>{const r=srs[q.id];if(!r)return;acc[q.topic]=(acc[q.topic]||0)+(r.ok||0);n[q.topic]=(n[q.topic]||0)+(r.ok||0)+(r.no||0)});
+  Object.keys(acc).forEach(t=>{acc[t]=n[t]?acc[t]/n[t]:null});return acc}
+function planStatus(){
+  if(!plan)return null;
+  const mods=planModules(),qs=Q.filter(q=>mods.includes(q.topic)),unseen=qs.filter(q=>!srs[q.id]);
+  const exam=plan.exam?new Date(plan.exam+'T00:00:00').getTime():null;
+  const daysLeft=exam?Math.ceil((exam-today())/DAY):null;
+  const perDay=daysLeft!=null&&daysLeft>0?Math.min(40,Math.max(5,Math.ceil(unseen.length/Math.max(1,daysLeft-2)))):10;
+  const newToday=Object.values(srs).filter(r=>r&&r.first>=today()).length;
+  const acc=topicAccuracy(),weight=t=>acc[t]==null?0.6:acc[t];
+  const nextNew=unseen.slice().sort((a,b)=>weight(a.topic)-weight(b.topic)||mods.indexOf(a.topic)-mods.indexOf(b.topic)).slice(0,Math.max(0,perDay-newToday));
+  const weak=Object.entries(acc).filter(([t,a])=>a!=null&&mods.includes(t)).sort((a,b)=>a[1]-b[1]).slice(0,2).map(([t])=>t);
+  return {mods,total:qs.length,seen:qs.length-unseen.length,unseen:unseen.length,daysLeft,perDay,newToday,nextNew,weak};
+}
+function startTodayPlan(){const st=planStatus();const ids=[...new Set([...dueList().map(q=>q.id),...(st?st.nextNew.map(q=>q.id):[])])];
+  if(!ids.length)return;quizState=newQuiz(ids,'ism');location.hash='kviz'}
+function planCard(){
+  const due=dueList().length,st=planStatus();
+  if(!st)return `<div class="card home-card"><span class="eyebrow">${u('Mai ismétlés','Dagens repetition')}</span><span class="big-num">${due}</span><span class="small muted">${u('esedékes kérdés','frågor att repetera')}</span>
+    <button class="btn primary" data-today ${due?'':'disabled'}>${u('Ismétlés indítása','Starta repetition')}</button><a class="small" href="#haladas">${u('Tanulási terv beállítása vizsgadátummal →','Ställ in en studieplan med tentadatum →')}</a></div>`;
+  const n=due+st.nextNew.length,what=plan.course||u(`${st.mods.length} modul`,`${st.mods.length} moduler`);
+  const when=st.daysLeft==null?'':st.daysLeft>0?u(`vizsga ${st.daysLeft} nap múlva`,`tenta om ${st.daysLeft} dagar`):st.daysLeft===0?u('vizsga ma','tenta idag'):u('a vizsga elmúlt','tentan har varit');
+  return `<div class="card home-card"><span class="eyebrow">${u('Mai terv','Dagens plan')} · ${esc(what)}${when?' · '+when:''}</span><span class="big-num">${n}</span>
+    <span class="small muted">${due} ${u('ismétlés','repetitioner')} + ${st.nextNew.length} ${u('új kérdés','nya frågor')} · ${u('látott','sedda')} ${st.seen}/${st.total}</span>
+    <span class="bar"><i style="width:${st.total?Math.round(st.seen/st.total*100):0}%"></i></span>
+    <button class="btn primary" data-today ${n?'':'disabled'}>${n?u('Mai terv indítása','Starta dagens plan'):u('Mára kész vagy','Klart för idag')}</button></div>`;
+}
+function planSettingsHtml(){
+  const p=plan||{course:'',modules:[],exam:''};
+  const courses=[...new Set(Object.values(MODS).flatMap(m=>m.kiCourses||[]))].sort();
+  const cname=c=>{const k=KI.find(x=>x.code===c);return k?`${c} ${k.name}`:c};
+  const st=planStatus();
+  return `<section class="card stack" id="plan"><h2>${lb('Tanulási terv','Studieplan')}</h2>
+    <p class="small muted">${u('Válassz kurzust vagy modulokat és a vizsga dátumát. A kezdőlapon minden nap kapsz egy tervet: az esedékes ismétléseket és annyi új kérdést, hogy a vizsga előtt mindent láss. A gyengébb témák kerülnek előre.','Välj kurs eller moduler och tentadatum. På startsidan får du varje dag en plan: repetitionerna som är aktuella och så många nya frågor att du hinner se allt före tentan. Svagare ämnen kommer först.')}</p>
+    <label class="stack" style="gap:4px"><span class="small"><b>${u('KI-kurzus','KI-kurs')}</b></span><select id="planCourse"><option value="">${u('— nincs —','— ingen —')}</option>${courses.map(c=>`<option value="${esc(c)}" ${p.course===c?'selected':''}>${esc(cname(c))}</option>`).join('')}</select></label>
+    <details><summary class="small"><b>${u('További modulok','Fler moduler')}</b> (${(p.modules||[]).length})</summary><div class="plan-mods">${AREAS.map(a=>`<div><span class="eyebrow">${esc(u(a.hu,a.sv))}</span>${modulesOfArea(a).map(m=>`<label class="small"><input type="checkbox" value="${m.id}" ${(p.modules||[]).includes(m.id)?'checked':''}> ${esc(u(m.title.hu,m.title.sv))}</label>`).join('')}</div>`).join('')}</div></details>
+    <label class="stack" style="gap:4px;max-width:220px"><span class="small"><b>${u('Vizsga dátuma','Tentadatum')}</b></span><input type="date" id="planExam" value="${esc(p.exam||'')}"></label>
+    <div class="row"><button class="btn primary" id="planSave">${u('Terv mentése','Spara plan')}</button>${plan?`<button class="btn ghost" id="planClear">${u('Terv törlése','Ta bort plan')}</button>`:''}<span class="small muted" id="planMsg" role="status"></span></div>
+    ${st?`<p class="small">${u(`A tervben ${st.total} kérdés van (${st.mods.length} modul), ebből ${st.seen} látott. Napi ${st.perDay} új kérdés.`,`Planen har ${st.total} frågor (${st.mods.length} moduler), varav ${st.seen} sedda. ${st.perDay} nya frågor per dag.`)}${st.weak.length?' '+u('Gyengébb témák: ','Svagare ämnen: ')+st.weak.map(t=>esc(topicName(t))).join(', ')+'.':''}</p>`:''}
+  </section>`;
+}
+function bindPlanSettings(){
+  const sv=$('#planSave');if(!sv)return;
+  sv.onclick=()=>{const p={course:$('#planCourse').value,modules:[...document.querySelectorAll('.plan-mods input:checked')].map(i=>i.value),exam:$('#planExam').value};
+    if(!p.course&&!p.modules.length){$('#planMsg').textContent=u('Válassz kurzust vagy legalább egy modult.','Välj en kurs eller minst en modul.');return}
+    plan=p;store.set('plan',plan);render();};
+  const cl=$('#planClear');if(cl)cl.onclick=()=>{plan=null;store.set('plan',null);render()};
+}
 function viewHome(){
   const due=dueList().length,last=store.get('last',null);
   let cont='';
@@ -329,7 +397,7 @@ function viewHome(){
   return `<header class="page-head"><h1>Anatomia 360°</h1><p class="muted">${u('Anatómia, élettan, idegrendszer és gyógytorna magyarul, svédül és latinul, a KI fizioterapeuta-programjához igazítva.','Anatomi, fysiologi, nervsystem och fysioterapi på ungerska, svenska och latin, anpassat till fysioterapeutprogrammet vid KI.')}</p>
     <div class="only-mobile">${searchHtml('hsearch')}</div></header>
   <div class="home-grid">${cont}
-    <div class="card home-card"><span class="eyebrow">${u('Mai ismétlés','Dagens repetition')}</span><span class="big-num">${due}</span><span class="small muted">${u('esedékes kérdés','frågor att repetera')}</span><button class="btn primary" id="homeReview" ${due?'':'disabled'}>${u('Ismétlés indítása','Starta repetition')}</button></div>
+    ${planCard()}
     <a class="card home-card" href="#kviz"><span class="eyebrow">3D</span><b>${u('Mi világít? 3D-felismerés','Vad lyser? 3D-igenkänning')}</b><span class="small muted">${u('Nevezd meg a kiemelt struktúrát a 3D-modellen.','Namnge den markerade strukturen i 3D-modellen.')}</span></a>
   </div>
   <section class="stack"><h2>${lb('Területek','Områden')}</h2><div class="area-cards">${AREAS.map(areaCard).join('')}</div></section>
@@ -337,7 +405,7 @@ function viewHome(){
 }
 function bindHome(){
   bindSearch($('#hsearch'));
-  const r=$('#homeReview');if(r)r.onclick=()=>{quizState=newQuiz(dueList().map(q=>q.id),'ism');location.hash='kviz'};
+  document.querySelectorAll('[data-today]').forEach(b=>b.onclick=startTodayPlan);
   document.querySelectorAll('[data-goarea]').forEach(a=>a.addEventListener('click',()=>{openArea=a.dataset.goarea;setTimeout(()=>{const el=document.getElementById('area-'+a.dataset.goarea);if(el)el.scrollIntoView({block:'start'})},60)}));
 }
 
@@ -754,7 +822,7 @@ function renderQ(){
     if(exam){next();return}
     const lk=q.link;
     $('#fb').innerHTML=`<div class="feedback ${ok?'ok':'no'}"><h3>${ok?lb('Helyes válasz','Rätt svar'):lb('Nem ez a helyes válasz','Inte rätt svar')}</h3><div>${bi(q.exp,svq.exp)}</div>
-      <div class="row" style="justify-content:space-between"><span class="small muted">${ok?u('Következő ismétlés: ','Nästa repetition om ')+INTERVALS[Math.max(srs[q.id].box-1,0)]+u(' nap múlva',' dagar'):u('Holnap újra előkerül.','Kommer tillbaka i morgon.')}</span>
+      <div class="row" style="justify-content:space-between"><span class="small muted">${ok?u('Következő ismétlés: ','Nästa repetition om ')+Math.max(1,Math.round((srs[q.id].due-today())/DAY))+u(' nap múlva',' dagar'):u('Holnap újra előkerül.','Kommer tillbaka i morgon.')}</span>
       <div class="row">${lk?`<a class="btn ghost" href="${lk[1]&&SHEETS[lk[1]]?'#a-'+esc(lk[1]):lk[0]}" data-open="${lk[1]}">${u('Tananyag megnyitása','Öppna kursinnehållet')}</a>`:''}<button class="btn primary" id="nextQ">${quizState.i+1<quizState.ids.length?u('Következő kérdés','Nästa fråga'):u('Eredmény','Resultat')}</button></div></div>
       ${!ok?`<div data-needs-ai ${sampleFn?'':'hidden'}><button class="btn" id="explain">${u('Magyarázd el másképp (AI-tanár)','Förklara på ett annat sätt (AI-lärare)')}</button><div class="ans tutor" id="explainOut" hidden style="white-space:pre-wrap"></div></div>`:''}</div>`;
     $('#nextQ').onclick=next;$('#nextQ').focus();
@@ -802,21 +870,22 @@ function viewStats(){
   const ok=rs.reduce((a,[,r])=>a+r.ok,0),no=rs.reduce((a,[,r])=>a+r.no,0);
   const topic=Object.entries(TOPICS).map(([k,l])=>{const t=rs.filter(([q])=>q.topic===k);const o=t.reduce((a,[,r])=>a+r.ok,0),w=t.reduce((a,[,r])=>a+r.no,0);return [topicName(k),o+w?Math.round(o/(o+w)*100):null,t.length,Q.filter(q=>q.topic===k).length]});
   const ranked=topic.filter(t=>t[1]!=null).sort((a,b)=>a[1]-b[1]);
-  return `<div class="mod-head plate" data-wm="progressus">${H1('Haladás','Framsteg','progressus')}<p class="small"><a href="#ki-utvonal">${u('KI-kurzusútvonal (1FY26) →','KI-studieväg (1FY26) →')}</a></p>
+  return `<div class="mod-head plate" data-wm="progressus">${H1('Haladás','Framsteg','progressus')}<p class="small"><a href="#ki-utvonal">${u('KI-kurzusútvonal (1FY26) →','KI-studieväg (1FY26) →')}</a></p></div>${planSettingsHtml()}<div>
    ${srs._example?`<p class="note">${u('Példaadatok láthatók. Az első megválaszolt kérdés után a saját eredményeid jelennek meg.','Exempeldata visas. Efter din första besvarade fråga visas dina egna resultat.')}</p>`:''}</div>
    <div class="kpis">
     <div class="kpi"><span class="eyebrow">${u('Pontosság','Träffsäkerhet')}</span><b>${ok+no?Math.round(ok/(ok+no)*100):0}%</b><span class="small muted">${ok} ${u('helyes','rätt')}, ${no} ${u('hibás','fel')}</span></div>
     <div class="kpi"><span class="eyebrow">${u('Látott kérdések','Sedda frågor')}</span><b>${rs.length}<span class="muted" style="font-size:1rem"> / ${Q.length}</span></b></div>
-    <div class="kpi"><span class="eyebrow">${u('Megszilárdult','Befästa')}</span><b>${rs.filter(([,r])=>r.box>=2).length}</b><span class="small muted">${u('legalább 3 napos szinten','minst på 3-dagarsnivå')}</span></div>
+    <div class="kpi"><span class="eyebrow">${u('Megszilárdult','Befästa')}</span><b>${rs.filter(([,r])=>r.box>=2).length}</b><span class="small muted">${u('emlékezeti stabilitás legalább 3 nap','minnesstabilitet minst 3 dagar')}</span></div>
     <div class="kpi"><span class="eyebrow">${u('Ma esedékes','Att repetera idag')}</span><b>${dueList().length}</b></div>
    </div>
    <section class="card stack"><h2>${lb('Témakörök','Ämnen')}</h2><div>${topic.map(([l,p,s,t])=>`<div class="topic-row"><span>${l}<br><span class="small muted">${s}/${t} ${u('kérdés látva','frågor sedda')}</span></span><div class="bar"><i style="width:${p??0}%;background:${p==null?'var(--surface-2)':p>=75?'var(--good)':p>=50?'var(--nerve)':'var(--bad)'}"></i></div><span class="tnum" style="text-align:right;font-weight:700">${p==null?'–':p+'%'}</span></div>`).join('')}</div>
     ${ranked.length?`<p class="small muted">${u('Fejlesztendő:','Att förbättra:')} <b>${ranked[0][0]}</b>${ranked.length>1?` · ${u('Legerősebb:','Starkast:')} <b>${ranked[ranked.length-1][0]}</b>`:''}</p>`:''}</section>
-   <section class="card stack"><h2>${lb('Ismétlési dobozok','Repetitionsnivåer')}</h2><div class="sched">${INTERVALS.map((d,i)=>`<div><b>${rs.filter(([,r])=>r.box===i).length}</b><span class="small muted">${i===0?u('új / hibás','ny / fel'):d+u(' nap',' dagar')}</span></div>`).join('')}</div></section>
+   <section class="card stack"><h2>${lb('Emlékezeti stabilitás','Minnesstabilitet')}</h2><p class="small muted">${u('Hány napig emlékszel biztosan (90%) az egyes kérdésekre. Az ütemező (FSRS) ehhez igazítja az ismétlést.','Hur många dagar du säkert (90 %) minns varje fråga. Schemaläggaren (FSRS) anpassar repetitionen efter det.')}</p><div class="sched">${['< 1','1–3','3–7','7–21','21+'].map((d,i)=>`<div><b>${rs.filter(([,r])=>r.box===i).length}</b><span class="small muted">${d} ${u('nap','dagar')}</span></div>`).join('')}</div></section>
    ${transferHtml()}
    <div class="row"><button class="btn" id="reset">${u('Előrehaladás törlése','Radera framsteg')}</button><span class="small muted" id="resetMsg"></span></div>`;
 }
 function bindStats(){
+  bindPlanSettings();
   bindTransfer();
   const b=$('#reset');let armed=false;
   b.onclick=()=>{if(!armed){armed=true;b.textContent=u('Biztosan törlöd? Kattints újra','Är du säker? Klicka igen');$('#resetMsg').textContent=u('Ez a kvízeredményeket és a kedvenceket is törli ebben a böngészőben.','Detta raderar även quizresultat och favoriter i den här webbläsaren.');return}
@@ -1060,14 +1129,14 @@ function mergeProgress(data){
   if(!data||data.app!=='anatomia360'||data.format!==1||typeof data.srs!=='object')throw new Error('format');
   let added=0,updated=0;
   Object.entries(data.srs).forEach(([id,r])=>{
-    if(!r||typeof r.box!=='number'||typeof r.due!=='number')return;
+    if(!r||typeof r.due!=='number'||(typeof r.box!=='number'&&typeof r.s!=='number'))return;
     const cur=srs[id];
     if(!cur){srs[id]=r;added++;return}
     const n=x=>(x.ok||0)+(x.no||0);
     if(n(r)>n(cur)||(n(r)===n(cur)&&r.due>cur.due)){srs[id]=r;updated++}
   });
   (data.favs||[]).forEach(f=>{if(typeof f==='string')favs.add(f)});
-  saveSrs();store.set('favs',[...favs]);
+  saveSrs();store.set('favs',[...favs]);migrateSrs();
   return {added,updated};
 }
 function transferHtml(){
