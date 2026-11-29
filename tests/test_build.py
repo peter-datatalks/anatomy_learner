@@ -76,6 +76,11 @@ class ContentChecks(unittest.TestCase):
             next(z for z in d['lesions.json']['lesions'] if z.get('levels'))['levels'].append('X9')
         self.assertTrue(any('"X9" is not a root' in e for e in run_with(m)))
 
+    def test_gait_phases_must_not_leave_gaps(self):
+        def m(d):
+            d['gait.json']['phases'][3]['start'] += 2
+        self.assertTrue(any('without gaps' in e for e in run_with(m)))
+
     def test_duplicate_ids_fail(self):
         def m(d):
             t = d['terms.json']['terms']

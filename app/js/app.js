@@ -179,7 +179,7 @@ const AREAS=[
   {id:'ideg',hu:'Idegrendszer',sv:'Nervsystemet',regions:['nervous'],topics:['agyideg','neuro']},
   {id:'elettan',hu:'Élettan',sv:'Fysiologi',regions:['physiology'],topics:[]},
   {id:'klinikum',hu:'Ortopédia',sv:'Ortopedi',regions:['orthopaedics'],topics:[]},
-  {id:'gyakorlat',hu:'Gyakorlatok',sv:'Övningar',regions:['exercise'],topics:[]}];
+  {id:'gyakorlat',hu:'Mozgás és gyakorlatok',sv:'Rörelse och övningar',regions:['movement','exercise'],topics:[]}];
 const areaOfRegion=r=>AREAS.find(a=>a.regions.includes(r));
 const areaOfModule=id=>MODS[id]?areaOfRegion(MODS[id].region):null;
 const modulesOfArea=a=>Object.values(MODS).filter(m=>a.regions.includes(m.region)).sort((x,y)=>a.regions.indexOf(x.region)-a.regions.indexOf(y.region)||x.order-y.order);
@@ -191,6 +191,7 @@ function routeContext(key){
   if(key==='plexus')return {section:'tananyag',area:AREAS[1],module:'plexus'};
   if(key==='agyidegek')return {section:'tananyag',area:AREAS[1],module:'agyidegek'};
   if(key==='gyokterkep')return {section:'tananyag',area:AREAS[1],module:'gyokterkep'};
+  if(key==='nyomatek'||key==='jaras')return {section:'tananyag',area:AREAS[4],module:key};
   if(key==='lezio')return {section:'tananyag',area:AREAS[1],module:'lezio'};
   if(key==='tananyag'||key==='ki-utvonal')return {section:'tananyag'};
   if(key==='statisztika'||key==='haladas')return {section:'haladas'};
@@ -211,6 +212,7 @@ function renderNav(cur){
       const mods=modulesOfArea(a);let lastReg=null;
       inner=mods.map(m=>{const head=a.regions.length>1&&m.region!==lastReg?`<div class="subgrp">${esc(u(REGIONS[m.region].hu,REGIONS[m.region].sv))}</div>`:'';lastReg=m.region;
         return head+modLink(moduleRoute(m.id),m.navLabel||m.title,m.latin,ctx.module===m.id)}).join('');
+      if(a.id==='gyakorlat')inner=modLink('nyomatek',{hu:'Forgatónyomaték és emelők',sv:'Kraftmoment och hävstänger'},'momentum virium',ctx.module==='nyomatek')+modLink('jaras',{hu:'A járásciklus',sv:'Gångcykeln'},'cyclus gressus',ctx.module==='jaras')+inner;
       if(a.id==='ideg')inner+=modLink('agyidegek',{hu:'A 12 agyideg',sv:'De tolv kranialnerverna'},'nervi craniales',ctx.module==='agyidegek')+modLink('gyokterkep',{hu:'Gyökök térképe',sv:'Rotkarta'},'dermatomata et myotomata',ctx.module==='gyokterkep')+modLink('lezio',{hu:'Lézió-szimulátor',sv:'Lesionssimulator'},'simulatio laesionum',ctx.module==='lezio');
     }
     return `<button class="area${open?' open':''}" data-area="${a.id}" aria-expanded="${open}">${navLabel(a.hu,a.sv)}<span class="chev">${open?'−':'+'}</span></button>${open?`<div class="area-list">${inner}</div>`:''}`;
@@ -240,6 +242,8 @@ function buildSearch(){
   SEARCH=[];
   Object.entries(SHEETS).forEach(([id,s])=>SEARCH.push({t:'sheet',id,la:s.la,hu:s.hu,sv:s.sv,kind:s.kind,href:'#a-'+id}));
   Object.values(MODS).forEach(m=>SEARCH.push({t:'module',id:m.id,la:m.latin,hu:m.title.hu,sv:m.title.sv,href:'#'+moduleRoute(m.id)}));
+  SEARCH.push({t:'module',id:'jaras',la:'cyclus gressus',hu:'A járásciklus',sv:'Gångcykeln',syn:'járás gait gång steppage támaszfázis lendítőfázis ståfas svingfas',href:'#jaras'});
+  SEARCH.push({t:'module',id:'nyomatek',la:'momentum virium et vectes',hu:'Forgatónyomaték és emelők',sv:'Kraftmoment och hävstänger',syn:'nyomaték emelő erőkar torque lever hävarm momentarm biomechanika',href:'#nyomatek'});
   SEARCH.push({t:'module',id:'lezio',la:'simulatio laesionum',hu:'Lézió-szimulátor',sv:'Lesionssimulator',syn:'Brown-Séquard Wallenberg capsula interna cauda equina gerincvelő-sérülés',href:'#lezio'});
   SEARCH.push({t:'module',id:'gyokterkep',la:'dermatomata et myotomata',hu:'Gyökök térképe: dermatóma, myotóma',sv:'Rotkarta: dermatom, myotom',syn:'ASIA ISNCSCI radiculopathia gyök',href:'#gyokterkep'});
   CN.forEach(c=>SEARCH.push({t:'cn',id:c.n,la:c.la,hu:c.hu,sv:c.sv,href:'#agyidegek'}));
@@ -286,6 +290,12 @@ function modCard(href,title,latin,n,qn,seen,region,has3d){
 function toolCard(){return `<a class="mcard tool" href="#gyokterkep" style="--c:var(--nerve);--cs:var(--nerve-soft)"><span class="mcard-ic">${REGION_IC.nervous}</span>
     <span class="mcard-main"><b>${esc(lang==='la'?'dermatomata et myotomata':u('Gyökök térképe','Rotkarta'))}</b><span class="small muted la">${esc(lang==='la'?u('Gyökök térképe','Rotkarta'):'dermatomata et myotomata')}</span>
     <span class="small muted">${u('Interaktív testtérkép · lézió-kereső','Interaktiv kroppskarta · lesionssökare')}</span></span><span class="tag3d tool-tag">${u('Eszköz','Verktyg')}</span></a>`}
+function gaCardLib(){return `<a class="mcard tool" href="#jaras" style="--c:var(--accent);--cs:var(--accent-soft)"><span class="mcard-ic">${REGION_IC.exercise}</span>
+    <span class="mcard-main"><b>${esc(lang==='la'?'cyclus gressus':u('A járásciklus','Gångcykeln'))}</b><span class="small muted la">${esc(lang==='la'?u('A járásciklus','Gångcykeln'):'cyclus gressus')}</span>
+    <span class="small muted">${u('Animáció · ízületi szögek · izomaktivitás 3D-ben','Animation · ledvinklar · muskelaktivitet i 3D')}</span></span><span class="tag3d">3D</span></a>`}
+function tqCard(){return `<a class="mcard tool" href="#nyomatek" style="--c:var(--accent);--cs:var(--accent-soft)"><span class="mcard-ic">${REGION_IC.movement}</span>
+    <span class="mcard-main"><b>${esc(lang==='la'?'momentum virium et vectes':u('Forgatónyomaték és emelők','Kraftmoment och hävstänger'))}</b><span class="small muted la">${esc(lang==='la'?u('Forgatónyomaték és emelők','Kraftmoment och hävstänger'):'momentum virium et vectes')}</span>
+    <span class="small muted">${u('Interaktív kalkulátor · számolási feladatok','Interaktiv kalkylator · räkneuppgifter')}</span></span><span class="tag3d tool-tag">${u('Eszköz','Verktyg')}</span></a>`}
 function lzCard(){return `<a class="mcard tool" href="#lezio" style="--c:var(--nerve);--cs:var(--nerve-soft)"><span class="mcard-ic">${REGION_IC.nervous}</span>
     <span class="mcard-main"><b>${esc(lang==='la'?'simulatio laesionum':u('Lézió-szimulátor','Lesionssimulator'))}</b><span class="small muted la">${esc(lang==='la'?u('Lézió-szimulátor','Lesionssimulator'):'simulatio laesionum')}</span>
     <span class="small muted">${u('Pályák, kiesések, reflexek · gyakorlás','Banor, bortfall, reflexer · övning')}</span></span><span class="tag3d tool-tag">${u('Eszköz','Verktyg')}</span></a>`}
@@ -297,7 +307,7 @@ function viewLibrary(){
     const mods=modulesOfArea(a);let lastReg=null;
     const rows=mods.map(m=>{const [qn,seen]=moduleProgress(m);const head=a.regions.length>1&&m.region!==lastReg?`<h3 class="eyebrow list-head">${esc(u(REGIONS[m.region].hu,REGIONS[m.region].sv))}</h3>`:'';lastReg=m.region;
       return (head?'</div>'+head+'<div class="mgrid">':'')+modCard(moduleRoute(m.id),u(m.title.hu,m.title.sv),m.latin,m.structures.length,qn,seen,m.region,!!MOD3D[m.id])}).join('');
-    const extra=a.id==='ideg'?(()=>{const qs=Q.filter(q=>q.topic==='agyideg');return modCard('agyidegek',u('A 12 agyideg','De tolv kranialnerverna'),'nervi craniales',CN.length,qs.length,qs.filter(q=>srs[q.id]).length,'head-neck',false)})()+toolCard()+lzCard():'';
+    const extra=a.id==='ideg'?(()=>{const qs=Q.filter(q=>q.topic==='agyideg');return modCard('agyidegek',u('A 12 agyideg','De tolv kranialnerverna'),'nervi craniales',CN.length,qs.length,qs.filter(q=>srs[q.id]).length,'head-neck',false)})()+toolCard()+lzCard():a.id==='gyakorlat'?tqCard()+gaCardLib():'';
     return `<section class="card list-card" id="area-${a.id}"><h2 class="area-h"><span class="area-ic" style="--c:var(--${REGION_TINT[a.regions[0]]||'accent'})">${REGION_IC[a.regions[0]]}</span>${lb(a.hu,a.sv)}</h2><div class="mgrid">${rows}${extra}</div></section>`.replace('<div class="mgrid"></div>','');
   }).join('')}`;
 }
@@ -317,9 +327,10 @@ const REGION_IC={
   nervous:SV_('<path d="M24 9c-3-4-10-3-11 2-5 0-7 6-4 9-3 3-1 9 4 9 0 5 7 8 11 4 4 4 11 1 11-4 5 0 7-6 4-9 3-3 1-9-4-9-1-5-8-6-11-2z"/><path d="M24 9v24M18 17c2 0 4 2 4 4M30 17c-2 0-4 2-4 4M16 27c2-1 5 0 6 2"/><path d="M24 33v10"/>'),
   physiology:SV_('<path d="M24 41S8 31 8 19c0-5 4-9 9-9 3 0 5 2 7 4 2-2 4-4 7-4 5 0 9 4 9 9 0 12-16 22-16 22z"/><path d="M10 24h8l3-6 4 12 3-6h10"/>'),
   orthopaedics:SV_('<path d="M15 9c-3-3-8 0-6 4-4 0-5 6-1 7l3 1 15 15 1 3c1 4 7 3 7-1 4 2 7-3 4-6l-3-1L20 16l-1-3c-1-2-2-3-4-4z"/>'),
+  movement:SV_('<path d="M6 34h36"/><path d="M20 34l4-8 4 8z"/><path d="M10 34V22M38 34V14"/><path d="M10 22l-3 5h6zM38 14l-4 6h8z"/>'),
   exercise:SV_('<circle cx="28" cy="8" r="4"/><path d="M20 44l5-12 6 5v7M25 32l2-11-8 2-4 7M27 21l6 6 7-2"/>')
 };
-const REGION_TINT={'upper-limb':'muscle','lower-limb':'bone','trunk':'joint','head-neck':'joint',nervous:'nerve',physiology:'accent',orthopaedics:'bone',exercise:'joint'};
+const REGION_TINT={'upper-limb':'muscle','lower-limb':'bone','trunk':'joint','head-neck':'joint',nervous:'nerve',physiology:'accent',orthopaedics:'bone',exercise:'joint',movement:'accent'};
 function sheetBtn(k,pressed){const s=SHEETS[k],seg=s.kind==='reflex'&&s.fields.segment;return `<a class="srow" href="#a-${esc(k)}" data-k="${esc(k)}"><span class="dot" style="background:${CAT[s.kind].color}"></span><span class="srow-main"><span class="la">${esc(s.la)}</span><span class="small muted">${esc(s.hu)} · ${esc(s.sv)}</span></span><span class="srow-tags">${seg?`<span class="seg-badge tnum">${esc(seg.hu)}</span>`:''}${MODEL_OF[k]?'<span class="tag3d" title="3D">3D</span>':''}<span class="chip">${esc(kindLabel(s.kind))}</span></span><span class="chev">›</span></a>`}
 function sheetList(groups){return `<div class="stack" id="genBtns">${groups.map(g=>`<div class="stack" style="gap:6px"><h3 class="eyebrow list-head">${lb(g.title.hu,g.title.sv)}</h3><div class="slist">${g.structures.map(k=>SHEETS[k]?sheetBtn(k):'').join('')}</div></div>`).join('')}</div>`}
 function viewModule(id){
@@ -334,8 +345,10 @@ function viewModule(id){
   const m3=MOD3D[id];
   const head=`${moduleCrumbs(id)}<header class="page-head mod-hero" style="--c:var(--${REGION_TINT[m.region]||'accent'})"><span class="mod-ic">${REGION_IC[m.region]||''}</span><div class="stack" style="gap:4px">${H1(m.title.hu,m.title.sv,m.latin)}<p class="small muted">${esc(m.kiCourses.join(' · '))} · ${esc(u(m.termName.hu,m.termName.sv))} · <span class="la">${esc(m.termName.la)}</span></p></div></header>`;
   const TL={gyokterkep:[u('Gyökök térképe','Rotkarta'),u('Dermatómák, kulcsizmok és reflexek egy testtérképen, lézió-keresővel','Dermatom, nyckelmuskler och reflexer på en kroppskarta, med lesionssökare')],
+    nyomatek:[u('Forgatónyomaték és emelők','Kraftmoment och hävstänger'),u('Interaktív kalkulátor és számolási feladatok lépésenkénti megoldással','Interaktiv kalkylator och räkneuppgifter med lösning steg för steg')],
+    jaras:[u('A járásciklus','Gångcykeln'),u('Animáció ízületi szögekkel és izomaktivitással, 3D-ben','Animation med ledvinklar och muskelaktivitet, i 3D')],
     lezio:[u('Lézió-szimulátor','Lesionssimulator'),u('Válassz sérülést: mely pályák szakadnak meg, és milyen kiesés lesz','Välj en skada: vilka banor avbryts och vilket bortfall blir det')]};
-  const TOOLS_FOR={periferias:['gyokterkep','lezio'],reflexek:['gyokterkep','lezio'],gerinc:['gyokterkep'],'kisagy-agytorzs':['lezio','gyokterkep'],palyak:['lezio'],nagyagy:['lezio']};
+  const TOOLS_FOR={biomechanika:['nyomatek','jaras'],periferias:['gyokterkep','lezio'],reflexek:['gyokterkep','lezio'],gerinc:['gyokterkep'],'kisagy-agytorzs':['lezio','gyokterkep'],palyak:['lezio'],nagyagy:['lezio']};
   const tool=(TOOLS_FOR[id]||[]).length?`<div class="tool-links">${TOOLS_FOR[id].map(k=>`<a class="tool-link" href="#${k}"><span class="tool-link-ic">${REGION_IC.nervous}</span><span><b>${TL[k][0]}</b><span class="small muted">${TL[k][1]}</span></span><span class="chev">›</span></a>`).join('')}</div>`:'';
   const main=tool+`<div class="tabs" role="tablist" id="modTabs">${tabs.map(([k,l])=>`<button role="tab" data-tab="${k}" aria-selected="${st.tab===k}">${l}</button>`).join('')}</div>
   <section class="card">${body}</section>`;
@@ -1275,8 +1288,282 @@ function bindLesion(){
   const nx=$('#lzNext');if(nx)nx.onclick=()=>{lzNewCase();rer()};
 }
 
+/* ============================== TORQUE AND LEVER CALCULATOR (Phase 4) ==============================
+   A segment rotates about a joint; external moments = Σ m·g·d·sin φ (φ = angle of the segment from hanging straight down).
+   The muscle moment arm is computed from the origin–insertion geometry (elbow) or fixed (patella pulley, deltoid). */
+const G=9.81;
+const fmt=(x,k=1)=>(Math.round(x*10**k)/10**k).toFixed(k).replace('.',',');
+const TQ_SC={
+  elbow:{hu:'Könyökhajlítás súlyzóval',sv:'Armbågsflexion med hantel',la:'flexio cubiti – m. biceps brachii',muscle:'m.biceps-brachii',
+    fixed:'up',len:35,load:{m:5,d:32},seg:{m:1.6,d:15},ins:4.5,orig:28,phi:90,min:10,max:150,s:5,
+    angleLabel:()=>u('Könyökhajlítás','Armbågsflexion'),angle:p=>p,seg_hu:'alkar és kéz',seg_sv:'underarm och hand',mName:'m. biceps brachii'},
+  knee:{hu:'Ülő térdfeszítés bokasúllyal',sv:'Sittande knäextension med viktmanschett',la:'extensio genus – m. quadriceps femoris',muscle:'m.rectus-femoris',
+    fixed:'left',len:44,load:{m:3,d:40},seg:{m:4.6,d:20},arm:4.5,armAlt:3.0,phi:60,min:0,max:90,s:4,
+    angleLabel:()=>u('Térdhajlítás','Knäflexion'),angle:p=>90-p,seg_hu:'lábszár és lábfej',seg_sv:'underben och fot',mName:'m. quadriceps femoris'},
+  shoulder:{hu:'Vállabdukció egyenes karral',sv:'Axelabduktion med rak arm',la:'abductio humeri – m. deltoideus',muscle:'m.deltoideus',
+    fixed:'up',len:62,load:{m:1,d:60},seg:{m:3.6,d:30},arm:3.0,phi:90,min:0,max:170,s:3.0,
+    angleLabel:()=>u('Vállabdukció','Axelabduktion'),angle:p=>p,seg_hu:'teljes felső végtag',seg_sv:'hela övre extremiteten',mName:'m. deltoideus'}
+};
+const tqState={sc:'elbow',v:{},patella:true,prob:null,input:'',checked:false,pscore:[0,0]};
+function tqVals(){const sc=TQ_SC[tqState.sc],v=tqState.v[tqState.sc]||(tqState.v[tqState.sc]={phi:sc.phi,m:sc.load.m,d:sc.load.d});return [sc,v]}
+// geometry in cm, pivot at the origin, y downward
+function tqCalc(sc,v,phi=v.phi){
+  const r=phi*Math.PI/180,dir=[Math.sin(r),Math.cos(r)];
+  const mL=v.m*G*(v.d/100)*Math.sin(r),mS=sc.seg.m*G*(sc.seg.d/100)*Math.sin(r);
+  let arm,O,I;
+  if(sc.ins){I=[dir[0]*sc.ins,dir[1]*sc.ins];O=[0,-sc.orig];const dx=O[0]-I[0],dy=O[1]-I[1];arm=Math.abs(dx*(0-I[1])-dy*(0-I[0]))/Math.hypot(dx,dy)}
+  else arm=sc===TQ_SC.knee&&!tqState.patella?sc.armAlt:sc.arm;
+  const M=mL+mS,F=arm>0.05?M/(arm/100):Infinity;
+  return {dir,mL,mS,M,arm,F,O,I,ma:arm/v.d};
+}
+function tqSvg(sc,v,c){
+  const W=460,H=400,P=sc.fixed==='left'?[236,130]:[196,175],s=sc.s,pt=a=>[P[0]+a[0]*s,P[1]+a[1]*s];
+  const fixedEnd=sc.fixed==='left'?[P[0]-45*s>20?P[0]-45*s:20,P[1]]:[P[0],P[1]-Math.min(sc.orig||30,30)*s-10];
+  const end=pt([c.dir[0]*sc.len,c.dir[1]*sc.len]),L=pt([c.dir[0]*v.d,c.dir[1]*v.d]),S=pt([c.dir[0]*sc.seg.d,c.dir[1]*sc.seg.d]);
+  let mus='';
+  if(sc.ins){const O=pt(c.O),I=pt(c.I),len=Math.hypot(O[0]-I[0],O[1]-I[1]),u2=[(O[0]-I[0])/len,(O[1]-I[1])/len];
+    // perpendicular from the pivot to the muscle line
+    const t=((P[0]-I[0])*u2[0]+(P[1]-I[1])*u2[1]),foot=[I[0]+u2[0]*t,I[1]+u2[1]*t];
+    mus=`<line class="tq-mus" x1="${O[0]}" y1="${O[1]}" x2="${I[0]}" y2="${I[1]}"/><line class="tq-arm m" x1="${P[0]}" y1="${P[1]}" x2="${foot[0]}" y2="${foot[1]}"/>
+      <line class="tq-f" x1="${I[0]}" y1="${I[1]}" x2="${I[0]+u2[0]*46}" y2="${I[1]+u2[1]*46}" marker-end="url(#tqArM)"/><text class="tq-t m" x="${I[0]+u2[0]*50+6}" y="${I[1]+u2[1]*50}">F<tspan baseline-shift="sub" font-size="9">m</tspan></text>`}
+  else{const a=c.arm*s,perp=[c.dir[1],-c.dir[0]],O=sc.fixed==='left'?[P[0]-34*s,P[1]-a]:[P[0]-4,P[1]-14*s];
+    const I=pt([c.dir[0]*8,c.dir[1]*8]),Pa=[P[0]+perp[0]*a,P[1]+perp[1]*a],Ia=[I[0]+perp[0]*a,I[1]+perp[1]*a];
+    mus=`${sc===TQ_SC.knee&&tqState.patella?`<circle class="tq-pat" cx="${P[0]+perp[0]*a*0.9+c.dir[0]*2}" cy="${P[1]+perp[1]*a*0.9+c.dir[1]*2}" r="${2.2*s}"/>`:''}
+      <line class="tq-arm m" x1="${P[0]}" y1="${P[1]}" x2="${Pa[0]}" y2="${Pa[1]}"/><line class="tq-mus" x1="${O[0]}" y1="${O[1]}" x2="${Ia[0]}" y2="${Ia[1]}"/>
+      <text class="tq-t m" x="${Ia[0]+8}" y="${Ia[1]+4}">F<tspan baseline-shift="sub" font-size="9">m</tspan></text>`}
+  const gl=(p,len,cls)=>`<line class="tq-g ${cls}" x1="${p[0]}" y1="${p[1]}" x2="${p[0]}" y2="${p[1]+len}" marker-end="url(#tqAr${cls==='load'?'L':'S'})"/>`;
+  const dl=L[0]-P[0];
+  return `<svg class="tq-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${u('Erők és erőkarok','Krafter och hävarmar')}">
+    <defs>${[['M','var(--muscle)'],['L','var(--ink)'],['S','var(--ink-3)']].map(([k,c])=>`<marker id="tqAr${k}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="${c}"/></marker>`).join('')}</defs>
+    <line class="tq-vert" x1="${P[0]}" y1="${P[1]-150}" x2="${P[0]}" y2="${P[1]+200}"/>
+    <line class="tq-bone" x1="${P[0]}" y1="${P[1]}" x2="${fixedEnd[0]}" y2="${fixedEnd[1]}"/>
+    <line class="tq-bone mov" x1="${P[0]}" y1="${P[1]}" x2="${end[0]}" y2="${end[1]}"/>
+    ${mus}
+    <line class="tq-arm" x1="${P[0]}" y1="${L[1]}" x2="${L[0]}" y2="${L[1]}"/><text class="tq-t" x="${P[0]+dl/2}" y="${L[1]-6}" text-anchor="middle">d⊥ = ${fmt(Math.abs(dl/s))} cm</text>
+    <circle class="tq-com" cx="${S[0]}" cy="${S[1]}" r="4"/>${gl(S,26+sc.seg.m*3,'seg')}
+    <rect class="tq-load" x="${L[0]-9}" y="${L[1]-9}" width="18" height="18" rx="3"/>${gl([L[0],L[1]+9],22+v.m*4,'load')}
+    <text class="tq-t" x="${L[0]+12}" y="${L[1]+30}">${fmt(v.m,1)} kg</text>
+    <circle class="tq-piv" cx="${P[0]}" cy="${P[1]}" r="7"/>
+    <text class="tq-t mut" x="${P[0]-10}" y="${P[1]+22}" text-anchor="end">${u('forgáspont','vridningsaxel')}</text></svg>`;
+}
+function tqChart(sc,v){
+  const W=460,H=170,x0=44,y0=140,xs=(W-x0-14)/(sc.max-sc.min);
+  const pts=[];for(let p=sc.min;p<=sc.max;p+=2)pts.push([p,tqCalc(sc,v,p)]);
+  const Mmax=Math.max(...pts.map(q=>q[1].M))*1.1||1,ys=110/Mmax;
+  const Fs=pts.filter(q=>isFinite(q[1].F)),Fmax=Math.max(...Fs.map(q=>q[1].F))||1,fs=110/Fmax;
+  const X=p=>x0+(p-sc.min)*xs,cur=tqCalc(sc,v);
+  return `<svg class="tq-chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="${u('Nyomaték a szög függvényében','Moment som funktion av vinkeln')}">
+    <line class="ax" x1="${x0}" y1="${y0}" x2="${W-10}" y2="${y0}"/><line class="ax" x1="${x0}" y1="24" x2="${x0}" y2="${y0}"/>
+    <polyline class="ln-m" points="${pts.map(([p,c])=>`${X(p)},${y0-c.M*ys}`).join(' ')}"/>
+    <polyline class="ln-f" points="${Fs.map(([p,c])=>`${X(p)},${y0-Math.min(c.F*fs,120)}`).join(' ')}"/>
+    <line class="cur" x1="${X(v.phi)}" x2="${X(v.phi)}" y1="20" y2="${y0}"/><circle class="ln-m-dot" cx="${X(v.phi)}" cy="${y0-cur.M*ys}" r="4"/>
+    ${[sc.min,(sc.min+sc.max)/2,sc.max].map(p=>`<text class="tk" x="${X(p)}" y="${y0+14}" text-anchor="middle">${Math.round(sc.angle(p))}°</text>`).join('')}
+    <text class="tk" x="${x0-6}" y="${y0-Mmax*ys/1.1+4}" text-anchor="end">${fmt(Mmax/1.1,0)}</text><text class="tk" x="${x0-6}" y="${y0+4}" text-anchor="end">0</text>
+    <text class="lg m" x="${x0+8}" y="16">— ${u('külső nyomaték (N·m)','yttre moment (N·m)')}</text><text class="lg f" x="${x0+190}" y="16">— ${u('szükséges izomerő (relatív)','nödvändig muskelkraft (relativ)')}</text>
+    <text class="tk" x="${W-12}" y="${H-4}" text-anchor="end">${esc(sc.angleLabel())}</text></svg>`;
+}
+const LEVERS=[
+  {c:1,hu:'Elsőfajú emelő',sv:'Hävstång av första klassen',la:'vectis primi generis',order:['E','F','R'],ex:u('Fejbiccentés az articulatio atlantooccipitalis körül: a tarkóizmok tartják a fej súlyát; a m. triceps brachii az olecranonon.','Nickning kring articulatio atlantooccipitalis: nackmusklerna bär huvudets tyngd; m. triceps brachii på olecranon.'),
+   note:u('A forgáspont az erő és a teher között van; a mechanikai előny lehet 1-nél nagyobb vagy kisebb.','Vridningsaxeln ligger mellan kraft och last; den mekaniska fördelen kan vara större eller mindre än 1.')},
+  {c:2,hu:'Másodfajú emelő',sv:'Hävstång av andra klassen',la:'vectis secundi generis',order:['F','R','E'],ex:u('Lábujjhegyre emelkedés: a forgáspont a lábujjtőízületeknél, a testsúly a bokánál, az erő (m. triceps surae) a sarokcsonton hat.','Tåhävning: vridningsaxeln vid tågrundlederna, kroppsvikten vid fotleden, kraften (m. triceps surae) verkar på hälbenet.'),
+   note:u('A teher az erő és a forgáspont között: az erőkar hosszabb, a mechanikai előny > 1 (erő nyerhető).','Lasten mellan kraft och axel: krafthävarmen är längre, mekanisk fördel > 1 (kraft vinns).')},
+  {c:3,hu:'Harmadfajú emelő',sv:'Hävstång av tredje klassen',la:'vectis tertii generis',order:['F','E','R'],ex:u('Könyökhajlítás: a m. biceps brachii 4–5 cm-re tapad a könyöktől, a teher a kézben 30–35 cm-re van.','Armbågsflexion: m. biceps brachii fäster 4–5 cm från armbågen, lasten i handen ligger 30–35 cm bort.'),
+   note:u('Az erő a forgáspont és a teher között: a mechanikai előny < 1, nagy izomerő kell, de cserébe nagy a sebesség és a mozgásterjedelem. A test legtöbb emelője ilyen.','Kraften mellan axel och last: mekanisk fördel < 1, det krävs stor muskelkraft men man vinner hastighet och rörelseomfång. De flesta av kroppens hävstänger är sådana.')}];
+function leverSvg(o){
+  const X={F:0,E:0,R:0},pos=[40,120,200];o.order.forEach((k,i)=>X[k]=pos[i]);
+  return `<svg viewBox="0 0 240 90" class="lv-svg" aria-hidden="true"><line class="lv-bar" x1="20" y1="40" x2="220" y2="40"/>
+    <path class="lv-ful" d="M${X.F-12} 66 L${X.F} 44 L${X.F+12} 66 Z"/><text class="lv-t" x="${X.F}" y="82" text-anchor="middle">${u('forgáspont','axel')}</text>
+    <line class="lv-e" x1="${X.E}" y1="36" x2="${X.E}" y2="8" marker-end="url(#lvA)"/><text class="lv-t e" x="${X.E}" y="${o.c===2?6:6}" text-anchor="middle" dy="-0">${u('erő','kraft')}</text>
+    <rect class="lv-r" x="${X.R-9}" y="22" width="18" height="16" rx="2"/><line class="lv-rr" x1="${X.R}" y1="44" x2="${X.R}" y2="70" marker-end="url(#lvB)"/><text class="lv-t" x="${X.R}" y="82" text-anchor="middle">${u('teher','last')}</text>
+    <defs><marker id="lvA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--muscle)"/></marker><marker id="lvB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker></defs></svg>`;
+}
+/* --- worked calculations: generated problems with step-by-step solutions --- */
+const rnd=(a,b,st=1)=>Math.round((a+Math.random()*(b-a))/st)*st;
+const TQ_PROBS=[
+  ()=>{const m=rnd(2,10,.5),d=rnd(25,35);const M=m*G*d/100;return {q:u(`Egy ${fmt(m)} kg-os súlyzót tartasz a kezedben, ${d} cm-re a könyöktől, vízszintes alkarral. Mekkora a súlyzó forgatónyomatéka a könyökre (N·m)?`,`Du håller en hantel på ${fmt(m)} kg i handen, ${d} cm från armbågen, med vågrät underarm. Hur stort är hantelns kraftmoment kring armbågen (N·m)?`),
+    a:M,unit:'N·m',steps:[u(`Súlyerő: F = m·g = ${fmt(m)} × 9,81 = ${fmt(m*G)} N`,`Tyngdkraft: F = m·g = ${fmt(m)} × 9,81 = ${fmt(m*G)} N`),u(`Vízszintes alkarnál az erőkar a teljes távolság: d⊥ = ${d} cm = ${fmt(d/100,2)} m`,`Med vågrät underarm är hävarmen hela avståndet: d⊥ = ${d} cm = ${fmt(d/100,2)} m`),`M = F·d⊥ = ${fmt(m*G)} × ${fmt(d/100,2)} = ${fmt(M)} N·m`]}},
+  ()=>{const m=rnd(2,8,.5),d=rnd(25,35),a=[30,45,60,120,150][rnd(0,4)];const M=m*G*d/100*Math.sin(a*Math.PI/180);return {q:u(`Ugyanez ${fmt(m)} kg-mal, ${d} cm-re, de az alkar a függőlegessel ${a}°-os szöget zár be (könyökhajlítás ${a}°, a felkar függőleges). Mekkora a nyomaték (N·m)?`,`Samma sak med ${fmt(m)} kg, ${d} cm bort, men underarmen bildar ${a}° med lodlinjen (armbågsflexion ${a}°, överarmen lodrät). Hur stort är momentet (N·m)?`),
+    a:M,unit:'N·m',steps:[u(`Csak a súlyerő vonalára merőleges távolság számít: d⊥ = d·sin φ = ${d} × sin ${a}° = ${fmt(d*Math.sin(a*Math.PI/180))} cm`,`Bara avståndet vinkelrätt mot tyngdkraftens linje räknas: d⊥ = d·sin φ = ${d} × sin ${a}° = ${fmt(d*Math.sin(a*Math.PI/180))} cm`),`M = m·g·d⊥ = ${fmt(m)} × 9,81 × ${fmt(d*Math.sin(a*Math.PI/180)/100,3)} = ${fmt(M)} N·m`,u('90°-nál a legnagyobb a nyomaték, nyújtott vagy teljesen hajlított helyzetben kicsi.','Vid 90° är momentet störst, i sträckt eller helt böjt läge litet.')]}},
+  ()=>{const M=rnd(10,30),r=rnd(3,5,.5);const F=M/(r/100);return {q:u(`A könyökre ható külső nyomaték ${M} N·m. A m. biceps brachii erőkarja ${fmt(r)} cm. Mekkora izomerő kell az egyensúlyhoz (N)?`,`Det yttre momentet kring armbågen är ${M} N·m. Hävarmen för m. biceps brachii är ${fmt(r)} cm. Hur stor muskelkraft krävs för jämvikt (N)?`),
+    a:F,unit:'N',steps:[u('Egyensúlyban az izom nyomatéka egyenlő a külső nyomatékkal: F·r = M','I jämvikt är muskelns moment lika med det yttre momentet: F·r = M'),`F = M / r = ${M} / ${fmt(r/100,3)} = ${fmt(F,0)} N`,u(`Ez kb. ${fmt(F/G,0)} kg súlyának felel meg: a rövid erőkar miatt az izomnak a tehernél sokkal nagyobb erőt kell kifejtenie.`,`Det motsvarar tyngden av ca ${fmt(F/G,0)} kg: på grund av den korta hävarmen måste muskeln utveckla mycket större kraft än lasten.`)]}},
+  ()=>{const W=rnd(55,95,5);const F=(5/6)*W*G*0.10/0.05;return {q:u(`Féllábon állás: a testsúly ${W} kg. A támaszkodó lábat leszámítva a test súlypontja 10 cm-re van a csípőízülettől, a csípő-abduktorok (m. gluteus medius) erőkarja 5 cm. Mekkora abduktorerő kell (N)? (A támaszkodó láb a testsúly kb. 1/6-a.)`,`Stående på ett ben: kroppsvikten är ${W} kg. Utan stödbenet ligger kroppens tyngdpunkt 10 cm från höftleden, höftabduktorernas (m. gluteus medius) hävarm är 5 cm. Hur stor abduktorkraft krävs (N)? (Stödbenet är ca 1/6 av kroppsvikten.)`),
+    a:F,unit:'N',steps:[u(`A támaszkodó láb nélküli testsúly: 5/6 × ${W} × 9,81 = ${fmt(5/6*W*G,0)} N`,`Kroppsvikt utan stödbenet: 5/6 × ${W} × 9,81 = ${fmt(5/6*W*G,0)} N`),u(`Nyomaték a csípőn: ${fmt(5/6*W*G,0)} × 0,10 = ${fmt(5/6*W*G*0.1)} N·m`,`Moment kring höften: ${fmt(5/6*W*G,0)} × 0,10 = ${fmt(5/6*W*G*0.1)} N·m`),`F = ${fmt(5/6*W*G*0.1)} / 0,05 = ${fmt(F,0)} N`,u('Ez a testsúly közel kétszerese; ha a m. gluteus medius gyenge, a medence a lendítő oldalon lesüllyed (Trendelenburg-jel). Az ellenoldali kézben tartott bot csökkenti a szükséges erőt.','Det är nästan dubbla kroppsvikten; om m. gluteus medius är svag sjunker bäckenet på svingsidan (Trendelenburgs tecken). En käpp i motsatt hand minskar den kraft som behövs.')]}},
+  ()=>{const a=rnd(3,12),b=rnd(15,40);return {q:u(`Az izom ${a} cm-re tapad a forgásponttól, a teher ${b} cm-re van. Mekkora a mechanikai előny (erőkar / teherkar)?`,`Muskeln fäster ${a} cm från vridningsaxeln och lasten ligger ${b} cm bort. Hur stor är den mekaniska fördelen (krafthävarm / lasthävarm)?`),
+    a:a/b,unit:'',k:2,steps:[`MA = ${a} / ${b} = ${fmt(a/b,2)}`,u('1-nél kisebb: harmadfajú emelő, erőt veszítünk, de sebességet és mozgásterjedelmet nyerünk.','Mindre än 1: hävstång av tredje klassen; kraft förloras men hastighet och rörelseomfång vinns.')]}},
+  ()=>{const m=rnd(9,14,.5),d1=rnd(40,48),d2=rnd(22,28);const M1=m*G*d1/100,M2=m*G*d2/100;return {q:u(`Hanyatt fekve egyenes láb emelése vízszintes helyzetben: az alsó végtag ${fmt(m)} kg, súlypontja ${d1} cm-re van a csípőtől. Behajlított térddel a súlypont ${d2} cm-re kerül. Hány százalékkal csökken a csípőhajlítók terhelése (nyomaték)?`,`Rakt benlyft i ryggliggande, benet vågrätt: nedre extremiteten väger ${fmt(m)} kg med tyngdpunkten ${d1} cm från höften. Med böjt knä hamnar tyngdpunkten ${d2} cm bort. Med hur många procent minskar belastningen (momentet) på höftflexorerna?`),
+    a:(1-M2/M1)*100,unit:'%',k:0,steps:[`M₁ = ${fmt(m)} × 9,81 × ${fmt(d1/100,2)} = ${fmt(M1)} N·m`,`M₂ = ${fmt(m)} × 9,81 × ${fmt(d2/100,2)} = ${fmt(M2)} N·m`,`(1 − M₂/M₁) × 100 = ${fmt((1-M2/M1)*100,0)} %`,u('A rövidebb erőkar könnyebb gyakorlat: így lehet egy gyakorlatot fokozatosan nehezíteni vagy könnyíteni (progresszió és regresszió).','En kortare hävarm ger en lättare övning: så kan en övning stegvis göras svårare eller lättare (progression och regression).')]}}
+];
+function tqNewProb(){tqState.prob=TQ_PROBS[Math.floor(Math.random()*TQ_PROBS.length)]();tqState.input='';tqState.checked=false}
+function viewTorque(){
+  const [sc,v]=tqVals(),c=tqCalc(sc,v);
+  if(!tqState.prob)tqNewProb();
+  const p=tqState.prob,given=parseFloat(String(tqState.input).replace(',','.')),ok=tqState.checked&&Math.abs(given-p.a)<=Math.max(Math.abs(p.a)*0.03,p.k===0?1:0.01);
+  const sl=(k,l,min,max,st,val,unit)=>`<label class="tq-sl"><span>${l} <b class="tnum">${fmt(val,st<1?1:0)}${unit}</b></span><input type="range" data-k="${k}" min="${min}" max="${max}" step="${st}" value="${val}"></label>`;
+  const F=c.F,bw=isFinite(F)?F/G:Infinity;
+  return `${crumbs([[esc(u('Tananyag','Kursinnehåll')),'tananyag'],[esc(u('Mozgás és gyakorlatok','Rörelse och övningar')),'tananyag'],[esc(u('Forgatónyomaték','Kraftmoment')),null]])}
+  <header class="page-head mod-hero" style="--c:var(--accent)"><span class="mod-ic">${REGION_IC.movement}</span><div class="stack" style="gap:4px">${H1('Forgatónyomaték és emelők','Kraftmoment och hävstänger','momentum virium et vectes')}
+    <p class="muted">${u('Mozgasd a csúszkákat: látod, hogyan változik a teher erőkarja és a szükséges izomerő a szöggel, a teherrel és a távolsággal.','Dra i reglagen: se hur lastens hävarm och den nödvändiga muskelkraften ändras med vinkel, last och avstånd.')}</p></div></header>
+  <div class="tabs" role="tablist" id="tqSc">${Object.entries(TQ_SC).map(([k,s])=>`<button role="tab" data-sc="${k}" aria-selected="${tqState.sc===k}">${esc(lang==='la'?s.la:u(s.hu,s.sv))}</button>`).join('')}</div>
+  <div class="tq-grid">
+    <section class="card tq-draw">${tqSvg(sc,v,c)}
+      <div class="tq-sliders">${sl('phi',sc.angleLabel(),sc.min,sc.max,1,Math.round(sc.angle(v.phi)),'°')}${sl('m',u('Teher','Last'),0,20,0.5,v.m,' kg')}${sl('d',u('Teher távolsága','Lastens avstånd'),5,sc.len,1,v.d,' cm')}</div>
+      ${sc===TQ_SC.knee?`<label class="row small" style="gap:6px"><input type="checkbox" id="tqPat" ${tqState.patella?'checked':''}> ${u('Patella (anatómiai csiga) megvan — kapcsold ki: patellectomia után kisebb az erőkar','Patella (anatomisk trissa) finns — stäng av: efter patellektomi är hävarmen kortare')}</label>`:''}
+      ${tqChart(sc,v)}</section>
+    <section class="card tq-out">
+      <div class="tq-big"><span class="eyebrow">${u('Szükséges izomerő','Nödvändig muskelkraft')} · <a class="la" href="#a-${sc.muscle}">${esc(sc.mName)}</a></span>
+        <b class="tnum">${isFinite(F)?fmt(F,0)+' N':'∞'}</b><span class="muted small">${isFinite(bw)?u(`≈ ${fmt(bw,0)} kg súlyának megfelelő erő`,`≈ kraften av ${fmt(bw,0)} kg`):''}</span></div>
+      <div class="tq-kpis">
+        <div><span class="eyebrow">${u('Teher nyomatéka','Lastens moment')}</span><b class="tnum">${fmt(c.mL)} N·m</b></div>
+        <div><span class="eyebrow">${u('Végtagszegmens','Segmentet')}</span><b class="tnum">${fmt(c.mS)} N·m</b></div>
+        <div><span class="eyebrow">${u('Izom erőkarja','Muskelns hävarm')}</span><b class="tnum">${fmt(c.arm)} cm</b></div>
+        <div><span class="eyebrow">${u('Mechanikai előny','Mekanisk fördel')}</span><b class="tnum">${fmt(c.ma,2)}</b></div></div>
+      <h3>${lb('Számítás lépésről lépésre','Beräkning steg för steg')}</h3>
+      <ol class="tq-steps">
+        <li>${u('Teher','Last')}: M = m·g·d·sin φ = ${fmt(v.m)} × 9,81 × ${fmt(v.d/100,2)} × sin ${Math.round(v.phi)}° = <b>${fmt(c.mL)} N·m</b></li>
+        <li>${u(`Szegmens (${sc.seg_hu}, ${fmt(sc.seg.m)} kg, súlypont ${sc.seg.d} cm)`,`Segment (${sc.seg_sv}, ${fmt(sc.seg.m)} kg, tyngdpunkt ${sc.seg.d} cm)`)}: ${fmt(sc.seg.m)} × 9,81 × ${fmt(sc.seg.d/100,2)} × sin ${Math.round(v.phi)}° = <b>${fmt(c.mS)} N·m</b></li>
+        <li>${u('Összes külső nyomaték','Totalt yttre moment')}: <b>${fmt(c.M)} N·m</b></li>
+        <li>${u('Izomerő','Muskelkraft')}: F = M / r = ${fmt(c.M)} / ${fmt(c.arm/100,3)} = <b>${isFinite(F)?fmt(F,0)+' N':'∞'}</b></li></ol>
+      <p class="small muted">${sc.ins?u('A m. biceps brachii erőkarját az eredés és a tapadás helyzetéből számoljuk: nyújtott könyöknél közel nulla, 90–100° körül a legnagyobb.','Hävarmen för m. biceps brachii beräknas från ursprungets och fästets läge: nära noll med sträckt armbåge, störst kring 90–100°.'):sc===TQ_SC.knee?u('A patella eltolja az ín vonalát a forgásponttól, így nő az erőkar (anatómiai csiga).','Patella flyttar senans linje bort från vridningsaxeln, så hävarmen ökar (anatomisk trissa).'):u('A m. deltoideus erőkarja itt állandó (kb. 3 cm) egyszerűsítés; a valóságban az abdukció szögével változik.','Hävarmen för m. deltoideus är här konstant (ca 3 cm), en förenkling; i verkligheten varierar den med abduktionsvinkeln.')}
+        ${u(' Kerekített, tankönyvi átlagértékek.',' Avrundade, typiska läroboksvärden.')}</p>
+    </section></div>
+  <div class="row rm-chips" style="margin-bottom:12px">${['ph.momentum-virium','ph.vectis','ph.brachium-momenti','ph.relatio-longitudo-tensio'].map(rmChip).join('')}<a class="chip rm-chip" href="#modul-biomechanika">${u('Modul: Biomechanika és járás','Modul: Biomekanik och gång')} →</a></div>
+  <section class="card stack"><h2>${lb('Az emelők három fajtája','Hävstångens tre klasser')}</h2>
+    <div class="lv-grid">${LEVERS.map(o=>`<div class="lv-card"><b>${bi(o.hu,o.sv)}</b><span class="small muted la">${esc(o.la)}</span>${leverSvg(o)}<p class="small">${esc(o.ex)}</p><p class="small muted">${esc(o.note)}</p></div>`).join('')}</div></section>
+  <section class="card stack" id="tqProb"><div class="row" style="justify-content:space-between"><h2>${lb('Számolási feladat','Räkneuppgift')}</h2><span class="small muted tnum">${tqState.pscore[0]}/${tqState.pscore[1]}</span></div>
+    <p>${esc(p.q)}</p>
+    <div class="row" style="gap:8px"><input id="tqAns" class="tq-in" inputmode="decimal" value="${esc(tqState.input)}" placeholder="${u('Válasz','Svar')}" ${tqState.checked?'disabled':''}><span class="muted">${p.unit}</span>
+      ${tqState.checked?`<button class="btn primary" id="tqNext">${u('Új feladat','Ny uppgift')}</button>`:`<button class="btn primary" id="tqCheck">${u('Ellenőrzés','Kontrollera')}</button><button class="btn ghost" id="tqShow">${u('Megoldás','Lösning')}</button>`}</div>
+    ${tqState.checked?`<div class="rm-fb ${ok?'good':'bad'}">${ok?u('Helyes!','Rätt!'):u(`A helyes válasz: ${fmt(p.a,p.k??1)} ${p.unit}`,`Rätt svar: ${fmt(p.a,p.k??1)} ${p.unit}`)}</div><ol class="tq-steps">${p.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol>`:''}
+    <p class="small muted">${u('g = 9,81 m/s². 3 %-os eltérés még elfogadható.','g = 9,81 m/s². En avvikelse på 3 % godtas.')}</p></section>`;
+}
+function bindTorque(){
+  const rer=()=>{const y=scrollY;render();scrollTo(0,y)};
+  $('#tqSc').onclick=e=>{const b=e.target.closest('[data-sc]');if(b){tqState.sc=b.dataset.sc;rer()}};
+  {const tb=$('#tqSc'),sel=tb.querySelector('[aria-selected="true"]');if(sel)tb.scrollLeft=sel.offsetLeft-tb.offsetLeft-16}
+  const [sc,v]=tqVals();
+  document.querySelectorAll('.tq-sl input').forEach(i=>i.oninput=()=>{const k=i.dataset.k,x=+i.value;
+    if(k==='phi')v.phi=sc===TQ_SC.knee?90-x:x;else v[k]=x;
+    // live update without losing slider focus
+    const c=tqCalc(sc,v);$('.tq-draw .tq-svg').outerHTML=tqSvg(sc,v,c);$('.tq-chart').outerHTML=tqChart(sc,v);
+    $('.tq-out').innerHTML=new DOMParser().parseFromString(viewTorque(),'text/html').querySelector('.tq-out').innerHTML;
+    i.closest('label').querySelector('b').textContent=fmt(x,+i.step<1?1:0)+(k==='phi'?'°':k==='m'?' kg':' cm')});
+  const pat=$('#tqPat');if(pat)pat.onchange=()=>{tqState.patella=pat.checked;rer()};
+  const inp=$('#tqAns');if(inp){inp.oninput=()=>tqState.input=inp.value;inp.onkeydown=e=>{if(e.key==='Enter')$('#tqCheck')?.click()}}
+  const ck=$('#tqCheck');if(ck)ck.onclick=()=>{if(!String(tqState.input).trim())return;tqState.checked=true;tqState.pscore[1]++;const g=parseFloat(String(tqState.input).replace(',','.')),p=tqState.prob;if(Math.abs(g-p.a)<=Math.max(Math.abs(p.a)*0.03,p.k===0?1:0.01))tqState.pscore[0]++;rer()};
+  const sh=$('#tqShow');if(sh)sh.onclick=()=>{tqState.checked=true;tqState.input=tqState.input||'—';rer()};
+  const nx=$('#tqNext');if(nx)nx.onclick=()=>{tqNewProb();rer()};
+}
+
+/* ============================== GAIT CYCLE (Phase 4) ==============================
+   content/gait.json: Perry phases, joint-angle keyframes (hip/knee/ankle, % of the cycle) and muscle activity windows.
+   The right leg is the studied leg; the left leg runs half a cycle later. */
+const gaState={t:0,play:!matchMedia('(prefers-reduced-motion: reduce)').matches,speed:1,drop:false,phase:null};
+let gaRaf=null,gaLast=0;
+function gaAngle(j,t){
+  const K=BUNDLE.gait.kinematics[j];t=((t%100)+100)%100;
+  let v;for(let i=0;i<K.length-1;i++){const [a,va]=K[i],[b,vb]=K[i+1];if(t>=a&&t<=b){const f=(1-Math.cos(Math.PI*(t-a)/(b-a)))/2;v=va+(vb-va)*f;break}}
+  if(gaState.drop){ // foot drop (weak m. tibialis anterior): toes hang in swing, compensated by extra hip and knee flexion (steppage)
+    const sw=t>=60?Math.sin(Math.PI*(t-60)/40):0;
+    if(j==='ankle'){if(t>=58)v=Math.min(v,-14);if(t<10)v=Math.min(v,-10+t*.4)}
+    if(j==='hip')v+=14*sw;if(j==='knee')v+=22*sw;
+  }
+  return v;
+}
+const gaPhaseAt=t=>BUNDLE.gait.phases.find(p=>t>=p.start&&t<p.end)||BUNDLE.gait.phases[BUNDLE.gait.phases.length-1];
+function gaLeg(t,hip){
+  const r=Math.PI/180,h=gaAngle('hip',t)*r,k=gaAngle('knee',t)*r,a=gaAngle('ankle',t)*r;
+  const knee=[hip[0]+92*Math.sin(h),hip[1]+92*Math.cos(h)],ts=h-k,ank=[knee[0]+88*Math.sin(ts),knee[1]+88*Math.cos(ts)];
+  const fd=[Math.cos(ts+a),-Math.sin(ts+a)],toe=[ank[0]+30*fd[0],ank[1]+30*fd[1]],heel=[ank[0]-8*fd[0]+6*Math.sin(ts),ank[1]-8*fd[1]+6*Math.cos(ts)];
+  return {knee,ank,toe,heel,low:Math.max(toe[1],heel[1])};
+}
+function gaFigure(t){
+  const H0=[170,60],R=gaLeg(t,H0),L=gaLeg(t+50,H0),dy=286-Math.max(R.low,L.low),sh=p=>[p[0],p[1]+dy],hip=sh(H0);
+  const leg=(g,cls)=>{const k=sh(g.knee),a=sh(g.ank),to=sh(g.toe),he=sh(g.heel);return `<g class="ga-leg ${cls}"><polyline points="${hip} ${k} ${a}"/><polyline class="ft" points="${he} ${a} ${to} ${he}"/><circle cx="${k[0]}" cy="${k[1]}" r="4"/><circle cx="${a[0]}" cy="${a[1]}" r="3.5"/></g>`};
+  const shd=[hip[0]+8,hip[1]-108],r=Math.PI/180,arm=(hd,cls)=>{const an=-(gaAngle('hip',hd)-10)*.55*r,el=[shd[0]+56*Math.sin(an),shd[1]+56*Math.cos(an)],an2=an+18*r,ha=[el[0]+50*Math.sin(an2),el[1]+50*Math.cos(an2)];return `<polyline class="ga-arm ${cls}" points="${shd} ${el} ${ha}"/>`};
+  const st=t<60;
+  return `<svg class="ga-svg" viewBox="0 -70 340 380" role="img" aria-label="${u('Járó alak','Gående figur')}">
+    <line class="ga-ground" x1="10" y1="287" x2="330" y2="287"/>${[0,1,2,3,4,5,6,7].map(i=>{const x=((i*44-(t*2.2))%352+352)%352-6;return `<line class="ga-tick" x1="${x}" y1="291" x2="${x-8}" y2="299"/>`}).join('')}
+    ${arm(t,'far')}${leg(L,'far')}
+    <line class="ga-trunk" x1="${hip[0]}" y1="${hip[1]}" x2="${shd[0]}" y2="${shd[1]}"/><circle class="ga-head" cx="${shd[0]+4}" cy="${shd[1]-22}" r="17"/>
+    ${leg(R,'near'+(st?' stance':''))}${arm(t+50,'near')}
+    <circle class="ga-hip" cx="${hip[0]}" cy="${hip[1]}" r="5"/>
+    <text class="ga-cap" x="12" y="-52">${st?u('Jobb láb: támaszfázis','Höger ben: stödfas'):u('Jobb láb: lendítőfázis','Höger ben: svingfas')}</text>
+    <text class="ga-pct tnum" x="328" y="-52" text-anchor="end">${Math.floor(t)} %</text></svg>`;
+}
+const GA_ABBR={ic:'IC',lr:'LR',mst:'MSt',tst:'TSt',psw:'PSw',isw:'ISw',msw:'MSw',tsw:'TSw'};
+const GA_W=660,GA_X0=150,GA_XS=(GA_W-GA_X0-12)/100,gaX=t=>GA_X0+t*GA_XS;
+function gaTimeline(){
+  const g=BUNDLE.gait,ph=g.phases;let y=34,out='';
+  // stance / swing and phases
+  out+=`<rect class="ga-st" x="${gaX(0)}" y="2" width="${gaX(60)-gaX(0)}" height="12"/><rect class="ga-sw" x="${gaX(60)}" y="2" width="${gaX(100)-gaX(60)}" height="12"/>
+    <text class="ga-lb c" x="${gaX(30)}" y="11.5" text-anchor="middle">${u('támaszfázis 60 %','stödfas 60 %')}</text><text class="ga-lb c" x="${gaX(80)}" y="11.5" text-anchor="middle">${u('lendítőfázis 40 %','svingfas 40 %')}</text>
+    <rect class="ga-ds" x="${gaX(0)}" y="15" width="${gaX(12)-gaX(0)}" height="3"/><rect class="ga-ds" x="${gaX(50)}" y="15" width="${gaX(62)-gaX(50)}" height="3"/>`;
+  out+=ph.map((p,i)=>`<g class="ga-ph" data-t="${(p.start+p.end)/2}"><rect class="ga-phr i${i%2}" x="${gaX(p.start)}" y="20" width="${gaX(p.end)-gaX(p.start)}" height="12"/><text class="ga-lb" x="${(gaX(p.start)+gaX(p.end))/2}" y="29.5" text-anchor="middle">${p.end-p.start>4?GA_ABBR[p.id]||'':''}</text></g>`).join('');
+  out+=`<text class="ga-row" x="4" y="29">${u('Fázis','Fas')}</text><text class="ga-row s" x="4" y="17">${u('kettős támasz','dubbelstöd')}</text>`;
+  y=40;
+  const J=[['hip',u('Csípő','Höft'),u('flexió','flexion'),-20,40],['knee',u('Térd','Knä'),u('flexió','flexion'),0,90],['ankle',u('Boka','Fotled'),u('dorsalflexió','dorsalflexion'),-30,20]];
+  J.forEach(([j,l,pos,lo,hi])=>{const h=54,Y=v=>y+h-(v-lo)/(hi-lo)*h,pts=[];for(let t=0;t<=100;t+=1)pts.push(`${gaX(t)},${Y(gaAngle(j,t))}`);
+    out+=`<rect class="ga-bg" x="${gaX(0)}" y="${y}" width="${gaX(100)-gaX(0)}" height="${h}"/><line class="ga-zero" x1="${gaX(0)}" x2="${gaX(100)}" y1="${Y(0)}" y2="${Y(0)}"/>
+      <polyline class="ga-curve ${j}" points="${pts.join(' ')}"/><text class="ga-row" x="4" y="${y+20}">${esc(l)}</text><text class="ga-row s" x="4" y="${y+33}">+ = ${esc(pos)}</text>
+      <text class="ga-ax" x="${gaX(0)-4}" y="${y+8}" text-anchor="end">${hi}°</text><text class="ga-ax" x="${gaX(0)-4}" y="${y+h}" text-anchor="end">${lo}°</text>`;y+=h+8});
+  y+=4;
+  g.muscles.forEach(m=>{const dropped=gaState.drop&&m.id==='m.tibialis-anterior';
+    out+=`<a href="#a-${m.id}"><text class="ga-row la" x="4" y="${y+10}">${esc(SHEETS[m.id].la.replace(/^m\. /,'m. '))}</text></a><rect class="ga-bg" x="${gaX(0)}" y="${y}" width="${gaX(100)-gaX(0)}" height="13"/>
+      ${m.bands.map(([a,b])=>`<rect class="ga-emg${dropped?' off':''}" data-m="${m.id}" x="${gaX(a)}" y="${y+1}" width="${gaX(b)-gaX(a)}" height="11" rx="3"/>`).join('')}`;y+=17});
+  out+=[0,25,50,75,100].map(t=>`<text class="ga-ax" x="${gaX(t)}" y="${y+10}" text-anchor="middle">${t} %</text>`).join('');
+  return `<svg class="ga-tl" id="gaTl" viewBox="0 0 ${GA_W} ${y+16}" role="img" aria-label="${u('A járásciklus idővonala','Gångcykelns tidslinje')}">${out}<line class="ga-cur" id="gaCur" x1="${gaX(gaState.t)}" x2="${gaX(gaState.t)}" y1="0" y2="${y}"/></svg>`;
+}
+function gaActive(t){return BUNDLE.gait.muscles.filter(m=>!(gaState.drop&&m.id==='m.tibialis-anterior')&&m.bands.some(([a,b])=>t>=a&&t<b)).map(m=>m.id)}
+function gaCard(p){
+  return `<div class="ga-card"><div class="row" style="gap:8px;align-items:baseline;flex-wrap:wrap"><span class="ga-badge tnum">${p.start}–${p.end} %</span><h2>${bi(p.name.hu,p.name.sv)}</h2></div>
+    <p class="small muted">${esc(p.name.en)} · ${p.start<60?u('támaszfázis','stödfas'):u('lendítőfázis','svingfas')}</p>
+    <p><b>${u('Cél','Mål')}:</b> ${bi(p.goal.hu,p.goal.sv)}</p><p>${bi(p.events.hu,p.events.sv)}</p>
+    <div class="row rm-chips">${p.muscles.map(rmChip).join('')}</div>
+    ${gaState.drop&&p.start>=50?`<p class="rm-cord small">${u('Lábemelő-gyengeségnél (pl. n. fibularis communis sérülés) a lábujjak lelógnak; a beteg a csípőt és a térdet jobban hajlítja, hogy a láb ne akadjon meg (steppage-járás), és a talajt lábujjal vagy talppal éri el.','Vid droppfot (t.ex. skada på n. fibularis communis) hänger tårna; patienten böjer höft och knä mer så att foten inte tar i (steppagegång) och tar mark med tårna eller hela foten.')}</p>`:''}</div>`;
+}
+function viewGait(){
+  const p=gaPhaseAt(gaState.t);gaState.phase=p.id;const m3=MODELS3D.find(m=>m.id==='lower-limb');
+  return `${crumbs([[esc(u('Tananyag','Kursinnehåll')),'tananyag'],[esc(u('Mozgás és gyakorlatok','Rörelse och övningar')),'tananyag'],[esc(u('Járásciklus','Gångcykel')),null]])}
+  <header class="page-head mod-hero" style="--c:var(--accent)"><span class="mod-ic">${REGION_IC.movement}</span><div class="stack" style="gap:4px">${H1('A járásciklus','Gångcykeln','cyclus gressus')}
+    <p class="muted">${u('Egy járásciklus a jobb sarok talajérintésétől a következőig tart. Indítsd el vagy húzd az idővonalat: látod a fázisokat, a csípő-, térd- és bokaszöget és az aktív izmokat, 3D-ben is.','En gångcykel varar från att höger häl tar mark till nästa gång. Starta eller dra i tidslinjen: se faserna, höft-, knä- och fotledsvinklarna och de aktiva musklerna, även i 3D.')}</p></div></header>
+  <div class="row ga-ctrl"><button class="btn primary" id="gaPlay">${gaState.play?u('Szünet','Paus'):u('Lejátszás','Spela')}</button>
+    <div class="seg" id="gaSpeed">${[[0.5,'0,5×'],[1,'1×']].map(([v,l])=>`<button data-v="${v}" aria-pressed="${gaState.speed===v}">${l}</button>`).join('')}</div>
+    <input type="range" id="gaScrub" min="0" max="99.9" step="0.1" value="${gaState.t}" aria-label="${u('Idő a ciklusban','Tid i cykeln')}">
+    <label class="row small" style="gap:6px"><input type="checkbox" id="gaDrop" ${gaState.drop?'checked':''}> ${u('Lábemelő-gyengeség (steppage)','Droppfot (steppagegång)')}</label></div>
+  <div class="ga-grid">
+    <section class="card ga-fig" id="gaFig">${gaFigure(gaState.t)}</section>
+    <section class="card" id="gaCardBox">${gaCard(p)}</section>
+    ${m3?`<aside class="ga-3d" id="ga3d">${v3dPanel(m3,lb('Aktív izmok 3D-ben','Aktiva muskler i 3D'))}</aside>`:''}
+  </div>
+  <section class="card ga-tlbox"><h3 class="eyebrow">${u('Idővonal · kattints vagy húzd','Tidslinje · klicka eller dra')}</h3>${gaTimeline()}
+    <p class="small muted">${bi(BUNDLE.gait.source.hu,BUNDLE.gait.source.sv)}</p>
+    <div class="row rm-chips">${['ph.cyclus-gressus','ph.activitas-musculorum-in-gressu','ph.parametri-gressus','ph.gressus-pathologicus'].map(rmChip).join('')}<a class="chip rm-chip" href="#modul-biomechanika">${u('Modul: Biomechanika és járás','Modul: Biomekanik och gång')} →</a></div></section>`;
+}
+function bindGait(){
+  const st=gaState,fig=$('#gaFig'),cur=$('#gaCur'),scrub=$('#gaScrub'),box=$('#ga3d');
+  let viewerSel=null;
+  const update=()=>{
+    fig.innerHTML=gaFigure(st.t);cur.setAttribute('x1',gaX(st.t));cur.setAttribute('x2',gaX(st.t));if(document.activeElement!==scrub)scrub.value=st.t;
+    const act=gaActive(st.t);document.querySelectorAll('.ga-emg').forEach(r=>r.classList.toggle('on',act.includes(r.dataset.m)&&+r.getAttribute('x')<=gaX(st.t)&&gaX(st.t)<=+r.getAttribute('x')+ +r.getAttribute('width')));
+    const p=gaPhaseAt(st.t);
+    if(p.id!==st.phase){st.phase=p.id;$('#gaCardBox').innerHTML=gaCard(p)}
+    const key=act.join(',');if(viewer&&box&&key!==viewerSel&&act.length){viewerSel=key;viewer.highlight(act,true);const l=box.querySelector('.v3d-label');if(l)l.textContent=act.map(id=>SHEETS[id].la).join(', ')}
+  };
+  const loop=ts=>{if(!document.body.contains(fig)){gaRaf=null;return}
+    if(st.play){st.t=(st.t+(ts-gaLast)/1000*(100/2.6)*st.speed)%100}gaLast=ts;update();gaRaf=requestAnimationFrame(loop)};
+  if(gaRaf)cancelAnimationFrame(gaRaf);gaLast=performance.now();gaRaf=requestAnimationFrame(loop);
+  $('#gaPlay').onclick=()=>{st.play=!st.play;$('#gaPlay').textContent=st.play?u('Szünet','Paus'):u('Lejátszás','Spela')};
+  $('#gaSpeed').onclick=e=>{const b=e.target.closest('[data-v]');if(!b)return;st.speed=+b.dataset.v;document.querySelectorAll('#gaSpeed button').forEach(x=>x.setAttribute('aria-pressed',x===b))};
+  scrub.oninput=()=>{st.play=false;$('#gaPlay').textContent=u('Lejátszás','Spela');st.t=+scrub.value};
+  $('#gaDrop').onchange=e=>{st.drop=e.target.checked;const y=scrollY;render();scrollTo(0,y)};
+  const tl=$('#gaTl');let drag=false;
+  const seek=e=>{const r=tl.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*GA_W;const t=(x-GA_X0)/GA_XS;if(t>=0&&t<100){st.t=t;st.play=false;$('#gaPlay').textContent=u('Lejátszás','Spela')}};
+  tl.addEventListener('pointerdown',e=>{drag=true;seek(e)});tl.addEventListener('pointermove',e=>{if(drag)seek(e)});addEventListener('pointerup',()=>drag=false);
+  if(box){const m3=MODELS3D.find(m=>m.id==='lower-limb'),act=gaActive(st.t);mount3d(box,null,{model:m3,sel:act.length?act:['m.gluteus-maximus'],label:act.map(id=>SHEETS[id].la).join(', ')})}
+}
+
 /* ============================== ROUTER ============================== */
-const VIEWS={lezio:[viewLesion,bindLesion],gyokterkep:[viewRootMap,bindRootMap],tananyag:[viewLibrary,bindLibrary],haladas:[viewStats,bindStats],modulok:[viewHub,bindLibrary],attekintes:[viewHome,bindHome],szotar:[viewDict,bindDict],plexus:[viewPlexus,bindPlexus],agyidegek:[viewCN,bindCN],'ki-utvonal':[viewKI],kviz:[viewQuiz,bindQuiz],statisztika:[viewStats,bindStats]};
+const VIEWS={jaras:[viewGait,bindGait],nyomatek:[viewTorque,bindTorque],lezio:[viewLesion,bindLesion],gyokterkep:[viewRootMap,bindRootMap],tananyag:[viewLibrary,bindLibrary],haladas:[viewStats,bindStats],modulok:[viewHub,bindLibrary],attekintes:[viewHome,bindHome],szotar:[viewDict,bindDict],plexus:[viewPlexus,bindPlexus],agyidegek:[viewCN,bindCN],'ki-utvonal':[viewKI],kviz:[viewQuiz,bindQuiz],statisztika:[viewStats,bindStats]};
 function render(){
   const id=(location.hash||'').slice(1);
   const modId=id.startsWith('modul-')?id.slice(6):(id==='vall'?'vall':null);

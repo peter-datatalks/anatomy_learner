@@ -9568,6 +9568,413 @@
         "by": null,
         "date": null
       }
+    },
+    {
+      "id": "t.biomechanica",
+      "category": "basics",
+      "name": {
+        "hu": "biomechanika",
+        "sv": "biomekanik",
+        "la": "biomechanica"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.vectis",
+      "category": "basics",
+      "name": {
+        "hu": "emelő",
+        "sv": "hävstång",
+        "la": "vectis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.commodum-mechanicum",
+      "category": "basics",
+      "name": {
+        "hu": "mechanikai előny",
+        "sv": "mekanisk fördel",
+        "la": "commodum mechanicum"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.momentum-virium",
+      "category": "basics",
+      "name": {
+        "hu": "forgatónyomaték (erőnyomaték)",
+        "sv": "kraftmoment (vridmoment)",
+        "la": "momentum virium"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "synonymsHu": "nyomaték"
+    },
+    {
+      "id": "t.brachium-momenti",
+      "category": "basics",
+      "name": {
+        "hu": "erőkar (momentkar)",
+        "sv": "momentarm (hävarm)",
+        "la": "brachium momenti"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.relatio-longitudo-tensio",
+      "category": "physiology",
+      "name": {
+        "hu": "hossz–erő összefüggés",
+        "sv": "längd–kraftsambandet",
+        "la": "relatio longitudo–tensio"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.relatio-vis-velocitas",
+      "category": "physiology",
+      "name": {
+        "hu": "erő–sebesség összefüggés",
+        "sv": "kraft–hastighetssambandet",
+        "la": "relatio vis–velocitas"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.insufficientia-activa",
+      "category": "muscles",
+      "name": {
+        "hu": "aktív elégtelenség",
+        "sv": "aktiv insufficiens",
+        "la": "insufficientia activa"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.insufficientia-passiva",
+      "category": "muscles",
+      "name": {
+        "hu": "passzív elégtelenség",
+        "sv": "passiv insufficiens",
+        "la": "insufficientia passiva"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.centrum-gravitatis",
+      "category": "basics",
+      "name": {
+        "hu": "tömegközéppont (súlypont)",
+        "sv": "tyngdpunkt",
+        "la": "centrum gravitatis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.linea-gravitatis",
+      "category": "basics",
+      "name": {
+        "hu": "gravitációs vonal",
+        "sv": "lodlinje (tyngdlinje)",
+        "la": "linea gravitatis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.basis-sustentationis",
+      "category": "basics",
+      "name": {
+        "hu": "alátámasztási felület",
+        "sv": "understödsyta",
+        "la": "basis sustentationis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.aequilibrium",
+      "category": "physiology",
+      "name": {
+        "hu": "egyensúly",
+        "sv": "balans (jämvikt)",
+        "la": "aequilibrium"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.moderatio-posturalis",
+      "category": "physiology",
+      "name": {
+        "hu": "testtartás-kontroll",
+        "sv": "postural kontroll",
+        "la": "moderatio posturalis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.vis-reactionis-soli",
+      "category": "basics",
+      "name": {
+        "hu": "talajreakciós erő",
+        "sv": "markreaktionskraft",
+        "la": "vis reactionis soli"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.catena-kinetica-aperta",
+      "category": "basics",
+      "name": {
+        "hu": "nyitott kinetikai lánc",
+        "sv": "öppen kinetisk kedja",
+        "la": "catena kinetica aperta"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.catena-kinetica-clausa",
+      "category": "basics",
+      "name": {
+        "hu": "zárt kinetikai lánc",
+        "sv": "sluten kinetisk kedja",
+        "la": "catena kinetica clausa"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.arthrokinematica",
+      "category": "joints",
+      "name": {
+        "hu": "artrokinematika",
+        "sv": "artrokinematik",
+        "la": "arthrokinematica"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.osteokinematica",
+      "category": "joints",
+      "name": {
+        "hu": "osteokinematika",
+        "sv": "osteokinematik",
+        "la": "osteokinematica"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.cyclus-gressus",
+      "category": "physiology",
+      "name": {
+        "hu": "járásciklus",
+        "sv": "gångcykel",
+        "la": "cyclus gressus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.phasis-statica",
+      "category": "physiology",
+      "name": {
+        "hu": "támaszfázis",
+        "sv": "ståfas (stödfas)",
+        "la": "phasis statica"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.phasis-oscillationis",
+      "category": "physiology",
+      "name": {
+        "hu": "lendítőfázis",
+        "sv": "svingfas",
+        "la": "phasis oscillationis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.cadentia",
+      "category": "physiology",
+      "name": {
+        "hu": "kadencia (lépésszám/perc)",
+        "sv": "kadens",
+        "la": "cadentia"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.longitudo-gradus",
+      "category": "physiology",
+      "name": {
+        "hu": "lépéshossz",
+        "sv": "steglängd",
+        "la": "longitudo gradus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.velocitas-gressus",
+      "category": "physiology",
+      "name": {
+        "hu": "járássebesség",
+        "sv": "gånghastighet",
+        "la": "velocitas gressus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.activitas-musculorum-in-gressu",
+      "category": "physiology",
+      "name": {
+        "hu": "izomaktivitás járás közben",
+        "sv": "muskelaktivitet under gång",
+        "la": "activitas musculorum in gressu"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.parametri-spatiotemporales-gressus",
+      "category": "physiology",
+      "name": {
+        "hu": "tér- és időbeli járásparaméterek",
+        "sv": "spatiotemporala gångparametrar",
+        "la": "parametri spatiotemporales gressus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.gressus-pathologicus",
+      "category": "physiology",
+      "name": {
+        "hu": "kóros járás",
+        "sv": "patologisk gång",
+        "la": "gressus pathologicus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "t.analysis-posturae",
+      "category": "basics",
+      "name": {
+        "hu": "testtartás-elemzés",
+        "sv": "hållningsanalys",
+        "la": "analysis posturae"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
     }
   ]
 }

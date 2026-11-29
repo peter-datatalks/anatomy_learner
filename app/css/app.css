@@ -629,3 +629,83 @@ body.v3d-open .tabbar{display:none}
 .tbl table.lz-signs{min-width:0}
 .tool-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px;margin-bottom:12px}
 .tool-links .tool-link{margin-bottom:0}
+
+/* ---------- Torque and lever calculator ---------- */
+.wrap:has(.tq-grid){max-width:1280px}
+.tq-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:16px;align-items:start;margin:12px 0 16px}
+.tq-svg{width:100%;height:auto;display:block;max-height:58vh}
+.tq-vert{stroke:var(--line);stroke-dasharray:2 4}
+.tq-bone{stroke:#d8cfc0;stroke-width:16;stroke-linecap:round}
+.tq-bone.mov{stroke:#cbbfa9}
+.tq-piv{fill:var(--surface);stroke:var(--ink);stroke-width:2.5}
+.tq-mus{stroke:var(--muscle);stroke-width:5;stroke-linecap:round;opacity:.75}
+.tq-f{stroke:var(--muscle);stroke-width:2.5}
+.tq-arm{stroke:var(--ink-2);stroke-width:1.4;stroke-dasharray:4 3}
+.tq-arm.m{stroke:var(--muscle)}
+.tq-g{stroke-width:2.4}.tq-g.load{stroke:var(--ink)}.tq-g.seg{stroke:var(--ink-3)}
+.tq-load{fill:var(--ink-2)}
+.tq-com{fill:var(--ink-3)}
+.tq-pat{fill:var(--bone-soft);stroke:var(--bone);stroke-width:1.5}
+.tq-t{font-size:12px;fill:var(--ink);font-weight:600}.tq-t.m{fill:var(--muscle)}.tq-t.mut{fill:var(--ink-3);font-weight:400;font-size:11px}
+.tq-sliders{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 16px;margin:8px 0}
+.tq-sl{display:flex;flex-direction:column;gap:4px;font-size:.88rem}
+.tq-sl input{width:100%;accent-color:var(--accent)}
+.tq-chart{width:100%;height:auto;margin-top:8px}
+.tq-chart .ax{stroke:var(--line)}.tq-chart .tk{font-size:10px;fill:var(--ink-3)}
+.tq-chart .ln-m{fill:none;stroke:var(--accent);stroke-width:2.4}.tq-chart .ln-f{fill:none;stroke:var(--muscle);stroke-width:1.6;stroke-dasharray:4 3}
+.tq-chart .ln-m-dot{fill:var(--accent)}.tq-chart .cur{stroke:var(--ink-3);stroke-dasharray:2 3}
+.tq-chart .lg{font-size:10.5px;font-weight:600}.tq-chart .lg.m{fill:var(--accent)}.tq-chart .lg.f{fill:var(--muscle)}
+.tq-out{display:flex;flex-direction:column;gap:12px;position:sticky;top:12px}
+.tq-big{display:flex;flex-direction:column;gap:2px;padding:14px;border-radius:var(--r);background:var(--muscle-soft)}
+.tq-big b{font-size:2.2rem;line-height:1.1;color:var(--muscle)}
+.tq-kpis{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tq-kpis>div{border:1px solid var(--line);border-radius:8px;padding:8px 10px;display:flex;flex-direction:column}
+.tq-kpis b{font-size:1.15rem}
+.tq-steps{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:5px;font-size:.92rem}
+.lv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.lv-card{border:1px solid var(--line);border-radius:var(--r);padding:12px;display:flex;flex-direction:column;gap:6px}
+.lv-svg{width:100%;height:auto}
+.lv-bar{stroke:#cbbfa9;stroke-width:8;stroke-linecap:round}
+.lv-ful{fill:var(--ink-2)}
+.lv-e{stroke:var(--muscle);stroke-width:2.5}.lv-rr{stroke:var(--ink);stroke-width:2}.lv-r{fill:var(--ink-2)}
+.lv-t{font-size:10px;fill:var(--ink-3)}.lv-t.e{fill:var(--muscle);font-weight:600}
+.tq-in{width:130px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;font-variant-numeric:tabular-nums}
+@media (max-width:1000px){.tq-grid{grid-template-columns:1fr}.tq-out{position:static}}
+@media (max-width:640px){.tq-sliders{grid-template-columns:1fr}.lv-grid{grid-template-columns:1fr}}
+
+/* ---------- Gait cycle ---------- */
+.wrap:has(.ga-grid){max-width:1360px}
+.ga-ctrl{gap:12px;align-items:center;margin:12px 0;flex-wrap:wrap}
+.ga-ctrl input[type=range]{flex:1;min-width:160px;accent-color:var(--accent)}
+.ga-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1fr) minmax(0,1.1fr);gap:14px;align-items:start}
+.ga-svg{width:100%;height:auto;display:block;max-height:52vh}
+.ga-ground{stroke:var(--ink-3);stroke-width:1.5}.ga-tick{stroke:var(--line);stroke-width:1.5}
+.ga-leg polyline{fill:none;stroke-width:9;stroke-linecap:round;stroke-linejoin:round}
+.ga-leg.near polyline{stroke:var(--accent)}.ga-leg.near.stance polyline{stroke:#174a73}
+.ga-leg.far polyline{stroke:#cbd3da}
+.ga-leg polyline.ft{stroke-width:6}
+.ga-leg circle{fill:var(--surface);stroke:currentColor;stroke-width:0}
+.ga-leg.near circle{fill:#fff}
+.ga-arm{fill:none;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}.ga-arm.near{stroke:#9fb3c6}.ga-arm.far{stroke:#e0e5ea}
+.ga-trunk{stroke:#9fb3c6;stroke-width:12;stroke-linecap:round}.ga-head{fill:#e6ecf1;stroke:#9fb3c6;stroke-width:2}
+.ga-hip{fill:#fff;stroke:var(--accent);stroke-width:2.5}
+.ga-cap{font-size:12px;font-weight:700;fill:var(--ink-2)}.ga-pct{font-size:13px;font-weight:700;fill:var(--accent)}
+.ga-card{display:flex;flex-direction:column;gap:8px}
+.ga-badge{background:var(--accent);color:#fff;border-radius:7px;padding:2px 8px;font-weight:700;font-size:.85rem}
+.ga-3d .v3d{min-height:min(360px,46vh)}
+.ga-tlbox{margin-top:14px}
+.ga-tl{width:100%;height:auto;display:block;touch-action:none;cursor:pointer;user-select:none}
+.ga-st{fill:#d9e4ee}.ga-sw{fill:#eef2f5}.ga-ds{fill:var(--ink-3)}
+.ga-phr.i0{fill:var(--accent-soft)}.ga-phr.i1{fill:#d3e1ee}
+.ga-ph:hover .ga-phr{fill:#bcd0e3}
+.ga-lb{font-size:9px;fill:var(--ink-2);font-weight:700}.ga-lb.c{fill:#174a73}
+.ga-row{font-size:11px;fill:var(--ink);font-weight:600}.ga-row.s{font-size:9px;fill:var(--ink-3);font-weight:400}.ga-row.la{font-family:var(--f-latin);font-style:italic;font-weight:400}
+.ga-bg{fill:#f6f6f3}.ga-zero{stroke:var(--line)}
+.ga-ax{font-size:9px;fill:var(--ink-3)}
+.ga-curve{fill:none;stroke-width:2.2}.ga-curve.hip{stroke:var(--accent)}.ga-curve.knee{stroke:var(--joint)}.ga-curve.ankle{stroke:var(--bone)}
+.ga-emg{fill:var(--muscle-soft);stroke:var(--muscle);stroke-width:.8}
+.ga-emg.on{fill:var(--muscle)}
+.ga-emg.off{fill:none;stroke-dasharray:3 2;stroke:var(--ink-3)}
+.ga-cur{stroke:var(--ink);stroke-width:1.5}
+@media (max-width:1180px){.ga-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.ga-3d{grid-column:1/-1}}
+@media (max-width:720px){.ga-grid{grid-template-columns:1fr}}

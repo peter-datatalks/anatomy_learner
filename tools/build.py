@@ -22,7 +22,7 @@ CONTENT = ROOT / 'content'
 APP = ROOT / 'app'
 DIST = ROOT / 'dist'
 
-VIEWS = {'lezio', 'gyokterkep', 'attekintes', 'szotar', 'modulok', 'vall', 'plexus', 'agyidegek', 'ki-utvonal', 'kviz', 'statisztika'}
+VIEWS = {'nyomatek', 'jaras', 'lezio', 'gyokterkep', 'attekintes', 'szotar', 'modulok', 'vall', 'plexus', 'agyidegek', 'ki-utvonal', 'kviz', 'statisztika'}
 # every module also has a page at 'modul-<module id>'
 REVIEW_STATUSES = {'draft', 'in-review', 'reviewed'}
 STRUCT_FIELDS = {
@@ -257,6 +257,33 @@ def validate():
             if x not in struct_ids:
                 c.err(w, f'link "{x}" does not exist')
         c.review(w, z.get('review'))
+
+    # gait cycle (Perry phases, joint-angle keyframes, muscle activity)
+    gait = load('gait.json')
+    c.pair('gait', gait.get('source'), 'source')
+    c.review('gait', gait.get('review'))
+    edge = 0
+    for p in gait.get('phases', []):
+        w = f'gait/{p.get("id")}'
+        for lang in ('en', 'hu', 'sv'):
+            c.text(w, (p.get('name') or {}).get(lang), f'name.{lang}')
+        c.pair(w, p.get('goal'), 'goal')
+        c.pair(w, p.get('events'), 'events')
+        if p.get('start') != edge or not (isinstance(p.get('end'), (int, float)) and p['end'] > edge):
+            c.err(w, 'phases must follow each other without gaps, from 0 to 100 %')
+        edge = p.get('end', edge)
+        for m in p.get('muscles', []):
+            if m not in struct_ids or not m.startswith('m.'):
+                c.err(w, f'muscle "{m}" does not exist')
+    if edge != 100:
+        c.err('gait', 'the last phase must end at 100 %')
+    for j in ('hip', 'knee', 'ankle'):
+        xs = [k[0] for k in gait.get('kinematics', {}).get(j, [])]
+        if not xs or xs[0] != 0 or xs[-1] != 100 or xs != sorted(xs):
+            c.err('gait', f'kinematics.{j} must run from 0 to 100 % in order')
+    for m in gait.get('muscles', []):
+        if m.get('id') not in struct_ids:
+            c.err('gait', f'muscle "{m.get("id")}" does not exist')
     c.unique('questions', [q.get('id') for q in questions])
     for q in questions:
         w = f'questions/{q.get("id")}'
@@ -405,7 +432,7 @@ def validate():
                          'sourceName': src.get('name'), 'sourceUrl': src.get('url'), 'license': src.get('license'),
                          'licenseUrl': src.get('licenseUrl'), 'attribution': src.get('attribution')})
 
-    bundle = {'terms': terms, 'structures': structures, 'cranialNerves': cranial, 'segments': segfile, 'lesions': lesions, 'questions': questions,
+    bundle = {'terms': terms, 'structures': structures, 'cranialNerves': cranial, 'segments': segfile, 'lesions': lesions, 'gait': gait, 'questions': questions,
               'ki': ki, 'modules': modules, 'taxonomy': taxonomy, 'models3d': models3d}
     counts = {'terms': len(terms), 'structures': len(structures), 'cranial nerves': len(cranial), 'spinal roots': len(segments), 'lesion presets': len(lesions),
               'questions': len(questions), 'KI courses': len(ki.get('courses', [])), 'modules': len(modules),

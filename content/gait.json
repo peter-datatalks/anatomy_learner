@@ -1,0 +1,412 @@
+{
+ "source": {
+  "hu": "Perry & Burnfield (Rancho Los Amigos) fázisbeosztása; a szögek és az izomaktivitás egészséges felnőttek tankönyvi átlagértékei, kerekítve.",
+  "sv": "Perry & Burnfields (Rancho Los Amigos) fasindelning; vinklar och muskelaktivitet är avrundade läroboksmedelvärden för friska vuxna."
+ },
+ "phases": [
+  {
+   "id": "ic",
+   "name": {
+    "en": "Initial contact",
+    "hu": "Kezdeti talajérintés",
+    "sv": "Första kontakt"
+   },
+   "start": 0,
+   "end": 2,
+   "goal": {
+    "hu": "A sarok elsőként érintse a talajt, így kezdődik a sarokgördülés.",
+    "sv": "Hälen ska ta mark först, så att hälrullningen kan börja."
+   },
+   "events": {
+    "hu": "Csípő kb. 30° flexióban, térd közel nyújtva (0–5°), boka 0° (neutrális). Kezdődik az első kettős támasz.",
+    "sv": "Höften i ca 30° flexion, knät nästan sträckt (0–5°), fotleden i 0° (neutral). Den första dubbelstödsfasen börjar."
+   },
+   "muscles": [
+    "m.tibialis-anterior",
+    "m.gluteus-maximus",
+    "m.biceps-femoris",
+    "m.vastus-lateralis"
+   ]
+  },
+  {
+   "id": "lr",
+   "name": {
+    "en": "Loading response",
+    "hu": "Terhelésfelvétel",
+    "sv": "Belastningsfas"
+   },
+   "start": 2,
+   "end": 12,
+   "goal": {
+    "hu": "A testsúly átvétele és a lökés tompítása, miközben a láb stabil marad.",
+    "sv": "Ta emot kroppsvikten och dämpa stöten medan benet förblir stabilt."
+   },
+   "events": {
+    "hu": "A térd kb. 15–20°-ra hajlik (lökéscsillapítás), a boka a m. tibialis anterior excentrikus munkájával kontrolláltan plantarflexiába ereszkedik (sarokgördülés). A kettős támasz a fázis végén ér véget.",
+    "sv": "Knät böjs till ca 15–20° (stötdämpning), fotleden sänks kontrollerat i plantarflexion genom excentriskt arbete av m. tibialis anterior (hälrullning). Dubbelstödet slutar vid fasens slut."
+   },
+   "muscles": [
+    "m.vastus-lateralis",
+    "m.vastus-medialis",
+    "m.gluteus-maximus",
+    "m.gluteus-medius",
+    "m.tibialis-anterior"
+   ]
+  },
+  {
+   "id": "mst",
+   "name": {
+    "en": "Mid stance",
+    "hu": "Középső támaszfázis",
+    "sv": "Mittstöd"
+   },
+   "start": 12,
+   "end": 31,
+   "goal": {
+    "hu": "Előrehaladás a rögzített láb fölött, egylábas támasz, a medence stabilizálása.",
+    "sv": "Framåtrörelse över den fasta foten, enbensstöd, stabilisering av bäckenet."
+   },
+   "events": {
+    "hu": "A test a támaszkodó láb fölé kerül, a boka dorsalflexiója nő (bokagördülés). A m. gluteus medius megakadályozza, hogy a medence a lendítő oldalon lesüllyedjen.",
+    "sv": "Kroppen förs över stödbenet, dorsalflexionen i fotleden ökar (fotledsrullning). M. gluteus medius hindrar bäckenet från att sjunka på svingsidan."
+   },
+   "muscles": [
+    "m.soleus",
+    "m.gastrocnemius",
+    "m.gluteus-medius"
+   ]
+  },
+  {
+   "id": "tst",
+   "name": {
+    "en": "Terminal stance",
+    "hu": "Késői támaszfázis",
+    "sv": "Sen stödfas"
+   },
+   "start": 31,
+   "end": 50,
+   "goal": {
+    "hu": "A test előrehaladása a támaszkodó láb elé; sarokemelés.",
+    "sv": "Kroppen förs fram förbi stödfoten; hälen lyfts."
+   },
+   "events": {
+    "hu": "A sarok elemelkedik, a gördülés a lábujjtőízületekre kerül (előlábgördülés). A csípő eléri a legnagyobb, kb. 10–20°-os extenzióját; a m. triceps surae a legaktívabb.",
+    "sv": "Hälen lyfts och rullningen flyttas till tågrundlederna (framfotsrullning). Höften når sin största extension, ca 10–20°; m. triceps surae är som mest aktiv."
+   },
+   "muscles": [
+    "m.soleus",
+    "m.gastrocnemius"
+   ]
+  },
+  {
+   "id": "psw",
+   "name": {
+    "en": "Pre-swing",
+    "hu": "Lendítés előtti fázis",
+    "sv": "Förberedande svingfas"
+   },
+   "start": 50,
+   "end": 62,
+   "goal": {
+    "hu": "A láb felkészítése a lendítésre; a testsúly átkerül a másik lábra.",
+    "sv": "Förbered benet för svingen; vikten förs över till det andra benet."
+   },
+   "events": {
+    "hu": "Második kettős támasz. A térd kb. 40°-ra hajlik, a boka kb. 15–20° plantarflexióba megy (elrugaszkodás). A m. rectus femoris és a m. iliopsoas indítja a csípőhajlítást.",
+    "sv": "Andra dubbelstödsfasen. Knät böjs till ca 40°, fotleden går till ca 15–20° plantarflexion (frånskjut). M. rectus femoris och m. iliopsoas inleder höftflexionen."
+   },
+   "muscles": [
+    "m.rectus-femoris",
+    "m.psoas-major",
+    "m.iliacus",
+    "m.gastrocnemius"
+   ]
+  },
+  {
+   "id": "isw",
+   "name": {
+    "en": "Initial swing",
+    "hu": "Kezdeti lendítés",
+    "sv": "Tidig svingfas"
+   },
+   "start": 62,
+   "end": 75,
+   "goal": {
+    "hu": "A láb elemelése a talajról, lábtisztaság (lábujjak ne akadjanak meg).",
+    "sv": "Lyfta foten från marken, fri passage för foten (tårna får inte ta i)."
+   },
+   "events": {
+    "hu": "A térd eléri a legnagyobb, kb. 60°-os hajlítását, a csípő hajlik, a m. tibialis anterior visszahúzza a lábfejet.",
+    "sv": "Knät når sin största flexion, ca 60°, höften böjs och m. tibialis anterior lyfter foten."
+   },
+   "muscles": [
+    "m.psoas-major",
+    "m.iliacus",
+    "m.tibialis-anterior",
+    "m.rectus-femoris"
+   ]
+  },
+  {
+   "id": "msw",
+   "name": {
+    "en": "Mid swing",
+    "hu": "Középső lendítés",
+    "sv": "Mittsving"
+   },
+   "start": 75,
+   "end": 87,
+   "goal": {
+    "hu": "A láb előrehaladása; a lábfej szabadon halad el a talaj fölött.",
+    "sv": "Benet förs framåt; foten passerar fritt över marken."
+   },
+   "events": {
+    "hu": "A lendítő láb a támaszkodó láb mellé, majd elé kerül. A térd nyúlni kezd (főleg passzívan, lendületből), a boka neutrális helyzetben marad (m. tibialis anterior).",
+    "sv": "Svingbenet passerar och kommer framför stödbenet. Knät börjar sträckas (mest passivt, av farten), fotleden hålls neutral (m. tibialis anterior)."
+   },
+   "muscles": [
+    "m.tibialis-anterior"
+   ]
+  },
+  {
+   "id": "tsw",
+   "name": {
+    "en": "Terminal swing",
+    "hu": "Késői lendítés",
+    "sv": "Sen svingfas"
+   },
+   "start": 87,
+   "end": 100,
+   "goal": {
+    "hu": "A lendítés lefékezése és a láb előkészítése a talajérintésre.",
+    "sv": "Bromsa svingen och förbereda benet för markkontakten."
+   },
+   "events": {
+    "hu": "A hamstringizmok excentrikusan fékezik a térdnyújtást, a m. quadriceps femoris aktiválódik, a boka neutrális. A lépés kb. 60 % támasz- és 40 % lendítőfázisból áll.",
+    "sv": "Hamstringmusklerna bromsar knäextensionen excentriskt, m. quadriceps femoris aktiveras, fotleden är neutral. Steget består av ca 60 % stödfas och 40 % svingfas."
+   },
+   "muscles": [
+    "m.biceps-femoris",
+    "m.semitendinosus",
+    "m.vastus-lateralis",
+    "m.gluteus-maximus",
+    "m.tibialis-anterior"
+   ]
+  }
+ ],
+ "kinematics": {
+  "hip": [
+   [
+    0,
+    30
+   ],
+   [
+    10,
+    27
+   ],
+   [
+    31,
+    3
+   ],
+   [
+    50,
+    -12
+   ],
+   [
+    62,
+    0
+   ],
+   [
+    75,
+    22
+   ],
+   [
+    87,
+    33
+   ],
+   [
+    100,
+    30
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    4
+   ],
+   [
+    14,
+    18
+   ],
+   [
+    38,
+    4
+   ],
+   [
+    50,
+    8
+   ],
+   [
+    62,
+    40
+   ],
+   [
+    73,
+    62
+   ],
+   [
+    87,
+    30
+   ],
+   [
+    97,
+    3
+   ],
+   [
+    100,
+    4
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    0
+   ],
+   [
+    8,
+    -6
+   ],
+   [
+    30,
+    6
+   ],
+   [
+    48,
+    10
+   ],
+   [
+    62,
+    -18
+   ],
+   [
+    75,
+    -6
+   ],
+   [
+    87,
+    0
+   ],
+   [
+    100,
+    0
+   ]
+  ]
+ },
+ "muscles": [
+  {
+   "id": "m.gluteus-maximus",
+   "bands": [
+    [
+     92,
+     100
+    ],
+    [
+     0,
+     20
+    ]
+   ]
+  },
+  {
+   "id": "m.gluteus-medius",
+   "bands": [
+    [
+     95,
+     100
+    ],
+    [
+     0,
+     35
+    ]
+   ]
+  },
+  {
+   "id": "m.biceps-femoris",
+   "bands": [
+    [
+     80,
+     100
+    ],
+    [
+     0,
+     8
+    ]
+   ]
+  },
+  {
+   "id": "m.vastus-lateralis",
+   "bands": [
+    [
+     93,
+     100
+    ],
+    [
+     0,
+     20
+    ]
+   ]
+  },
+  {
+   "id": "m.rectus-femoris",
+   "bands": [
+    [
+     54,
+     68
+    ]
+   ]
+  },
+  {
+   "id": "m.psoas-major",
+   "bands": [
+    [
+     50,
+     75
+    ]
+   ]
+  },
+  {
+   "id": "m.tibialis-anterior",
+   "bands": [
+    [
+     56,
+     100
+    ],
+    [
+     0,
+     13
+    ]
+   ]
+  },
+  {
+   "id": "m.soleus",
+   "bands": [
+    [
+     7,
+     52
+    ]
+   ]
+  },
+  {
+   "id": "m.gastrocnemius",
+   "bands": [
+    [
+     10,
+     55
+    ]
+   ]
+  }
+ ],
+ "review": {
+  "status": "draft",
+  "by": null,
+  "date": null
+ }
+}

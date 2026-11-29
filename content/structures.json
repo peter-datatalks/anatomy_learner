@@ -25868,6 +25868,652 @@
       "sources": [
         "claude-draft-2026-11"
       ]
+    },
+    {
+      "id": "ph.vectis",
+      "type": "topic",
+      "module": "biomechanika",
+      "name": {
+        "la": "vectis – commodum mechanicum",
+        "hu": "emelők és mechanikai előny",
+        "sv": "hävstänger och mekanisk fördel"
+      },
+      "fields": {
+        "definition": {
+          "hu": "Az emelő merev rúd, amely egy forgáspont (támaszpont) körül fordul el. A testben a csont az emelőkar, az ízület a forgáspont, az izom húzása az erő, a testrész és a külső teher súlya pedig az ellenállás. Az elhelyezkedésük alapján három emelőosztályt különítünk el.",
+          "sv": "En hävstång är en stel stång som vrids kring en vridningsaxel (stödpunkt). I kroppen är benet hävstången, leden vridningsaxeln, muskelns drag kraften och kroppsdelens och den yttre lastens tyngd motståndet. Efter deras inbördes läge skiljer man på tre klasser av hävstänger."
+        },
+        "mechanism": {
+          "hu": "1) Elsőosztályú (kétkarú) emelő: a forgáspont az erő és a teher között van, pl. a fej billentése a fejbiccentő ízületben (articulatio atlantooccipitalis) a tarkóizmokkal, vagy a háromfejű karizom (m. triceps brachii) húzása a könyöknyúlványon (olecranon). 2) Másodosztályú emelő: a teher az erő és a forgáspont között van, a mechanikai előny >1; klasszikus (vitatott) példa a lábujjhegyre állás: forgáspont a lábujjtőízületeknél, teher a sípcsonton át, erő az Achilles-ínon (tendo calcaneus) a háromfejű lábszárizomtól (m. triceps surae). 3) Harmadosztályú emelő: az erő a forgáspont és a teher között hat, a mechanikai előny <1; a végtagizmok többsége ilyen, pl. a kétfejű karizom (m. biceps brachii) a könyökízületen (articulatio cubiti). Mechanikai előny (MA) = erőkar / teherkar. Ha MA < 1, nagy izomerő kell, de cserébe kis izomrövidülés nagy és gyors mozgást ad a kar végén.",
+          "sv": "1) Första klassens (tvåarmad) hävstång: vridningsaxeln ligger mellan kraft och last, t.ex. huvudets nickning i atlantooccipitalleden (articulatio atlantooccipitalis) med nackmusklerna, eller trehövdade armmuskelns (m. triceps brachii) drag i armbågsutskottet (olecranon). 2) Andra klassens hävstång: lasten ligger mellan kraft och axel, mekanisk fördel >1; klassiskt (omdiskuterat) exempel är tåhävning: axel i tårnas grundleder, last genom skenbenet, kraft via hälsenan (tendo calcaneus) från vadmuskeln (m. triceps surae). 3) Tredje klassens hävstång: kraften angriper mellan axel och last, mekanisk fördel <1; de flesta extremitetsmuskler, t.ex. tvåhövdade armmuskeln (m. biceps brachii) över armbågsleden (articulatio cubiti). Mekanisk fördel (MA) = kraftarm / lastarm. När MA < 1 krävs stor muskelkraft, men i gengäld ger en liten muskelförkortning en stor och snabb rörelse i hävstångens ände."
+        },
+        "normalValues": {
+          "hu": "Tipikus értékek (egyénenként és szögtől függően változnak): a kétfejű karizom erőkarja könyökhajlításnál kb. 3–5 cm, a kéz súlypontjáé kb. 30–35 cm, így MA ≈ 0,1–0,15, vagyis az izomerő a teher kb. 7–10-szerese. Az Achilles-ín erőkarja a felső ugróízülethez (articulatio talocruralis) képest kb. 5 cm.",
+          "sv": "Typiska värden (varierar mellan individer och med ledvinkel): tvåhövdade armmuskelns momentarm vid armbågsflexion ca 3–5 cm, handens tyngdpunkt ca 30–35 cm, alltså MA ≈ 0,1–0,15, dvs. muskelkraften blir ca 7–10 gånger lasten. Hälsenans momentarm kring övre språngbensleden (articulatio talocruralis) är ca 5 cm."
+        },
+        "examination": {
+          "hu": "Rajzold le az ízületet: jelöld a forgáspontot, az izom tapadását és húzásirányát, a testrész súlypontját és a külső terhet, majd mérd meg a merőleges távolságokat. Izokinetikus dinamométer a nyomatékot méri, amiből az izomerő az erőkar ismeretében becsülhető.",
+          "sv": "Rita leden: markera vridningsaxeln, muskelns fäste och dragriktning, kroppsdelens tyngdpunkt och den yttre lasten, och mät de vinkelräta avstånden. En isokinetisk dynamometer mäter kraftmomentet, ur vilket muskelkraften kan uppskattas om momentarmen är känd."
+        },
+        "physiotherapyRelevance": {
+          "hu": "Az emelőgondolkodás a gyakorlatok fokozásának alapja: rövidebb teherkar (behajlított térd, könyök a test mellett, kézsúlyzó közelebb) = könnyebb gyakorlat; hosszabb kar = nehezebb, ugyanazzal a súllyal. Segít megérteni, miért nagyok az ízületi kompressziós erők, és miért terhel kevésbé egy tárgy a testhez közel tartva.",
+          "sv": "Hävstångstänkandet är grunden för att gradera övningar: kortare lastarm (böjt knä, armbågen intill kroppen, hanteln närmare) = lättare övning; längre arm = tyngre med samma vikt. Det förklarar också varför ledkompressionskrafterna är stora och varför ett föremål belastar mindre när det hålls nära kroppen."
+        },
+        "clinicalRelevance": {
+          "hu": "Mivel a legtöbb izom harmadosztályú emelőn dolgozik, az izomerő, és így az ízületi reakcióerő is, a külső teher sokszorosa. Ezért fáj például a térdízületi artrózisban (gonarthrosis) a lépcsőzés és a guggolás, és ezért csökkenti a csípőterhelést a bot az ellenoldali kézben.",
+          "sv": "Eftersom de flesta muskler arbetar på tredje klassens hävstång blir muskelkraften, och därmed ledreaktionskraften, en mångfald av den yttre lasten. Därför gör trappgång och knäböj ont vid knäartros (gonarthrosis), och därför avlastar en käpp i motsatt hand höftleden."
+        }
+      },
+      "kiCourses": [
+        "1FY055"
+      ],
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "sources": [
+        "claude-draft-2026-11"
+      ]
+    },
+    {
+      "id": "ph.momentum-virium",
+      "type": "topic",
+      "module": "biomechanika",
+      "name": {
+        "la": "momentum virium",
+        "hu": "forgatónyomaték (erőnyomaték)",
+        "sv": "kraftmoment (vridmoment)"
+      },
+      "fields": {
+        "definition": {
+          "hu": "Az erő forgató hatása egy tengely körül: M = F × d, ahol F az erő (N), d a merőleges erőkar, vagyis az erő hatásvonalának távolsága a forgástengelytől (m). Mértékegysége a newtonméter (N·m). Az erő nagyságát Newton II. törvénye adja (F = m × a; súlyerő: G = m × g, g = 9,81 m/s²).",
+          "sv": "Kraftens vridande verkan kring en axel: M = F × d, där F är kraften (N) och d den vinkelräta momentarmen, dvs. avståndet från vridningsaxeln till kraftens verkningslinje (m). Enheten är newtonmeter (N·m). Kraften ges av Newtons andra lag (F = m × a; tyngdkraft: G = m × g, g = 9,81 m/s²)."
+        },
+        "mechanism": {
+          "hu": "Newton törvényei a testben: I. tehetetlenség – a testrész nyugalomban marad vagy egyenletesen mozog, amíg eredő erő nem hat rá; II. F = m × a, forgásra M = I × α (tehetetlenségi nyomaték × szöggyorsulás); III. hatás–ellenhatás – a talaj ugyanakkora, ellentétes erővel hat a lábra. Egy ízület akkor van egyensúlyban (statikus helyzet), ha az óramutató irányába és azzal ellentétesen forgató nyomatékok összege nulla: izomerő × izomerőkar = teher × teherkar. Ha az izomnyomaték nagyobb, koncentrikus mozgás, ha kisebb, excentrikus mozgás jön létre. Ha az erő nem merőleges a karra, csak a merőleges komponense forgat: M = F × r × sin θ.",
+          "sv": "Newtons lagar i kroppen: I. tröghet – kroppsdelen förblir i vila eller i likformig rörelse tills en resulterande kraft verkar; II. F = m × a, vid rotation M = I × α (tröghetsmoment × vinkelacceleration); III. verkan–motverkan – marken trycker på foten med lika stor, motriktad kraft. En led är i jämvikt (statiskt läge) när summan av medurs och moturs moment är noll: muskelkraft × muskelns momentarm = last × lastens momentarm. Är muskelmomentet större sker en koncentrisk rörelse, är det mindre en excentrisk. När kraften inte är vinkelrät mot hävarmen vrider bara dess vinkelräta komposant: M = F × r × sin θ."
+        },
+        "normalValues": {
+          "hu": "Példa: 5 kg-os súlyzó 30 cm-re a könyöktől, vízszintes alkarral: 5 × 9,81 × 0,30 ≈ 14,7 N·m. Maximális izometriás nyomaték egészséges felnőtteknél nagyságrendileg: könyökhajlítás kb. 50–80 N·m, térdfeszítés kb. 150–250 N·m (nemtől, kortól, szögtől függ).",
+          "sv": "Exempel: en hantel på 5 kg 30 cm från armbågen med vågrätt underarm: 5 × 9,81 × 0,30 ≈ 14,7 N·m. Maximalt isometriskt moment hos friska vuxna i storleksordningen: armbågsflexion ca 50–80 N·m, knäextension ca 150–250 N·m (beror på kön, ålder och ledvinkel)."
+        },
+        "examination": {
+          "hu": "Izokinetikus dinamométerrel (pl. Biodex) a nyomaték–szög görbe mérhető; kézi dinamométerrel az erő mérhető, és a kar hosszával szorozva nyomatékká alakítható. Mindig jegyezd fel a mérés ízületi szögét és a dinamométer helyét.",
+          "sv": "Med isokinetisk dynamometer (t.ex. Biodex) kan moment–vinkelkurvan mätas; med handhållen dynamometer mäts kraften, som multiplicerad med hävarmens längd ger momentet. Notera alltid ledvinkeln och dynamometerns placering."
+        },
+        "physiotherapyRelevance": {
+          "hu": "Az ellenállás helye határozza meg a terhelést: ugyanaz a kézi ellenállás a végtag disztális végén nagyobb nyomatékot ad, mint proximálisan. Manuális izomtesztnél (MMT) és kézi dinamométeres mérésnél ezért a kar helyének állandónak kell lennie, különben a mérések nem összehasonlíthatók.",
+          "sv": "Motståndets placering avgör belastningen: samma manuella motstånd ger större moment distalt än proximalt på extremiteten. Vid manuellt muskeltest och mätning med handhållen dynamometer måste hävarmens placering därför vara densamma, annars går mätningarna inte att jämföra."
+        },
+        "clinicalRelevance": {
+          "hu": "Az ízületi reakcióerő a külső nyomaték kiegyensúlyozásához szükséges izomerőből és a súlyból adódik, ezért kis külső teher is nagy ízületi kompressziót okoz. Fájdalmas ízületnél a külső nyomaték csökkentése (rövidebb kar, segédeszköz) az első lépés.",
+          "sv": "Ledreaktionskraften kommer från den muskelkraft som behövs för att balansera det yttre momentet plus tyngden, därför ger även en liten yttre last stor ledkompression. Vid en smärtande led är första steget att minska det yttre momentet (kortare hävarm, hjälpmedel)."
+        }
+      },
+      "kiCourses": [
+        "1FY055"
+      ],
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "sources": [
+        "claude-draft-2026-11"
+      ]
+    },
+    {
+      "id": "ph.brachium-momenti",
+      "type": "topic",
+      "module": "biomechanika",
+      "name": {
+        "la": "brachium momenti",
+        "hu": "erőkar és ízületi szög; anatómiai csigák",
+        "sv": "momentarm och ledvinkel; anatomiska trissor"
+      },
+      "fields": {
+        "definition": {
+          "hu": "Az erőkar (momentkar) a forgástengely és az erő hatásvonala közötti merőleges távolság. Mind az izom, mind a külső teher erőkarja változik az ízületi szöggel, ezért az izom által kifejthető és a leküzdendő nyomaték a mozgástartományban szögenként más.",
+          "sv": "Momentarmen är det vinkelräta avståndet mellan vridningsaxeln och kraftens verkningslinje. Både muskelns och den yttre lastens momentarm ändras med ledvinkeln, därför varierar både det moment muskeln kan utveckla och det moment som ska övervinnas genom rörelsebanan."
+        },
+        "mechanism": {
+          "hu": "Külső teher: erőkar = távolság × sin θ, ahol θ a végtag és a gravitáció függőlegese közötti szög. Lógó felkar mellett 90°-os könyökhajlításnál az alkar vízszintes, a teher erőkarja maximális; 30°-nál csak a fele (sin 30° = 0,5). Izom: a kétfejű karizom (m. biceps brachii) erőkarja kb. 90° körül a legnagyobb, nyújtott könyöknél kicsi; a húzóerő nagy része ekkor az ízületet összenyomja (stabilizáló komponens), hajlított helyzetben egy része szétválasztó (disztraháló). Anatómiai csigák eltérítik az ín irányát és növelik az erőkart: a térdkalács (patella) eltolja a négyfejű combizom (m. quadriceps femoris) inát a térdízület (articulatio genus) tengelyétől, így ugyanakkora izomerő nagyobb feszítőnyomatékot ad. További csigák: a külső boka (malleolus lateralis) a peroneusinaknál, a csigaszerű nyúlványok és a bőnye-szalagok (retinacula).",
+          "sv": "Yttre last: momentarm = avstånd × sin θ, där θ är vinkeln mellan kroppsdelen och tyngdkraftens lodlinje. Med hängande överarm och 90° armbågsflexion är underarmen vågrät och lastens momentarm maximal; vid 30° bara hälften (sin 30° = 0,5). Muskel: tvåhövdade armmuskelns (m. biceps brachii) momentarm är störst kring 90°, liten med sträckt armbåge; största delen av dragkraften komprimerar då leden (stabiliserande komposant), i böjt läge verkar en del distraherande. Anatomiska trissor ändrar senans riktning och ökar momentarmen: knäskålen (patella) flyttar fyrhövdade lårmuskelns (m. quadriceps femoris) sena bort från knäledens (articulatio genus) axel, så att samma muskelkraft ger större extensionsmoment. Fler trissor: yttre fotknölen (malleolus lateralis) för peroneussenorna och senskidor och retinakel (retinacula)."
+        },
+        "normalValues": {
+          "hu": "sin 90° = 1; sin 60° ≈ 0,87; sin 45° ≈ 0,71; sin 30° = 0,5; sin 0° = 0. A térdkalács a források szerint kb. 1,5-szeresére is növelheti a négyfejű combizom erőkarját egyes szögekben; térdkalács-eltávolítás (patellectomia) után a feszítőerő mérhetően csökken (a százalékos adat forrásonként eltér).",
+          "sv": "sin 90° = 1; sin 60° ≈ 0,87; sin 45° ≈ 0,71; sin 30° = 0,5; sin 0° = 0. Knäskålen kan enligt litteraturen öka quadriceps momentarm upp till ca 1,5 gånger i vissa vinklar; efter borttagen knäskål (patellectomia) minskar extensionskraften mätbart (procentsatsen varierar mellan källor)."
+        },
+        "examination": {
+          "hu": "Erőmérésnél mindig ugyanabban az ízületi szögben mérj. Az erő–szög (nyomaték–szög) görbe megmutatja, hol a leggyengébb a páciens a mozgástartományban (pl. a térdfeszítés utolsó fokainál, extensiós deficit/„lag”).",
+          "sv": "Mät alltid styrka i samma ledvinkel. Kraft–vinkel- (moment–vinkel-) kurvan visar var i rörelsebanan patienten är svagast (t.ex. de sista graderna av knäextension, extensionslag)."
+        },
+        "physiotherapyRelevance": {
+          "hu": "A gyakorlat nehézsége a mozgás közben változik: egy súlyzós könyökhajlítás ott a legnehezebb, ahol az alkar vízszintes. Gumiszalag, csigás gép vagy testhelyzet-változtatás áthelyezi a legnehezebb pontot, így a gyakorlat a kívánt szögtartományban terhel.",
+          "sv": "Övningens svårighet varierar under rörelsen: en hantelcurl är tyngst där underarmen är vågrät. Gummiband, trissmaskin eller ändrad kroppsposition flyttar den tyngsta punkten så att övningen belastar i önskat vinkelområde."
+        },
+        "clinicalRelevance": {
+          "hu": "Térdkalács-törés vagy -eltávolítás után csökken a feszítőnyomaték, és nő a négyfejű combizom szükséges ereje. A patellofemorális ízület kompressziós ereje hajlított térdnél nő, ezért patellofemorális fájdalomban a mély guggolás és a lépcsőn lefelé járás panaszt okoz.",
+          "sv": "Efter patellafraktur eller borttagen knäskål minskar extensionsmomentet och quadriceps behöver mer kraft. Kompressionen i patellofemoralleden ökar med knäflexion, därför ger djup knäböj och trappgång nedför besvär vid patellofemoral smärta."
+        }
+      },
+      "kiCourses": [
+        "1FY055"
+      ],
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "sources": [
+        "claude-draft-2026-11"
+      ]
+    },
+    {
+      "id": "ph.relatio-longitudo-tensio",
+      "type": "topic",
+      "module": "biomechanika",
+      "name": {
+        "la": "relatio longitudo–tensio et vis–velocitas musculi",
+        "hu": "az egész izom hossz–erő és erő–sebesség összefüggése",
+        "sv": "längd–kraft- och kraft–hastighetssambandet i hela muskeln"
+      },
+      "fields": {
+        "definition": {
+          "hu": "Az ép izom és ín egysége szintjén: az izom által kifejthető erő függ a hosszától (aktív + passzív feszülés) és a rövidülés vagy megnyúlás sebességétől. A szarkomer szintű alapot (csúszófilamentum-elmélet) az Ideg- és izomélettan modul tárgyalja; itt az ízületi és funkcionális következményekről van szó.",
+          "sv": "På nivån hela muskel–senenheten: den kraft en muskel kan utveckla beror på dess längd (aktiv + passiv spänning) och på förkortnings- eller förlängningshastigheten. Grunden på sarkomernivå (glidfilamentteorin) behandlas i modulen Nerv- och muskelfysiologi; här handlar det om följderna för leder och funktion."
+        },
+        "mechanism": {
+          "hu": "Hossz–erő: az aktív erő középhosszon a legnagyobb; nyújtott izomban a passzív kötőszöveti (titin, fascia) feszülés adódik hozzá. Több ízületen átfutó izomnál: aktív elégtelenség (insufficientia activa) – az izom mindkét ízületén rövidült, már nem tud elég erőt kifejteni (pl. behajlított csuklónál gyenge az ökölszorítás, a mély ujjhajlító izom, m. flexor digitorum profundus túl rövid); passzív elégtelenség (insufficientia passiva) – az antagonista nem nyúlik eléggé (pl. nyújtott térdnél a combhajlítók, mm. ischiocrurales, korlátozzák a csípőhajlítást). Erő–sebesség: koncentrikus munkánál a sebesség növelésével az erő csökken; izometriás erő > koncentrikus; excentrikusan az erő az izometriásnál nagyobb lehet (kb. 1,2–1,8-szoros). A teljesítmény (erő × sebesség) kb. a maximális erő és a maximális sebesség harmadánál a legnagyobb.",
+          "sv": "Längd–kraft: den aktiva kraften är störst vid mellanlängd; i en töjd muskel tillkommer passiv spänning från bindväv (titin, fascia). För muskler över flera leder: aktiv insufficiens (insufficientia activa) – muskeln är förkortad över båda lederna och kan inte utveckla tillräcklig kraft (t.ex. svagt knytnävsgrepp med flekterad handled, djupa fingerböjaren, m. flexor digitorum profundus, är för kort); passiv insufficiens (insufficientia passiva) – antagonisten räcker inte till i längd (t.ex. med sträckt knä begränsar hamstrings, mm. ischiocrurales, höftflexionen). Kraft–hastighet: vid koncentriskt arbete minskar kraften när hastigheten ökar; isometrisk kraft > koncentrisk; excentriskt kan kraften bli större än isometriskt (ca 1,2–1,8 gånger). Effekten (kraft × hastighet) är störst vid ungefär en tredjedel av maximal kraft och maximal hastighet."
+        },
+        "normalValues": {
+          "hu": "Excentrikus csúcserő ≈ az izometriás 120–180%-a (forrásonként és vizsgálati módszerenként eltér). Maximális teljesítmény kb. a maximális izometriás erő 30%-ánál.",
+          "sv": "Excentrisk toppkraft ≈ 120–180 % av den isometriska (varierar mellan källor och mätmetoder). Maximal effekt vid ca 30 % av maximal isometrisk kraft."
+        },
+        "examination": {
+          "hu": "Aktív elégtelenség: ökölszorítás erőssége flektált és semleges csuklóval (kézi dinamométer). Passzív elégtelenség: nyújtott lábemelés (SLR) és a 90/90 combhajlító-teszt; két ízületes izom hosszát mindig mindkét ízület helyzetének rögzítésével mérd (pl. Thomas-teszt az egyenes combizomra, m. rectus femoris).",
+          "sv": "Aktiv insufficiens: greppstyrka med flekterad och neutral handled (handdynamometer). Passiv insufficiens: rakt benlyft (SLR) och 90/90-test för hamstrings; mät alltid längden hos en tvåledsmuskel med båda lederna i bestämt läge (t.ex. Thomas test för raka lårmuskeln, m. rectus femoris)."
+        },
+        "physiotherapyRelevance": {
+          "hu": "Gyakorlatválasztás: az excentrikus edzés kisebb anyagcsere-költséggel nagy erőt ad (tendinopátia-rehabilitáció, idősek); a gyors koncentrikus, kis terhelésű edzés a teljesítményt fejleszti (elesés-megelőzés). Nyújtásnál a két ízületes izmot mindkét ízület felett kell nyújtani.",
+          "sv": "Övningsval: excentrisk träning ger stor kraft till lägre metabol kostnad (tendinopatirehabilitering, äldre); snabb koncentrisk träning med låg belastning utvecklar effekt (fallprevention). Vid stretching måste en tvåledsmuskel töjas över båda lederna."
+        },
+        "clinicalRelevance": {
+          "hu": "A tenodézis-fogás gerincvelő-sérültnél (C6) a passzív elégtelenséget használja ki: a csukló feszítése passzívan behajlítja az ujjakat. Excentrikus terhelés szokatlan dózisban késleltetett izomlázat (DOMS) okoz.",
+          "sv": "Tenodesgreppet vid ryggmärgsskada (C6) utnyttjar passiv insufficiens: extension i handleden flekterar fingrarna passivt. Ovan excentrisk belastning ger fördröjd träningsvärk (DOMS)."
+        }
+      },
+      "kiCourses": [
+        "1FY055"
+      ],
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "sources": [
+        "claude-draft-2026-11"
+      ]
+    },
+    {
+      "id": "ph.vis-reactionis-soli",
+      "type": "topic",
+      "module": "biomechanika",
+      "name": {
+        "la": "vis reactionis soli",
+        "hu": "talajreakciós erő",
+        "sv": "markreaktionskraft"
+      },
+      "fields": {
+        "definition": {
+          "hu": "Newton III. törvénye szerint a talaj a lábra ugyanakkora, ellentétes irányú erővel hat, mint amekkorával a test a talajt nyomja. A talajreakciós erő (GRF) háromdimenziós vektor: függőleges, előre-hátra (fékező/hajtó) és oldalirányú komponense van, a nyomásközéppontban (COP) hat.",
+          "sv": "Enligt Newtons tredje lag trycker marken på foten med lika stor och motriktad kraft som kroppen trycker på marken. Markreaktionskraften (GRF) är en tredimensionell vektor med vertikal, framåt–bakåt- (bromsande/framdrivande) och sidokomposant och angriper i tryckcentrum (COP)."
+        },
+        "mechanism": {
+          "hu": "Nyugodt álláskor a függőleges GRF = testsúly (m × g). Járásnál a függőleges görbe kétpúpú („M” alak): az első csúcs a terhelésfelvételnél (súlyátvétel, lefékezés), a völgy a középső támaszfázisban (a súlypont a legmagasabban van és lassul), a második csúcs a terminális támaszfázisban (elrugaszkodás). Az előre-hátra komponens először fékező (hátrafelé), majd hajtó (előre). A GRF vektor és az ízületek viszonya mutatja a külső nyomatékot: ha a vektor a térdízület (articulatio genus) tengelye mögött halad (terhelésfelvétel), térdhajlító külső nyomaték keletkezik, ezt a négyfejű combizom (m. quadriceps femoris) excentrikusan fékezi; ha előtte, feszítő nyomaték, amelyet a hátsó tok és szalagok fognak fel.",
+          "sv": "Vid avslappnat stående är vertikal GRF = kroppsvikten (m × g). Vid gång är den vertikala kurvan tvåpucklig (M-form): första toppen vid belastningsmottagandet (viktöverföring, inbromsning), dalen i mittstödsfasen (tyngdpunkten högst och bromsas), andra toppen i terminala stödfasen (frånskjut). Framåt–bakåt-komposanten är först bromsande (bakåt), sedan framdrivande (framåt). GRF-vektorns läge i förhållande till lederna visar det yttre momentet: passerar vektorn bakom knäledens (articulatio genus) axel (belastningsmottagande) uppstår ett yttre flexionsmoment som fyrhövdade lårmuskeln (m. quadriceps femoris) bromsar excentriskt; passerar den framför uppstår ett extensionsmoment som tas upp av bakre kapseln och ligamenten."
+        },
+        "normalValues": {
+          "hu": "Járás: függőleges csúcsok kb. 1,1–1,2 × testsúly, középső völgy kb. 0,7–0,8 × testsúly; előre-hátra csúcsok kb. 0,2 × testsúly; oldalirányú kb. 0,05 × testsúly. Futás: egycsúcsú (a kezdeti ütközési csúccsal), kb. 2–3 × testsúly. Leérkezés ugrásból: akár 4–7 × testsúly.",
+          "sv": "Gång: vertikala toppar ca 1,1–1,2 × kroppsvikten, dalen i mittstöd ca 0,7–0,8 × kroppsvikten; framåt–bakåt-toppar ca 0,2 × kroppsvikten; sidokraft ca 0,05 × kroppsvikten. Löpning: en topp (ev. med en tidig islagstopp), ca 2–3 × kroppsvikten. Landning från hopp: upp till 4–7 × kroppsvikten."
+        },
+        "examination": {
+          "hu": "Erőplató (force plate) a mozgáslaborban, mozgáskövető rendszerrel együtt inverz dinamikával ízületi nyomatékok számolhatók. Klinikai egyszerűsítés: talpnyomásmérő talpbetét, mérleg a terhelés eloszlásának becslésére (pl. részterhelés gyakorlása).",
+          "sv": "Kraftplatta i rörelselaboratoriet; tillsammans med rörelseanalys kan ledmoment beräknas med invers dynamik. Klinisk förenkling: tryckmätande inlägg eller våg för att uppskatta belastningsfördelning (t.ex. träning av partiell belastning)."
+        },
+        "physiotherapyRelevance": {
+          "hu": "A részterhelés (pl. műtét után 20 kg) mérleggel tanítható. Az ugrás- és leérkezéstechnika (puha térd, csípőhajlítás) csökkenti a csúcserőt és az elülső keresztszalag terhelését. A futásra való visszatérés tervezésekor számolni kell a 2–3-szoros terheléssel.",
+          "sv": "Partiell belastning (t.ex. 20 kg efter operation) kan läras ut med en våg. Hopp- och landningsteknik (mjuka knän, höftflexion) minskar toppkraften och belastningen på främre korsbandet. Vid återgång till löpning måste man räkna med 2–3 gånger kroppsvikten."
+        },
+        "clinicalRelevance": {
+          "hu": "Antalgiás járásnál a fájós oldalon rövidebb a támaszfázis és kisebb a GRF. Térdartrózisban a frontális síkú (addukciós) térdnyomaték nagysága összefügg a belső térdfél terhelésével.",
+          "sv": "Vid smärthälta är stödfasen kortare och GRF lägre på den smärtande sidan. Vid knäartros hänger det frontalplana (adduktions-) knämomentet ihop med belastningen på knäts mediala del."
+        }
+      },
+      "kiCourses": [
+        "1FY055"
+      ],
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "sources": [
+        "claude-draft-2026-11"
+      ]
+    },
+    {
+      "id": "ph.catena-kinetica",
+      "type": "topic",
+      "module": "biomechanika",
+      "name": {
+        "la": "catena kinetica aperta et clausa",
+        "hu": "nyitott és zárt kinetikai lánc",
+        "sv": "öppen och sluten kinetisk kedja"
+      },
+      "fields": {
+        "definition": {
+          "hu": "Nyitott kinetikai lánc (OKC): a lánc disztális vége (kéz, láb) szabadon mozog, általában egy ízület mozog izoláltan (pl. ülő térdfeszítés, karhajlítás súlyzóval). Zárt kinetikai lánc (CKC): a disztális vég rögzített (talaj, fal), egy ízület mozgása a lánc többi ízületét is mozgatja (pl. guggolás, fekvőtámasz, lábtolás).",
+          "sv": "Öppen kinetisk kedja (OKC): kedjans distala ände (hand, fot) rör sig fritt, ofta rör sig en led isolerat (t.ex. sittande knäextension, bicepscurl). Sluten kinetisk kedja (CKC): den distala änden är fixerad (golv, vägg), och rörelse i en led ger rörelse i kedjans övriga leder (t.ex. knäböj, armhävning, benpress)."
+        },
+        "mechanism": {
+          "hu": "Zárt láncban a mozgás több ízületen egyszerre történik, a terhelés axiális (kompressziós), és a két ízületes izmok koaktivációja (pl. négyfejű combizom, m. quadriceps femoris, és combhajlítók, mm. ischiocrurales) stabilizál. Nyitott láncban a disztális teher nagy nyíróerőt adhat: ülő térdfeszítésnél kb. 30°-tól a teljes feszítésig a sípcsont (tibia) előre csúszik, és nő az elülső keresztszalag (lig. cruciatum anterius) feszülése; guggolásnál ez kisebb. Az arthrokinematika is eltér: nyitott láncban a homorú sípcsont a domború combcsonton (femur) azonos irányba gördül és csúszik, zárt láncban a combcsont mozog a sípcsonton. A felosztás egyszerűsítés; sok gyakorlat átmeneti (pl. kerékpározás).",
+          "sv": "I sluten kedja sker rörelse i flera leder samtidigt, belastningen är axial (kompressiv), och koaktivering av tvåledsmuskler (t.ex. fyrhövdade lårmuskeln, m. quadriceps femoris, och hamstrings, mm. ischiocrurales) stabiliserar. I öppen kedja kan den distala lasten ge stora skjuvkrafter: vid sittande knäextension glider skenbenet (tibia) framåt från ca 30° till full extension och belastningen på främre korsbandet (lig. cruciatum anterius) ökar; vid knäböj är den lägre. Även artrokinematiken skiljer sig: i öppen kedja rullar och glider det konkava skenbenet åt samma håll på det konvexa lårbenet (femur), i sluten kedja rör sig lårbenet på skenbenet. Indelningen är en förenkling; många övningar är mellanformer (t.ex. cykling)."
+        },
+        "examination": {
+          "hu": "Funkcionális zárt láncú tesztek: egylábas guggolás (térd valgus, medence süllyedése), step-down teszt, ugrásteszt-sorozat (hop tests) keresztszalag-műtét után. Nyitott láncú izolált erőmérés: izokinetikus vagy kézi dinamométeres mérés.",
+          "sv": "Funktionella test i sluten kedja: enbensknäböj (knävalgus, bäckenfall), step-down-test, hopptestbatteri efter korsbandsoperation. Isolerad styrkemätning i öppen kedja: isokinetisk eller handhållen dynamometer."
+        },
+        "physiotherapyRelevance": {
+          "hu": "Mindkettőre szükség van: a nyitott lánc izoláltan erősíti a gyenge izmot (pl. négyfejű combizom keresztszalag-műtét után, korlátozott szögtartományban és fokozatosan), a zárt lánc funkcionális, koordinációt és ízületstabilitást fejleszt. A választás a szövet gyógyulási fázisától és a terhelhetőségtől függ.",
+          "sv": "Båda behövs: öppen kedja stärker en svag muskel isolerat (t.ex. quadriceps efter korsbandsrekonstruktion, i begränsat vinkelområde och gradvis), sluten kedja är funktionell och tränar koordination och ledstabilitet. Valet beror på vävnadens läkningsfas och belastningstålighet."
+        },
+        "clinicalRelevance": {
+          "hu": "Elülső keresztszalag-pótlás után a korai fázisban a nyitott láncú térdfeszítést kb. 90–45° között szokták végezni, és a teljes tartományt fokozatosan vezetik be (protokollonként eltér). Hátsó keresztszalag-sérülésnél a nagy szögű nyitott láncú térdhajlítás terhelő.",
+          "sv": "Efter rekonstruktion av främre korsbandet görs knäextension i öppen kedja tidigt ofta mellan ca 90° och 45°, och full rörelsebana införs gradvis (varierar mellan protokoll). Vid skada på bakre korsbandet belastar knäflexion i öppen kedja i stora vinklar."
+        }
+      },
+      "kiCourses": [
+        "1FY055"
+      ],
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "sources": [
+        "claude-draft-2026-11"
+      ]
+    },
+    {
+      "id": "ph.arthrokinematica",
+      "type": "topic",
+      "module": "biomechanika",
+      "name": {
+        "la": "arthrokinematica",
+        "hu": "artrokinematika (gördülés, csúszás, pörgés)",
+        "sv": "artrokinematik (rullning, glidning, spinn)"
+      },
+      "fields": {
+        "definition": {
+          "hu": "Az osteokinematika a csontok látható mozgása (flexió, abdukció stb.); az artrokinematika az ízfelszínek egymáson végzett kis mozgása: gördülés (roll – a felszín új pontjai érintkeznek az új pontokkal), csúszás (glide/slide – egy pont csúszik végig a másik felszínen) és pörgés (spin – forgás egy pont körül).",
+          "sv": "Osteokinematik är benens synliga rörelse (flexion, abduktion osv.); artrokinematik är ledytornas små rörelser mot varandra: rullning (roll – nya punkter möter nya punkter), glidning (glide/slide – en punkt glider över den andra ytan) och spinn (spin – rotation kring en punkt)."
+        },
+        "mechanism": {
+          "hu": "Domború–homorú szabály (Kaltenborn): 1) Ha a domború felszín mozog a rögzített homorún, a gördülés és a csúszás ellentétes irányú: pl. vállízület (articulatio humeri) abdukciójánál a felkarcsont feje (caput humeri) felfelé gördül és lefelé csúszik az ízvápán (cavitas glenoidalis). Ha a lefelé csúszás hiányzik (pl. tokzsugorodás, a forgóköpeny, rotator cuff, gyengesége), a fej felcsúszik és beszorulhat a vállcsúcs (acromion) alá. 2) Ha a homorú felszín mozog a rögzített domborún, a gördülés és a csúszás azonos irányú: pl. nyitott láncú térdfeszítésnél a sípcsont (tibia) előre gördül és előre csúszik a combcsonton (femur); az ujjak alapperce a kézközépcsonton. Pörgés: az orsócsont feje (caput radii) pro- és szupinációnál; a térd záró rotációja (screw-home) a feszítés utolsó fokainál. Zárt (close-packed) helyzet: maximális felszínérintkezés és tok-szalag feszülés (térd teljes feszítése, váll abdukció + külső rotáció); nyugalmi (loose-packed) helyzet: a tok a leglazább (vállízület kb. 55° abdukció és 30° horizontális addukció; térd kb. 25° flexió).",
+          "sv": "Konvex–konkavregeln (Kaltenborn): 1) När en konvex yta rör sig mot en fixerad konkav sker rullning och glidning åt motsatt håll: t.ex. vid abduktion i axelleden (articulatio humeri) rullar överarmsbenets huvud (caput humeri) uppåt och glider nedåt i ledskålen (cavitas glenoidalis). Saknas glidningen nedåt (t.ex. kapselkontraktur, svag rotatorkuff) vandrar huvudet uppåt och kan klämmas under skulderhöjden (acromion). 2) När en konkav yta rör sig mot en fixerad konvex sker rullning och glidning åt samma håll: t.ex. vid knäextension i öppen kedja rullar och glider skenbenet (tibia) framåt på lårbenet (femur); fingrarnas grundfalang på mellanhandsbenet. Spinn: strålbenshuvudet (caput radii) vid pro- och supination; knäts slutrotation (screw-home) under extensionens sista grader. Låst läge (close-packed): maximal ytkontakt och spänd kapsel och ligament (knäet i full extension, axeln i abduktion + utåtrotation); viloläge (loose-packed): kapseln mest slapp (axelleden ca 55° abduktion och 30° horisontell adduktion; knäet ca 25° flexion)."
+        },
+        "examination": {
+          "hu": "Ízületi játék (joint play) vizsgálata nyugalmi helyzetben: tracció és csúszás az ízfelszínnel párhuzamosan, oldalösszehasonlítással; értékeld a mozgás mennyiségét, a végérzést és a fájdalmat. Tokmintázat (capsular pattern), pl. vállnál külső rotáció > abdukció > belső rotáció korlátozottsága.",
+          "sv": "Undersökning av ledspel (joint play) i viloläge: traktion och glidning parallellt med ledytan, med sidojämförelse; bedöm rörelsens mängd, ändkänsla och smärta. Kapselmönster, t.ex. i axeln begränsad utåtrotation > abduktion > inåtrotation."
+        },
+        "physiotherapyRelevance": {
+          "hu": "A mobilizációs csúszás irányát a szabály adja: korlátozott vállabdukciónál kaudális (lefelé) csúszás, korlátozott térdfeszítésnél a sípcsont ventrális (előre) csúszása. Kaltenborn-fokozatok (I–III) és Maitland-fokozatok (I–IV) szerint adagolható.",
+          "sv": "Regeln anger glidningsriktningen vid mobilisering: vid begränsad axelabduktion kaudal glidning (nedåt), vid begränsad knäextension ventral glidning av skenbenet (framåt). Doseras enligt Kaltenborns grader (I–III) eller Maitlands grader (I–IV)."
+        },
+        "clinicalRelevance": {
+          "hu": "A szabály egyszerűsítés: a valódi ízfelszínek nem tökéletes gömbök, és egyes vizsgálatok (pl. váll) nem mindig igazolják az előrejelzett csúszásirányt; a klinikai döntést a vizsgálati lelet és a páciens válasza vezesse. Fagyott váll (capsulitis adhaesiva) esetén a tokmintázat jellegzetes.",
+          "sv": "Regeln är en förenkling: verkliga ledytor är inte perfekta sfärer och vissa studier (t.ex. av axeln) bekräftar inte alltid den förutsagda glidriktningen; låt undersökningsfynd och patientens svar styra det kliniska beslutet. Vid frusen skuldra (capsulitis adhaesiva) är kapselmönstret typiskt."
+        }
+      },
+      "kiCourses": [
+        "1FY055"
+      ],
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "sources": [
+        "claude-draft-2026-11"
+      ]
+    },
+    {
+      "id": "ph.centrum-gravitatis",
+      "type": "topic",
+      "module": "biomechanika",
+      "name": {
+        "la": "centrum gravitatis – basis sustentationis",
+        "hu": "tömegközéppont, gravitációs vonal és alátámasztási felület",
+        "sv": "tyngdpunkt, lodlinje och understödsyta"
+      },
+      "fields": {
+        "definition": {
+          "hu": "A tömegközéppont (súlypont) az a pont, ahol a test teljes tömege koncentráltnak tekinthető; a gravitációs vonal (linea gravitatis) a súlypontból függőlegesen lefelé húzott egyenes. Az alátámasztási felület (basis sustentationis) a talajjal érintkező felületek és a köztük lévő terület. Statikus stabilitás akkor van, ha a gravitációs vonal az alátámasztási felületen belül esik.",
+          "sv": "Tyngdpunkten (masscentrum) är den punkt där kroppens hela massa kan tänkas samlad; lodlinjen (linea gravitatis) är den lodräta linjen genom tyngdpunkten. Understödsytan (basis sustentationis) är kontaktytorna mot underlaget och ytan mellan dem. Statisk stabilitet råder när lodlinjen faller inom understödsytan."
+        },
+        "mechanism": {
+          "hu": "Anatómiai helyzetben a súlypont kb. a 2. keresztcsonti csigolya (vertebra sacralis II, os sacrum) előtt van, a testmagasság kb. 55%-ánál. Minden mozgás áthelyezi (karemelés felfelé, előrehajlás előre). A stabilitás nő, ha nagyobb az alátámasztási felület (terpesz, bot, járókeret), alacsonyabb a súlypont, nagyobb a tömeg és a súrlódás, és ha a gravitációs vonal az alátámasztás közepén esik. Oldalnézetben nyugodt állásnál a gravitációs vonal a csípőízület (articulatio coxae) tengelye mögött vagy azon, a térdízület (articulatio genus) tengelye előtt és a felső ugróízület (articulatio talocruralis) előtt halad: ez csípőfeszítő, térdfeszítő és dorzálflexiós külső nyomatékot ad, amelyet szalagok (lig. iliofemorale, hátsó térdtok) és a gázlóizom (m. soleus) folyamatos alacsony aktivitása ellensúlyoz.",
+          "sv": "I anatomiskt läge ligger tyngdpunkten ungefär framför andra sakralkotan (vertebra sacralis II, os sacrum), vid ca 55 % av kroppslängden. Varje rörelse flyttar den (armlyft uppåt, framåtböjning framåt). Stabiliteten ökar med större understödsyta (bredbent, käpp, rollator), lägre tyngdpunkt, större massa och friktion, och när lodlinjen faller mitt i understödsytan. I sidovy vid avslappnat stående passerar lodlinjen bakom eller genom höftledens (articulatio coxae) axel, framför knäledens (articulatio genus) axel och framför övre språngbensleden (articulatio talocruralis): det ger yttre extensionsmoment i höft och knä och dorsalflexionsmoment i fotleden, som balanseras av ligament (lig. iliofemorale, bakre knäkapseln) och låg kontinuerlig aktivitet i flundremuskeln (m. soleus)."
+        },
+        "normalValues": {
+          "hu": "Súlypont: kb. a testmagasság 55%-a (nőknél kissé alacsonyabban); gyermekeknél a nagyobb fej miatt relatíve magasabban. Csendes álláskor a testkilengés (postural sway) néhány cm, főleg előre-hátra.",
+          "sv": "Tyngdpunkt: ca 55 % av kroppslängden (hos kvinnor något lägre); hos barn relativt högre på grund av det större huvudet. Vid tyst stående är kroppssvajningen (postural sway) några cm, främst framåt–bakåt."
+        },
+        "examination": {
+          "hu": "Erőplatón a nyomásközéppont (COP) kilengése mérhető. Klinikailag: álláshelyzetek egyre kisebb alátámasztással (zárt láb, semi-tandem, tandem, egy láb), funkcionális előrenyúlás teszt (Functional Reach).",
+          "sv": "På kraftplatta mäts tryckcentrums (COP) svajning. Kliniskt: stående med allt mindre understödsyta (samlade fötter, semi-tandem, tandem, ett ben), Functional Reach-test."
+        },
+        "physiotherapyRelevance": {
+          "hu": "Az egyensúlyedzés fokozása az alátámasztási felület szűkítésével és a súlypont mozgatásával történik. A segédeszköz (bot, járókeret) növeli az alátámasztási felületet. Emelési technika: a terhet a súlypont közelében tartsd.",
+          "sv": "Balansträning graderas genom att minska understödsytan och flytta tyngdpunkten. Gånghjälpmedel (käpp, rollator) ökar understödsytan. Lyftteknik: håll bördan nära tyngdpunkten."
+        },
+        "clinicalRelevance": {
+          "hu": "Végtagamputáció, terhesség, elhízás vagy kyphosis áthelyezi a súlypontot, és megváltoztatja a testtartást és a járást. Idős embernél a súlypont alátámasztáson belüli kontrollja romlik, ez növeli az elesés kockázatát.",
+          "sv": "Amputation, graviditet, fetma eller kyfos flyttar tyngdpunkten och förändrar hållning och gång. Hos äldre försämras kontrollen av tyngdpunkten inom understödsytan, vilket ökar fallrisken."
+        }
+      },
+      "kiCourses": [
+        "1FY055"
+      ],
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "sources": [
+        "claude-draft-2026-11"
+      ]
+    },
+    {
+      "id": "ph.aequilibrium",
+      "type": "topic",
+      "module": "biomechanika",
+      "name": {
+        "la": "aequilibrium – moderatio posturalis",
+        "hu": "egyensúly és testtartás-kontroll",
+        "sv": "balans och postural kontroll"
+      },
+      "fields": {
+        "definition": {
+          "hu": "Az egyensúly az a képesség, hogy a súlypontot az alátámasztási felület fölött tartsuk állásban, mozgás közben és zavaró hatás után. A testtartás-kontroll a látás, az egyensúlyszerv (organum vestibulare) és a szomatoszenzoros (proprioceptív) információ integrálásán, valamint a kisagy (cerebellum), az agytörzs (truncus encephali), a bazális ganglionok (nuclei basales) és a kéreg működésén alapul.",
+          "sv": "Balans är förmågan att hålla tyngdpunkten över understödsytan i stående, under rörelse och efter en störning. Postural kontroll bygger på integrering av syn, balansorgan (organum vestibulare) och somatosensorisk (proprioceptiv) information samt på lillhjärnans (cerebellum), hjärnstammens (truncus encephali), de basala gangliernas (nuclei basales) och hjärnbarkens funktion."
+        },
+        "mechanism": {
+          "hu": "Reaktív stratégiák a zavar nagyságától függően: 1) Bokastratégia: kis, lassú kilengés, stabil, széles talaj; a test merev ingaként mozog a felső ugróízület (articulatio talocruralis) körül, disztálisról proximális felé aktiválva (előre billenésnél kétfejű lábikraizom, m. gastrocnemius → combhajlítók → gerincfeszítők). 2) Csípőstratégia: nagyobb, gyorsabb zavar vagy keskeny alátámasztás; gyors csípő- és törzsmozgás, proximálisról disztális felé. 3) Lépés- (vagy nyúlás-) stratégia: ha a súlypont elhagyja az alátámasztási felületet, új alátámasztás jön létre. Anticipációs (előrecsatolt) testtartási igazítás: karemelés előtt a törzs- és lábizmok már előre aktiválódnak. Szenzoros újrasúlyozás: szilárd talajon a szomatoszenzoros információ dominál, puha talajon vagy csukott szemmel a vesztibuláris szerepe nő.",
+          "sv": "Reaktiva strategier beroende på störningens storlek: 1) Fotledsstrategi: liten, långsam svajning, stabilt och brett underlag; kroppen rör sig som en stel pendel kring övre språngbensleden (articulatio talocruralis), aktivering distalt till proximalt (vid framåtsvaj tvåhövdade vadmuskeln, m. gastrocnemius → hamstrings → ryggsträckare). 2) Höftstrategi: större, snabbare störning eller smal understödsyta; snabb rörelse i höft och bål, proximalt till distalt. 3) Stegstrategi (eller gripstrategi): när tyngdpunkten lämnar understödsytan skapas ny understödsyta. Förberedande (feed-forward) postural justering: före ett armlyft aktiveras bål- och benmuskler i förväg. Sensorisk omviktning: på fast underlag dominerar somatosensorisk information, på mjukt underlag eller med slutna ögon ökar den vestibulära betydelsen."
+        },
+        "normalValues": {
+          "hu": "Berg-egyensúlyskála: 0–56 pont, ≤45 körül nagyobb esésveszély (határérték forrásonként eltér). Timed Up and Go: idős, otthon élő embereknél >13,5 s fokozott esésveszélyre utal. Egylábon állás nyitott szemmel 60–69 évesen átlagosan kb. 25–30 s (forrásonként eltér).",
+          "sv": "Bergs balansskala: 0–56 poäng, kring ≤45 ökad fallrisk (gränsvärdet varierar mellan källor). Timed Up and Go: hos hemmaboende äldre talar >13,5 s för ökad fallrisk. Stående på ett ben med öppna ögon i åldern 60–69 år i genomsnitt ca 25–30 s (varierar mellan källor)."
+        },
+        "examination": {
+          "hu": "Romberg-próba (csukott szemmel romlik: szenzoros, pl. hátsó kötegi ataxia), mCTSIB (szilárd/puha talaj, nyitott/csukott szem), Berg-skála, Mini-BESTest, Timed Up and Go, egylábon állás, meglökéses (pull) teszt Parkinson-kórban.",
+          "sv": "Rombergs test (försämras med slutna ögon: sensorisk, t.ex. baksträngsataxi), mCTSIB (fast/mjukt underlag, öppna/slutna ögon), Bergs balansskala, Mini-BESTest, Timed Up and Go, stående på ett ben, pull test vid Parkinsons sjukdom."
+        },
+        "physiotherapyRelevance": {
+          "hu": "A gyógytornász a hiányzó stratégiát és rendszert edzi: bokastratégia (súlyáthelyezés), csípőstratégia (keskeny felület), lépésreakciók (meglökés, perturbációs edzés), szenzoros feladatok (puha talaj, csukott szem). Az elesésmegelőzés legerősebb bizonyítéka a kihívást jelentő egyensúly- és erőedzésre van.",
+          "sv": "Fysioterapeuten tränar den strategi och det system som brister: fotledsstrategi (viktöverföring), höftstrategi (smal yta), stegreaktioner (knuffar, perturbationsträning), sensoriska uppgifter (mjukt underlag, slutna ögon). Starkast evidens för fallprevention finns för utmanande balans- och styrketräning."
+        },
+        "clinicalRelevance": {
+          "hu": "Perifériás neuropátiában a szomatoszenzoros, vesztibuláris kiesésben a vesztibuláris bemenet hiányzik; kisagyi károsodásban a mozgások mértéke hibás; Parkinson-kórban a reaktív lépés kicsi és késik. Szédülés, új neurológiai tünet vagy ismétlődő elesés orvosi kivizsgálást igényel.",
+          "sv": "Vid perifer neuropati saknas somatosensorisk, vid vestibulärt bortfall vestibulär information; vid cerebellär skada blir rörelsernas storlek fel; vid Parkinsons sjukdom är skyddssteget litet och sent. Yrsel, nya neurologiska symtom eller upprepade fall kräver medicinsk utredning."
+        }
+      },
+      "kiCourses": [
+        "1FY055"
+      ],
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "sources": [
+        "claude-draft-2026-11"
+      ]
+    },
+    {
+      "id": "ph.analysis-posturae",
+      "type": "topic",
+      "module": "biomechanika",
+      "name": {
+        "la": "analysis posturae",
+        "hu": "testtartás-elemzés",
+        "sv": "hållningsanalys"
+      },
+      "fields": {
+        "definition": {
+          "hu": "A testtartás a testrészek egymáshoz és a gravitációhoz viszonyított helyzete állásban, ülésben és mozgás közben. A testtartás-elemzés a statikus tartás leírása (függőón-vonal, szimmetria), és mindig a funkcionális és fájdalmi lelettel együtt értelmezendő.",
+          "sv": "Hållning är kroppsdelarnas läge i förhållande till varandra och till tyngdkraften i stående, sittande och rörelse. Hållningsanalys beskriver den statiska hållningen (lodlinje, symmetri) och ska alltid tolkas tillsammans med funktions- och smärtfynd."
+        },
+        "mechanism": {
+          "hu": "Ideális függőón-vonal oldalnézetben (Kendall): a fülcimpán (lobulus auriculae), a vállcsúcson (acromion), a csigolyatestek közelében a mellkas közepén, a nagy tomporon (trochanter major), kissé a térdízület tengelye előtt és kissé a külső boka (malleolus lateralis) előtt halad át. Kendall-féle tartástípusok: ideális, kyphoticus–lordoticus, lapos hát, „sway-back” (csípő előre tolva, felső törzs hátradöntve) és katonás tartás. Hátulnézet: fejtartás, vállmagasság, lapockák (scapula) helyzete, gerinc egyenessége, csípőtaraj (crista iliaca) magassága, farredők, térd valgus/varus, sarokcsont (calcaneus) helyzete. Gerincferdülés (scoliosis) gyanúja: Adams-féle előrehajlásos teszt – a bordapúp strukturális ferdülésre utal.",
+          "sv": "Ideal lodlinje i sidovy (Kendall): genom örsnibben (lobulus auriculae), skulderhöjden (acromion), nära kotkropparna mitt genom bröstkorgen, stora trochantern (trochanter major), strax framför knäledens axel och strax framför yttre fotknölen (malleolus lateralis). Kendalls hållningstyper: ideal, kyfotisk–lordotisk, flat rygg, sway-back (höften framskjuten, övre bålen bakåtlutad) och militär hållning. Bakifrån: huvudets läge, axelhöjd, skulderbladens (scapula) läge, ryggens rakhet, höftkammens (crista iliaca) höjd, glutealveck, knävalgus/-varus, hälbenets (calcaneus) läge. Misstanke om skolios (scoliosis): Adams framåtböjningstest – en revbensknöl talar för strukturell skolios."
+        },
+        "normalValues": {
+          "hu": "Nincs egyetlen „normális” tartás; az egyéni variáció nagy. Gerincferdülés: Cobb-szög ≥10° röntgenen. Mellkasi kyphosis felnőtteknél kb. 20–45° (korral nő), ágyéki lordosis kb. 40–60° (módszertől függ).",
+          "sv": "Det finns ingen enskild \"normal\" hållning; den individuella variationen är stor. Skolios: Cobbvinkel ≥10° på röntgen. Bröstkyfos hos vuxna ca 20–45° (ökar med åldern), ländlordos ca 40–60° (beror på metod)."
+        },
+        "examination": {
+          "hu": "Függőón vagy rácsos háttér, fénykép oldalról, elölről és hátulról; mérések: tragus–fal távolság, inklinométer vagy flexicurve a gerincgörbületekhez, scoliométer Adams-tesztben. A statikus tartás után mindig nézd meg a mozgást és a funkciót (hajlás, emelés, ülésből felállás).",
+          "sv": "Lod eller rutnät i bakgrunden, foto från sidan, framifrån och bakifrån; mätningar: tragus–vägg-avstånd, inklinometer eller flexicurve för ryggens kurvor, skoliometer vid Adams test. Efter den statiska hållningen ska du alltid bedöma rörelse och funktion (böjning, lyft, uppresning från sittande)."
+        },
+        "physiotherapyRelevance": {
+          "hu": "A gyógytornász a tartást a panaszok és a terhelés összefüggésében értékeli, és inkább a változatos testhelyzeteket, az erőt és a mozgáskontrollt fejleszti, mint egy „helyes” tartás erőltetését. Hosszú statikus helyzetekben a gyakori pozícióváltás a fő tanács.",
+          "sv": "Fysioterapeuten bedömer hållningen i relation till besvär och belastning och tränar snarare varierade positioner, styrka och rörelsekontroll än tvingar fram en \"korrekt\" hållning. Vid långvariga statiska positioner är det främsta rådet att byta ställning ofta."
+        },
+        "clinicalRelevance": {
+          "hu": "A statikus tartás és a gerincfájdalom közötti összefüggés a kutatások szerint gyenge; a tartás-eltérés önmagában ritkán magyarázza a fájdalmat. Fontos ugyanakkor felismerni a progresszív idiopátiás serdülőkori gerincferdülést, a Scheuermann-betegséget és az oszteoporotikus csigolyatörés okozta új vagy gyorsan fokozódó kyphosist (orvoshoz irányítás).",
+          "sv": "Sambandet mellan statisk hållning och ryggsmärta är enligt forskningen svagt; en hållningsavvikelse förklarar sällan smärtan i sig. Viktigt är dock att känna igen progredierande idiopatisk skolios hos tonåringar, Scheuermanns sjukdom och ny eller snabbt ökande kyfos vid osteoporotisk kotfraktur (remiss till läkare)."
+        }
+      },
+      "kiCourses": [
+        "1FY055"
+      ],
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "sources": [
+        "claude-draft-2026-11"
+      ]
+    },
+    {
+      "id": "ph.cyclus-gressus",
+      "type": "topic",
+      "module": "biomechanika",
+      "name": {
+        "la": "cyclus gressus",
+        "hu": "járásciklus és fázisai",
+        "sv": "gångcykeln och dess faser"
+      },
+      "fields": {
+        "definition": {
+          "hu": "A járásciklus (kettős lépés, stride) az egyik láb talajfogásától ugyanannak a lábnak a következő talajfogásáig tart. Két fő része a támaszfázis (phasis statica; ≈60%) és a lendítőfázis (phasis oscillationis; ≈40%). A két támaszfázis átfedése a kettős támasz.",
+          "sv": "Gångcykeln (dubbelsteg, stride) varar från en fots första markkontakt till samma fots nästa markkontakt. De två huvuddelarna är stödfasen (ståfas, phasis statica; ≈60 %) och svingfasen (phasis oscillationis; ≈40 %). Där de två benens stödfaser överlappar råder dubbelstöd."
+        },
+        "mechanism": {
+          "hu": "Perry / Rancho Los Amigos 8 fázisa (a ciklus %-ában): Támaszfázis: 1) kezdeti talajérintés (initial contact, 0–2%), 2) terhelésfelvétel (loading response, 2–12%, első kettős támasz), 3) középső támasz (mid stance, 12–31%), 4) terminális támasz (terminal stance, 31–50%, sarokemelés), 5) lendítés előtti fázis (pre-swing, 50–62%, második kettős támasz). Lendítőfázis: 6) kezdeti lendítés (initial swing, 62–75%), 7) középső lendítés (mid swing, 75–87%), 8) terminális lendítés (terminal swing, 87–100%). Funkcionális feladatok: súlyátvétel (1–2), egylábas támasz (3–4), a végtag előrevitele (5–8). A „gördülők” (rockerek): sarokgördülő a terhelésfelvételben, bokagördülő a középső támaszban, előlábgördülő a terminális támaszban. Gyorsabb járásnál nő a lendítés aránya és csökken a kettős támasz; futásnál nincs kettős támasz, helyette repülőfázis van.",
+          "sv": "Perrys / Rancho Los Amigos åtta faser (i % av cykeln): Stödfas: 1) första markkontakt (initial contact, 0–2 %), 2) belastningsmottagande (loading response, 2–12 %, första dubbelstödet), 3) mittstöd (mid stance, 12–31 %), 4) terminalt stöd (terminal stance, 31–50 %, hälen lyfter), 5) försving (pre-swing, 50–62 %, andra dubbelstödet). Svingfas: 6) initial sving (initial swing, 62–75 %), 7) mittsving (mid swing, 75–87 %), 8) terminal sving (terminal swing, 87–100 %). Funktionella uppgifter: viktmottagning (1–2), enbensstöd (3–4), framförande av benet (5–8). Rockers: hälrocker vid belastningsmottagandet, fotledsrocker i mittstöd, framfotsrocker i terminalt stöd. Vid snabbare gång ökar svingens andel och dubbelstödet minskar; vid löpning finns inget dubbelstöd utan en flygfas."
+        },
+        "normalValues": {
+          "hu": "Kényelmes sebességnél: támasz ≈60%, lendítés ≈40%, kettős támasz összesen ≈20% (2 × ≈10%), egylábas támasz ≈40% (megegyezik az ellenoldal lendítésével). Ciklusidő kb. 1,0–1,2 s.",
+          "sv": "Vid bekväm hastighet: stöd ≈60 %, sving ≈40 %, dubbelstöd totalt ≈20 % (2 × ≈10 %), enbensstöd ≈40 % (lika med motsatta benets sving). Cykeltid ca 1,0–1,2 s."
+        },
+        "examination": {
+          "hu": "Megfigyeléses járáselemzés: oldalról és elölről/hátulról, fázisonként és ízületenként (pl. Rancho-féle megfigyelési séma), videóval lassítva. Műszeres: járószőnyeg (pl. GAITRite), inerciális szenzorok, 3D mozgáslabor.",
+          "sv": "Observationell gånganalys: från sidan och framifrån/bakifrån, fas för fas och led för led (t.ex. Ranchos observationsschema), med video i slow motion. Instrumentellt: gångmatta (t.ex. GAITRite), tröghetssensorer, 3D-rörelselaboratorium."
+        },
+        "physiotherapyRelevance": {
+          "hu": "A fázisokra bontás megmutatja, hol és miért tér el a járás (pl. hiányzó sarokérintés, rövid egylábas támasz), és célzott gyakorlást tesz lehetővé (pl. terminális támasz és elrugaszkodás gyakorlása).",
+          "sv": "Indelningen i faser visar var och varför gången avviker (t.ex. utebliven hälisättning, kort enbensstöd) och möjliggör riktad träning (t.ex. av terminalt stöd och frånskjut)."
+        },
+        "clinicalRelevance": {
+          "hu": "Idősebb korban és bizonytalan járásnál nő a kettős támasz aránya (biztonsági stratégia). A fájós láb egylábas támasza rövidül (antalgiás járás).",
+          "sv": "Hos äldre och vid osäker gång ökar dubbelstödets andel (säkerhetsstrategi). Enbensstödet på ett smärtande ben förkortas (smärthälta)."
+        }
+      },
+      "kiCourses": [
+        "1FY055"
+      ],
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "sources": [
+        "claude-draft-2026-11"
+      ]
+    },
+    {
+      "id": "ph.activitas-musculorum-in-gressu",
+      "type": "topic",
+      "module": "biomechanika",
+      "name": {
+        "la": "activitas musculorum et anguli articulorum in gressu",
+        "hu": "izomaktivitás és ízületi szögek járás közben",
+        "sv": "muskelaktivitet och ledvinklar under gång"
+      },
+      "fields": {
+        "definition": {
+          "hu": "A járás minden fázisához jellegzetes ízületi szögek (szagittális síkban) és izomaktivitási minták tartoznak. Az izmok nagy része excentrikusan dolgozik: fékez, stabilizál és energiát takarékoskodik, nem pedig „hajt”.",
+          "sv": "Varje gångfas har typiska ledvinklar (i sagittalplanet) och muskelaktiveringsmönster. En stor del av muskelarbetet är excentriskt: musklerna bromsar, stabiliserar och sparar energi snarare än driver framåt."
+        },
+        "mechanism": {
+          "hu": "Csípőízület (articulatio coxae): kb. 30° flexió a talajérintéskor, kb. 10–20° (látszólagos) extenzió a terminális támaszban, kb. 30–35° flexió a terminális lendítésben. Térdízület (articulatio genus): talajérintéskor közel 0–5°, terhelésfelvételben kb. 15–20° flexió (lengéscsillapítás), terminális támaszban közel teljes feszítés, pre-swingben kb. 40°, a kezdeti lendítésben maximum kb. 60°. Felső ugróízület (articulatio talocruralis): talajérintéskor 0°, terhelésfelvételben kb. 5–10° plantárflexió, terminális támaszban kb. 10° dorzálflexió, pre-swing/kezdeti lendítés kb. 15–20° plantárflexió, középső lendítésben 0°. Izmok: elülső sípcsontizom (m. tibialis anterior) – excentrikus a terhelésfelvételben (a lábfej leengedése, „foot slap” megakadályozása), koncentrikus a lendítésben (lábfej-emelés, talajtól való elemelés). Négyfejű combizom (m. quadriceps femoris) – excentrikus a terhelésfelvételben. Nagy farizom (m. gluteus maximus) és combhajlítók (mm. ischiocrurales) – terminális lendítés (a combhajlítók excentrikusan fékezik a térdfeszítést) és terhelésfelvétel. Középső farizom (m. gluteus medius) – a terhelésfelvételtől a középső támaszig a medencét stabilizálja frontális síkban. Gázlóizom (m. soleus) és kétfejű lábikraizom (m. gastrocnemius) – középső támaszban excentrikusan fékezik a sípcsont előrebillenését, csúcsaktivitás a terminális támaszban (elrugaszkodás). Csípőhajlítók (m. iliopsoas, m. rectus femoris, m. adductor longus) – pre-swing és kezdeti lendítés.",
+          "sv": "Höftleden (articulatio coxae): ca 30° flexion vid första markkontakt, ca 10–20° (skenbar) extension i terminalt stöd, ca 30–35° flexion i terminal sving. Knäleden (articulatio genus): nära 0–5° vid markkontakt, ca 15–20° flexion i belastningsmottagandet (stötdämpning), nästan full extension i terminalt stöd, ca 40° i försving, maximalt ca 60° i initial sving. Övre språngbensleden (articulatio talocruralis): 0° vid markkontakt, ca 5–10° plantarflexion i belastningsmottagandet, ca 10° dorsalflexion i terminalt stöd, ca 15–20° plantarflexion i försving/initial sving, 0° i mittsving. Muskler: främre skenbensmuskeln (m. tibialis anterior) – excentrisk i belastningsmottagandet (sänker foten, förhindrar foot slap), koncentrisk i svingen (lyfter foten, fotfrigång). Fyrhövdade lårmuskeln (m. quadriceps femoris) – excentrisk i belastningsmottagandet. Stora sätesmuskeln (m. gluteus maximus) och hamstrings (mm. ischiocrurales) – terminal sving (hamstrings bromsar knäextensionen excentriskt) och belastningsmottagande. Mellersta sätesmuskeln (m. gluteus medius) – stabiliserar bäckenet i frontalplanet från belastningsmottagande till mittstöd. Flundremuskeln (m. soleus) och tvåhövdade vadmuskeln (m. gastrocnemius) – bromsar excentriskt skenbenets framåtrörelse i mittstöd, toppaktivitet i terminalt stöd (frånskjut). Höftflexorer (m. iliopsoas, m. rectus femoris, m. adductor longus) – försving och initial sving."
+        },
+        "normalValues": {
+          "hu": "Szagittális csúcsértékek (egészséges felnőtt, kényelmes tempó; forrásonként néhány fok eltérés): csípő 30° flexió / 10–20° extenzió; térd ≈15–20° (támasz) és ≈60° (lendítés) flexió; boka ≈10° dorzálflexió / ≈15–20° plantárflexió; lábujjtőízület kb. 30° (terminális támasz) – 60° (pre-swing) extenzió. A teljes ízületi mozgásigény: térd ≈0–60°, a lépcsőzéshez ennél több (≈90°+).",
+          "sv": "Sagittala toppvärden (frisk vuxen, bekväm takt; några graders skillnad mellan källor): höft 30° flexion / 10–20° extension; knä ≈15–20° (stöd) och ≈60° (sving) flexion; fotled ≈10° dorsalflexion / ≈15–20° plantarflexion; tårnas grundled ca 30° (terminalt stöd) – 60° (försving) extension. Rörelsebehov: knä ≈0–60°, trappgång kräver mer (≈90°+)."
+        },
+        "examination": {
+          "hu": "Megfigyeléses járáselemzés ízületenként és fázisonként; felületi EMG és 3D mozgáslabor a pontos szögekhez és az izomaktivitás időzítéséhez. A járáshoz szükséges ROM-ot goniométerrel ellenőrizd (pl. dorzálflexió térd nyújtott helyzetében ≥10°).",
+          "sv": "Observationell gånganalys led för led och fas för fas; yt-EMG och 3D-rörelselabb för exakta vinklar och muskelaktiveringens tidpunkt. Kontrollera rörelseomfånget som gången kräver med goniometer (t.ex. dorsalflexion med sträckt knä ≥10°)."
+        },
+        "physiotherapyRelevance": {
+          "hu": "Ha ismered, melyik izom melyik fázisban és hogyan (excentrikusan/koncentrikusan) dolgozik, a járászavar okát célzottan kezelheted: pl. excentrikus dorzálflexor-edzés foot slap esetén, gázlóizom-erősítés gyenge elrugaszkodásnál, középső farizom erősítése medencesüllyedésnél.",
+          "sv": "När du vet vilken muskel som arbetar i vilken fas och hur (excentriskt/koncentriskt) kan du behandla orsaken till gångavvikelsen riktat: t.ex. excentrisk dorsalflexorträning vid foot slap, styrketräning för flundremuskeln vid svagt frånskjut, för mellersta sätesmuskeln vid bäckenfall."
+        },
+        "clinicalRelevance": {
+          "hu": "A hiányzó térdhajlítás a terhelésfelvételben (térdfeszítő gyengeség, fájdalom) csökkenti a lengéscsillapítást; a lendítésben a 60° alatti térdhajlítás (merev térdes járás, pl. stroke után a m. rectus femoris spaszticitása) akadályozza a lábfej talajtól való elemelését.",
+          "sv": "Utebliven knäflexion i belastningsmottagandet (svag quadriceps, smärta) minskar stötdämpningen; knäflexion under 60° i svingen (stel knägång, t.ex. spasticitet i m. rectus femoris efter stroke) försvårar fotfrigången."
+        }
+      },
+      "kiCourses": [
+        "1FY055"
+      ],
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "sources": [
+        "claude-draft-2026-11"
+      ]
+    },
+    {
+      "id": "ph.parametri-gressus",
+      "type": "topic",
+      "module": "biomechanika",
+      "name": {
+        "la": "parametri spatiotemporales gressus",
+        "hu": "járásparaméterek és mérésük",
+        "sv": "gångparametrar och mätning av dem"
+      },
+      "fields": {
+        "definition": {
+          "hu": "Tér- és időbeli járásparaméterek: lépéshossz (step length – az egyik láb sarkától a másik láb sarkáig), kettős lépéshossz (stride length – ugyanannak a lábnak két egymást követő talajfogása között; = két lépéshossz), lépésszélesség, kadencia (cadentia; lépés/perc), járássebesség (m/s), valamint a támasz-, lendítés- és kettős támasz-idők.",
+          "sv": "Spatiotemporala gångparametrar: steglängd (step length – från ena fotens häl till andra fotens häl), dubbelsteglängd (stride length – mellan samma fots två på varandra följande markkontakter; = två steglängder), stegbredd, kadens (cadentia; steg/min), gånghastighet (m/s) samt stöd-, sving- och dubbelstödstider."
+        },
+        "mechanism": {
+          "hu": "Járássebesség = lépéshossz × kadencia (m/perc), osztva 60-nal m/s-ban. A sebesség növelése a lépéshossz és a kadencia növelésével is történhet; idős embereknél és Parkinson-kórban főleg a lépéshossz csökken. Egy kettős lépés két lépésből áll, így a kettős lépés ideje = 120 / kadencia (s). Az aszimmetria (pl. jobb és bal lépéshossz különbsége) fájdalomra, gyengeségre vagy hemiparézisre utal.",
+          "sv": "Ganghastighet = steglängd × kadens (m/min), delat med 60 i m/s. Hastigheten kan öka genom längre steg och högre kadens; hos äldre och vid Parkinsons sjukdom minskar framför allt steglängden. Ett dubbelsteg består av två steg, så dubbelstegstiden = 120 / kadens (s). Asymmetri (t.ex. skillnad mellan höger och vänster steglängd) tyder på smärta, svaghet eller hemipares."
+        },
+        "normalValues": {
+          "hu": "Egészséges felnőtt, kényelmes tempó: sebesség kb. 1,2–1,4 m/s; kadencia kb. 100–120 lépés/perc (nőknél kissé magasabb); lépéshossz kb. 0,6–0,75 m, kettős lépéshossz kb. 1,2–1,5 m; lépésszélesség kb. 5–13 cm. Közösségi járás: >0,8 m/s; 0,4–0,8 m/s korlátozott közösségi; <0,4 m/s főleg otthoni járás (Perry, stroke-betegek). <1,0 m/s idős embereknél rosszabb kimenetelekkel társul.",
+          "sv": "Frisk vuxen, bekväm takt: hastighet ca 1,2–1,4 m/s; kadens ca 100–120 steg/min (något högre hos kvinnor); steglängd ca 0,6–0,75 m, dubbelsteglängd ca 1,2–1,5 m; stegbredd ca 5–13 cm. Gång i samhället: >0,8 m/s; 0,4–0,8 m/s begränsad gång i samhället; <0,4 m/s främst gång i hemmet (Perry, personer med stroke). <1,0 m/s hos äldre är kopplat till sämre utfall."
+        },
+        "examination": {
+          "hu": "10 méteres járásteszt (a középső 6 m időre, gyorsító és lassító szakasszal; kényelmes és maximális tempó), 6 perces járásteszt (állóképesség; egészséges felnőtteknél kb. 400–700 m), Timed Up and Go, lépésszámlálás 30 vagy 60 s alatt a kadenciához, lépéshossz mérése festékes/krétás nyommal vagy járószőnyeggel. Mindig rögzítsd a segédeszközt és az utasítást.",
+          "sv": "10 meter gångtest (tidtagning av mittersta 6 m, med accelerations- och retardationssträcka; bekväm och maximal takt), 6 minuters gångtest (uthållighet; friska vuxna ca 400–700 m), Timed Up and Go, stegräkning under 30 eller 60 s för kadens, steglängd med fotavtryck eller gångmatta. Dokumentera alltid hjälpmedel och instruktion."
+        },
+        "physiotherapyRelevance": {
+          "hu": "A járássebességet gyakran „hatodik vitális jelnek” nevezik: egyszerű, megbízható, érzékeny a változásra, és jelzi a funkcionális szintet, az esésveszélyt és a prognózist. A kezelés célját és hatását számszerűen mutatja (pl. a klinikailag jelentős változás nagyságrendje kb. 0,1 m/s).",
+          "sv": "Ganghastigheten kallas ofta \"det sjätte vitala tecknet\": enkel, tillförlitlig, känslig för förändring och visar funktionsnivå, fallrisk och prognos. Den visar behandlingens mål och effekt i siffror (t.ex. är en kliniskt betydelsefull förändring i storleksordningen ca 0,1 m/s)."
+        },
+        "clinicalRelevance": {
+          "hu": "Csökkent sebesség és rövid lépés: Parkinson-kór, szívelégtelenség, krónikus fájdalom, gyengeség. Széles lépésszélesség: kisagyi vagy szenzoros ataxia, bizonytalanság. Nagy lépésvariabilitás: esésveszély, kognitív hanyatlás (kettős feladat mellett hangsúlyosabb).",
+          "sv": "Låg hastighet och korta steg: Parkinsons sjukdom, hjärtsvikt, långvarig smärta, svaghet. Bred stegbredd: cerebellär eller sensorisk ataxi, osäkerhet. Stor stegvariabilitet: fallrisk, kognitiv svikt (tydligare vid dubbeluppgift)."
+        }
+      },
+      "kiCourses": [
+        "1FY055"
+      ],
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "sources": [
+        "claude-draft-2026-11"
+      ]
+    },
+    {
+      "id": "ph.gressus-pathologicus",
+      "type": "topic",
+      "module": "biomechanika",
+      "name": {
+        "la": "gressus pathologicus",
+        "hu": "kóros járásminták",
+        "sv": "patologiska gångmönster"
+      },
+      "fields": {
+        "definition": {
+          "hu": "A normális járástól eltérő, jellegzetes mintázatok, amelyek egy adott izomgyengeségre, ideg- vagy központi idegrendszeri károsodásra, fájdalomra, mozgáskorlátozottságra vagy végtaghossz-különbségre utalnak. A minta felismerése irányítja a célzott vizsgálatot.",
+          "sv": "Typiska mönster som avviker från normal gång och som tyder på en viss muskelsvaghet, nerv- eller CNS-skada, smärta, rörelseinskränkning eller benlängdsskillnad. Att känna igen mönstret styr den riktade undersökningen."
+        },
+        "mechanism": {
+          "hu": "Trendelenburg-járás: a középső farizom (m. gluteus medius; n. gluteus superior, L4–S1) gyengesége – a gyenge oldali támaszban az ellenoldali medence lesüllyed. Duchenne-járás (kompenzált Trendelenburg): a törzs a támaszláb (gyenge vagy fájós csípő) felé dől, így a gravitációs vonal közelebb kerül a csípőízülethez (articulatio coxae), csökken a szükséges abduktornyomaték; kétoldali gyengeségnél (izomdisztrófia) kacsázó járás. Steppage-járás (lógó láb, droppfot): az elülső sípcsontizom (m. tibialis anterior) gyengesége – n. fibularis communis sérülés (fibulafej), L5 gyöki laesio – a lendítésben fokozott csípő- és térdhajlítás, talajérintéskor a lábfej „csattan” vagy előláb ér le. Antalgiás járás: a fájós lábon rövid támaszfázis, ezért az ép láb lépése rövid. Hemipléges járás (stroke): spasztikus feszítő minta (csípő extenzió-addukció, térdfeszítés, plantárflexió-inverzió), a lendítésben körzés (circumductio) vagy csípőemelés, behajlított kar. Parkinson-járás: kis, csoszogó lépések, csökkent karlendítés, előrehajló tartás, gyorsuló léptek (festinatio), megtorpanás (freezing), tömbszerű fordulás. Guggoló (crouch) járás: cerebrális parézis (spasztikus diparézis) – a támaszfázisban fokozott csípő- és térdhajlítás és dorzálflexió (pl. combhajlító-feszesség, gyenge plantárflexorok). Ataxiás járás: kisagyi (cerebellum) – széles alap, szabálytalan lépéshossz és ritmus, dülöngélés; szenzoros (hátsó kötegek, funiculus posterior) – dobbantó, a talajt néző járás, csukott szemmel romlik. Nagy farizom (m. gluteus maximus) gyengeség: a törzs hátradől a támaszfázis elején.",
+          "sv": "Trendelenburggång: svag mellersta sätesmuskel (m. gluteus medius; n. gluteus superior, L4–S1) – under stödfas på den svaga sidan sjunker bäckenet på motsatt sida. Duchennegång (kompenserad Trendelenburg): bålen lutar mot stödbenet (den svaga eller smärtande höften) så att lodlinjen kommer närmare höftleden (articulatio coxae) och det abduktormoment som krävs minskar; vid bilateral svaghet (muskeldystrofi) vaggande gång. Steppagegång (droppfot): svag främre skenbensmuskel (m. tibialis anterior) – skada på n. fibularis communis (vid fibulahuvudet), L5-rotpåverkan – ökad höft- och knäflexion i svingen, foten \"smäller\" i marken eller framfoten tar mark först. Smärthälta (antalgisk gång): kort stödfas på det smärtande benet och därför kort steg med det friska benet. Hemiplegisk gång (stroke): spastiskt extensionsmönster (höft extension–adduktion, knäextension, plantarflexion–inversion), cirkumduktion eller höfthissning i svingen, böjd arm. Parkinsongång: små släpande steg, minskad armpendling, framåtböjd hållning, accelererande steg (festination), frysning (freezing), en bloc-vändning. Crouchgång: cerebral pares (spastisk diplegi) – ökad höft- och knäflexion och dorsalflexion under stödfas (t.ex. strama hamstrings, svaga plantarflexorer). Ataktisk gång: cerebellär (cerebellum) – bred bas, oregelbunden steglängd och rytm, vinglighet; sensorisk (baksträngarna, funiculus posterior) – stampande, tittar ned i marken, försämras med slutna ögon. Svag stora sätesmuskel (m. gluteus maximus): bålen lutar bakåt i början av stödfasen."
+        },
+        "examination": {
+          "hu": "Megfigyelés mindhárom síkban, mezítláb és cipőben; célzott tesztek a feltételezett okra: Trendelenburg-próba (egylábon állás), dorzálflexorok és n. fibularis vizsgálata, sarkon és lábujjhegyen járás (L5/S1), Romberg-próba, sarok–térd próba, tandem járás, spaszticitás (módosított Ashworth-skála), végtaghossz mérése.",
+          "sv": "Observation i alla tre plan, barfota och med skor; riktade test för den misstänkta orsaken: Trendelenburgs test (stående på ett ben), undersökning av dorsalflexorer och n. fibularis, gång på hälar och tår (L5/S1), Rombergs test, häl–knä-test, tandemgång, spasticitet (modifierad Ashworthskala), benlängdsmätning."
+        },
+        "physiotherapyRelevance": {
+          "hu": "A kezelés az okra irányul: abduktorerősítés Trendelenburgnál, bokaortézis (AFO) és dorzálflexor-edzés lógó lábnál, fájdalomcsillapítás és segédeszköz antalgiás járásnál, feladatspecifikus járásgyakorlás stroke után, külső (vizuális, auditív) jelzések Parkinson-kórban, egyensúly- és koordinációs edzés ataxiánál.",
+          "sv": "Behandlingen riktas mot orsaken: abduktorträning vid Trendelenburg, fotledsortos (AFO) och dorsalflexorträning vid droppfot, smärtlindring och hjälpmedel vid smärthälta, uppgiftsspecifik gångträning efter stroke, yttre signaler (visuella, auditiva) vid Parkinsons sjukdom, balans- och koordinationsträning vid ataxi."
+        },
+        "clinicalRelevance": {
+          "hu": "Hirtelen kialakuló lógó láb, egyoldali gyengeség vagy járásbizonytalanság, nyereg-érzészavar, vizelet- vagy székletinkontinencia azonnali orvosi kivizsgálást igényel (stroke, cauda equina szindróma). Gyermeknél sántítás és láz: szeptikus ízületi gyulladás kizárandó.",
+          "sv": "Plötslig droppfot, ensidig svaghet eller gångosäkerhet, sadelanestesi, urin- eller avföringsinkontinens kräver omedelbar medicinsk bedömning (stroke, cauda equina-syndrom). Hälta och feber hos barn: septisk artrit måste uteslutas."
+        }
+      },
+      "kiCourses": [
+        "1FY055"
+      ],
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      },
+      "sources": [
+        "claude-draft-2026-11"
+      ]
     }
   ]
 }

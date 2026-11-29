@@ -180,3 +180,28 @@ A deliberately simplified teaching model. Please check:
 - Cauda equina: L2–L4 reduced, L5–S1 weakness 2, S2–S4-5 sensation lost; asymmetry is not modelled.
 - Tone/reflex rules: any upper motor neuron deficit on a side → spastic tone; a reflex is ↓ if its root has a lower motor neuron deficit, ↑ if upper; Babinski if S1 is upper motor neuron, Hoffmann if C8 is. Spinal shock is mentioned as a note only.
 - The neuraxis diagram is schematic; which tracts show as interrupted is defined per lesion type (`nxCuts`), not computed from the drawing.
+
+## biomechanika (Biomechanika és járás) and the Phase 4 tools
+
+Drafted module (14 topics, 59 questions, 29 terms). Uncertain facts flagged by the drafting agent:
+
+- Second-class lever example (heel raise) is debated; it is labelled as simplified.
+- Eccentric peak force ≈1.2–1.8 × isometric; peak power at ≈30 % of maximum force.
+- The patella raises the quadriceps moment arm up to ≈1.5×; question bm16 uses 5 → 3.5 cm as an illustrative number.
+- Hip joint load in single-leg stance ≈2.5–3 × body weight; bm6/bm7 use simplified numbers.
+- Centre of mass anterior to S2 at ≈55 % of height; Kendall plumb line slightly anterior to the knee axis and lateral malleolus.
+- Gait angles (Perry) and gait norms (1.2–1.4 m/s, 100–120 steps/min, step 0.6–0.75 m, width 5–13 cm); speed categories <0.4 / 0.4–0.8 / >0.8 m/s; ≈0.1 m/s clinically important change.
+- Ground reaction force: walking 1.1–1.2 × BW peaks, 0.7–0.8 trough; running 2–3 ×; landings 4–7 ×.
+- Balance cut-offs: Berg ≤45, TUG >13.5 s, single-leg stance 60–69 years ≈25–30 s (least certain).
+- Resting positions (glenohumeral ≈55° abduction + 30° horizontal adduction, knee ≈25° flexion); knee close-packed = full extension + external rotation.
+- ACL rehabilitation: open-chain knee extension early at ≈90–45° (protocol-dependent).
+- Latin forms "phasis statica / phasis oscillationis", "longitudo gradus", "velocitas gressus" need checking.
+- Thoracic kyphosis 20–45°, lumbar lordosis 40–60° (method-dependent).
+- Phase percentages in the texts were aligned to the gait tool (Perry: LR 2–12, MSt 12–31, TSt 31–50, PSw 50–62, ISw 62–75, MSw 75–87, TSw 87–100 %).
+
+Torque calculator (`app.js` `TQ_SC`): forearm + hand 1.6 kg (COM 15 cm), leg + foot 4.6 kg (COM 20 cm), whole arm 3.6 kg (COM 30 cm);
+biceps insertion 4.5 cm, origin 28 cm above the elbow (moment arm computed from this line); quadriceps moment arm 4.5 cm, 3.0 cm without
+the patella; deltoid moment arm fixed at 3 cm. Single-leg stance problem: 5/6 of body weight at 10 cm, abductor moment arm 5 cm.
+
+Gait cycle (`content/gait.json`): joint-angle keyframes and muscle activity windows are rounded textbook values for healthy adults;
+the foot-drop variant (ankle ≤ −14° in swing, +14° hip and +22° knee flexion) is illustrative only.

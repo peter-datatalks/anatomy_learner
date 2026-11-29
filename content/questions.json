@@ -33701,6 +33701,3222 @@
         "by": null,
         "date": null
       }
+    },
+    {
+      "id": "bm1",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy páciens 5 kg-os kézisúlyzót tart, lógó felkarral és 90°-ban hajlított könyökkel; a súlyzó 30 cm-re van a könyökízület (articulatio cubiti) tengelyétől. Mekkora a súlyzó forgatónyomatéka a könyökön? (g = 9,81 m/s²)",
+        "sv": "En patient håller en hantel på 5 kg med hängande överarm och 90° flekterad armbåge; hanteln är 30 cm från armbågsledens (articulatio cubiti) axel. Hur stort kraftmoment ger hanteln kring armbågen? (g = 9,81 m/s²)"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "1,5 N·m",
+            "sv": "1,5 N·m"
+          },
+          "whyWrong": {
+            "hu": "Ez 5 kg × 0,30 m: a tömeget nem szoroztad g-vel, így nem erőt (N) használtál.",
+            "sv": "Detta är 5 kg × 0,30 m: massan multiplicerades inte med g, så det är ingen kraft (N)."
+          }
+        },
+        {
+          "text": {
+            "hu": "147 N·m",
+            "sv": "147 N·m"
+          },
+          "whyWrong": {
+            "hu": "Tízszeres hiba: a 30 cm nem 3 m-nek, hanem 0,30 m-nek felel meg.",
+            "sv": "Tiofaldigt fel: 30 cm är 0,30 m, inte 3 m."
+          }
+        },
+        {
+          "text": {
+            "hu": "≈ 14,7 N·m",
+            "sv": "≈ 14,7 N·m"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "≈ 163,5 N",
+            "sv": "≈ 163,5 N"
+          },
+          "whyWrong": {
+            "hu": "Ez 49,05 N ÷ 0,30 m – a nyomatékhoz szorozni kell az erőkarral, nem osztani, és a mértékegység N·m.",
+            "sv": "Detta är 49,05 N ÷ 0,30 m – för moment ska kraften multipliceras med momentarmen, inte divideras, och enheten är N·m."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "1) Súlyerő: F = m × g = 5 × 9,81 = 49,05 N. 2) 90°-nál az alkar vízszintes, így a merőleges erőkar a teljes 0,30 m. 3) M = F × d = 49,05 × 0,30 ≈ 14,7 N·m. Az alkar saját súlyát itt elhanyagoljuk.",
+        "sv": "1) Tyngdkraft: F = m × g = 5 × 9,81 = 49,05 N. 2) Vid 90° är underarmen vågrät, så den vinkelräta momentarmen är hela 0,30 m. 3) M = F × d = 49,05 × 0,30 ≈ 14,7 N·m. Underarmens egen tyngd försummas här."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.momentum-virium"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm2",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Az előző helyzetben (5 kg, 30 cm, 90°-os könyök) a kétfejű karizom (m. biceps brachii) erőkarja 4 cm. Mekkora izomerő szükséges a súlyzó megtartásához? (Az alkar súlyát és a többi hajlítót hagyd figyelmen kívül.)",
+        "sv": "I samma läge (5 kg, 30 cm, 90° armbåge) har tvåhövdade armmuskeln (m. biceps brachii) en momentarm på 4 cm. Hur stor muskelkraft krävs för att hålla hanteln? (Bortse från underarmens tyngd och övriga flexorer.)"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "≈ 49 N",
+            "sv": "≈ 49 N"
+          },
+          "whyWrong": {
+            "hu": "Ez maga a súlyerő; az izom sokkal rövidebb karon húz, ezért a teher többszörösét kell kifejtenie.",
+            "sv": "Det är bara tyngdkraften; muskeln drar på en mycket kortare arm och måste därför utveckla en mångfald av lasten."
+          }
+        },
+        {
+          "text": {
+            "hu": "≈ 368 N",
+            "sv": "≈ 368 N"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "≈ 6,5 N",
+            "sv": "≈ 6,5 N"
+          },
+          "whyWrong": {
+            "hu": "Fordítva használtad az arányt (49 × 4/30); harmadosztályú emelőnél az izomerő nagyobb a tehernél.",
+            "sv": "Kvoten är omvänd (49 × 4/30); i en tredje klassens hävstång är muskelkraften större än lasten."
+          }
+        },
+        {
+          "text": {
+            "hu": "≈ 3679 N",
+            "sv": "≈ 3679 N"
+          },
+          "whyWrong": {
+            "hu": "Mértékegységhiba: 4 cm = 0,04 m, nem 0,004 m.",
+            "sv": "Enhetsfel: 4 cm = 0,04 m, inte 0,004 m."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "Egyensúlyban: izomerő × izomerőkar = teher nyomatéka. F = 14,7 N·m ÷ 0,04 m ≈ 368 N, vagyis a súlyzó súlyának kb. 7,5-szerese (30/4). Ezért nagy a könyökízület kompressziós terhelése még kis súllyal is.",
+        "sv": "I jämvikt: muskelkraft × muskelns momentarm = lastens moment. F = 14,7 N·m ÷ 0,04 m ≈ 368 N, alltså ca 7,5 gånger hantelns tyngd (30/4). Därför blir kompressionen i armbågsleden stor även med en liten vikt."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.vectis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm3",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Ugyanaz az 5 kg-os súlyzó 30 cm-re van a könyöktől, a felkar függőleges, de a könyök most csak 30°-ban hajlított. Mekkora a súlyzó nyomatéka? (erőkar = távolság × sin θ)",
+        "sv": "Samma hantel på 5 kg är 30 cm från armbågen, överarmen är lodrät men armbågen är nu bara 30° flekterad. Hur stort är hantelns moment? (momentarm = avstånd × sin θ)"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "≈ 14,7 N·m",
+            "sv": "≈ 14,7 N·m"
+          },
+          "whyWrong": {
+            "hu": "Ez a 90°-os érték; 30°-nál az alkar ferde, a merőleges erőkar rövidebb.",
+            "sv": "Det är värdet vid 90°; vid 30° lutar underarmen och den vinkelräta momentarmen är kortare."
+          }
+        },
+        {
+          "text": {
+            "hu": "≈ 12,7 N·m",
+            "sv": "≈ 12,7 N·m"
+          },
+          "whyWrong": {
+            "hu": "Koszinusszal számoltál (cos 30° ≈ 0,87); itt a gravitáció függőlegesével bezárt szög szinusza kell.",
+            "sv": "Du räknade med cosinus (cos 30° ≈ 0,87); här behövs sinus för vinkeln mot lodlinjen."
+          }
+        },
+        {
+          "text": {
+            "hu": "0 N·m",
+            "sv": "0 N·m"
+          },
+          "whyWrong": {
+            "hu": "Nulla csak teljesen nyújtott könyöknél (0°) lenne, amikor a súlyzó a tengely alatt lóg.",
+            "sv": "Noll blir det bara med helt sträckt armbåge (0°), när hanteln hänger rakt under axeln."
+          }
+        },
+        {
+          "text": {
+            "hu": "≈ 7,4 N·m",
+            "sv": "≈ 7,4 N·m"
+          },
+          "whyWrong": null
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "hu": "Erőkar = 0,30 × sin 30° = 0,30 × 0,5 = 0,15 m. M = 49,05 N × 0,15 m ≈ 7,4 N·m, vagyis a 90°-os érték fele. Szabad súlynál a gyakorlat ott a legnehezebb, ahol a kar vízszintes.",
+        "sv": "Momentarm = 0,30 × sin 30° = 0,30 × 0,5 = 0,15 m. M = 49,05 N × 0,15 m ≈ 7,4 N·m, dvs. hälften av värdet vid 90°. Med fri vikt är övningen tyngst där hävarmen är vågrät."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.brachium-momenti"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm4",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Mekkora a kétfejű karizom (m. biceps brachii) mechanikai előnye, ha erőkarja 4 cm, a teher (kézben tartott súly) erőkarja 30 cm?",
+        "sv": "Hur stor är den mekaniska fördelen för tvåhövdade armmuskeln (m. biceps brachii) om dess momentarm är 4 cm och lastens (vikten i handen) momentarm 30 cm?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "7,5",
+            "sv": "7,5"
+          },
+          "whyWrong": {
+            "hu": "Ez a fordított arány (teherkar/erőkar); azt mutatja, hányszor nagyobb az izomerő a tehernél.",
+            "sv": "Det är den omvända kvoten (lastarm/kraftarm); den visar hur många gånger större muskelkraften är än lasten."
+          }
+        },
+        {
+          "text": {
+            "hu": "1,0",
+            "sv": "1,0"
+          },
+          "whyWrong": {
+            "hu": "MA = 1 akkor lenne, ha a két kar egyenlő; itt az izom karja jóval rövidebb.",
+            "sv": "MA = 1 gäller bara om armarna är lika långa; här är muskelns arm mycket kortare."
+          }
+        },
+        {
+          "text": {
+            "hu": "≈ 0,13",
+            "sv": "≈ 0,13"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "26",
+            "sv": "26"
+          },
+          "whyWrong": {
+            "hu": "A két kar különbsége (30 − 4) nem mechanikai előny; a mechanikai előny arány.",
+            "sv": "Skillnaden mellan armarna (30 − 4) är ingen mekanisk fördel; mekanisk fördel är en kvot."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "MA = erőkar / teherkar = 4 / 30 ≈ 0,13. Ha MA < 1 (harmadosztályú emelő), az izomnak a tehernél nagyobb erőt kell kifejtenie, cserébe kis rövidüléssel nagy és gyors mozgást ér el a kéz.",
+        "sv": "MA = kraftarm / lastarm = 4 / 30 ≈ 0,13. När MA < 1 (tredje klassens hävstång) måste muskeln utveckla större kraft än lasten, men i gengäld ger en liten förkortning en stor och snabb rörelse av handen."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.vectis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm5",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egyszerűsített modellben egy másodosztályú emelőn a teher (600 N) 10 cm-re, az izom húzása 15 cm-re van a forgásponttól. Mekkora izomerő tartja egyensúlyban a terhet?",
+        "sv": "I en förenklad modell av en andra klassens hävstång ligger lasten (600 N) 10 cm och muskelns drag 15 cm från vridningsaxeln. Hur stor muskelkraft håller lasten i jämvikt?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "400 N",
+            "sv": "400 N"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "900 N",
+            "sv": "900 N"
+          },
+          "whyWrong": {
+            "hu": "Fordítva használtad a karokat (600 × 15/10); másodosztályú emelőn az erőkar a hosszabb, ezért kisebb erő kell.",
+            "sv": "Armarna är omkastade (600 × 15/10); i andra klassens hävstång är kraftarmen längst, så det krävs mindre kraft."
+          }
+        },
+        {
+          "text": {
+            "hu": "600 N",
+            "sv": "600 N"
+          },
+          "whyWrong": {
+            "hu": "Ez csak a teher; a különböző hosszúságú karok miatt az erő eltér tőle.",
+            "sv": "Det är bara lasten; eftersom armarna är olika långa skiljer sig kraften från den."
+          }
+        },
+        {
+          "text": {
+            "hu": "60 N",
+            "sv": "60 N"
+          },
+          "whyWrong": {
+            "hu": "A 600 N × 0,10 m = 60 N·m a teher nyomatéka, nem az izomerő.",
+            "sv": "600 N × 0,10 m = 60 N·m är lastens moment, inte muskelkraften."
+          }
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "hu": "Nyomatékegyensúly: F × 0,15 = 600 × 0,10 → F = 60 / 0,15 = 400 N. A mechanikai előny 15/10 = 1,5 > 1, ez a másodosztályú emelő jellemzője. A testben ritka; a lábujjhegyre állás a szokásos (vitatott) példa.",
+        "sv": "Momentjämvikt: F × 0,15 = 600 × 0,10 → F = 60 / 0,15 = 400 N. Den mekaniska fördelen är 15/10 = 1,5 > 1, typiskt för andra klassens hävstång. Den är ovanlig i kroppen; tåhävning är det vanliga (omdiskuterade) exemplet."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.vectis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm6",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egylábas állásban a támaszláb csípőízülete (articulatio coxae) fölötti testrész súlya 600 N, erőkarja a csípőtengelyhez képest 10 cm; a csípőabduktorok (főleg m. gluteus medius) erőkarja 5 cm. Mekkora abduktorerő kell, hogy a medence ne billenjen le?",
+        "sv": "Vid enbensstående väger kroppen ovanför stödbenets höftled (articulatio coxae) 600 N med momentarmen 10 cm kring höftaxeln; höftabduktorernas (främst m. gluteus medius) momentarm är 5 cm. Hur stor abduktorkraft krävs för att bäckenet inte ska tippa?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "300 N",
+            "sv": "300 N"
+          },
+          "whyWrong": {
+            "hu": "Fordítva használtad a karokat; az abduktorok rövidebb karon húznak, ezért nagyobb erő kell.",
+            "sv": "Armarna är omkastade; abduktorerna drar på kortare arm och behöver därför större kraft."
+          }
+        },
+        {
+          "text": {
+            "hu": "600 N",
+            "sv": "600 N"
+          },
+          "whyWrong": {
+            "hu": "Ez a testsúlyrész; a kétszer hosszabb teherkar miatt az izomerő a kétszerese.",
+            "sv": "Det är kroppsviktsdelen; eftersom lastarmen är dubbelt så lång blir muskelkraften det dubbla."
+          }
+        },
+        {
+          "text": {
+            "hu": "60 N",
+            "sv": "60 N"
+          },
+          "whyWrong": {
+            "hu": "A 600 N × 0,10 m = 60 N·m nyomaték, nem erő.",
+            "sv": "600 N × 0,10 m = 60 N·m är ett moment, inte en kraft."
+          }
+        },
+        {
+          "text": {
+            "hu": "1200 N",
+            "sv": "1200 N"
+          },
+          "whyWrong": null
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "hu": "F × 0,05 = 600 × 0,10 → F = 1200 N. A csípő ízületi reakcióereje egyszerűsítve ennek és a súlynak az összege, kb. 1800 N, vagyis a testsúly többszöröse. Ha az abduktorok gyengék, a medence az ellenoldalon lesüllyed (Trendelenburg-jel).",
+        "sv": "F × 0,05 = 600 × 0,10 → F = 1200 N. Höftens ledreaktionskraft blir förenklat summan av denna och tyngden, ca 1800 N, alltså en mångfald av kroppsvikten. Om abduktorerna är svaga sjunker bäckenet på motsatt sida (Trendelenburgs tecken)."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.vectis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm7",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Az előző példában (600 N, 5 cm-es abduktorkar) a csípőartrózisos páciens a támaszláb felé dönti a törzsét, így a súly erőkarja 10 cm-ről 4 cm-re csökken. Mekkora abduktorerő kell most?",
+        "sv": "I föregående exempel (600 N, abduktorernas momentarm 5 cm) lutar patienten med höftartros bålen mot stödbenet så att tyngdens momentarm minskar från 10 cm till 4 cm. Hur stor abduktorkraft krävs nu?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "1200 N",
+            "sv": "1200 N"
+          },
+          "whyWrong": {
+            "hu": "Ez a döntés nélküli érték; a törzsdőlés éppen a teherkart rövidíti.",
+            "sv": "Det är värdet utan lutning; bållutningen förkortar just lastarmen."
+          }
+        },
+        {
+          "text": {
+            "hu": "750 N",
+            "sv": "750 N"
+          },
+          "whyWrong": {
+            "hu": "Fordított arány (600 × 5/4); a teherkar kerül a számlálóba.",
+            "sv": "Omvänd kvot (600 × 5/4); lastarmen ska stå i täljaren."
+          }
+        },
+        {
+          "text": {
+            "hu": "480 N",
+            "sv": "480 N"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "240 N",
+            "sv": "240 N"
+          },
+          "whyWrong": {
+            "hu": "Ez 600 × 4/10; az abduktorok erőkarja 5 cm, nem 10 cm.",
+            "sv": "Detta är 600 × 4/10; abduktorernas momentarm är 5 cm, inte 10 cm."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "F = 600 × 0,04 / 0,05 = 480 N, az eredeti 1200 N-nak kevesebb mint a fele. Ez a Duchenne-féle (kompenzált Trendelenburg) járás mechanikája: a törzsdőlés csökkenti a szükséges abduktorerőt és a csípő kompresszióját, ezért jelenik meg fájdalom és gyengeség esetén. A bot az ellenoldali kézben hasonlóan hat.",
+        "sv": "F = 600 × 0,04 / 0,05 = 480 N, mindre än hälften av ursprungliga 1200 N. Det är mekaniken bakom Duchennegång (kompenserad Trendelenburg): bållutningen minskar den abduktorkraft som krävs och kompressionen i höften, därför uppträder den vid smärta och svaghet. En käpp i motsatt hand verkar på liknande sätt."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.gressus-pathologicus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm8",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy páciens kadenciája 110 lépés/perc, átlagos lépéshossza 0,70 m. Mekkora a járássebessége?",
+        "sv": "En patient har kadensen 110 steg/min och genomsnittlig steglängd 0,70 m. Hur stor är gånghastigheten?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "≈ 1,28 m/s",
+            "sv": "≈ 1,28 m/s"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "≈ 2,57 m/s",
+            "sv": "≈ 2,57 m/s"
+          },
+          "whyWrong": {
+            "hu": "Kettős lépéshosszal (1,40 m) szoroztad a lépésszámot; a kadencia lépés/perc, ezért a lépéshossz kell.",
+            "sv": "Du multiplicerade antalet steg med dubbelsteglängden (1,40 m); kadens är steg/min, så steglängden ska användas."
+          }
+        },
+        {
+          "text": {
+            "hu": "77 m/s",
+            "sv": "77 m/s"
+          },
+          "whyWrong": {
+            "hu": "Ez 77 m/perc; m/s-hoz még 60-nal osztani kell.",
+            "sv": "Det är 77 m/min; för m/s ska man dela med 60."
+          }
+        },
+        {
+          "text": {
+            "hu": "≈ 0,64 m/s",
+            "sv": "≈ 0,64 m/s"
+          },
+          "whyWrong": {
+            "hu": "Feleslegesen osztottál kettővel; minden lépés 0,70 m előrehaladás.",
+            "sv": "Du delade i onödan med två; varje steg ger 0,70 m förflyttning."
+          }
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "hu": "Sebesség = lépéshossz × kadencia = 0,70 m × 110/perc = 77 m/perc; 77 ÷ 60 ≈ 1,28 m/s. Ez az egészséges felnőttek kényelmes tempójának (kb. 1,2–1,4 m/s) megfelel.",
+        "sv": "Hastighet = steglängd × kadens = 0,70 m × 110/min = 77 m/min; 77 ÷ 60 ≈ 1,28 m/s. Det motsvarar friska vuxnas bekväma takt (ca 1,2–1,4 m/s)."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.parametri-gressus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm9",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "10 méteres járásteszten a középső 6 métert a páciens 7,5 s alatt teszi meg. Mekkora a járássebessége?",
+        "sv": "Vid 10 meter gångtest går patienten de mittersta 6 metrarna på 7,5 s. Hur stor är gånghastigheten?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "≈ 1,33 m/s",
+            "sv": "≈ 1,33 m/s"
+          },
+          "whyWrong": {
+            "hu": "A teljes 10 m-rel számoltál; csak a mért középső 6 m-t szabad osztani az idővel.",
+            "sv": "Du räknade med hela 10 m; bara de tidtagna mittersta 6 m ska delas med tiden."
+          }
+        },
+        {
+          "text": {
+            "hu": "1,25 m/s",
+            "sv": "1,25 m/s"
+          },
+          "whyWrong": {
+            "hu": "Fordítva osztottál (7,5 / 6); a sebesség = út / idő.",
+            "sv": "Du dividerade omvänt (7,5 / 6); hastighet = sträcka / tid."
+          }
+        },
+        {
+          "text": {
+            "hu": "0,75 m/s",
+            "sv": "0,75 m/s"
+          },
+          "whyWrong": {
+            "hu": "Ez 7,5 / 10 – sem a távolság, sem a művelet nem helyes.",
+            "sv": "Det är 7,5 / 10 – varken sträckan eller räknesättet stämmer."
+          }
+        },
+        {
+          "text": {
+            "hu": "0,80 m/s",
+            "sv": "0,80 m/s"
+          },
+          "whyWrong": null
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "hu": "v = 6 m ÷ 7,5 s = 0,80 m/s. A gyorsító és lassító szakasz kihagyása miatt csak a középső 6 m számít. 0,8 m/s körül van a korlátozott és a teljes közösségi járás határa (Perry-féle beosztás); idős embereknél <1,0 m/s már fokozott kockázatot jelez.",
+        "sv": "v = 6 m ÷ 7,5 s = 0,80 m/s. Accelerations- och retardationssträckorna räknas inte, bara de mittersta 6 m. Kring 0,8 m/s går gränsen mellan begränsad och full gång i samhället (Perrys indelning); hos äldre signalerar <1,0 m/s redan ökad risk."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.parametri-gressus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm10",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy személy kadenciája 120 lépés/perc, és a támaszfázis a ciklus 60%-a. Mennyi ideig tart egy láb támaszfázisa?",
+        "sv": "En person har kadensen 120 steg/min och stödfasen utgör 60 % av cykeln. Hur länge varar ett bens stödfas?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "0,30 s",
+            "sv": "0,30 s"
+          },
+          "whyWrong": {
+            "hu": "Egy lépés idejével (0,5 s) számoltál; a járásciklus két lépésből áll.",
+            "sv": "Du räknade med tiden för ett steg (0,5 s); en gångcykel består av två steg."
+          }
+        },
+        {
+          "text": {
+            "hu": "0,60 s",
+            "sv": "0,60 s"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "0,40 s",
+            "sv": "0,40 s"
+          },
+          "whyWrong": {
+            "hu": "Ez a lendítőfázis (40%) ideje.",
+            "sv": "Det är svingfasens (40 %) tid."
+          }
+        },
+        {
+          "text": {
+            "hu": "0,50 s",
+            "sv": "0,50 s"
+          },
+          "whyWrong": {
+            "hu": "Ez egy lépés ideje (60/120), nem a támaszfázisé.",
+            "sv": "Det är tiden för ett steg (60/120), inte stödfasen."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "120 lépés/perc = 2 lépés/s → egy lépés 0,5 s, egy járásciklus (kettős lépés) 1,0 s. A támasz 60%: 0,6 × 1,0 = 0,60 s; a lendítés 0,40 s. A két kettős támasz együtt kb. 0,2 s.",
+        "sv": "120 steg/min = 2 steg/s → ett steg 0,5 s, en gångcykel (dubbelsteg) 1,0 s. Stödfasen 60 %: 0,6 × 1,0 = 0,60 s; svingfasen 0,40 s. De två dubbelstöden tillsammans ca 0,2 s."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.cyclus-gressus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm11",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy 60 kg-os futó talajreakciós csúcsereje kb. 2,5 × testsúly. Hány newton ez?",
+        "sv": "En löpare på 60 kg har en toppmarkreaktionskraft på ca 2,5 × kroppsvikten. Hur många newton är det?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "150 N",
+            "sv": "150 N"
+          },
+          "whyWrong": {
+            "hu": "Ez 60 × 2,5 – a tömeget meg kell szorozni g-vel, hogy erőt kapj.",
+            "sv": "Det är 60 × 2,5 – massan måste multipliceras med g för att ge en kraft."
+          }
+        },
+        {
+          "text": {
+            "hu": "≈ 589 N",
+            "sv": "≈ 589 N"
+          },
+          "whyWrong": {
+            "hu": "Ez a testsúly (60 × 9,81), álló helyzetben; futáskor a csúcserő ennek többszöröse.",
+            "sv": "Det är kroppsvikten (60 × 9,81) i stående; vid löpning är toppkraften en mångfald av den."
+          }
+        },
+        {
+          "text": {
+            "hu": "≈ 1472 N",
+            "sv": "≈ 1472 N"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "≈ 14 715 N",
+            "sv": "≈ 14 715 N"
+          },
+          "whyWrong": {
+            "hu": "Tízszeres hiba; ez 25 × testsúly lenne.",
+            "sv": "Tiofaldigt fel; det skulle vara 25 × kroppsvikten."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "Testsúly = 60 × 9,81 = 588,6 N; × 2,5 ≈ 1472 N (≈ 1,5 kN). Newton III. törvénye szerint a talaj ekkora erővel nyomja vissza a lábat. Járásnál a csúcsok csak kb. 1,1–1,2 × testsúlyok, ezért a futásra való visszatérést fokozatosan kell felépíteni.",
+        "sv": "Kroppsvikt = 60 × 9,81 = 588,6 N; × 2,5 ≈ 1472 N (≈ 1,5 kN). Enligt Newtons tredje lag trycker marken tillbaka på foten med så stor kraft. Vid gång är topparna bara ca 1,1–1,2 × kroppsvikten, därför måste återgång till löpning byggas upp gradvis."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.vis-reactionis-soli"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm12",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy 10 kg-os dobozt a padlóról 2 m/s² felfelé irányuló gyorsulással emelnek. Mekkora függőleges erőt kell a kezeknek kifejteniük? (g = 9,81 m/s²)",
+        "sv": "En låda på 10 kg lyfts från golvet med en uppåtriktad acceleration på 2 m/s². Hur stor vertikal kraft måste händerna utveckla? (g = 9,81 m/s²)"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "≈ 78 N",
+            "sv": "≈ 78 N"
+          },
+          "whyWrong": {
+            "hu": "Ez m × (g − a); felfelé gyorsításnál a gyorsítóerő hozzáadódik a súlyhoz, nem levonódik.",
+            "sv": "Det är m × (g − a); vid acceleration uppåt läggs accelerationskraften till tyngden, den dras inte av."
+          }
+        },
+        {
+          "text": {
+            "hu": "20 N",
+            "sv": "20 N"
+          },
+          "whyWrong": {
+            "hu": "Ez csak a gyorsításhoz szükséges erő (m × a); a súlyt is le kell győzni.",
+            "sv": "Det är bara kraften för accelerationen (m × a); tyngden måste också övervinnas."
+          }
+        },
+        {
+          "text": {
+            "hu": "≈ 98 N",
+            "sv": "≈ 98 N"
+          },
+          "whyWrong": {
+            "hu": "Ez a doboz súlya; ennyi erő csak megtartáshoz vagy egyenletes emeléshez kell.",
+            "sv": "Det är lådans tyngd; så mycket kraft räcker bara för att hålla eller lyfta med jämn hastighet."
+          }
+        },
+        {
+          "text": {
+            "hu": "≈ 118 N",
+            "sv": "≈ 118 N"
+          },
+          "whyWrong": null
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "hu": "Newton II. törvénye: ΣF = m × a, vagyis F − m × g = m × a → F = m × (g + a) = 10 × (9,81 + 2) = 118,1 N. A gyors, rántásszerű emelés tehát nagyobb terhelést jelent, mint a lassú, egyenletes emelés.",
+        "sv": "Newtons andra lag: ΣF = m × a, alltså F − m × g = m × a → F = m × (g + a) = 10 × (9,81 + 2) = 118,1 N. Ett snabbt, ryckigt lyft innebär alltså större belastning än ett långsamt, jämnt lyft."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.momentum-virium"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm13",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Hanyatt fekvő páciens egyenes lábemelést végez. Az alsó végtag tömege 12 kg; súlypontja nyújtott térddel 45 cm-re, behajlított térddel (talpon csúsztatva) kb. 30 cm-re van a csípőízülettől (articulatio coxae). Mekkora a végtag nyomatéka a csípőn vízszintes combbal a két helyzetben?",
+        "sv": "En patient i ryggliggande gör benlyft. Benets massa är 12 kg; dess tyngdpunkt ligger 45 cm från höftleden (articulatio coxae) med sträckt knä och ca 30 cm med böjt knä. Hur stort moment ger benet kring höften med vågrätt lår i de två lägena?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "≈ 5,4 N·m és ≈ 3,6 N·m",
+            "sv": "≈ 5,4 N·m och ≈ 3,6 N·m"
+          },
+          "whyWrong": {
+            "hu": "A tömeget nem szoroztad g-vel (kg·m, nem N·m).",
+            "sv": "Massan multiplicerades inte med g (kg·m, inte N·m)."
+          }
+        },
+        {
+          "text": {
+            "hu": "≈ 53 N·m mindkét helyzetben",
+            "sv": "≈ 53 N·m i båda lägena"
+          },
+          "whyWrong": {
+            "hu": "A térd behajlítása közelebb hozza a súlypontot a csípőhöz, így csökken a nyomaték.",
+            "sv": "När knät böjs flyttas tyngdpunkten närmare höften och momentet minskar."
+          }
+        },
+        {
+          "text": {
+            "hu": "≈ 35 N·m nyújtott és ≈ 53 N·m behajlított térddel",
+            "sv": "≈ 35 N·m med sträckt och ≈ 53 N·m med böjt knä"
+          },
+          "whyWrong": {
+            "hu": "Fordítva: a hosszabb kar (nyújtott térd) adja a nagyobb nyomatékot.",
+            "sv": "Omvänt: den längre hävarmen (sträckt knä) ger det större momentet."
+          }
+        },
+        {
+          "text": {
+            "hu": "≈ 53 N·m nyújtott és ≈ 35 N·m behajlított térddel",
+            "sv": "≈ 53 N·m med sträckt och ≈ 35 N·m med böjt knä"
+          },
+          "whyWrong": null
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "hu": "Súlyerő: 12 × 9,81 = 117,7 N. Nyújtott térd: 117,7 × 0,45 ≈ 53 N·m; behajlított térd: 117,7 × 0,30 ≈ 35 N·m, kb. egyharmaddal kevesebb. Ez a „rövidebb kar = könnyebb gyakorlat” elve, amellyel a csípőhajlítók és a hasizmok terhelése fokozatosan növelhető.",
+        "sv": "Tyngd: 12 × 9,81 = 117,7 N. Sträckt knä: 117,7 × 0,45 ≈ 53 N·m; böjt knä: 117,7 × 0,30 ≈ 35 N·m, ungefär en tredjedel mindre. Det är principen \"kortare hävarm = lättare övning\", som används för att gradvis öka belastningen på höftflexorer och bukmuskler."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.vectis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm14",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Ülő térdfeszítésnél 3 kg-os bokasúly van 35 cm-re a térdízület (articulatio genus) tengelyétől. Mekkora a súly nyomatéka, amikor a térd 45°-ban hajlított (a lábszár 45°-ot zár be a függőlegessel)?",
+        "sv": "Vid sittande knäextension sitter en viktmanschett på 3 kg 35 cm från knäledens (articulatio genus) axel. Hur stort är viktens moment när knät är 45° flekterat (underbenet bildar 45° med lodlinjen)?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "≈ 7,3 N·m",
+            "sv": "≈ 7,3 N·m"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "≈ 10,3 N·m",
+            "sv": "≈ 10,3 N·m"
+          },
+          "whyWrong": {
+            "hu": "Ez a teljes feszítésnél (vízszintes lábszár) érvényes maximális érték.",
+            "sv": "Det är maxvärdet vid full extension (vågrätt underben)."
+          }
+        },
+        {
+          "text": {
+            "hu": "≈ 5,2 N·m",
+            "sv": "≈ 5,2 N·m"
+          },
+          "whyWrong": {
+            "hu": "Sin 30° = 0,5-tel számoltál; 45°-nál sin ≈ 0,71.",
+            "sv": "Du räknade med sin 30° = 0,5; vid 45° är sin ≈ 0,71."
+          }
+        },
+        {
+          "text": {
+            "hu": "0 N·m",
+            "sv": "0 N·m"
+          },
+          "whyWrong": {
+            "hu": "Nulla csak 90°-os térdhajlításnál, függőlegesen lógó lábszárnál lenne.",
+            "sv": "Noll blir det bara vid 90° knäflexion med lodrätt hängande underben."
+          }
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "hu": "Súlyerő: 3 × 9,81 = 29,4 N. Erőkar: 0,35 × sin 45° ≈ 0,35 × 0,71 = 0,247 m. M ≈ 29,4 × 0,247 ≈ 7,3 N·m. Bokasúllyal a nyomaték a teljes feszítés felé nő, ezért a gyakorlat az utolsó fokoknál a legnehezebb – és itt a legnagyobb az elülső nyíróerő is.",
+        "sv": "Tyngd: 3 × 9,81 = 29,4 N. Momentarm: 0,35 × sin 45° ≈ 0,35 × 0,71 = 0,247 m. M ≈ 29,4 × 0,247 ≈ 7,3 N·m. Med viktmanschett ökar momentet mot full extension, därför är övningen tyngst de sista graderna – och där är också den främre skjuvkraften störst."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.brachium-momenti"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm15",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Oldalemelésnél (vállabdukció) vízszintes, nyújtott karral 2 kg-os súlyzó van 60 cm-re a vállízület (articulatio humeri) tengelyétől. A deltaizom (m. deltoideus) erőkarja 3 cm. Mekkora deltaizom-erő kell a súlyzó megtartásához? (A kar saját súlyát hagyd figyelmen kívül.)",
+        "sv": "Vid sidolyft (axelabduktion) med vågrät, sträckt arm är en hantel på 2 kg 60 cm från axelledens (articulatio humeri) axel. Deltamuskelns (m. deltoideus) momentarm är 3 cm. Hur stor kraft krävs av deltamuskeln för att hålla hanteln? (Bortse från armens egen tyngd.)"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "≈ 392 N",
+            "sv": "≈ 392 N"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "≈ 39 N",
+            "sv": "≈ 39 N"
+          },
+          "whyWrong": {
+            "hu": "Tízszeres hiba: 3 cm = 0,03 m (nem 0,3 m).",
+            "sv": "Tiofaldigt fel: 3 cm = 0,03 m (inte 0,3 m)."
+          }
+        },
+        {
+          "text": {
+            "hu": "≈ 19,6 N",
+            "sv": "≈ 19,6 N"
+          },
+          "whyWrong": {
+            "hu": "Ez csak a súlyzó súlya; az izom sokkal rövidebb karon dolgozik.",
+            "sv": "Det är bara hantelns tyngd; muskeln arbetar på en mycket kortare arm."
+          }
+        },
+        {
+          "text": {
+            "hu": "≈ 3924 N",
+            "sv": "≈ 3924 N"
+          },
+          "whyWrong": {
+            "hu": "Mértékegységhiba: 3 cm = 0,03 m, nem 0,003 m.",
+            "sv": "Enhetsfel: 3 cm = 0,03 m, inte 0,003 m."
+          }
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "hu": "Nyomaték: 2 × 9,81 × 0,60 ≈ 11,8 N·m. Izomerő: 11,8 ÷ 0,03 ≈ 392 N, a súlyzó súlyának 20-szorosa. Behajlított könyökkel (súlyzó 30 cm-re) a szükséges erő a felére (≈ 196 N) csökken – így fokozható a gyakorlat vállfájdalomban szenvedőnél.",
+        "sv": "Moment: 2 × 9,81 × 0,60 ≈ 11,8 N·m. Muskelkraft: 11,8 ÷ 0,03 ≈ 392 N, 20 gånger hantelns tyngd. Med böjd armbåge (hanteln 30 cm bort) halveras kraften (≈ 196 N) – så kan övningen graderas för en person med axelsmärta."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.momentum-virium"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm16",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "A négyfejű combizom (m. quadriceps femoris) 1000 N-os erővel húz; erőkarja ép térdkaláccsal (patella) 5 cm, térdkalács-eltávolítás után 3,5 cm. Hány százalékkal csökken a térdfeszítő nyomaték?",
+        "sv": "Fyrhövdade lårmuskeln (m. quadriceps femoris) drar med 1000 N; momentarmen är 5 cm med intakt knäskål (patella) och 3,5 cm efter borttagen knäskål. Med hur många procent minskar knäts extensionsmoment?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "43%",
+            "sv": "43 %"
+          },
+          "whyWrong": {
+            "hu": "Ez az 50/35 arány (az eredeti 43%-kal nagyobb); a csökkenés a régi értékhez viszonyítandó.",
+            "sv": "Det är kvoten 50/35 (det ursprungliga är 43 % större); minskningen ska räknas mot det ursprungliga värdet."
+          }
+        },
+        {
+          "text": {
+            "hu": "70%",
+            "sv": "70 %"
+          },
+          "whyWrong": {
+            "hu": "Ez a megmaradó nyomaték aránya (35/50), nem a csökkenés.",
+            "sv": "Det är andelen kvarvarande moment (35/50), inte minskningen."
+          }
+        },
+        {
+          "text": {
+            "hu": "15%",
+            "sv": "15 %"
+          },
+          "whyWrong": {
+            "hu": "Ez a karok különbsége cm-ben (1,5) hibás átváltással; a csökkenés 15 N·m az 50-ből.",
+            "sv": "Det är skillnaden i cm (1,5) felaktigt omräknad; minskningen är 15 N·m av 50."
+          }
+        },
+        {
+          "text": {
+            "hu": "30%",
+            "sv": "30 %"
+          },
+          "whyWrong": null
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "hu": "Előtte: 1000 × 0,05 = 50 N·m; utána: 1000 × 0,035 = 35 N·m. Csökkenés: (50 − 35) / 50 = 30%. Ugyanakkora nyomatékhoz tehát kb. 43%-kal nagyobb izomerő kellene. Ez mutatja a térdkalács anatómiai csiga szerepét. (A számok egyszerűsítettek; a valódi érték szögfüggő.)",
+        "sv": "Före: 1000 × 0,05 = 50 N·m; efter: 1000 × 0,035 = 35 N·m. Minskning: (50 − 35) / 50 = 30 %. För samma moment skulle det alltså krävas ca 43 % större muskelkraft. Det visar knäskålens roll som anatomisk trissa. (Siffrorna är förenklade; det verkliga värdet beror på ledvinkeln.)"
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.brachium-momenti"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm17",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Milyen emelőosztályban dolgozik a kétfejű karizom (m. biceps brachii) könyökhajlításkor, ha a kézben teher van?",
+        "sv": "Vilken hävstångsklass arbetar tvåhövdade armmuskeln (m. biceps brachii) i vid armbågsflexion med en last i handen?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Elsőosztályú: a forgáspont az erő és a teher között van",
+            "sv": "Första klassen: axeln ligger mellan kraft och last"
+          },
+          "whyWrong": {
+            "hu": "Az izom tapadása (tuberositas radii) és a teher is a könyöktengely ugyanazon oldalán, előtte van.",
+            "sv": "Muskelns fäste (tuberositas radii) och lasten ligger båda framför armbågsaxeln, på samma sida."
+          }
+        },
+        {
+          "text": {
+            "hu": "Másodosztályú: a teher az erő és a forgáspont között van",
+            "sv": "Andra klassen: lasten ligger mellan kraft och axel"
+          },
+          "whyWrong": {
+            "hu": "A teher a kézben van, messzebb, mint az izom tapadása; nem középen.",
+            "sv": "Lasten är i handen, längre bort än muskelfästet, inte i mitten."
+          }
+        },
+        {
+          "text": {
+            "hu": "Harmadosztályú: az erő a forgáspont és a teher között hat",
+            "sv": "Tredje klassen: kraften angriper mellan axel och last"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Nem emelő, mert az izom tiszta kompressziót ad",
+            "sv": "Ingen hävstång, eftersom muskeln bara ger kompression"
+          },
+          "whyWrong": {
+            "hu": "Az izomerő nagy része forgatóhatású; 90° körül van a legnagyobb erőkar.",
+            "sv": "Största delen av muskelkraften verkar vridande; momentarmen är störst kring 90°."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "A könyökízület (articulatio cubiti) a forgáspont, a kétfejű karizom az orsócsont gumójához (tuberositas radii), kb. 4 cm-re tapad, a teher a kézben 30 cm körül van: az erő középen hat. Harmadosztályú emelő: a mechanikai előny <1, de gyors és nagy mozgás érhető el.",
+        "sv": "Armbågsleden (articulatio cubiti) är vridningsaxeln, tvåhövdade armmuskeln fäster på tuberositas radii ca 4 cm bort och lasten i handen ligger kring 30 cm: kraften angriper i mitten. Tredje klassens hävstång: mekanisk fördel <1, men snabb och stor rörelse."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.vectis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm18",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "A háromfejű karizom (m. triceps brachii) a könyöknyúlványon (olecranon) húzva nyújtja a könyököt, a teher a kézben van. Melyik emelőosztály ez?",
+        "sv": "Trehövdade armmuskeln (m. triceps brachii) drar i armbågsutskottet (olecranon) och sträcker armbågen med lasten i handen. Vilken hävstångsklass är det?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Elsőosztályú",
+            "sv": "Första klassen"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Másodosztályú",
+            "sv": "Andra klassen"
+          },
+          "whyWrong": {
+            "hu": "A teher nem az izom és a tengely között van, hanem a tengely másik oldalán.",
+            "sv": "Lasten ligger inte mellan muskel och axel utan på andra sidan axeln."
+          }
+        },
+        {
+          "text": {
+            "hu": "Harmadosztályú",
+            "sv": "Tredje klassen"
+          },
+          "whyWrong": {
+            "hu": "Harmadosztályúnál az erő a tengely és a teher között lenne; itt az olecranon a tengely mögött van.",
+            "sv": "I tredje klassen angriper kraften mellan axel och last; här ligger olecranon bakom axeln."
+          }
+        },
+        {
+          "text": {
+            "hu": "Negyedosztályú",
+            "sv": "Fjärde klassen"
+          },
+          "whyWrong": {
+            "hu": "Csak három emelőosztály létezik.",
+            "sv": "Det finns bara tre hävstångsklasser."
+          }
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "hu": "Az olecranon a könyöktengely mögött, a kézben lévő teher előtte van, a forgáspont középen: elsőosztályú (kétkarú) emelő. További példa: a fej billentése a fejbiccentő ízületben (articulatio atlantooccipitalis) a tarkóizmokkal.",
+        "sv": "Olecranon ligger bakom armbågsaxeln och lasten i handen framför den, axeln i mitten: första klassens (tvåarmade) hävstång. Ett annat exempel är huvudets nickning i atlantooccipitalleden (articulatio atlantooccipitalis) med nackmusklerna."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.vectis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm19",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Melyik mozgást használják a tankönyvek a másodosztályú emelő klasszikus testi példájaként?",
+        "sv": "Vilken rörelse används i läroböckerna som klassiskt exempel på en andra klassens hävstång i kroppen?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Könyökhajlítás súlyzóval",
+            "sv": "Bicepscurl med hantel"
+          },
+          "whyWrong": {
+            "hu": "Ez harmadosztályú emelő (az erő középen).",
+            "sv": "Det är en tredje klassens hävstång (kraften i mitten)."
+          }
+        },
+        {
+          "text": {
+            "hu": "Lábujjhegyre állás (sarokemelés)",
+            "sv": "Tåhävning (hälhävning)"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Fejbiccentés",
+            "sv": "Nickning med huvudet"
+          },
+          "whyWrong": {
+            "hu": "Ez elsőosztályú emelő (a forgáspont középen).",
+            "sv": "Det är en första klassens hävstång (axeln i mitten)."
+          }
+        },
+        {
+          "text": {
+            "hu": "Ülő térdfeszítés",
+            "sv": "Sittande knäextension"
+          },
+          "whyWrong": {
+            "hu": "A m. quadriceps femoris a sípcsont gumóján tapad, a teher a bokánál: harmadosztályú emelő.",
+            "sv": "M. quadriceps femoris fäster på tuberositas tibiae och lasten är vid fotleden: tredje klassens hävstång."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "Lábujjhegyre álláskor a forgáspont a lábujjtőízületeknél (articulationes metatarsophalangeae) van, a testsúly a sípcsonton át a bokánál hat, az erő a háromfejű lábszárizomtól (m. triceps surae) az Achilles-ínon át a sarokcsonton (calcaneus): a teher középen van, MA > 1. A modell vitatott, mert a forgáspont mozgó; vizsgán mégis ez a szokásos példa.",
+        "sv": "Vid tåhävning ligger axeln i tårnas grundleder (articulationes metatarsophalangeae), kroppsvikten verkar genom skenbenet vid fotleden och kraften kommer från vadmuskeln (m. triceps surae) via hälsenan på hälbenet (calcaneus): lasten i mitten, MA > 1. Modellen är omdiskuterad eftersom axeln rör sig; ändå är det standardexemplet på tentan."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.vectis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm20",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Mi a térdkalács (patella) fő biomechanikai szerepe?",
+        "sv": "Vad är knäskålens (patella) viktigaste biomekaniska roll?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Megakadályozza a térd túlfeszítését",
+            "sv": "Förhindrar översträckning av knät"
+          },
+          "whyWrong": {
+            "hu": "A túlfeszítést főleg a hátsó tok és a keresztszalagok fékezik.",
+            "sv": "Översträckning bromsas främst av bakre kapseln och korsbanden."
+          }
+        },
+        {
+          "text": {
+            "hu": "Csökkenti a négyfejű combizom szükséges rövidülését",
+            "sv": "Minskar den förkortning quadriceps behöver"
+          },
+          "whyWrong": {
+            "hu": "Nagyobb erőkar mellett az adott szögelforduláshoz valójában több rövidülés kell; nem ez a fő szerep.",
+            "sv": "Med längre momentarm krävs i själva verket mer förkortning för en viss vinkeländring; det är inte huvudrollen."
+          }
+        },
+        {
+          "text": {
+            "hu": "Anatómiai csigaként eltolja az ínt a tengelytől, így növeli a négyfejű combizom (m. quadriceps femoris) erőkarját",
+            "sv": "Som anatomisk trissa flyttar den senan bort från axeln och ökar momentarmen för fyrhövdade lårmuskeln (m. quadriceps femoris)"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "A térd fő stabilizálója oldalirányban",
+            "sv": "Är knäts främsta stabilisator i sidled"
+          },
+          "whyWrong": {
+            "hu": "Az oldalstabilitást az oldalszalagok (lig. collaterale tibiale et fibulare) adják.",
+            "sv": "Sidostabiliteten ges av kollateralligamenten (lig. collaterale tibiale et fibulare)."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "A térdkalács szezámcsont a négyfejű combizom inában; eltávolítja az ín hatásvonalát a térdízület (articulatio genus) tengelyétől, így azonos izomerő nagyobb feszítőnyomatékot ad. Emellett csökkenti a súrlódást, és irányt változtat, mint egy csiga.",
+        "sv": "Knäskålen är ett sesamben i quadricepssenan; den flyttar senans verkningslinje bort från knäledens (articulatio genus) axel så att samma muskelkraft ger större extensionsmoment. Dessutom minskar den friktionen och ändrar riktning som en trissa."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.brachium-momenti"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm21",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "A kétfejű karizom (m. biceps brachii) erőkarja melyik könyökszögnél a legnagyobb?",
+        "sv": "Vid vilken armbågsvinkel är momentarmen störst för tvåhövdade armmuskeln (m. biceps brachii)?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Teljesen nyújtott könyöknél (0°)",
+            "sv": "Med helt sträckt armbåge (0°)"
+          },
+          "whyWrong": {
+            "hu": "Nyújtott könyöknél az ín majdnem párhuzamos az alkarral, az erőkar kicsi, a húzás főleg kompressziót ad.",
+            "sv": "Med sträckt armbåge löper senan nästan parallellt med underarmen; momentarmen är liten och draget komprimerar främst leden."
+          }
+        },
+        {
+          "text": {
+            "hu": "Kb. 30°-nál",
+            "sv": "Vid ca 30°"
+          },
+          "whyWrong": {
+            "hu": "Itt az erőkar még jóval kisebb a maximálisnál.",
+            "sv": "Här är momentarmen fortfarande betydligt mindre än maximal."
+          }
+        },
+        {
+          "text": {
+            "hu": "Kb. 150°-nál (maximális hajlítás)",
+            "sv": "Vid ca 150° (maximal flexion)"
+          },
+          "whyWrong": {
+            "hu": "Maximális hajlításnál az ín ismét ferdén áll, és az izom aktív elégtelenségbe kerül.",
+            "sv": "I maximal flexion står senan åter snett och muskeln närmar sig aktiv insufficiens."
+          }
+        },
+        {
+          "text": {
+            "hu": "Kb. 90°-nál",
+            "sv": "Vid ca 90°"
+          },
+          "whyWrong": null
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "hu": "90° körül az ín közel merőlegesen húz az alkarra, így a merőleges erőkar és a forgató komponens maximális. Ezért a legtöbb ember 80–100° körül a legerősebb könyökhajlításban – ez egyben a hossz–erő összefüggés kedvező tartománya is.",
+        "sv": "Kring 90° drar senan nästan vinkelrätt mot underarmen, så den vinkelräta momentarmen och den vridande komposanten är maximala. Därför är de flesta starkast i armbågsflexion kring 80–100° – vilket också är ett gynnsamt område på längd–kraftkurvan."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.brachium-momenti"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm22",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "A páciens teljesen behajlított csuklóval nem tud erős öklöt szorítani, semleges csuklóval igen. Mi a magyarázat?",
+        "sv": "Patienten kan inte knyta näven kraftigt med helt flekterad handled, men väl med neutral handled. Vad är förklaringen?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Az ujjfeszítők passzív elégtelensége miatt",
+            "sv": "Passiv insufficiens i fingerextensorerna"
+          },
+          "whyWrong": {
+            "hu": "Az ujjfeszítők feszülése hozzájárul, de a fő ok a hajlítók túl rövid helyzete.",
+            "sv": "Extensorernas spänning bidrar, men huvudorsaken är att flexorerna är för korta."
+          }
+        },
+        {
+          "text": {
+            "hu": "A mély ujjhajlító izom (m. flexor digitorum profundus) aktív elégtelensége miatt: mindkét ízületen rövidült, kevés aktív erőt tud kifejteni",
+            "sv": "Aktiv insufficiens i djupa fingerböjaren (m. flexor digitorum profundus): den är förkortad över båda lederna och kan utveckla lite aktiv kraft"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "A n. medianus átmeneti kompressziója miatt",
+            "sv": "Tillfällig kompression av n. medianus"
+          },
+          "whyWrong": {
+            "hu": "Rövid csuklóhajlítás nem okoz azonnali erővesztést; a jelenség minden egészséges emberen kimutatható.",
+            "sv": "En kort handledsflexion ger ingen omedelbar kraftförlust; fenomenet finns hos alla friska."
+          }
+        },
+        {
+          "text": {
+            "hu": "Az excentrikus munka hiánya miatt",
+            "sv": "Avsaknad av excentriskt arbete"
+          },
+          "whyWrong": {
+            "hu": "Az ökölszorítás izometriás; az erővesztést az izomhossz magyarázza.",
+            "sv": "Knytnävsgreppet är isometriskt; kraftförlusten förklaras av muskellängden."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "A több ízületen átfutó hajlítók flektált csuklónál és ujjaknál túlságosan megrövidülnek: kevés az aktinmiozin-átfedés optimuma, ez az aktív elégtelenség. Ezért a funkcionális fogás enyhe csuklófeszítésben a legerősebb; ezt használja ki a tenodézis-fogás is.",
+        "sv": "Flexorerna över flera leder blir alltför förkortade med flekterad handled och fingrar: överlappningen mellan aktin och myosin är långt från optimal, det är aktiv insufficiens. Därför är ett funktionellt grepp starkast i lätt handledsextension; detta utnyttjas också i tenodesgreppet."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.relatio-longitudo-tensio"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm23",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Melyik kontrakciós formában tud az izom a legnagyobb erőt kifejteni?",
+        "sv": "I vilken kontraktionsform kan muskeln utveckla störst kraft?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Gyors koncentrikus",
+            "sv": "Snabb koncentrisk"
+          },
+          "whyWrong": {
+            "hu": "Koncentrikusan a sebesség növelésével csökken az erő.",
+            "sv": "Koncentriskt minskar kraften när hastigheten ökar."
+          }
+        },
+        {
+          "text": {
+            "hu": "Izometriás",
+            "sv": "Isometrisk"
+          },
+          "whyWrong": {
+            "hu": "Az izometriás erő nagyobb a koncentrikusnál, de excentrikusan még nagyobb erő érhető el.",
+            "sv": "Isometrisk kraft är större än koncentrisk, men excentriskt kan ännu större kraft uppnås."
+          }
+        },
+        {
+          "text": {
+            "hu": "Excentrikus",
+            "sv": "Excentrisk"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Lassú koncentrikus",
+            "sv": "Långsam koncentrisk"
+          },
+          "whyWrong": {
+            "hu": "Lassú koncentrikus munkánál nagyobb az erő, mint gyorsnál, de kisebb, mint izometriásan.",
+            "sv": "Långsamt koncentriskt arbete ger mer kraft än snabbt, men mindre än isometriskt."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "Az erő–sebesség görbe szerint az izometriás erőnél excentrikusan kb. 1,2–1,8-szoros erő érhető el, kisebb anyagcsere-költséggel. Ezért hatékony az excentrikus edzés (pl. tendinopátiában), de szokatlan dózisban izomlázat okoz.",
+        "sv": "Enligt kraft–hastighetskurvan kan excentriskt ca 1,2–1,8 gånger den isometriska kraften uppnås, till lägre metabol kostnad. Därför är excentrisk träning effektiv (t.ex. vid tendinopati), men i ovan dos ger den träningsvärk."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.relatio-longitudo-tensio"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm24",
+      "topic": "biomechanika",
+      "type": "tf",
+      "prompt": {
+        "hu": "Nyújtott térdnél a combhajlítók (mm. ischiocrurales) passzív elégtelensége korlátozhatja a csípőhajlítást, ezért az egyenes lábemelés (SLR) a combhajlítók hosszát is vizsgálja.",
+        "sv": "Med sträckt knä kan passiv insufficiens i hamstrings (mm. ischiocrurales) begränsa höftflexionen, därför bedömer rakt benlyft (SLR) även hamstringslängden."
+      },
+      "answer": true,
+      "explanation": {
+        "hu": "Igaz. A combhajlítók a csípőn és a térden is áthaladnak; nyújtott térdnél már a csípőhajlítás korai szakaszában megfeszülnek. Behajlított térddel a csípő sokkal jobban hajlítható. Az SLR-nél ezért a combhajlító-feszülést el kell különíteni az ideggyöki (neurodinámiás) tünetektől.",
+        "sv": "Sant. Hamstrings passerar både höft och knä; med sträckt knä spänns de tidigt i höftflexionen. Med böjt knä kan höften flekteras mycket mer. Vid SLR måste därför hamstringsstramhet skiljas från nervrotssymtom (neurodynamiska)."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.relatio-longitudo-tensio"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm25",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Nyugodt álláskor a gravitációs vonal kissé a felső ugróízület (articulatio talocruralis) előtt halad. Melyik izom dolgozik ezért folyamatosan, alacsony intenzitással?",
+        "sv": "Vid avslappnat stående passerar lodlinjen strax framför övre språngbensleden (articulatio talocruralis). Vilken muskel arbetar därför kontinuerligt med låg intensitet?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Elülső sípcsontizom (m. tibialis anterior)",
+            "sv": "Främre skenbensmuskeln (m. tibialis anterior)"
+          },
+          "whyWrong": {
+            "hu": "Dorzálflexor; a dorzálflexiós külső nyomatékot plantárflexornak kell ellensúlyoznia.",
+            "sv": "Den är dorsalflexor; det yttre dorsalflexionsmomentet måste balanseras av en plantarflexor."
+          }
+        },
+        {
+          "text": {
+            "hu": "Gázlóizom (m. soleus)",
+            "sv": "Flundremuskeln (m. soleus)"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Négyfejű combizom (m. quadriceps femoris)",
+            "sv": "Fyrhövdade lårmuskeln (m. quadriceps femoris)"
+          },
+          "whyWrong": {
+            "hu": "A gravitációs vonal a térdtengely előtt halad, a térd passzívan feszítve marad; a négyfejű combizom nagyrészt csendes.",
+            "sv": "Lodlinjen passerar framför knäaxeln, knät hålls passivt i extension; quadriceps är i stort sett tyst."
+          }
+        },
+        {
+          "text": {
+            "hu": "Nagy farizom (m. gluteus maximus)",
+            "sv": "Stora sätesmuskeln (m. gluteus maximus)"
+          },
+          "whyWrong": {
+            "hu": "A csípőnél a vonal a tengely mögött van; a feszítő nyomatékot a lig. iliofemorale fogja fel, a nagy farizom nyugalmi állásban alig aktív.",
+            "sv": "Vid höften passerar linjen bakom axeln; extensionsmomentet tas upp av lig. iliofemorale och stora sätesmuskeln är knappt aktiv i stående."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "A gravitációs vonal a boka előtt dorzálflexiós nyomatékot ad, ezért a test előre billenne. Ezt a lassú (I-es típusú) rostokban gazdag gázlóizom folyamatos, alacsony szintű aktivitása tartja egyensúlyban. A csípőt és a térdet főleg szalagok és a tok stabilizálják.",
+        "sv": "Lodlinjen framför fotleden ger ett dorsalflexionsmoment så att kroppen skulle tippa framåt. Det balanseras av kontinuerlig lågnivåaktivitet i flundremuskeln, som är rik på långsamma (typ I) fibrer. Höft och knä stabiliseras främst av ligament och kapsel."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.centrum-gravitatis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm26",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Mi NÖVELI egy álló személy statikus stabilitását?",
+        "sv": "Vad ÖKAR en stående persons statiska stabilitet?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "A lábak zárása",
+            "sv": "Att ställa fötterna ihop"
+          },
+          "whyWrong": {
+            "hu": "Szűkíti az alátámasztási felületet, csökkenti a stabilitást.",
+            "sv": "Det minskar understödsytan och därmed stabiliteten."
+          }
+        },
+        {
+          "text": {
+            "hu": "Mindkét kar felemelése",
+            "sv": "Att lyfta båda armarna"
+          },
+          "whyWrong": {
+            "hu": "Feljebb viszi a súlypontot, csökkenti a stabilitást.",
+            "sv": "Det höjer tyngdpunkten och minskar stabiliteten."
+          }
+        },
+        {
+          "text": {
+            "hu": "Bot használata és enyhe terpesz",
+            "sv": "Att använda en käpp och stå lätt bredbent"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Csúszós, puha talaj",
+            "sv": "Halt, mjukt underlag"
+          },
+          "whyWrong": {
+            "hu": "Csökkenti a súrlódást és a szomatoszenzoros információt.",
+            "sv": "Det minskar friktionen och den somatosensoriska informationen."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "A stabilitás nő a nagyobb alátámasztási felülettel (terpesz, bot, járókeret), az alacsonyabb súlyponttal, a nagyobb tömeggel és súrlódással. Az egyensúlyedzést ezért az alátámasztás szűkítésével, a súlypont mozgatásával és a talaj változtatásával fokozzuk.",
+        "sv": "Stabiliteten ökar med större understödsyta (bredbent, käpp, rollator), lägre tyngdpunkt, större massa och friktion. Balansträning graderas därför genom att minska understödsytan, flytta tyngdpunkten och variera underlaget."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.centrum-gravitatis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm27",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy páciens keskeny gerendán áll, és hirtelen, nagy oldalirányú lökést kap, de nem lép. Melyik egyensúly-stratégia várható?",
+        "sv": "En patient står på en smal bom och får en plötslig, stor knuff i sidled men tar inget steg. Vilken balansstrategi förväntas?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Bokastratégia",
+            "sv": "Fotledsstrategi"
+          },
+          "whyWrong": {
+            "hu": "Kis, lassú zavarra és széles, stabil alátámasztásra jellemző; keskeny gerendán a boka nem tud elég nyomatékot kifejteni.",
+            "sv": "Typisk för små, långsamma störningar och bred, stabil understödsyta; på en smal bom kan fotleden inte utveckla tillräckligt moment."
+          }
+        },
+        {
+          "text": {
+            "hu": "Anticipációs testtartási igazítás",
+            "sv": "Förberedande postural justering"
+          },
+          "whyWrong": {
+            "hu": "Ez előrecsatolt, akaratlagos mozgás előtt jelentkezik, nem váratlan lökés után.",
+            "sv": "Den är feed-forward och kommer före en viljemässig rörelse, inte efter en oväntad knuff."
+          }
+        },
+        {
+          "text": {
+            "hu": "Csípőstratégia",
+            "sv": "Höftstrategi"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Lépésstratégia",
+            "sv": "Stegstrategi"
+          },
+          "whyWrong": {
+            "hu": "Lépés akkor kell, ha a súlypont elhagyja az alátámasztást; a feladat szerint a páciens nem lép.",
+            "sv": "Steg behövs när tyngdpunkten lämnar understödsytan; enligt uppgiften tar patienten inget steg."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "Gyors, nagyobb zavarnál vagy keskeny alátámasztásnál a csípőstratégia gyors csípő- és törzsmozgással, proximálisról disztális felé aktiválva tartja a súlypontot. Ha ez sem elég, lépés következik. Az egyensúlyedzés mindhárom stratégiát célozza.",
+        "sv": "Vid snabba, större störningar eller smal understödsyta håller höftstrategin tyngdpunkten med snabb rörelse i höft och bål, aktiverad proximalt till distalt. Räcker inte det kommer ett steg. Balansträning bör rikta sig mot alla tre strategierna."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.aequilibrium"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm28",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy páciens nyitott szemmel stabilan áll zárt lábbal, csukott szemmel azonban erősen inog és majdnem elesik (pozitív Romberg-próba). Melyik rendszer zavara a legvalószínűbb?",
+        "sv": "En patient står stadigt med samlade fötter och öppna ögon men svajar kraftigt och håller på att falla med slutna ögon (positivt Rombergs test). Vilket systems störning är mest sannolik?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Kisagyi (cerebellum) károsodás",
+            "sv": "Cerebellär (cerebellum) skada"
+          },
+          "whyWrong": {
+            "hu": "Kisagyi ataxiában nyitott szemmel is bizonytalan a páciens; a szem becsukása alig ront.",
+            "sv": "Vid cerebellär ataxi är patienten ostadig redan med öppna ögon; att blunda försämrar knappt."
+          }
+        },
+        {
+          "text": {
+            "hu": "A középső farizom (m. gluteus medius) gyengesége",
+            "sv": "Svag mellersta sätesmuskel (m. gluteus medius)"
+          },
+          "whyWrong": {
+            "hu": "Ez járásban medencesüllyedést okoz, a látás kizárása nem befolyásolja.",
+            "sv": "Det ger bäckenfall vid gång och påverkas inte av att synen utesluts."
+          }
+        },
+        {
+          "text": {
+            "hu": "Szomatoszenzoros (proprioceptív) zavar, pl. hátsó kötegi (funiculus posterior) károsodás vagy polyneuropathia",
+            "sv": "Somatosensorisk (proprioceptiv) störning, t.ex. skada i baksträngen (funiculus posterior) eller polyneuropati"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Látászavar",
+            "sv": "Synstörning"
+          },
+          "whyWrong": {
+            "hu": "Látászavarnál nyitott szemmel is romlana; a teszt éppen a látás kizárásával vizsgál.",
+            "sv": "Vid synstörning skulle det vara sämre redan med öppna ögon; testet fungerar just genom att utesluta synen."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "A Romberg-próba akkor pozitív, ha a látás megvonása jelentősen rontja az állást: a páciens a hiányzó proprioceptív információt a látással pótolta. Ez szenzoros ataxiára utal (hátsó kötegek, perifériás neuropátia), szemben a kisagyival, ahol nyitott szemmel is inog.",
+        "sv": "Rombergs test är positivt när stående försämras tydligt när synen tas bort: patienten kompenserade den saknade proprioceptiva informationen med synen. Det tyder på sensorisk ataxi (baksträngar, perifer neuropati), till skillnad från cerebellär ataxi där patienten svajar även med öppna ögon."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.aequilibrium"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm29",
+      "topic": "biomechanika",
+      "type": "tf",
+      "prompt": {
+        "hu": "Normális járásnál a függőleges talajreakciós erő görbéje két csúcsot mutat, köztük a középső támaszfázisban a testsúly alá eső völggyel.",
+        "sv": "Vid normal gång har den vertikala markreaktionskraftens kurva två toppar med en dal under kroppsvikten i mittstödsfasen."
+      },
+      "answer": true,
+      "explanation": {
+        "hu": "Igaz. Az első csúcs (≈1,1–1,2 × testsúly) a terhelésfelvételhez, a második az elrugaszkodáshoz tartozik. A völgy (≈0,7–0,8 × testsúly) akkor van, amikor a súlypont a legmagasabb pontján lefelé gyorsul. Futásnál a görbe egycsúcsú és 2–3 × testsúly.",
+        "sv": "Sant. Första toppen (≈1,1–1,2 × kroppsvikten) hör till belastningsmottagandet, den andra till frånskjutet. Dalen (≈0,7–0,8 × kroppsvikten) uppstår när tyngdpunkten vid sin högsta punkt accelererar nedåt. Vid löpning har kurvan en topp och ligger på 2–3 × kroppsvikten."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.vis-reactionis-soli"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm30",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Melyik gyakorlat zárt kinetikai láncú?",
+        "sv": "Vilken övning är i sluten kinetisk kedja?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Ülő térdfeszítés bokasúllyal",
+            "sv": "Sittande knäextension med viktmanschett"
+          },
+          "whyWrong": {
+            "hu": "A lábfej szabadon mozog: nyitott lánc.",
+            "sv": "Foten rör sig fritt: öppen kedja."
+          }
+        },
+        {
+          "text": {
+            "hu": "Karhajlítás kézisúlyzóval",
+            "sv": "Bicepscurl med hantel"
+          },
+          "whyWrong": {
+            "hu": "A kéz szabadon mozog: nyitott lánc.",
+            "sv": "Handen rör sig fritt: öppen kedja."
+          }
+        },
+        {
+          "text": {
+            "hu": "Egyenes lábemelés hanyatt fekve",
+            "sv": "Rakt benlyft i ryggliggande"
+          },
+          "whyWrong": {
+            "hu": "A láb szabad: nyitott lánc.",
+            "sv": "Benet är fritt: öppen kedja."
+          }
+        },
+        {
+          "text": {
+            "hu": "Guggolás",
+            "sv": "Knäböj"
+          },
+          "whyWrong": null
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "hu": "Guggolásnál a lábfej rögzített a talajon, így a csípő, a térd és a boka egyszerre mozog, axiális terhelés és koaktiváció mellett. A nyitott és zárt lánc más-más célt szolgál; a rehabilitációban mindkettőre szükség van.",
+        "sv": "Vid knäböj är foten fixerad mot golvet, så höft, knä och fotled rör sig samtidigt med axial belastning och koaktivering. Öppen och sluten kedja tjänar olika syften; i rehabiliteringen behövs båda."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.catena-kinetica"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm31",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Elülső keresztszalag-pótlás után melyik gyakorlat terheli legjobban a graftot (a sípcsont előre csúszásával)?",
+        "sv": "Vilken övning belastar transplantatet mest (genom att skenbenet glider framåt) efter rekonstruktion av främre korsbandet?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Guggolás 0–60° között",
+            "sv": "Knäböj mellan 0° och 60°"
+          },
+          "whyWrong": {
+            "hu": "Zárt láncban a koaktiváció és a kompresszió csökkenti az elülső nyíróerőt.",
+            "sv": "I sluten kedja minskar koaktivering och kompression den främre skjuvkraften."
+          }
+        },
+        {
+          "text": {
+            "hu": "Ülő, nyitott láncú térdfeszítés bokasúllyal a 30–0° tartományban",
+            "sv": "Sittande knäextension i öppen kedja med viktmanschett i området 30–0°"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Combhajlítás (hamstring curl)",
+            "sv": "Hamstringscurl"
+          },
+          "whyWrong": {
+            "hu": "A combhajlítók hátrafelé húzzák a sípcsontot, ez az elülső keresztszalagot tehermentesíti.",
+            "sv": "Hamstrings drar skenbenet bakåt, vilket avlastar främre korsbandet."
+          }
+        },
+        {
+          "text": {
+            "hu": "Szobakerékpár alacsony ellenállással",
+            "sv": "Motionscykel med lågt motstånd"
+          },
+          "whyWrong": {
+            "hu": "Kis nyíróerővel jár; korai rehabilitációs gyakorlat.",
+            "sv": "Ger små skjuvkrafter; en tidig rehabiliteringsövning."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "Nyitott láncú térdfeszítésnél a négyfejű combizom (m. quadriceps femoris) a térdkalácsínon át a feszítés utolsó kb. 30°-ában előre húzza a sípcsontot (tibia), és a disztális teher ezt fokozza: nő a lig. cruciatum anterius feszülése. Ezért ezt a gyakorlatot korán korlátozott szögtartományban, fokozatosan alkalmazzák.",
+        "sv": "Vid knäextension i öppen kedja drar fyrhövdade lårmuskeln (m. quadriceps femoris) via patellarsenan skenbenet (tibia) framåt under de sista ca 30° av extensionen, och den distala lasten förstärker detta: spänningen i lig. cruciatum anterius ökar. Därför används övningen tidigt i begränsat vinkelområde och gradvis."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.catena-kinetica"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm32",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy páciens vállabdukciója tokzsugorodás miatt korlátozott. A domború–homorú szabály alapján milyen irányú csúszással mobilizálod a felkarcsont fejét (caput humeri)?",
+        "sv": "En patients axelabduktion är begränsad på grund av kapselkontraktur. Åt vilket håll mobiliserar du överarmsbenets huvud (caput humeri) enligt konvex–konkavregeln?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Kraniális (felfelé)",
+            "sv": "Kranialt (uppåt)"
+          },
+          "whyWrong": {
+            "hu": "Ez a gördülés iránya; a domború fej a homorú vápán ellentétes irányba csúszik.",
+            "sv": "Det är rullningens riktning; det konvexa huvudet glider åt motsatt håll i den konkava skålen."
+          }
+        },
+        {
+          "text": {
+            "hu": "Kaudális (lefelé)",
+            "sv": "Kaudalt (nedåt)"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Ventrális (előre)",
+            "sv": "Ventralt (framåt)"
+          },
+          "whyWrong": {
+            "hu": "A ventrális csúszás nem az abdukcióhoz tartozik; abdukcióhoz a domború–homorú szabály szerint kaudális csúszás tartozik.",
+            "sv": "Ventral glidning hör inte till abduktion; enligt konvex–konkavregeln hör kaudal glidning till abduktion."
+          }
+        },
+        {
+          "text": {
+            "hu": "Csak tracció, csúszás nem szükséges",
+            "sv": "Endast traktion, glidning behövs inte"
+          },
+          "whyWrong": {
+            "hu": "A tracció enyhíthet és fellazíthat, de az abdukciót kísérő csúszás a kaudális.",
+            "sv": "Traktion kan lindra och lösa upp, men glidningen som hör till abduktion är kaudal."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "A felkarcsont domború feje mozog a homorú ízvápán (cavitas glenoidalis): a gördülés felfelé, a csúszás ellentétes irányba, lefelé történik. Kaudális csúszás nélkül a fej felcsúszik és beszorulhat a vállcsúcs (acromion) alá. A szabály egyszerűsítés, de jó kiindulópont a mobilizáció irányához.",
+        "sv": "Överarmsbenets konvexa huvud rör sig mot den konkava ledskålen (cavitas glenoidalis): rullning uppåt, glidning åt motsatt håll, nedåt. Utan kaudal glidning vandrar huvudet uppåt och kan klämmas under skulderhöjden (acromion). Regeln är en förenkling men en bra utgångspunkt för mobiliseringsriktningen."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.arthrokinematica"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm33",
+      "topic": "biomechanika",
+      "type": "tf",
+      "prompt": {
+        "hu": "Nyitott láncú térdfeszítésnél a homorú sípcsont (tibia) a domború combcsonton (femur) hátrafelé csúszik.",
+        "sv": "Vid knäextension i öppen kedja glider det konkava skenbenet (tibia) bakåt på det konvexa lårbenet (femur)."
+      },
+      "answer": false,
+      "explanation": {
+        "hu": "Hamis. Ha a homorú felszín mozog a rögzített domborún, a gördülés és a csúszás azonos irányú: térdfeszítésnél a sípcsont előre gördül és előre csúszik. Korlátozott térdfeszítésnél ezért a sípcsont ventrális csúszásával mobilizálunk.",
+        "sv": "Falskt. När den konkava ytan rör sig mot den fixerade konvexa sker rullning och glidning åt samma håll: vid knäextension rullar och glider skenbenet framåt. Vid begränsad knäextension mobiliserar man därför med ventral glidning av skenbenet."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.arthrokinematica"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm34",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Melyik a térdízület (articulatio genus) zárt (close-packed) helyzete?",
+        "sv": "Vilket är knäledens (articulatio genus) låsta läge (close-packed position)?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Teljes feszítés külső rotációval",
+            "sv": "Full extension med utåtrotation"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Kb. 25° flexió",
+            "sv": "Ca 25° flexion"
+          },
+          "whyWrong": {
+            "hu": "Ez a nyugalmi (loose-packed) helyzet, amikor a tok a leglazább.",
+            "sv": "Det är viloläget (loose-packed), när kapseln är mest slapp."
+          }
+        },
+        {
+          "text": {
+            "hu": "90° flexió",
+            "sv": "90° flexion"
+          },
+          "whyWrong": {
+            "hu": "Itt a szalagok nagy része laza, a rotáció lehetséges.",
+            "sv": "Här är de flesta ligamenten slappa och rotation är möjlig."
+          }
+        },
+        {
+          "text": {
+            "hu": "Maximális flexió",
+            "sv": "Maximal flexion"
+          },
+          "whyWrong": {
+            "hu": "Maximális hajlításnál a lágyrészek korlátoznak, de az ízfelszínek nem a legjobban illeszkednek.",
+            "sv": "I maximal flexion begränsar mjukdelarna, men ledytorna passar inte bäst ihop."
+          }
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "hu": "Teljes feszítésben, a záró rotáció (screw-home) után a felszínek a legjobban illeszkednek, és a tok és a szalagok feszesek: az ízület stabil, ízületi játék alig vizsgálható. Ízületi játékot és mobilizációt ezért nyugalmi helyzetben végzünk.",
+        "sv": "I full extension, efter slutrotationen (screw-home), passar ytorna bäst ihop och kapsel och ligament är spända: leden är stabil och ledspel kan knappt undersökas. Ledspel och mobilisering görs därför i viloläget."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.arthrokinematica"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm35",
+      "topic": "biomechanika",
+      "type": "tf",
+      "prompt": {
+        "hu": "Kényelmes tempójú járásnál a járásciklus kb. 60%-a támaszfázis és 40%-a lendítőfázis.",
+        "sv": "Vid gång i bekväm takt är ca 60 % av gångcykeln stödfas och 40 % svingfas."
+      },
+      "answer": true,
+      "explanation": {
+        "hu": "Igaz. A támaszfázison belül két kettős támasz (≈10 % mindkettő) és egy egylábas támasz (≈40%) van. Gyorsabb járásnál a lendítés aránya nő, a kettős támasz csökken.",
+        "sv": "Sant. Inom stödfasen finns två dubbelstöd (≈10 % vardera) och ett enbensstöd (≈40 %). Vid snabbare gång ökar svingens andel och dubbelstödet minskar."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.cyclus-gressus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm36",
+      "topic": "biomechanika",
+      "type": "tf",
+      "prompt": {
+        "hu": "Futásnál a kettős támasz aránya nagyobb, mint járásnál.",
+        "sv": "Vid löpning är dubbelstödets andel större än vid gång."
+      },
+      "answer": false,
+      "explanation": {
+        "hu": "Hamis. Futásnál nincs kettős támasz: a támaszfázisok nem fednek át, helyette repülőfázis van, amikor egyik láb sem érinti a talajt. A kettős támasz eltűnése a járás és a futás határa.",
+        "sv": "Falskt. Vid löpning finns inget dubbelstöd: stödfaserna överlappar inte, i stället finns en flygfas då ingen fot har markkontakt. Dubbelstödets försvinnande är gränsen mellan gång och löpning."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.cyclus-gressus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm37",
+      "topic": "biomechanika",
+      "type": "order",
+      "prompt": {
+        "hu": "Állítsd sorrendbe a támaszfázis szakaszait (Perry / Rancho Los Amigos)!",
+        "sv": "Ordna stödfasens delfaser i rätt ordning (Perry / Rancho Los Amigos)!"
+      },
+      "items": [
+        {
+          "hu": "Kezdeti talajérintés (initial contact)",
+          "sv": "Första markkontakt (initial contact)"
+        },
+        {
+          "hu": "Terhelésfelvétel (loading response)",
+          "sv": "Belastningsmottagande (loading response)"
+        },
+        {
+          "hu": "Középső támasz (mid stance)",
+          "sv": "Mittstöd (mid stance)"
+        },
+        {
+          "hu": "Terminális támasz (terminal stance)",
+          "sv": "Terminalt stöd (terminal stance)"
+        },
+        {
+          "hu": "Lendítés előtti fázis (pre-swing)",
+          "sv": "Försving (pre-swing)"
+        }
+      ],
+      "explanation": {
+        "hu": "A támaszfázis a ciklus 0–60%-a: a talajérintés és a terhelésfelvétel a súlyátvétel (első kettős támasz), a középső és terminális támasz az egylábas támasz (sarokemelés a terminálisban), a pre-swing a második kettős támasz. Ezt követi a lendítés három szakasza: kezdeti, középső és terminális lendítés.",
+        "sv": "Stödfasen är 0–60 % av cykeln: första markkontakt och belastningsmottagande utgör viktmottagningen (första dubbelstödet), mittstöd och terminalt stöd är enbensstödet (hälen lyfter i terminalt stöd), försvingen är det andra dubbelstödet. Därefter följer svingens tre delar: initial sving, mittsving och terminal sving."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.cyclus-gressus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm38",
+      "topic": "biomechanika",
+      "type": "order",
+      "prompt": {
+        "hu": "Állítsd sorrendbe a lendítőfázis szakaszait, a támaszfázis utolsó szakaszával kezdve!",
+        "sv": "Ordna svingfasens delfaser, med början i stödfasens sista delfas!"
+      },
+      "items": [
+        {
+          "hu": "Lendítés előtti fázis (pre-swing, 50–62%)",
+          "sv": "Försving (pre-swing, 50–62 %)"
+        },
+        {
+          "hu": "Kezdeti lendítés (initial swing, 62–75%)",
+          "sv": "Initial sving (initial swing, 62–75 %)"
+        },
+        {
+          "hu": "Középső lendítés (mid swing, 75–87%)",
+          "sv": "Mittsving (mid swing, 75–87 %)"
+        },
+        {
+          "hu": "Terminális lendítés (terminal swing, 87–100%)",
+          "sv": "Terminal sving (terminal swing, 87–100 %)"
+        }
+      ],
+      "explanation": {
+        "hu": "A lábujjelemelés a pre-swing végén van (≈60%). A kezdeti lendítésben a térd eléri a kb. 60°-os maximális hajlítást (talajtól való elemelés), a középső lendítésben a lábszár függőleges és a boka semleges, a terminális lendítésben a térd nyúlik, és a combhajlítók fékezik a lábszárat a talajérintés előtt.",
+        "sv": "Tålyftet sker i slutet av försvingen (≈60 %). I initial sving når knät sin maximala flexion på ca 60° (fotfrigång), i mittsving är underbenet lodrätt och fotleden neutral, i terminal sving sträcks knät och hamstrings bromsar underbenet inför markkontakten."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.cyclus-gressus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm39",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Melyik izom akadályozza meg excentrikus munkával, hogy a lábfej a sarokérintés után „lecsattanjon” (foot slap)?",
+        "sv": "Vilken muskel förhindrar med excentriskt arbete att foten \"smäller\" i marken efter hälisättningen (foot slap)?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Gázlóizom (m. soleus)",
+            "sv": "Flundremuskeln (m. soleus)"
+          },
+          "whyWrong": {
+            "hu": "Plantárflexor; a középső és terminális támaszban dolgozik.",
+            "sv": "Den är plantarflexor och arbetar i mittstöd och terminalt stöd."
+          }
+        },
+        {
+          "text": {
+            "hu": "Négyfejű combizom (m. quadriceps femoris)",
+            "sv": "Fyrhövdade lårmuskeln (m. quadriceps femoris)"
+          },
+          "whyWrong": {
+            "hu": "Ekkor a térdhajlítást fékezi, nem a bokát.",
+            "sv": "Den bromsar knäflexionen i detta skede, inte fotleden."
+          }
+        },
+        {
+          "text": {
+            "hu": "Hosszú szárkapocsizom (m. fibularis longus)",
+            "sv": "Långa vadbensmuskeln (m. fibularis longus)"
+          },
+          "whyWrong": {
+            "hu": "Plantárflexor és evertor; a talajérintéskori plantárflexiót nem fékezi.",
+            "sv": "Den är plantarflexor och evertor och bromsar inte plantarflexionen efter markkontakt."
+          }
+        },
+        {
+          "text": {
+            "hu": "Elülső sípcsontizom (m. tibialis anterior)",
+            "sv": "Främre skenbensmuskeln (m. tibialis anterior)"
+          },
+          "whyWrong": null
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "hu": "A terhelésfelvételben a sarokgördülő alatt a lábfej plantárflexióba megy; ezt az elülső sípcsontizom excentrikusan fékezi. Lendítésben ugyanez az izom koncentrikusan emeli a lábfejet. Gyengeségében (pl. n. fibularis communis sérülés) foot slap és steppage-járás alakul ki.",
+        "sv": "I belastningsmottagandet går foten i plantarflexion över hälrockern; främre skenbensmuskeln bromsar detta excentriskt. I svingen lyfter samma muskel foten koncentriskt. Vid svaghet (t.ex. skada på n. fibularis communis) uppstår foot slap och steppagegång."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.activitas-musculorum-in-gressu"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm40",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Melyik izomcsoport fékezi excentrikusan a lábszár előrelendülését (térdfeszítést) a terminális lendítésben?",
+        "sv": "Vilken muskelgrupp bromsar excentriskt underbenets framåtsving (knäextensionen) i terminal sving?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Csípőhajlítók (m. iliopsoas)",
+            "sv": "Höftflexorerna (m. iliopsoas)"
+          },
+          "whyWrong": {
+            "hu": "Ezek a pre-swingben és a kezdeti lendítésben hajtják előre a combot.",
+            "sv": "De driver låret framåt i försving och initial sving."
+          }
+        },
+        {
+          "text": {
+            "hu": "Négyfejű combizom (m. quadriceps femoris)",
+            "sv": "Fyrhövdade lårmuskeln (m. quadriceps femoris)"
+          },
+          "whyWrong": {
+            "hu": "Térdfeszítő; a terminális lendítés végén aktiválódik a talajérintésre készülve, de nem fékezi a feszítést.",
+            "sv": "Den är knäextensor; den aktiveras i slutet av terminal sving inför markkontakt men bromsar inte extensionen."
+          }
+        },
+        {
+          "text": {
+            "hu": "Combhajlítók (mm. ischiocrurales)",
+            "sv": "Hamstrings (mm. ischiocrurales)"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Középső farizom (m. gluteus medius)",
+            "sv": "Mellersta sätesmuskeln (m. gluteus medius)"
+          },
+          "whyWrong": {
+            "hu": "Frontális síkú medencestabilizáló a támaszfázisban.",
+            "sv": "Den stabiliserar bäckenet i frontalplanet under stödfasen."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "A combhajlítók a terminális lendítésben a legaktívabbak: excentrikusan lassítják a térdfeszítést és a csípőhajlítást. Ez a hosszú, gyors excentrikus terhelés magyarázza, miért sérül gyakran a kétfejű combizom (m. biceps femoris) sprintben.",
+        "sv": "Hamstrings är mest aktiva i terminal sving: de bromsar excentriskt knäextensionen och höftflexionen. Denna långa, snabba excentriska belastning förklarar varför tvåhövdade lårmuskeln (m. biceps femoris) ofta skadas vid sprint."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.activitas-musculorum-in-gressu"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm41",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Mikor a legnagyobb a háromfejű lábszárizom (m. triceps surae) aktivitása járás közben?",
+        "sv": "När är vadmuskelns (m. triceps surae) aktivitet störst under gång?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Kezdeti talajérintéskor",
+            "sv": "Vid första markkontakt"
+          },
+          "whyWrong": {
+            "hu": "Ekkor a dorzálflexorok aktívak, a plantárflexorok csendesek.",
+            "sv": "Då är dorsalflexorerna aktiva och plantarflexorerna tysta."
+          }
+        },
+        {
+          "text": {
+            "hu": "A terminális támaszban",
+            "sv": "I terminalt stöd"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "A középső lendítésben",
+            "sv": "I mittsving"
+          },
+          "whyWrong": {
+            "hu": "Lendítés közben a plantárflexorok inaktívak, különben a lábfej beakadna.",
+            "sv": "Under svingen är plantarflexorerna inaktiva, annars skulle foten ta i."
+          }
+        },
+        {
+          "text": {
+            "hu": "A terhelésfelvételben",
+            "sv": "I belastningsmottagandet"
+          },
+          "whyWrong": {
+            "hu": "Ekkor még az elülső sípcsontizom dominál.",
+            "sv": "Då dominerar fortfarande främre skenbensmuskeln."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "A középső támaszban a gázlóizom (m. soleus) excentrikusan fékezi a sípcsont előrebillenését (bokagördülő), a terminális támaszban, sarokemeléskor éri el csúcsaktivitását, és az elrugaszkodással előre hajtja a testet. Gyengeségében rövidül a lépés, és crouch-szerű tartás alakulhat ki.",
+        "sv": "I mittstöd bromsar flundremuskeln (m. soleus) excentriskt skenbenets framåtrörelse (fotledsrocker), i terminalt stöd, när hälen lyfter, når den sin toppaktivitet och driver kroppen framåt i frånskjutet. Vid svaghet blir steget kortare och en crouchliknande hållning kan uppstå."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.activitas-musculorum-in-gressu"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm42",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Mekkora a térdízület (articulatio genus) maximális hajlítása normális járásnál, és mikor éri el?",
+        "sv": "Hur stor är knäledens (articulatio genus) maximala flexion vid normal gång och när uppnås den?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Kb. 60°, a kezdeti lendítésben",
+            "sv": "Ca 60°, i initial sving"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Kb. 20°, a terhelésfelvételben",
+            "sv": "Ca 20°, i belastningsmottagandet"
+          },
+          "whyWrong": {
+            "hu": "Ez a támaszfázisbeli kisebb csúcs (lengéscsillapítás), nem a maximum.",
+            "sv": "Det är den mindre toppen i stödfasen (stötdämpning), inte maximum."
+          }
+        },
+        {
+          "text": {
+            "hu": "Kb. 90°, a középső lendítésben",
+            "sv": "Ca 90°, i mittsving"
+          },
+          "whyWrong": {
+            "hu": "Járáshoz kb. 60° elég; 90° lépcsőzésnél kell.",
+            "sv": "Vid gång räcker ca 60°; 90° behövs vid trappgång."
+          }
+        },
+        {
+          "text": {
+            "hu": "Kb. 40°, a terminális támaszban",
+            "sv": "Ca 40°, i terminalt stöd"
+          },
+          "whyWrong": {
+            "hu": "A terminális támaszban a térd közel nyújtott; 40° a pre-swingre jellemző.",
+            "sv": "I terminalt stöd är knät nästan sträckt; 40° är typiskt för försvingen."
+          }
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "hu": "A térd két hajlítási csúcsot mutat: ≈15–20° a terhelésfelvételben (lengéscsillapítás) és ≈60° a kezdeti lendítésben (a lábfej talajtól való elemelése). Ha a térdhajlítás 60° alatt marad (merev térdes járás), a páciens körzéssel vagy csípőemeléssel kompenzál.",
+        "sv": "Knät har två flexionstoppar: ≈15–20° i belastningsmottagandet (stötdämpning) och ≈60° i initial sving (fotfrigång). Om knäflexionen stannar under 60° (stel knägång) kompenserar patienten med cirkumduktion eller höfthissning."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.activitas-musculorum-in-gressu"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm43",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Mekkora a felső ugróízület (articulatio talocruralis) dorzálflexiója a terminális támasz végén, normális járásnál?",
+        "sv": "Hur stor är dorsalflexionen i övre språngbensleden (articulatio talocruralis) i slutet av terminalt stöd vid normal gång?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "0°",
+            "sv": "0°"
+          },
+          "whyWrong": {
+            "hu": "Semleges helyzet a talajérintéskor és a középső lendítésben van.",
+            "sv": "Neutralläge råder vid markkontakt och i mittsving."
+          }
+        },
+        {
+          "text": {
+            "hu": "Kb. 30°",
+            "sv": "Ca 30°"
+          },
+          "whyWrong": {
+            "hu": "Ez több, mint a legtöbb ember aktív dorzálflexiója; járáshoz nem szükséges.",
+            "sv": "Det är mer än de flestas aktiva dorsalflexion och behövs inte vid gång."
+          }
+        },
+        {
+          "text": {
+            "hu": "Kb. 20° plantárflexió",
+            "sv": "Ca 20° plantarflexion"
+          },
+          "whyWrong": {
+            "hu": "Plantárflexió a pre-swing és a kezdeti lendítés végén van.",
+            "sv": "Plantarflexion förekommer i försving och i början av svingen."
+          }
+        },
+        {
+          "text": {
+            "hu": "Kb. 10°",
+            "sv": "Ca 10°"
+          },
+          "whyWrong": null
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "hu": "A bokagördülő alatt a sípcsont előrebillen, a dorzálflexió a terminális támaszban kb. 10°-ig nő, majd sarokemeléskor plantárflexióba vált. Ha nyújtott térdnél 10°-nál kisebb a dorzálflexió (pl. feszes kétfejű lábikraizom, m. gastrocnemius), korai sarokemelés, kifelé fordított láb vagy térdtúlfeszítés lehet a kompenzáció.",
+        "sv": "Under fotledsrockern lutar skenbenet framåt och dorsalflexionen ökar till ca 10° i terminalt stöd, för att sedan övergå i plantarflexion när hälen lyfter. Är dorsalflexionen med sträckt knä under 10° (t.ex. stram tvåhövdad vadmuskel, m. gastrocnemius) kan tidig hällyft, utåtroterad fot eller knähyperextension bli kompensationen."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.activitas-musculorum-in-gressu"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm44",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Járás közben, a jobb láb támaszfázisában a bal oldali medence lesüllyed. Melyik izom és melyik ideg gyengeségére gondolsz?",
+        "sv": "Under gång sjunker bäckenet på vänster sida när höger ben är i stödfas. Vilken muskel och vilken nerv misstänker du är svag?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Bal m. gluteus medius, bal n. gluteus superior",
+            "sv": "Vänster m. gluteus medius, vänster n. gluteus superior"
+          },
+          "whyWrong": {
+            "hu": "A lesüllyedő oldal a lendítő láb oldala; a medencét a támaszláb abduktorai tartják.",
+            "sv": "Den sjunkande sidan är svingbenets sida; bäckenet hålls av stödbenets abduktorer."
+          }
+        },
+        {
+          "text": {
+            "hu": "Jobb m. gluteus maximus, jobb n. gluteus inferior",
+            "sv": "Höger m. gluteus maximus, höger n. gluteus inferior"
+          },
+          "whyWrong": {
+            "hu": "A nagy farizom gyengesége hátradöntött törzset okoz, nem medencesüllyedést.",
+            "sv": "Svag stora sätesmuskel ger bakåtlutad bål, inte bäckenfall."
+          }
+        },
+        {
+          "text": {
+            "hu": "Jobb középső farizom (m. gluteus medius), jobb n. gluteus superior",
+            "sv": "Höger mellersta sätesmuskel (m. gluteus medius), höger n. gluteus superior"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Jobb m. tibialis anterior, jobb n. fibularis profundus",
+            "sv": "Höger m. tibialis anterior, höger n. fibularis profundus"
+          },
+          "whyWrong": {
+            "hu": "Ez lógó lábat okoz, a medence frontális stabilitását nem befolyásolja.",
+            "sv": "Det ger droppfot och påverkar inte bäckenets stabilitet i frontalplanet."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "Trendelenburg-járás: a támaszláb (jobb) középső farizma nem tudja a medencét vízszintesen tartani, ezért az ellenoldal (bal) süllyed. A m. gluteus medius beidegzése a n. gluteus superior (L4–S1); sérülhet pl. csípőprotézis-műtét vagy helytelen glutealis injekció során. Vizsgálat: Trendelenburg-próba egylábas állásban.",
+        "sv": "Trendelenburggång: stödbenets (höger) mellersta sätesmuskel orkar inte hålla bäckenet vågrätt, därför sjunker motsatt sida (vänster). M. gluteus medius innerveras av n. gluteus superior (L4–S1), som kan skadas t.ex. vid höftprotesoperation eller felaktig glutealinjektion. Undersökning: Trendelenburgs test i enbensstående."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.gressus-pathologicus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm45",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy páciens fibulafej-törés után lendítéskor magasra emeli a térdét, és a lábfeje csattanva ér talajt. Melyik ideg sérült?",
+        "sv": "En patient lyfter efter en fibulahuvudfraktur knät högt i svingen och foten smäller i marken. Vilken nerv är skadad?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "N. tibialis",
+            "sv": "N. tibialis"
+          },
+          "whyWrong": {
+            "hu": "A n. tibialis a plantárflexorokat látja el; sérülésében gyenge az elrugaszkodás, a lábfej-emelés megmarad.",
+            "sv": "N. tibialis försörjer plantarflexorerna; vid skada blir frånskjutet svagt men fotlyftet bevaras."
+          }
+        },
+        {
+          "text": {
+            "hu": "N. femoralis",
+            "sv": "N. femoralis"
+          },
+          "whyWrong": {
+            "hu": "Sérülésében a térdfeszítés gyenge, a térd megbicsaklik a támaszban.",
+            "sv": "Vid skada blir knäextensionen svag och knät viker sig i stödfasen."
+          }
+        },
+        {
+          "text": {
+            "hu": "N. gluteus superior",
+            "sv": "N. gluteus superior"
+          },
+          "whyWrong": {
+            "hu": "Trendelenburg-jelet okoz, nem lógó lábat.",
+            "sv": "Den ger Trendelenburgs tecken, inte droppfot."
+          }
+        },
+        {
+          "text": {
+            "hu": "N. fibularis communis",
+            "sv": "N. fibularis communis"
+          },
+          "whyWrong": null
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "hu": "A n. fibularis communis a fibulafej körül felületesen fut, ezért törés, gipsz vagy keresztbe tett láb nyomása könnyen sérti. Kiesik az elülső sípcsontizom (m. tibialis anterior) és a lábujjfeszítők működése: lógó láb, steppage-járás. Elkülönítendő az L5 gyöki laesio (ott a csípőabdukció is gyenge lehet). Kezelés: bokaortézis (AFO), dorzálflexor-edzés.",
+        "sv": "N. fibularis communis löper ytligt runt fibulahuvudet och skadas därför lätt av fraktur, gips eller tryck från korslagda ben. Funktionen i främre skenbensmuskeln (m. tibialis anterior) och tåextensorerna faller bort: droppfot, steppagegång. Ska skiljas från L5-rotpåverkan (då kan även höftabduktionen vara svag). Behandling: fotledsortos (AFO), dorsalflexorträning."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.gressus-pathologicus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm46",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "A páciensnek jobb oldali térdízületi (articulatio genus) fájdalma van. Milyen járásmintát vársz?",
+        "sv": "Patienten har smärta i höger knäled (articulatio genus). Vilket gångmönster förväntar du dig?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Rövid jobb oldali támaszfázis és rövid bal lépés",
+            "sv": "Kort stödfas på höger sida och kort steg med vänster ben"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Hosszú jobb oldali támaszfázis, hogy a súly a fájós lábon legyen",
+            "sv": "Lång stödfas på höger sida så att vikten vilar på det smärtande benet"
+          },
+          "whyWrong": {
+            "hu": "Éppen fordítva: a páciens minél rövidebb ideig terheli a fájós lábat.",
+            "sv": "Tvärtom: patienten belastar det smärtande benet så kort tid som möjligt."
+          }
+        },
+        {
+          "text": {
+            "hu": "Körzés a jobb lábbal",
+            "sv": "Cirkumduktion med höger ben"
+          },
+          "whyWrong": {
+            "hu": "Körzés a lendítés elégtelenségére jellemző (pl. hemiparézis), nem a fájdalomra.",
+            "sv": "Cirkumduktion är typisk för otillräcklig sving (t.ex. hemipares), inte för smärta."
+          }
+        },
+        {
+          "text": {
+            "hu": "Kiszélesedett alap és szabálytalan lépésritmus",
+            "sv": "Bred bas och oregelbunden stegrytm"
+          },
+          "whyWrong": {
+            "hu": "Ez ataxiára jellemző.",
+            "sv": "Det är typiskt för ataxi."
+          }
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "hu": "Antalgiás járásnál a fájós láb egylábas támasza megrövidül, ezért az ép (bal) láb gyorsan előrelendül, és a lépése rövid lesz. A páciens gyakran a térdét enyhén hajlítva tartja (kisebb kapszulafeszülés). Segédeszköz az ellenoldali kézben és fájdalomcsillapítás javít a mintán.",
+        "sv": "Vid smärthälta förkortas det smärtande benets enbensstöd, därför svingas det friska (vänstra) benet snabbt fram och steget blir kort. Patienten håller ofta knät lätt böjt (mindre kapselspänning). Hjälpmedel i motsatt hand och smärtlindring förbättrar mönstret."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.gressus-pathologicus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm47",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy páciens kis, csoszogó lépésekkel jár, alig lendíti a karját, előrehajolva egyre gyorsabb, apró léptekkel halad, és ajtón áthaladáskor „lefagy”. Melyik struktúra károsodására utal ez?",
+        "sv": "En patient går med små släpande steg, pendlar knappt med armarna, rör sig framåtlutad med allt snabbare småsteg och \"fryser\" i dörröppningar. Skada i vilken struktur talar detta för?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Kisagy (cerebellum)",
+            "sv": "Lillhjärnan (cerebellum)"
+          },
+          "whyWrong": {
+            "hu": "Kisagyi járás széles alapú, dülöngélő, szabálytalan; nem csoszogó és gyorsuló.",
+            "sv": "Cerebellär gång är bredbent, vinglig och oregelbunden, inte släpande och accelererande."
+          }
+        },
+        {
+          "text": {
+            "hu": "Bazális ganglionok (nuclei basales; substantia nigra)",
+            "sv": "De basala ganglierna (nuclei basales; substantia nigra)"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Hátsó kötegek (funiculus posterior)",
+            "sv": "Baksträngarna (funiculus posterior)"
+          },
+          "whyWrong": {
+            "hu": "Szenzoros ataxiában dobbantó járás és pozitív Romberg-próba jellemző.",
+            "sv": "Sensorisk ataxi ger stampande gång och positivt Rombergs test."
+          }
+        },
+        {
+          "text": {
+            "hu": "N. fibularis communis",
+            "sv": "N. fibularis communis"
+          },
+          "whyWrong": {
+            "hu": "Perifériás idegsérülés lógó lábat okoz, nem festinatiót és megtorpanást.",
+            "sv": "En perifer nervskada ger droppfot, inte festination och frysning."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "Ez a Parkinson-járás: a substantia nigra dopaminerg neuronjainak pusztulása miatt a bazális ganglionok hipokinéziát, rigiditást és az automatikus mozgások zavarát okozzák. Külső vizuális (csíkok a padlón) vagy auditív (metronóm) jelzés jelentősen javítja a lépéshosszt, és segít a megtorpanáson.",
+        "sv": "Det är Parkinsongång: förlusten av dopaminerga neuron i substantia nigra gör att de basala ganglierna ger hypokinesi, rigiditet och störda automatiska rörelser. Yttre visuella (linjer på golvet) eller auditiva (metronom) signaler förbättrar steglängden tydligt och hjälper vid frysning."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.gressus-pathologicus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm48",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Stroke után a páciens lendítéskor a bénult lábát félkörívben, oldalra viszi előre, a térde alig hajlik, a karja behajlítva a törzséhez szorul. Mi ennek a mintának a fő oka?",
+        "sv": "Efter stroke för patienten det paretiska benet framåt i en halvcirkel ut åt sidan i svingen, knät böjs knappt och armen hålls flekterad mot bålen. Vad är huvudorsaken till detta mönster?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "A középső farizom (m. gluteus medius) izolált gyengesége",
+            "sv": "Isolerad svaghet i mellersta sätesmuskeln (m. gluteus medius)"
+          },
+          "whyWrong": {
+            "hu": "Ez Trendelenburg-mintát adna támaszban, nem körzést lendítésben.",
+            "sv": "Det ger Trendelenburgmönster i stödfas, inte cirkumduktion i sving."
+          }
+        },
+        {
+          "text": {
+            "hu": "Spasztikus feszítő minta (csípő-extenzió–addukció, térdfeszítés, plantárflexió) és csökkent szelektív motoros kontroll, ezért a láb funkcionálisan „hosszú”",
+            "sv": "Spastiskt extensionsmönster (höftextension–adduktion, knäextension, plantarflexion) och nedsatt selektiv motorisk kontroll, så att benet blir funktionellt \"långt\""
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "Lábszárhossz-különbség miatti rövidebb bénult láb",
+            "sv": "Kortare paretiskt ben på grund av benlängdsskillnad"
+          },
+          "whyWrong": {
+            "hu": "A rövidebb lábat nem kell körzéssel kikerülni; a körzés a funkcionálisan hosszú lábra jellemző.",
+            "sv": "Ett kortare ben behöver inte cirkumduceras; cirkumduktion är typisk för ett funktionellt långt ben."
+          }
+        },
+        {
+          "text": {
+            "hu": "Kisagyi ataxia",
+            "sv": "Cerebellär ataxi"
+          },
+          "whyWrong": {
+            "hu": "Ataxiában szabálytalan, széles alapú a járás, nem sztereotip körzés.",
+            "sv": "Vid ataxi är gången oregelbunden och bredbent, ingen stereotyp cirkumduktion."
+          }
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "hu": "A felső motoneuron-károsodás után a spaszticitás és a tömegszinergiák miatt a lendítő láb nem rövidül meg (kevés térd- és csípőhajlítás, plantárflexió), ezért a páciens körzéssel vagy csípőemeléssel emeli el a lábat a talajtól. A kezelés feladatspecifikus járásgyakorlás, a spaszticitás kezelése és szükség esetén bokaortézis.",
+        "sv": "Efter övre motorneuronskada gör spasticitet och massynergier att svingbenet inte förkortas (lite knä- och höftflexion, plantarflexion), därför använder patienten cirkumduktion eller höfthissning för fotfrigång. Behandlingen är uppgiftsspecifik gångträning, behandling av spasticitet och vid behov fotledsortos."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.gressus-pathologicus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm49",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Egy spasztikus diparézises (cerebrális parézis) gyermek a támaszfázisban folyamatosan behajlított csípővel és térddel, fokozott dorzálflexióval áll. Hogyan nevezzük ezt a járást?",
+        "sv": "Ett barn med spastisk diplegi (cerebral pares) står i stödfasen med ständigt flekterad höft och knä och ökad dorsalflexion. Vad kallas denna gång?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Steppage-járás",
+            "sv": "Steppagegång"
+          },
+          "whyWrong": {
+            "hu": "Steppage a lendítésben látható magas térdemelés lógó láb miatt.",
+            "sv": "Steppage är högt knälyft i svingen på grund av droppfot."
+          }
+        },
+        {
+          "text": {
+            "hu": "Duchenne-járás",
+            "sv": "Duchennegång"
+          },
+          "whyWrong": {
+            "hu": "Ez frontális síkú törzsdőlés a támaszláb felé.",
+            "sv": "Det är en bållutning mot stödbenet i frontalplanet."
+          }
+        },
+        {
+          "text": {
+            "hu": "Parkinson-járás",
+            "sv": "Parkinsongång"
+          },
+          "whyWrong": {
+            "hu": "Felnőttkori neurodegeneratív betegségre jellemző csoszogó járás.",
+            "sv": "Släpande gång typisk för en neurodegenerativ sjukdom hos vuxna."
+          }
+        },
+        {
+          "text": {
+            "hu": "Guggoló (crouch) járás",
+            "sv": "Crouchgång"
+          },
+          "whyWrong": null
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "hu": "A crouch járás okai között szerepel a combhajlítók (mm. ischiocrurales) feszessége, a gyenge plantárflexorok (pl. Achilles-ín-hosszabbítás után) és a csípőhajlító-kontraktúra. A négyfejű combizomra és a térdkalácsra nagy terhelés hárul, ezért a gyermek gyorsan fárad. A kezelés komplex: erősítés, nyújtás, ortézis, botulinumtoxin, műtét.",
+        "sv": "Orsaker till crouchgång är bland annat strama hamstrings (mm. ischiocrurales), svaga plantarflexorer (t.ex. efter hälsenförlängning) och höftflexionskontraktur. Quadriceps och knäskålen belastas hårt och barnet tröttnar snabbt. Behandlingen är sammansatt: styrka, töjning, ortos, botulinumtoxin, kirurgi."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.gressus-pathologicus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm50",
+      "topic": "biomechanika",
+      "type": "tf",
+      "prompt": {
+        "hu": "Duchenne-járásnál a páciens a támaszláb (a gyenge vagy fájós csípő) felé dönti a törzsét, így csökkenti a csípőabduktorok szükséges erejét.",
+        "sv": "Vid Duchennegång lutar patienten bålen mot stödbenet (den svaga eller smärtande höften) och minskar på så sätt den kraft som höftabduktorerna behöver."
+      },
+      "answer": true,
+      "explanation": {
+        "hu": "Igaz. A törzsdőlés a súlypontot a csípőízület (articulatio coxae) fölé viszi, rövidíti a teher erőkarját, így kisebb abduktorerő és kisebb ízületi kompresszió szükséges. Ez a kompenzált Trendelenburg; kétoldali formája a kacsázó járás (pl. izomdisztrófia, kétoldali csípődiszplázia).",
+        "sv": "Sant. Bållutningen flyttar tyngdpunkten över höftleden (articulatio coxae) och förkortar lastens momentarm, så att det krävs mindre abduktorkraft och mindre ledkompression. Det är kompenserad Trendelenburg; den bilaterala formen är vaggande gång (t.ex. muskeldystrofi, bilateral höftdysplasi)."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.gressus-pathologicus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm51",
+      "topic": "biomechanika",
+      "type": "match",
+      "prompt": {
+        "hu": "Párosítsd a járásmintát a jellemző okkal és a fő jellel!",
+        "sv": "Para ihop gångmönstret med typisk orsak och huvudtecken!"
+      },
+      "rows": [
+        [
+          "Trendelenburg / Trendelenburg",
+          "n. gluteus superior",
+          "medencesüllyedés / bäckenfall"
+        ],
+        [
+          "steppage / steppage",
+          "n. fibularis communis",
+          "lábfej-csattanás / fotsmäll"
+        ],
+        [
+          "Parkinson / Parkinson",
+          "nuclei basales",
+          "festinatio / festination"
+        ],
+        [
+          "ataxiás / ataktisk",
+          "cerebellum",
+          "széles alap / bred bas"
+        ],
+        [
+          "hemipléges / hemiplegisk",
+          "tractus corticospinalis",
+          "körzés / cirkumduktion"
+        ]
+      ],
+      "heads": {
+        "hu": [
+          "JÁRÁS",
+          "OK (LATIN)",
+          "FŐ JEL"
+        ],
+        "sv": [
+          "GÅNG",
+          "ORSAK (LATIN)",
+          "HUVUDTECKEN"
+        ]
+      },
+      "explanation": {
+        "hu": "A kóros járásminta jó nyom a laesio helyéhez: perifériás ideg (n. gluteus superior, n. fibularis communis), bazális ganglionok, kisagy vagy a piramispálya (tractus corticospinalis). A mintát mindig célzott vizsgálattal kell megerősíteni (izomerő, érzés, reflexek, koordináció).",
+        "sv": "Det patologiska gångmönstret är en bra ledtråd till skadans läge: perifer nerv (n. gluteus superior, n. fibularis communis), basala ganglierna, lillhjärnan eller pyramidbanan (tractus corticospinalis). Mönstret ska alltid bekräftas med riktad undersökning (muskelstyrka, känsel, reflexer, koordination)."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.gressus-pathologicus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm52",
+      "topic": "biomechanika",
+      "type": "match",
+      "prompt": {
+        "hu": "Párosítsd az emelőosztályt a testi példával és a mechanikai előnnyel!",
+        "sv": "Para ihop hävstångsklassen med exemplet i kroppen och den mekaniska fördelen!"
+      },
+      "rows": [
+        [
+          "I. / I",
+          "fejbiccentés / nickning (art. atlantooccipitalis)",
+          "< 1, = 1 vagy > 1 / < 1, = 1 eller > 1"
+        ],
+        [
+          "II. / II",
+          "lábujjhegyre állás / tåhävning (m. triceps surae)",
+          "> 1"
+        ],
+        [
+          "III. / III",
+          "könyökhajlítás / armbågsflexion (m. biceps brachii)",
+          "< 1"
+        ]
+      ],
+      "heads": {
+        "hu": [
+          "OSZTÁLY",
+          "PÉLDA",
+          "MECHANIKAI ELŐNY"
+        ],
+        "sv": [
+          "KLASS",
+          "EXEMPEL",
+          "MEKANISK FÖRDEL"
+        ]
+      },
+      "explanation": {
+        "hu": "Elsőosztályú emelőnél a mechanikai előny attól függ, melyik kar hosszabb. Másodosztályúnál az erőkar mindig hosszabb (MA > 1, erőt nyerünk), harmadosztályúnál rövidebb (MA < 1, sebességet és mozgásterjedelmet nyerünk). A végtagizmok többsége harmadosztályú emelőn dolgozik.",
+        "sv": "I första klassens hävstång beror den mekaniska fördelen på vilken arm som är längst. I andra klassen är kraftarmen alltid längst (MA > 1, man vinner kraft), i tredje klassen kortast (MA < 1, man vinner hastighet och rörelseomfång). De flesta extremitetsmuskler arbetar på tredje klassens hävstång."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.vectis"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm53",
+      "topic": "biomechanika",
+      "type": "match",
+      "prompt": {
+        "hu": "Párosítsd a magyar kifejezést a svéd és a latin alakkal!",
+        "sv": "Para ihop den ungerska termen med den svenska och den latinska formen!"
+      },
+      "rows": [
+        [
+          "támaszfázis",
+          "ståfas (stödfas)",
+          "phasis statica"
+        ],
+        [
+          "lendítőfázis",
+          "svingfas",
+          "phasis oscillationis"
+        ],
+        [
+          "alátámasztási felület",
+          "understödsyta",
+          "basis sustentationis"
+        ],
+        [
+          "gravitációs vonal",
+          "lodlinje",
+          "linea gravitatis"
+        ],
+        [
+          "erőkar",
+          "momentarm",
+          "brachium momenti"
+        ]
+      ],
+      "explanation": {
+        "hu": "Ezek a biomechanika alapfogalmai. A svéd szakirodalom gyakran angol kifejezéseket is használ (stance, swing, base of support, moment arm), ezért érdemes mindhárom alakot ismerni.",
+        "sv": "Detta är biomekanikens grundbegrepp. Svensk facklitteratur använder ofta även engelska termer (stance, swing, base of support, moment arm), därför är det bra att kunna alla tre formerna."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.cyclus-gressus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm54",
+      "topic": "biomechanika",
+      "type": "order",
+      "prompt": {
+        "hu": "Állítsd sorrendbe az egyensúly-stratégiákat a zavar (lökés) növekvő nagysága szerint!",
+        "sv": "Ordna balansstrategierna efter störningens (knuffens) ökande storlek!"
+      },
+      "items": [
+        {
+          "hu": "Bokastratégia (articulatio talocruralis)",
+          "sv": "Fotledsstrategi (articulatio talocruralis)"
+        },
+        {
+          "hu": "Csípőstratégia (articulatio coxae)",
+          "sv": "Höftstrategi (articulatio coxae)"
+        },
+        {
+          "hu": "Lépésstratégia",
+          "sv": "Stegstrategi"
+        }
+      ],
+      "explanation": {
+        "hu": "Kis, lassú zavarnál a test merev ingaként billen a boka körül; nagyobb, gyorsabb zavarnál vagy keskeny alátámasztáson a csípő és a törzs mozog; ha a súlypont elhagyja az alátámasztási felületet, csak egy lépés (új alátámasztás) menti meg az egyensúlyt. Idős embereknél gyakran túl korán vagy túl kicsi lépéssel reagálnak.",
+        "sv": "Vid liten, långsam störning svajar kroppen som en stel pendel kring fotleden; vid större, snabbare störning eller smal understödsyta rör sig höft och bål; lämnar tyngdpunkten understödsytan räddar bara ett steg (ny understödsyta) balansen. Äldre reagerar ofta för tidigt eller med för korta steg."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.aequilibrium"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm55",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Ideális oldalnézeti testtartásban hol halad a függőón-vonal a térd és a boka szintjén?",
+        "sv": "Var passerar lodlinjen i höjd med knä och fotled vid ideal hållning i sidovy?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Kissé a térdízület tengelye előtt és kissé a külső boka (malleolus lateralis) előtt",
+            "sv": "Strax framför knäledens axel och strax framför yttre fotknölen (malleolus lateralis)"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "A térdízület tengelye mögött és a sarokcsonton (calcaneus) át",
+            "sv": "Bakom knäledens axel och genom hälbenet (calcaneus)"
+          },
+          "whyWrong": {
+            "hu": "A térd mögött haladó vonal hajlító nyomatékot adna, amit folyamatos négyfejűcombizom-munka tartana; ez nem ideális.",
+            "sv": "En linje bakom knät skulle ge ett flexionsmoment som kräver kontinuerligt quadricepsarbete; det är inte idealt."
+          }
+        },
+        {
+          "text": {
+            "hu": "A térdkalácson (patella) át és a lábujjaknál",
+            "sv": "Genom knäskålen (patella) och vid tårna"
+          },
+          "whyWrong": {
+            "hu": "Ez túl elöl van; a vonal nem a térdkalács elülső felszínén fut.",
+            "sv": "Det är för långt fram; linjen går inte genom knäskålens framsida."
+          }
+        },
+        {
+          "text": {
+            "hu": "Pontosan a felső ugróízület tengelyén át",
+            "sv": "Exakt genom övre språngbensledens axel"
+          },
+          "whyWrong": {
+            "hu": "Kendall szerint a vonal kissé a boka előtt halad; ezért aktív a gázlóizom (m. soleus) álláskor.",
+            "sv": "Enligt Kendall passerar linjen strax framför fotleden; därför är flundremuskeln (m. soleus) aktiv i stående."
+          }
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "hu": "Kendall szerint a függőón-vonal a fülcimpán, a vállcsúcson (acromion), a nagy tomporon (trochanter major), kissé a térdtengely előtt és kissé a külső boka előtt halad. A térd előtti vonal passzívan nyújtva tartja a térdet, a boka előtti vonal miatt a plantárflexorok enyhén aktívak. Az egyéni eltérés nagy; önmagában nem diagnózis.",
+        "sv": "Enligt Kendall passerar lodlinjen genom örsnibben, skulderhöjden (acromion), stora trochantern (trochanter major), strax framför knäaxeln och strax framför yttre fotknölen. Linjen framför knät håller knät passivt sträckt, linjen framför fotleden gör plantarflexorerna lätt aktiva. Den individuella variationen är stor; avvikelse är ingen diagnos i sig."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.analysis-posturae"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm56",
+      "topic": "biomechanika",
+      "type": "tf",
+      "prompt": {
+        "hu": "Az Adams-féle előrehajlásos teszten látható egyoldali bordapúp strukturális gerincferdülésre (scoliosis) utal.",
+        "sv": "En ensidig revbensknöl vid Adams framåtböjningstest talar för strukturell skolios (scoliosis)."
+      },
+      "answer": true,
+      "explanation": {
+        "hu": "Igaz. Strukturális ferdülésnél a csigolyák (vertebrae) rotációja a bordákat hátrafelé tolja a domború oldalon, ami előrehajláskor púpként látszik; funkcionális ferdülés (pl. lábhossz-különbség) előrehajláskor eltűnik. Scoliométerrel mérhető; a diagnózist röntgen (Cobb-szög ≥10°) erősíti meg.",
+        "sv": "Sant. Vid strukturell skolios trycker kotornas (vertebrae) rotation revbenen bakåt på den konvexa sidan, vilket syns som en knöl vid framåtböjning; en funktionell skolios (t.ex. benlängdsskillnad) försvinner vid framåtböjning. Kan mätas med skoliometer; diagnosen bekräftas med röntgen (Cobbvinkel ≥10°)."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.analysis-posturae"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm57",
+      "topic": "biomechanika",
+      "type": "tf",
+      "prompt": {
+        "hu": "A kutatások szerint a statikus testtartás-eltérések erősen és megbízhatóan előrejelzik a hátfájást, ezért a „helyes” tartás erőltetése az elsődleges kezelés.",
+        "sv": "Enligt forskningen förutsäger statiska hållningsavvikelser ryggsmärta starkt och tillförlitligt, därför är att tvinga fram en \"korrekt\" hållning den främsta behandlingen."
+      },
+      "answer": false,
+      "explanation": {
+        "hu": "Hamis. A statikus tartás és a gerincfájdalom közötti összefüggés gyenge. A gyógytornász a tartást a funkcióval, a terheléssel és a panaszokkal együtt értelmezi; a változatos testhelyzetek, az erő és a mozgáskontroll fejlesztése fontosabb egy ideális tartás erőltetésénél.",
+        "sv": "Falskt. Sambandet mellan statisk hållning och ryggsmärta är svagt. Fysioterapeuten tolkar hållningen tillsammans med funktion, belastning och besvär; att träna varierade positioner, styrka och rörelsekontroll är viktigare än att tvinga fram en idealhållning."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.analysis-posturae"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm58",
+      "topic": "biomechanika",
+      "type": "tf",
+      "prompt": {
+        "hu": "A kettős lépéshossz (stride length) egy lépéshossz, vagyis az egyik láb sarkától a másik láb sarkáig mért távolság.",
+        "sv": "Dubbelsteglängden (stride length) är en steglängd, dvs. avståndet från ena fotens häl till andra fotens häl."
+      },
+      "answer": false,
+      "explanation": {
+        "hu": "Hamis. A lépéshossz (step length) az egyik és a másik láb sarka közötti távolság; a kettős lépéshossz ugyanannak a lábnak két egymást követő talajfogása közötti távolság, vagyis két lépéshossz összege (pl. 0,65 + 0,70 = 1,35 m). Az aszimmetrikus lépéshossz fájdalomra vagy hemiparézisre utalhat.",
+        "sv": "Falskt. Steglängd (step length) är avståndet mellan ena och andra fotens häl; dubbelsteglängden är avståndet mellan samma fots två på varandra följande markkontakter, alltså summan av två steglängder (t.ex. 0,65 + 0,70 = 1,35 m). Asymmetrisk steglängd kan tyda på smärta eller hemipares."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.parametri-gressus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
+      "id": "bm59",
+      "topic": "biomechanika",
+      "type": "mc",
+      "prompt": {
+        "hu": "Melyik járásparaméter a legjobb egyszerű, átfogó mutatója egy idős páciens funkcionális szintjének és prognózisának?",
+        "sv": "Vilken gångparameter är den bästa enkla, övergripande indikatorn på en äldre patients funktionsnivå och prognos?"
+      },
+      "options": [
+        {
+          "text": {
+            "hu": "Lépésszélesség",
+            "sv": "Stegbredd"
+          },
+          "whyWrong": {
+            "hu": "Hasznos (pl. ataxiában), de kevésbé átfogó mutató.",
+            "sv": "Användbar (t.ex. vid ataxi), men en mindre övergripande indikator."
+          }
+        },
+        {
+          "text": {
+            "hu": "A lábfej kifelé fordulási szöge",
+            "sv": "Fotvinkeln (utåtrotation)"
+          },
+          "whyWrong": {
+            "hu": "Egyéni variáció nagy, prognosztikai értéke kicsi.",
+            "sv": "Stor individuell variation och litet prognostiskt värde."
+          }
+        },
+        {
+          "text": {
+            "hu": "Járássebesség (pl. 10 méteres járásteszttel)",
+            "sv": "Gånghastighet (t.ex. med 10 meter gångtest)"
+          },
+          "whyWrong": null
+        },
+        {
+          "text": {
+            "hu": "A karlendítés amplitúdója",
+            "sv": "Armpendlingens amplitud"
+          },
+          "whyWrong": {
+            "hu": "Parkinson-kórban informatív, általános prognosztikai mutatónak nem alkalmas.",
+            "sv": "Informativ vid Parkinsons sjukdom, men inte lämplig som allmän prognostisk indikator."
+          }
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "hu": "A járássebesség („hatodik vitális jel”) összefügg az eleséssel, a kórházi kezeléssel, az önállósággal és a túléléssel; gyorsan és megbízhatóan mérhető. Kb. 0,1 m/s változás már klinikailag jelentős, idős embereknél <1,0 m/s fokozott kockázatot jelez.",
+        "sv": "Gånghastigheten (\"det sjätte vitala tecknet\") hänger ihop med fall, sjukhusvård, självständighet och överlevnad och mäts snabbt och tillförlitligt. En förändring på ca 0,1 m/s är redan kliniskt betydelsefull, och hos äldre signalerar <1,0 m/s ökad risk."
+      },
+      "link": {
+        "view": "modul-biomechanika",
+        "item": "ph.parametri-gressus"
+      },
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
     }
   ]
 }

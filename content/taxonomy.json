@@ -153,6 +153,10 @@
     "reflexek": {
       "hu": "Reflexek és motoros kontroll",
       "sv": "Reflexer och motorisk kontroll"
+    },
+    "biomechanika": {
+      "hu": "Biomechanika és járás",
+      "sv": "Biomekanik och gång"
     }
   },
   "regions": {
@@ -187,6 +191,10 @@
     "exercise": {
       "hu": "Gyakorlatok",
       "sv": "Övningar"
+    },
+    "movement": {
+      "hu": "Mozgástudomány",
+      "sv": "Rörelsevetenskap"
     }
   },
   "fieldLabels": {

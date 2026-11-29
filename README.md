@@ -3,7 +3,7 @@
 A trilingual (Hungarian · Swedish · Latin) anatomy study app for physiotherapy students, aligned with
 the Karolinska Institutet Fysioterapeutprogrammet (1FY26). It installs on a phone and works offline.
 
-Status: Phase 0 (Foundation) is done, and 29 modules in draft form: musculoskeletal system (11 modules with 3D), nervous system (plexus brachialis, cranial nerves, cerebrum, cerebellum/brainstem/spinal cord, pathways, peripheral nervous system, reflexes and motor control), physiology (7 modules from the cell to exercise physiology), orthopaedics (2) and exercises (3, including children's motor development). Latin names appear everywhere, and the language switch has an LA mode. All content is an unreviewed draft. Start reviewing with [docs/review-notes.md](docs/review-notes.md).
+Status: Phase 0 (Foundation) is done, and 30 modules in draft form: musculoskeletal system (11 modules with 3D), nervous system (plexus brachialis, cranial nerves, cerebrum, cerebellum/brainstem/spinal cord, pathways, peripheral nervous system, reflexes and motor control), physiology (7 modules from the cell to exercise physiology), orthopaedics (2), movement science (biomechanics and gait) and exercises (3, including children's motor development). Latin names appear everywhere, and the language switch has an LA mode. All content is an unreviewed draft. Start reviewing with [docs/review-notes.md](docs/review-notes.md).
 
 ## Run it
 
@@ -43,6 +43,7 @@ content/             the learning content — the source of truth
   cranial-nerves.json
   segments.json      spinal roots C2–S4-5: ISNCSCI key sensory points, key muscles, reflexes (root map)
   lesions.json       lesion simulator presets (texts, side/levels, links); the deficit model is in app.js
+  gait.json          gait cycle: Perry phases, hip/knee/ankle angle keyframes, muscle activity windows
   modules.json       modules: body region, order, lessons, grouped datasheets
   questions.json     quiz questions with explanations
   ki-programme.json  KI 1FY26 courses, credits and topics
@@ -75,6 +76,15 @@ anterior, posterior and central cord syndromes, a single root and cauda equina. 
 which tracts are interrupted on a neuraxis diagram (corticospinal, dorsal column–medial lemniscus, spinothalamic),
 the motor, vibration/position and pain/temperature deficits on the body map (central vs peripheral weakness),
 and tone, tendon reflexes, Babinski and Hoffmann for each side. A practice mode hides the lesion and asks for it.
+
+Under **Mozgás és gyakorlatok** (movement and exercises), two Phase 4 tools sit beside the biomechanics module:
+**Forgatónyomaték és emelők** (`#nyomatek`), a torque calculator for elbow flexion, seated knee extension (with
+and without the patella) and shoulder abduction. It shows moment arms and forces in a drawing, a torque-vs-angle
+curve and the calculation step by step, explains the three lever classes, and generates practice problems
+(torque, angle, muscle force, hip abductors in single-leg stance, mechanical advantage, lever shortening) with
+worked solutions. **A járásciklus** (`#jaras`) animates a gait cycle with the eight Perry phases, hip/knee/ankle
+angle curves and muscle-activity bars on a draggable timeline, lights the active muscles up in 3D, and can show a
+foot-drop (steppage) pattern.
 
 ## Content rules
 

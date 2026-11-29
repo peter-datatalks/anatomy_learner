@@ -918,6 +918,99 @@
       }
     },
     {
+      "id": "biomechanika",
+      "region": "movement",
+      "order": 1,
+      "title": {
+        "hu": "Biomechanika és járás",
+        "sv": "Biomekanik och gång"
+      },
+      "latin": "biomechanica et gressus",
+      "termName": {
+        "hu": "biomechanika",
+        "sv": "biomekanik",
+        "la": "biomechanica"
+      },
+      "kiCourses": [
+        "1FY055"
+      ],
+      "lessons": {
+        "basic": {
+          "hu": "<p>A biomechanika a mozgást a fizika nyelvén írja le: milyen erők hatnak a testre, és hogyan forgatják ezek az ízületeket. A járás a leggyakoribb mozgásunk, ezért a gyógytornász egyik legfontosabb vizsgálati tárgya.</p><ul><li><b>Erők:</b> Newton törvényei a testre is érvényesek. A gravitáció lefelé húz, a talaj ugyanakkora erővel „visszanyom” (talajreakciós erő).</li><li><b>Emelők:</b> a csont (<span class=\"la\">os</span>) az emelőkar, az ízület (<span class=\"la\">articulatio</span>) a forgáspont, az izom húz. Minél messzebb van a teher az ízülettől, annál nehezebb megtartani: egy súlyzó kinyújtott karral sokkal nehezebb, mint a test mellett.</li><li><b>Forgatónyomaték:</b> erő × merőleges erőkar. Ez magyarázza, miért könnyebb egy gyakorlat behajlított térddel vagy könyökkel.</li><li><b>Egyensúly:</b> addig állunk biztosan, amíg a súlypontunk (anatómiai helyzetben a keresztcsont, <span class=\"la\">os sacrum</span>, előtt) a talpak által határolt alátámasztási felület fölött van. Kis kilengést a bokával (<span class=\"la\">articulatio talocruralis</span>), nagyobbat a csípővel (<span class=\"la\">articulatio coxae</span>), a legnagyobbat lépéssel egyenlítünk ki.</li><li><b>Járás:</b> egy járásciklus kb. 60%-a támasz, 40%-a lendítés; közben kétszer rövid ideig mindkét láb a talajon van (kettős támasz).</li><li><b>Kóros járás:</b> a járás mintájából gyakran következtetni lehet az okra, pl. lógó lábfejnél (gyenge elülső sípcsontizom, <span class=\"la\">m. tibialis anterior</span>) a beteg magasra emeli a térdét.</li></ul>",
+          "sv": "<p>Biomekanik beskriver rörelse med fysikens språk: vilka krafter som verkar på kroppen och hur de vrider lederna. Gång är vår vanligaste rörelse och därför ett av fysioterapeutens viktigaste undersökningsområden.</p><ul><li><b>Krafter:</b> Newtons lagar gäller också kroppen. Tyngdkraften drar nedåt och marken \"trycker tillbaka\" med lika stor kraft (markreaktionskraft).</li><li><b>Hävstänger:</b> benet (<span class=\"la\">os</span>) är hävstången, leden (<span class=\"la\">articulatio</span>) vridningsaxeln och muskeln drar. Ju längre från leden lasten är, desto tyngre är den att hålla: en hantel med sträckt arm är mycket tyngre än intill kroppen.</li><li><b>Kraftmoment:</b> kraft × vinkelrät momentarm. Det förklarar varför en övning blir lättare med böjt knä eller böjd armbåge.</li><li><b>Balans:</b> vi står stadigt så länge tyngdpunkten (i anatomiskt läge framför korsbenet, <span class=\"la\">os sacrum</span>) ligger över understödsytan mellan fötterna. Liten svajning parerar vi med fotleden (<span class=\"la\">articulatio talocruralis</span>), större med höften (<span class=\"la\">articulatio coxae</span>) och den största med ett steg.</li><li><b>Gång:</b> ungefär 60 % av en gångcykel är stödfas (ståfas) och 40 % svingfas; två gånger under cykeln står båda fötterna kort i marken (dubbelstöd).</li><li><b>Patologisk gång:</b> gångmönstret avslöjar ofta orsaken, t.ex. vid droppfot (svag främre skenbensmuskel, <span class=\"la\">m. tibialis anterior</span>) lyfter patienten knät högt (steppagegång).</li></ul>"
+        },
+        "university": {
+          "hu": "<p><b>Kinetika és Newton törvényei.</b> I. tehetetlenség, II. F = m × a (súlyerő G = m × g, g = 9,81 m/s²), III. hatás–ellenhatás (talajreakciós erő). Forgatónyomaték: M = F × d, ahol d a forgástengely és az erő hatásvonala közötti merőleges távolság; ha az erő szöget zár be a karral, M = F × r × sin θ. Statikus egyensúlyban: izomerő × izomerőkar = teher × teherkar.</p><ul><li><b>Emelőosztályok:</b> I. – forgáspont középen (fejbiccentés az <span class=\"la\">articulatio atlantooccipitalis</span>-ban; <span class=\"la\">m. triceps brachii</span> az <span class=\"la\">olecranon</span>-on); II. – teher középen, mechanikai előny (MA = erőkar/teherkar) &gt; 1 (lábujjhegyre állás a <span class=\"la\">m. triceps surae</span>-vel, egyszerűsített modell); III. – erő középen, MA &lt; 1 (<span class=\"la\">m. biceps brachii</span> a könyökön; a legtöbb végtagizom). Kis MA = nagy izomerő, de nagy sebesség és mozgásterjedelem.</li><li><b>Erőkar és ízületi szög:</b> a teher erőkarja = távolság × sin θ; 90°-os könyökhajlításnál maximális, 30°-nál a fele. Az izom erőkarja is változik (a <span class=\"la\">m. biceps brachii</span>-é kb. 90° körül a legnagyobb). Anatómiai csigák: a térdkalács (<span class=\"la\">patella</span>) növeli a <span class=\"la\">m. quadriceps femoris</span> erőkarját.</li><li><b>Izomerő kontra külső teher:</b> a legtöbb izom erőkarja kicsi, ezért az izomerő és az ízületi kompresszió a teher sokszorosa (egylábas állásnál a csípőízületre, <span class=\"la\">articulatio coxae</span>, kb. 2,5–3 × testsúly hat).</li><li><b>Hossz–erő és erő–sebesség:</b> középhosszon a legnagyobb az aktív erő; két ízületes izmoknál aktív és passzív elégtelenség. Koncentrikusan a sebességgel csökken az erő, excentrikusan az izometriásnál nagyobb erő érhető el.</li><li><b>Súlypont és stabilitás:</b> súlypont kb. a testmagasság 55%-ánál, S2 előtt; stabil, ha a gravitációs vonal az alátámasztási felületen belül esik. Egyensúly-stratégiák: boka → csípő → lépés, a zavar nagyságától függően; anticipációs testtartási igazítás az akaratlagos mozgás előtt.</li><li><b>Talajreakciós erő:</b> járásnál kétpúpú függőleges görbe (≈1,1–1,2 × testsúly), futásnál ≈2–3 × testsúly. A vektor helyzete az ízülethez képest adja a külső nyomatékot.</li><li><b>Nyitott és zárt kinetikai lánc:</b> szabad vagy rögzített disztális vég; a zárt lánc kompressziót és koaktivációt, a nyitott lánc izolált terhelést és (a térdnél) elülső nyíróerőt ad.</li><li><b>Artrokinematika:</b> gördülés, csúszás, pörgés. Domború a homorún: ellentétes gördülés és csúszás (felkarcsontfej abdukcióban lefelé csúszik); homorú a domborún: azonos irány (sípcsont előre csúszik nyitott láncú térdfeszítésnél).</li><li><b>Járásciklus:</b> támasz ≈60% (kezdeti talajérintés, terhelésfelvétel, középső és terminális támasz, pre-swing), lendítés ≈40% (kezdeti, középső, terminális lendítés); kettős támasz ≈2 × 10%. A <span class=\"la\">m. tibialis anterior</span> a terhelésfelvételben excentrikus, a <span class=\"la\">m. quadriceps femoris</span> lengéscsillapít, a <span class=\"la\">m. gluteus medius</span> a medencét tartja, a <span class=\"la\">m. soleus</span> fékezi a sípcsontot, majd elrugaszkodik, a combhajlítók (<span class=\"la\">mm. ischiocrurales</span>) a terminális lendítésben fékeznek.</li><li><b>Járásparaméterek:</b> sebesség = lépéshossz × kadencia; felnőtt ≈1,2–1,4 m/s, ≈100–120 lépés/perc, lépéshossz ≈0,6–0,75 m.</li><li><b>Kóros járás:</b> Trendelenburg (<span class=\"la\">m. gluteus medius</span>, <span class=\"la\">n. gluteus superior</span>), Duchenne (törzsdőlés a támaszláb felé), steppage (<span class=\"la\">n. fibularis communis</span>, L5), antalgiás, hemipléges körzés, Parkinson (csoszogás, festinatio), crouch (cerebrális parézis), ataxiás (<span class=\"la\">cerebellum</span> vagy hátsó kötegek).</li></ul>",
+          "sv": "<p><b>Kinetik och Newtons lagar.</b> I. tröghet, II. F = m × a (tyngdkraft G = m × g, g = 9,81 m/s²), III. verkan–motverkan (markreaktionskraft). Kraftmoment: M = F × d, där d är det vinkelräta avståndet mellan vridningsaxeln och kraftens verkningslinje; bildar kraften en vinkel med hävarmen gäller M = F × r × sin θ. I statisk jämvikt: muskelkraft × muskelns momentarm = last × lastens momentarm.</p><ul><li><b>Hävstångsklasser:</b> I – axeln i mitten (nickning i <span class=\"la\">articulatio atlantooccipitalis</span>; <span class=\"la\">m. triceps brachii</span> på <span class=\"la\">olecranon</span>); II – lasten i mitten, mekanisk fördel (MA = kraftarm/lastarm) &gt; 1 (tåhävning med <span class=\"la\">m. triceps surae</span>, förenklad modell); III – kraften i mitten, MA &lt; 1 (<span class=\"la\">m. biceps brachii</span> över armbågen; de flesta extremitetsmuskler). Liten MA = stor muskelkraft men stor hastighet och rörelseomfång.</li><li><b>Momentarm och ledvinkel:</b> lastens momentarm = avstånd × sin θ; maximal vid 90° armbågsflexion, hälften vid 30°. Även muskelns momentarm varierar (för <span class=\"la\">m. biceps brachii</span> störst kring 90°). Anatomiska trissor: knäskålen (<span class=\"la\">patella</span>) ökar momentarmen för <span class=\"la\">m. quadriceps femoris</span>.</li><li><b>Muskelkraft kontra yttre last:</b> de flesta muskler har kort momentarm, därför blir muskelkraften och ledkompressionen en mångfald av lasten (vid enbensstående belastas höftleden, <span class=\"la\">articulatio coxae</span>, med ca 2,5–3 × kroppsvikten).</li><li><b>Längd–kraft och kraft–hastighet:</b> störst aktiv kraft vid mellanlängd; aktiv och passiv insufficiens hos tvåledsmuskler. Koncentriskt minskar kraften med hastigheten, excentriskt kan kraften bli större än isometriskt.</li><li><b>Tyngdpunkt och stabilitet:</b> tyngdpunkten ligger vid ca 55 % av kroppslängden, framför S2; stabilt när lodlinjen faller inom understödsytan. Balansstrategier: fotled → höft → steg, beroende på störningens storlek; förberedande postural justering före viljemässig rörelse.</li><li><b>Markreaktionskraft:</b> tvåpucklig vertikal kurva vid gång (≈1,1–1,2 × kroppsvikten), vid löpning ≈2–3 × kroppsvikten. Vektorns läge i förhållande till leden ger det yttre momentet.</li><li><b>Öppen och sluten kinetisk kedja:</b> fri eller fixerad distal ände; sluten kedja ger kompression och koaktivering, öppen kedja isolerad belastning och (i knäet) främre skjuvkraft.</li><li><b>Artrokinematik:</b> rullning, glidning, spinn. Konvex mot konkav: motsatt rullning och glidning (humerushuvudet glider nedåt vid abduktion); konkav mot konvex: samma riktning (skenbenet glider framåt vid knäextension i öppen kedja).</li><li><b>Gångcykeln:</b> stödfas ≈60 % (första markkontakt, belastningsmottagande, mittstöd, terminalt stöd, försving), svingfas ≈40 % (initial, mitt- och terminal sving); dubbelstöd ≈2 × 10 %. <span class=\"la\">M. tibialis anterior</span> arbetar excentriskt i belastningsmottagandet, <span class=\"la\">m. quadriceps femoris</span> stötdämpar, <span class=\"la\">m. gluteus medius</span> håller bäckenet, <span class=\"la\">m. soleus</span> bromsar skenbenet och skjuter sedan ifrån, hamstrings (<span class=\"la\">mm. ischiocrurales</span>) bromsar i terminal sving.</li><li><b>Gångparametrar:</b> hastighet = steglängd × kadens; vuxna ≈1,2–1,4 m/s, ≈100–120 steg/min, steglängd ≈0,6–0,75 m.</li><li><b>Patologisk gång:</b> Trendelenburg (<span class=\"la\">m. gluteus medius</span>, <span class=\"la\">n. gluteus superior</span>), Duchenne (bållutning mot stödbenet), steppage/droppfot (<span class=\"la\">n. fibularis communis</span>, L5), smärthälta, hemiplegisk cirkumduktion, Parkinson (släpande steg, festination), crouch (cerebral pares), ataktisk (<span class=\"la\">cerebellum</span> eller baksträngarna).</li></ul>"
+        },
+        "clinical": {
+          "hu": "<p>A gyógytornász a biomechanikát a vizsgálatban és a gyakorlatok adagolásában egyaránt használja.</p><ul><li><b>Megfigyeléses járáselemzés:</b> oldalról, elölről és hátulról, mezítláb és cipőben, fázisonként és ízületenként (boka, térd, csípő, medence, törzs, karlendítés); videó lassítva. Kérdezd: hol tér el a normálistól, és mi lehet az oka (fájdalom, gyengeség, mozgáskorlátozottság, spaszticitás, érzészavar)?</li><li><b>Mérés:</b> 10 méteres járásteszt (sebesség; &gt;0,8 m/s közösségi járás), 6 perces járásteszt, Timed Up and Go, kadencia lépésszámlálással, lépéshossz-aszimmetria. Egyensúly: Romberg, Berg-skála, Mini-BESTest, egylábon állás.</li><li><b>Mintafelismerés:</b> medencesüllyedés → a <span class=\"la\">m. gluteus medius</span> és a <span class=\"la\">n. gluteus superior</span> vizsgálata (Trendelenburg-próba); magas térdemelés és lábfej-csattanás → a <span class=\"la\">m. tibialis anterior</span> és a <span class=\"la\">n. fibularis communis</span> vizsgálata, sarkon járás (L5); széles alap → kisagyi próbák és Romberg; csoszogás, festinatio → Parkinson-kór; körzés és merev térd → stroke utáni spaszticitás.</li><li><b>Testtartás:</b> függőón-vonal és szimmetria, Adams-teszt gerincferdülésre; mindig a funkcióval és a panaszokkal együtt értelmezd, a statikus tartás és a fájdalom kapcsolata gyenge.</li><li><b>Gyakorlatok fokozása emelőgondolkodással:</b> rövidebb teherkar = könnyebb (behajlított térdes lábemelés, fekvőtámasz térdelve, oldalemelés behajlított könyökkel), hosszabb kar = nehezebb. Ezenkívül: alátámasztási felület szűkítése, nyitottról zárt láncra vagy fordítva, a sebesség és a mozgástartomány változtatása.</li><li><b>Segédeszközök:</b> a bot az ellenoldali kézben csökkenti a csípőabduktorok szükséges erejét és a csípőízület (<span class=\"la\">articulatio coxae</span>) terhelését; a bokaortézis (AFO) lógó lábnál biztosítja a talajtól való elemelést.</li><li><b>Vészjelek:</b> hirtelen fellépő lógó láb vagy egyoldali gyengeség, nyereg-érzészavar, vizelet- vagy székletinkontinencia, gyorsan romló járás – azonnali orvosi kivizsgálás.</li></ul><p class=\"note\">Oktatási célú összefoglaló; nem helyettesíti a szakmai irányelveket és az egyéni klinikai döntést.</p>",
+          "sv": "<p>Fysioterapeuten använder biomekaniken både vid undersökning och vid dosering av övningar.</p><ul><li><b>Observationell gånganalys:</b> från sidan, framifrån och bakifrån, barfota och med skor, fas för fas och led för led (fotled, knä, höft, bäcken, bål, armpendling); video i slow motion. Fråga: var avviker gången från det normala och vad kan orsaken vara (smärta, svaghet, rörelseinskränkning, spasticitet, sensorisk störning)?</li><li><b>Mätning:</b> 10 meter gångtest (hastighet; &gt;0,8 m/s gång i samhället), 6 minuters gångtest, Timed Up and Go, kadens med stegräkning, asymmetri i steglängd. Balans: Rombergs test, Bergs balansskala, Mini-BESTest, stående på ett ben.</li><li><b>Mönsterigenkänning:</b> bäckenfall → undersök <span class=\"la\">m. gluteus medius</span> och <span class=\"la\">n. gluteus superior</span> (Trendelenburgs test); högt knälyft och fotsmäll → undersök <span class=\"la\">m. tibialis anterior</span> och <span class=\"la\">n. fibularis communis</span>, hälgång (L5); bred bas → cerebellära test och Rombergs test; släpande steg, festination → Parkinsons sjukdom; cirkumduktion och stelt knä → spasticitet efter stroke.</li><li><b>Hållning:</b> lodlinje och symmetri, Adams test för skolios; tolka alltid tillsammans med funktion och besvär, sambandet mellan statisk hållning och smärta är svagt.</li><li><b>Gradera övningar med hävstångstänkande:</b> kortare lastarm = lättare (benlyft med böjt knä, armhävning på knä, sidolyft med böjd armbåge), längre hävarm = tyngre. Dessutom: minska understödsytan, växla mellan öppen och sluten kedja, ändra hastighet och rörelseomfång.</li><li><b>Hjälpmedel:</b> en käpp i motsatt hand minskar den kraft höftabduktorerna behöver och belastningen på höftleden (<span class=\"la\">articulatio coxae</span>); en fotledsortos (AFO) säkrar fotfrigången vid droppfot.</li><li><b>Varningsflaggor:</b> plötslig droppfot eller ensidig svaghet, sadelanestesi, urin- eller avföringsinkontinens, snabbt försämrad gång – omedelbar medicinsk bedömning.</li></ul><p class=\"note\">Sammanfattning för utbildningssyfte; ersätter inte professionella riktlinjer eller individuell klinisk bedömning.</p>"
+        }
+      },
+      "structureGroups": [
+        {
+          "title": {
+            "hu": "Erők és emelők",
+            "sv": "Krafter och hävstänger"
+          },
+          "structures": [
+            "ph.vectis",
+            "ph.momentum-virium",
+            "ph.brachium-momenti",
+            "ph.relatio-longitudo-tensio",
+            "ph.vis-reactionis-soli",
+            "ph.catena-kinetica",
+            "ph.arthrokinematica"
+          ]
+        },
+        {
+          "title": {
+            "hu": "Egyensúly és testtartás",
+            "sv": "Balans och hållning"
+          },
+          "structures": [
+            "ph.centrum-gravitatis",
+            "ph.aequilibrium",
+            "ph.analysis-posturae"
+          ]
+        },
+        {
+          "title": {
+            "hu": "Járás",
+            "sv": "Gång"
+          },
+          "structures": [
+            "ph.cyclus-gressus",
+            "ph.activitas-musculorum-in-gressu",
+            "ph.parametri-gressus",
+            "ph.gressus-pathologicus"
+          ]
+        }
+      ],
+      "structures": [
+        "ph.vectis",
+        "ph.momentum-virium",
+        "ph.brachium-momenti",
+        "ph.relatio-longitudo-tensio",
+        "ph.vis-reactionis-soli",
+        "ph.catena-kinetica",
+        "ph.arthrokinematica",
+        "ph.centrum-gravitatis",
+        "ph.aequilibrium",
+        "ph.analysis-posturae",
+        "ph.cyclus-gressus",
+        "ph.activitas-musculorum-in-gressu",
+        "ph.parametri-gressus",
+        "ph.gressus-pathologicus"
+      ],
+      "review": {
+        "status": "draft",
+        "by": null,
+        "date": null
+      }
+    },
+    {
       "id": "plexus",
       "region": "nervous",
       "order": 1,
