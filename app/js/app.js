@@ -193,7 +193,7 @@ function routeContext(key){
   if(key==='gyokterkep')return {section:'tananyag',area:AREAS[1],module:'gyokterkep'};
   if(key==='meres'||key.startsWith('meres-'))return {section:'tananyag',area:AREAS[3],module:'meres'};
   if(key==='esetek'||key.startsWith('eset-'))return {section:'tananyag',area:AREAS[3],module:'esetek'};
-  if(key==='nyomatek'||key==='jaras')return {section:'tananyag',area:AREAS[4],module:key};
+  if(key==='nyomatek'||key==='jaras'||key==='tartas')return {section:'tananyag',area:AREAS[4],module:key};
   if(key==='lezio')return {section:'tananyag',area:AREAS[1],module:'lezio'};
   if(key==='tananyag'||key==='ki-utvonal')return {section:'tananyag'};
   if(key==='statisztika'||key==='haladas')return {section:'haladas'};
@@ -215,7 +215,7 @@ function renderNav(cur){
       inner=mods.map(m=>{const head=a.regions.length>1&&m.region!==lastReg?`<div class="subgrp">${esc(u(REGIONS[m.region].hu,REGIONS[m.region].sv))}</div>`:'';lastReg=m.region;
         return head+modLink(moduleRoute(m.id),m.navLabel||m.title,m.latin,ctx.module===m.id)}).join('');
       if(a.id==='klinikum')inner=modLink('esetek',{hu:'Klinikai esetek',sv:'Kliniska fall'},'casus clinici',ctx.module==='esetek')+modLink('meres',{hu:'Mérőeszközök',sv:'Utfallsmått'},'instrumenta mensurae',ctx.module==='meres')+inner;
-      if(a.id==='gyakorlat')inner=modLink('nyomatek',{hu:'Forgatónyomaték és emelők',sv:'Kraftmoment och hävstänger'},'momentum virium',ctx.module==='nyomatek')+modLink('jaras',{hu:'A járásciklus',sv:'Gångcykeln'},'cyclus gressus',ctx.module==='jaras')+inner;
+      if(a.id==='gyakorlat')inner=modLink('nyomatek',{hu:'Forgatónyomaték és emelők',sv:'Kraftmoment och hävstänger'},'momentum virium',ctx.module==='nyomatek')+modLink('jaras',{hu:'A járásciklus',sv:'Gångcykeln'},'cyclus gressus',ctx.module==='jaras')+modLink('tartas',{hu:'Testtartás és mozgáselemzés',sv:'Hållning och rörelseanalys'},'analysis posturae et motus',ctx.module==='tartas')+inner;
       if(a.id==='ideg')inner+=modLink('agyidegek',{hu:'A 12 agyideg',sv:'De tolv kranialnerverna'},'nervi craniales',ctx.module==='agyidegek')+modLink('gyokterkep',{hu:'Gyökök térképe',sv:'Rotkarta'},'dermatomata et myotomata',ctx.module==='gyokterkep')+modLink('lezio',{hu:'Lézió-szimulátor',sv:'Lesionssimulator'},'simulatio laesionum',ctx.module==='lezio');
     }
     return `<button class="area${open?' open':''}" data-area="${a.id}" aria-expanded="${open}">${navLabel(a.hu,a.sv)}<span class="chev">${open?'−':'+'}</span></button>${open?`<div class="area-list">${inner}</div>`:''}`;
@@ -247,6 +247,7 @@ function buildSearch(){
   Object.values(MODS).forEach(m=>SEARCH.push({t:'module',id:m.id,la:m.latin,hu:m.title.hu,sv:m.title.sv,href:'#'+moduleRoute(m.id)}));
   SEARCH.push({t:'module',id:'esetek',la:'casus clinici',hu:'Klinikai esetek',sv:'Kliniska fall',syn:'eset beteg patient fall klinikai',href:'#esetek'});
   SEARCH.push({t:'module',id:'meres',la:'instrumenta mensurae',hu:'Mérőeszközök: Berg, TUG, 6MWT, 10MWT, Ashworth',sv:'Utfallsmått: Berg, TUG, 6MWT, 10MWT, Ashworth',syn:'Berg TUG 6MWT 10MWT Ashworth mérés teszt test',href:'#meres'});
+  SEARCH.push({t:'module',id:'tartas',la:'analysis posturae et motus',hu:'Testtartás- és mozgáselemzés',sv:'Hållnings- och rörelseanalys',syn:'testtartás tartás posture hållning függővonal lodlinje kyphosis lordosis scoliosis Janda Kendall guggolás knäböj valgus Trendelenburg megfigyelés observation',href:'#tartas'});
   SEARCH.push({t:'module',id:'jaras',la:'cyclus gressus',hu:'A járásciklus',sv:'Gångcykeln',syn:'járás gait gång steppage támaszfázis lendítőfázis ståfas svingfas',href:'#jaras'});
   SEARCH.push({t:'module',id:'nyomatek',la:'momentum virium et vectes',hu:'Forgatónyomaték és emelők',sv:'Kraftmoment och hävstänger',syn:'nyomaték emelő erőkar torque lever hävarm momentarm biomechanika',href:'#nyomatek'});
   SEARCH.push({t:'module',id:'lezio',la:'simulatio laesionum',hu:'Lézió-szimulátor',sv:'Lesionssimulator',syn:'Brown-Séquard Wallenberg capsula interna cauda equina gerincvelő-sérülés',href:'#lezio'});
@@ -301,6 +302,9 @@ function csCardLib(){return `<a class="mcard tool" href="#esetek" style="--c:var
 function msCardLib(){return `<a class="mcard tool" href="#meres" style="--c:var(--good);--cs:var(--good-soft)"><span class="mcard-ic">${REGION_IC.neurorehab}</span>
     <span class="mcard-main"><b>${esc(lang==='la'?'instrumenta mensurae':u('Mérőeszközök','Utfallsmått'))}</b><span class="small muted la">${esc(lang==='la'?u('Mérőeszközök','Utfallsmått'):'instrumenta mensurae')}</span>
     <span class="small muted">${MEASURES.map(m=>m.abbr).join(' · ')}</span></span><span class="tag3d tool-tag">${u('Eszköz','Verktyg')}</span></a>`}
+function psCardLib(){return `<a class="mcard tool" href="#tartas" style="--c:var(--accent);--cs:var(--accent-soft)"><span class="mcard-ic">${REGION_IC.movement}</span>
+    <span class="mcard-main"><b>${esc(lang==='la'?'analysis posturae et motus':u('Testtartás- és mozgáselemzés','Hållnings- och rörelseanalys'))}</b><span class="small muted la">${esc(lang==='la'?u('Testtartás- és mozgáselemzés','Hållnings- och rörelseanalys'):'analysis posturae et motus')}</span>
+    <span class="small muted">${u('Ellenőrzőlisták · Janda- és Kendall-mintázatok · gyakorlás','Checklistor · Janda- och Kendallmönster · övning')}</span></span><span class="tag3d tool-tag">${u('Eszköz','Verktyg')}</span></a>`}
 function gaCardLib(){return `<a class="mcard tool" href="#jaras" style="--c:var(--accent);--cs:var(--accent-soft)"><span class="mcard-ic">${REGION_IC.exercise}</span>
     <span class="mcard-main"><b>${esc(lang==='la'?'cyclus gressus':u('A járásciklus','Gångcykeln'))}</b><span class="small muted la">${esc(lang==='la'?u('A járásciklus','Gångcykeln'):'cyclus gressus')}</span>
     <span class="small muted">${u('Animáció · ízületi szögek · izomaktivitás 3D-ben','Animation · ledvinklar · muskelaktivitet i 3D')}</span></span><span class="tag3d">3D</span></a>`}
@@ -318,7 +322,7 @@ function viewLibrary(){
     const mods=modulesOfArea(a);let lastReg=null;
     const rows=mods.map(m=>{const [qn,seen]=moduleProgress(m);const head=a.regions.length>1&&m.region!==lastReg?`<h3 class="eyebrow list-head">${esc(u(REGIONS[m.region].hu,REGIONS[m.region].sv))}</h3>`:'';lastReg=m.region;
       return (head?'</div>'+head+'<div class="mgrid">':'')+modCard(moduleRoute(m.id),u(m.title.hu,m.title.sv),m.latin,m.structures.length,qn,seen,m.region,!!MOD3D[m.id])}).join('');
-    const extra=a.id==='ideg'?(()=>{const qs=Q.filter(q=>q.topic==='agyideg');return modCard('agyidegek',u('A 12 agyideg','De tolv kranialnerverna'),'nervi craniales',CN.length,qs.length,qs.filter(q=>srs[q.id]).length,'head-neck',false)})()+toolCard()+lzCard():a.id==='gyakorlat'?tqCard()+gaCardLib():a.id==='klinikum'?csCardLib()+msCardLib():'';
+    const extra=a.id==='ideg'?(()=>{const qs=Q.filter(q=>q.topic==='agyideg');return modCard('agyidegek',u('A 12 agyideg','De tolv kranialnerverna'),'nervi craniales',CN.length,qs.length,qs.filter(q=>srs[q.id]).length,'head-neck',false)})()+toolCard()+lzCard():a.id==='gyakorlat'?tqCard()+gaCardLib()+psCardLib():a.id==='klinikum'?csCardLib()+msCardLib():'';
     return `<section class="card list-card" id="area-${a.id}"><h2 class="area-h"><span class="area-ic" style="--c:var(--${REGION_TINT[a.regions[0]]||'accent'})">${REGION_IC[a.regions[0]]}</span>${lb(a.hu,a.sv)}</h2><div class="mgrid">${rows}${extra}</div></section>`.replace('<div class="mgrid"></div>','');
   }).join('')}`;
 }
@@ -360,9 +364,10 @@ function viewModule(id){
     esetek:[u('Klinikai esetek','Kliniska fall'),u('Anamnézistől a tervig, döntésekkel és magyarázattal','Från anamnes till plan, med beslut och förklaringar')],
     meres:[u('Mérőeszközök','Utfallsmått'),u('Berg, TUG, 10MWT, 6MWT, Ashworth: pontozás és értelmezés','Berg, TUG, 10MWT, 6MWT, Ashworth: poängsättning och tolkning')],
     nyomatek:[u('Forgatónyomaték és emelők','Kraftmoment och hävstänger'),u('Interaktív kalkulátor és számolási feladatok lépésenkénti megoldással','Interaktiv kalkylator och räkneuppgifter med lösning steg för steg')],
+    tartas:[u('Testtartás- és mozgáselemzés','Hållnings- och rörelseanalys'),u('Ellenőrzőlista álló testtartáshoz és mozgásfeladatokhoz, mintázatokkal','Checklista för stående hållning och rörelseuppgifter, med mönster')],
     jaras:[u('A járásciklus','Gångcykeln'),u('Animáció ízületi szögekkel és izomaktivitással, 3D-ben','Animation med ledvinklar och muskelaktivitet, i 3D')],
     lezio:[u('Lézió-szimulátor','Lesionssimulator'),u('Válassz sérülést: mely pályák szakadnak meg, és milyen kiesés lesz','Välj en skada: vilka banor avbryts och vilket bortfall blir det')]};
-  const TOOLS_FOR={neurorehab:['esetek','meres','lezio'],'orto-also':['esetek','meres'],'orto-felso-gerinc':['esetek'],biomechanika:['nyomatek','jaras'],periferias:['gyokterkep','lezio'],reflexek:['gyokterkep','lezio'],gerinc:['gyokterkep'],'kisagy-agytorzs':['lezio','gyokterkep'],palyak:['lezio'],nagyagy:['lezio']};
+  const TOOLS_FOR={neurorehab:['esetek','meres','lezio'],'orto-also':['esetek','meres','tartas'],'orto-felso-gerinc':['esetek','tartas'],biomechanika:['nyomatek','jaras','tartas'],periferias:['gyokterkep','lezio'],reflexek:['gyokterkep','lezio'],gerinc:['gyokterkep'],'kisagy-agytorzs':['lezio','gyokterkep'],palyak:['lezio'],nagyagy:['lezio']};
   const tool=(TOOLS_FOR[id]||[]).length?`<div class="tool-links">${TOOLS_FOR[id].map(k=>`<a class="tool-link" href="#${k}"><span class="tool-link-ic">${REGION_IC.nervous}</span><span><b>${TL[k][0]}</b><span class="small muted">${TL[k][1]}</span></span><span class="chev">›</span></a>`).join('')}</div>`:'';
   const main=tool+`<div class="tabs" role="tablist" id="modTabs">${tabs.map(([k,l])=>`<button role="tab" data-tab="${k}" aria-selected="${st.tab===k}">${l}</button>`).join('')}</div>
   <section class="card">${body}</section>`;
@@ -1722,8 +1727,219 @@ function bindCase(id){
   document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{const el=$('#cs-step-'+b.dataset.go);if(el){el.scrollIntoView({block:'start',behavior:'smooth'})}});
 }
 
+/* ============================== POSTURE AND MOVEMENT ANALYSIS (Phase 4) ==============================
+   content/posture.json: checklists (standing posture in three views, four movement tasks), each finding with possibly
+   short and weak muscles, the next test and exercises, and patterns (Janda, Kendall) recognised from the findings.
+   The figures are drawn here from the findings' "fig" parameters. */
+let PS=null,PS_F={};
+const psState={mode:'check',list:'allo',view:'side',sel:store.get('posture',{}),set:'short',prac:null,m3:null};
+function psInit(){if(PS)return;PS=BUNDLE.posture;PS.checklists.forEach(cl=>cl.views.forEach(v=>v.items.forEach(it=>it.findings.forEach(f=>PS_F[f.id]={f,it,cl,v}))))}
+const psKey=(cl,it)=>cl.id+'/'+it.id;
+const psFound=sel=>Object.values(sel).filter(x=>PS_F[x]).map(x=>PS_F[x].f);
+const psFigs=sel=>new Set(psFound(sel).map(f=>f.fig).filter(Boolean));
+function psPatterns(ids){const s=new Set(ids);return PS.patterns.filter(p=>p.all.every(x=>s.has(x))&&p.any.filter(x=>s.has(x)).length>=(p.min||0))}
+function psCR(p,closed){ // smooth Catmull-Rom path through points
+  const n=p.length,g=i=>closed?p[(i+n)%n]:p[Math.max(0,Math.min(n-1,i))],f=x=>x.toFixed(1);let d=`M${f(p[0][0])},${f(p[0][1])}`;
+  for(let i=0;i<(closed?n:n-1);i++){const a=g(i-1),b=g(i),c=g(i+1),e=g(i+2);
+    d+=`C${f(b[0]+(c[0]-a[0])/6)},${f(b[1]+(c[1]-a[1])/6)} ${f(c[0]-(e[0]-b[0])/6)},${f(c[1]-(e[1]-b[1])/6)} ${f(c[0])},${f(c[1])}`}
+  return d+(closed?'Z':'');
+}
+const psDot=(p,cls,r=4)=>`<circle class="${cls}" cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="${r}"/>`;
+/* Side view, facing right (anterior = +x). The plumb line runs just in front of the lateral malleolus. */
+function psSide(F){
+  const P=118,G=400,h=k=>F.has(k),lean=h('hipFwd')?-14:0,cr=h('kneeFlex');
+  const ank=[P-6,382],knee=[P+(h('kneeHyper')?-15:cr?13:-5),298+(cr?5:0)],hip=[P+(h('hipFwd')?17:0)+(cr?-5:0),218+(cr?8:0)];
+  const th=(h('pelvisAnt')?24:h('pelvisPost')?-8:8)*Math.PI/180,C=[hip[0]-3,hip[1]-24],ca=Math.cos(th),sa=Math.sin(th);
+  const ASIS=[C[0]+17*ca,C[1]+17*sa],PSIS=[C[0]-17*ca,C[1]-17*sa],S1=[PSIS[0]+5,PSIS[1]-4];
+  const Kd=h('kyphosis')?17:8,Ld=h('lordosis')?15:h('flatLumbar')?1:8;
+  const C7=[P-20+lean+(h('kyphosis')?5:0)+(h('headFwd')?4:0),104+(h('kyphosis')?6:0)];
+  const sp=(t,o)=>[S1[0]+(C7[0]-S1[0])*t+o,S1[1]+(C7[1]-S1[1])*t];
+  const SP=[S1,sp(.18,Ld),sp(.38,Ld*.2-Kd*.2),sp(.62,-Kd),sp(.82,-Kd*.6),C7],[,L3,T12,T8,T4]=SP;
+  const E=[P+(h('headFwd')?21:0)+lean*.5,76+(h('kyphosis')?4:0)],A=[C7[0]+21+(h('shoulderFwd')?13:0),116+(h('kyphosis')?6:0)];
+  const neck=[[C7[0],C7[1]],[(C7[0]+E[0])/2+5,(C7[1]+E[1])/2+8],[E[0]-6,E[1]+12]];
+  const back=[[E[0]-18,E[1]+6],[C7[0]-9,C7[1]-4],...[T4,T8,T12,L3].map(p=>[p[0]-9,p[1]]),[S1[0]-9,S1[1]+6],[hip[0]-30,hip[1]-4],[hip[0]-21,hip[1]+26],
+    [knee[0]-15,knee[1]-6],[(knee[0]+ank[0])/2-16,(knee[1]+ank[1])/2-14],[ank[0]-8,ank[1]],[ank[0]-12,G-3]];
+  const belly=h('pelvisAnt')||h('lordosis')?7:h('flatLumbar')?-3:0;
+  const front=[[P+46,G],[ank[0]+16,G-15],[(knee[0]+ank[0])/2+10,(knee[1]+ank[1])/2],[knee[0]+14,knee[1]-2],[hip[0]+22,hip[1]+36],[ASIS[0]+5,ASIS[1]+8],
+    [L3[0]+34+belly,L3[1]+4],[T12[0]+40,T12[1]],[T8[0]+46,T8[1]],[T4[0]+44,T4[1]-2],[C7[0]+32,C7[1]+6],[E[0]+12,E[1]+26],[E[0]+20,E[1]+12]];
+  const body=psCR([...back,...front],true);
+  const off=k=>h(k)?' off':'',lm=(p,keys,lab)=>`${psDot(p,'ps-lm'+(keys.some(h)?' off':''),4.5)}<text class="ps-lml" x="${(p[0]-10).toFixed(1)}" y="${(p[1]+4).toFixed(1)}" text-anchor="end">${lab}</text>`;
+  const elb=[A[0]+3,A[1]+92],wr=[A[0]+10,A[1]+168];
+  return `<svg class="ps-svg" viewBox="0 0 220 410" role="img" aria-label="${u('Álló alak oldalról, függővonallal','Stående figur från sidan, med lodlinje')}">
+    <line class="ps-ground" x1="20" x2="210" y1="${G}" y2="${G}"/>
+    <path class="ps-body" d="${body}"/><circle class="ps-body" cx="${E[0]+4}" cy="${E[1]-8}" r="25"/><path class="ps-body" d="M${E[0]+28},${E[1]-6} l7,9 -7,2"/>
+    <path class="ps-neck" d="${psCR(neck)}"/><path class="ps-spine${off('kyphosis')||off('lordosis')||off('flatLumbar')}" d="${psCR(SP)}"/>
+    ${SP.map(p=>psDot(p,'ps-vert',2.4)).join('')}
+    <line class="ps-pelvis${off('pelvisAnt')||off('pelvisPost')}" x1="${PSIS[0]}" y1="${PSIS[1]}" x2="${ASIS[0]}" y2="${ASIS[1]}"/>${psDot(ASIS,'ps-bone',3)}${psDot(PSIS,'ps-bone',3)}
+    <polyline class="ps-bone-l" points="${hip} ${knee} ${ank}"/>
+    <polyline class="ps-arm" points="${A} ${elb} ${wr}"/>
+    <line class="ps-plumb" x1="${P}" x2="${P}" y1="28" y2="${G}"/><text class="ps-lml" x="${P+4}" y="24">${u('függővonal','lodlinje')}</text>
+    ${lm(E,['headFwd'],u('fülcimpa','örsnibb'))}${lm(A,['shoulderFwd'],'acromion')}${lm(hip,['hipFwd'],'troch. major')}${lm([knee[0]+6,knee[1]],['kneeHyper','kneeFlex'],u('térd','knä'))}${lm(ank,[],'mall. lat.')}
+  </svg>`;
+}
+/* Frontal plane: back or front view. The patient's right side is drawn at +x from behind, at -x from the front. */
+function psFrontal(F,view){
+  const X=110,G=400,h=k=>F.has(k),r=view==='back'?1:-1,x=d=>X+d*r;
+  const sc=h('scoliosis'),shR=118-(h('shoulderHigh')?10:0)-(sc?5:0),shL=118,crR=196-(h('pelvisHigh')?9:0),crL=196;
+  const kx=h('valgus')?13:h('varus')?31:21,ax=h('valgus')?31:h('varus')?14:21;
+  const hipR=[x(24),226-(h('pelvisHigh')?6:0)],hipL=[x(-24),226],kR=[x(kx),310],kL=[x(-kx),310],aR=[x(ax),384],aL=[x(-ax),384];
+  const wR=sc?40:34,wL=sc?29:34; // waist triangle: flatter on the convex (right) side
+  const side=(s,sh,hp,k,a,w)=>{const o=d=>X+d*s*r;return {out:[[o(11),97],[o(43),sh-3],[o(47),sh+8],[o(39),sh+36],[o(w),180],[o(40),hp[1]-6],[o(37),262],[k[0]+s*r*13,k[1]],[a[0]+s*r*9,350],[a[0]+s*r*9,a[1]],[a[0]+s*r*12,G-2]],
+    inn:[[a[0]-s*r*10,G-2],[a[0]-s*r*7,a[1]],[a[0]-s*r*9,350],[k[0]-s*r*11,k[1]],[o(6),262],[X,250]]}};
+  const R=side(1,shR,hipR,kR,aR,wR),L=side(-1,shL,hipL,kL,aL,wL);
+  const body=psCR([...R.out,...R.inn,...L.inn.slice(0,-1).reverse(),...L.out.slice().reverse()],true);
+  const tilt=h('headTilt')?-11*r:0,spine=[[X,104],[x(sc?9:0),135],[x(sc?16:0),160],[x(sc?6:0),188],[x(sc?-6:0),206],[X,228]];
+  const arm=(s,sh,w)=>{const o=d=>X+d*s*r;return `<polyline class="ps-arm" points="${o(47)},${sh+10} ${o(w+19)},${sh+92} ${o(w+21)},${sh+150}"/>`};
+  const ref=(y,cls)=>`<line class="ps-ref${cls}" x1="40" x2="180" y1="${y}" y2="${y}"/>`;
+  let marks='';
+  if(view==='back'){
+    const ma=h('scapAbd')?31:20,scap=(s,sh,wing)=>{const o=d=>X+d*s*r;return `<path class="ps-scap${wing?' off wing':''}${h('scapAbd')?' off':''}" d="M${o(ma)},${sh+8} L${o(ma+3)},${sh+50} L${o(ma+19)},${sh+12} Z"/>`};
+    marks=`${ref(shL,h('shoulderHigh')||sc?' off':'')}${ref(crL,h('pelvisHigh')?' off':'')}
+      ${scap(1,shR,h('scapWing'))}${scap(-1,shL,false)}
+      <path class="ps-spine${sc?' off':''}" d="${psCR(spine)}"/>${spine.map(p=>psDot(p,'ps-vert',2.2)).join('')}
+      <line class="ps-pelvis${h('pelvisHigh')?' off':''}" x1="${x(40)}" y1="${crR}" x2="${x(-40)}" y2="${crL}"/>${psDot([x(12),crR+18],'ps-bone',2.6)}${psDot([x(-12),crL+18],'ps-bone',2.6)}
+      ${[[aR,1],[aL,-1]].map(([a,s])=>{const lat=h('heelValgus')?7:h('heelVarus')?-6:0;return `<line class="ps-heel${lat?' off':''}" x1="${a[0]}" y1="${a[1]-22}" x2="${a[0]+s*r*lat}" y2="${G-2}"/>`}).join('')}`;
+  }else{
+    const pat=(k,s)=>{const sq=h('patSquint');return `<ellipse class="ps-pat${sq?' off':''}" cx="${k[0]-(sq?s*r*4:0)}" cy="${k[1]-2}" rx="6" ry="8" transform="rotate(${sq?-s*r*24:0} ${k[0]} ${k[1]})"/>`};
+    const foot=(a,s)=>{const o=d=>a[0]+d*s*r,hv=h('halluxValgus');
+      return `<path class="ps-foot" d="M${o(-11)},${G-12} L${o(13)},${G-12} L${o(16)},${G} L${o(-14)},${G} Z"/>
+      ${h('flatFoot')?`<path class="ps-arch off" d="M${o(-14)},${G} q-3,-5 2,-10"/>`:h('highArch')?`<path class="ps-arch off" d="M${o(-15)},${G} q4,-14 13,-12"/>`:''}
+      <line class="ps-toe${hv?' off':''}" x1="${o(-9)}" y1="${G-10}" x2="${o(hv?-1:-11)}" y2="${G+4}"/>${hv?psDot([o(-12),G-8],'ps-lm off',2.6):''}`};
+    marks=`${ref(shL,h('shoulderHigh')||sc?' off':'')}${ref(crL+10,h('pelvisHigh')?' off':'')}
+      <path class="ps-bone-l" d="M${x(40)},${shR+2} Q${X},${(shR+shL)/2+8} ${x(-40)},${shL+2}"/><line class="ps-bone-l" x1="${X}" y1="108" x2="${X}" y2="170"/>${psDot([X,198],'ps-bone',2.2)}
+      ${psDot([x(30),crR+10],'ps-bone',3)}${psDot([x(-30),crL+10],'ps-bone',3)}${pat(kR,1)}${pat(kL,-1)}${foot(aR,1)}${foot(aL,-1)}`;
+  }
+  return `<svg class="ps-svg" viewBox="0 0 220 410" role="img" aria-label="${view==='back'?u('Álló alak hátulról','Stående figur bakifrån'):u('Álló alak elölről','Stående figur framifrån')}">
+    <line class="ps-ground" x1="20" x2="200" y1="${G}" y2="${G}"/><path class="ps-body" d="${body}"/>
+    <g transform="rotate(${tilt} ${X} 98)"><circle class="ps-body${h('headTilt')?' off-b':''}" cx="${X}" cy="68" r="25"/>${view==='front'?`<line class="ps-bone-l" x1="${X}" y1="62" x2="${X}" y2="76"/>`:''}</g>
+    ${arm(1,shR,wR)}${arm(-1,shL,wL)}${marks}
+    <line class="ps-plumb" x1="${X}" x2="${X}" y1="28" y2="${G}"/>
+    <text class="ps-lml" x="${x(60)}" y="40" text-anchor="middle">${u('J','H')}</text><text class="ps-lml" x="${x(-60)}" y="40" text-anchor="middle">${u('B','V')}</text></svg>`;
+}
+function psFigure(F,view){return view==='side'?psSide(F):psFrontal(F,view)}
+function psDetail(f){
+  const ch=(ids,cls)=>ids.map(rmChip).join('');
+  return `<div class="ps-detail"><p>${bi(f.meaning.hu,f.meaning.sv)}</p>
+    ${f.next?`<p class="small"><b>${u('Következő vizsgálat','Nästa test')}:</b> ${bi(f.next.hu,f.next.sv)}</p>`:''}
+    ${f.short.length?`<div class="ps-mus"><span class="ps-tag short">${u('Lehet rövid / túlműködő','Kan vara kort / överaktiv')}</span><div class="row rm-chips">${ch(f.short)}</div></div>`:''}
+    ${f.weak.length?`<div class="ps-mus"><span class="ps-tag weak">${u('Lehet gyenge','Kan vara svag')}</span><div class="row rm-chips">${ch(f.weak)}</div></div>`:''}
+    ${f.exercises.length||f.links.length?`<div class="row rm-chips">${f.links.map(rmChip).join('')}${f.exercises.map(rmChip).join('')}</div>`:''}</div>`;
+}
+function psItems(cl,v,sel,opt={}){
+  return v.items.map(it=>{const k=psKey(cl,it),cur=sel[k],res=opt.truth?(opt.truth[k]||'ok'):null,mark=res?((cur||'ok')===res?(res==='ok'?'':' right'):' wrong'):'';
+    return `<div class="ps-item${cur&&cur!=='ok'?' found':''}${mark}" data-k="${k}">
+      <div class="ps-q"><b>${bi(it.label.hu,it.label.sv)}</b><span class="small muted">${bi(it.look.hu,it.look.sv)}</span></div>
+      <div class="seg ps-opts" role="group">${[['ok',u('Rendben','Normalt')]].concat(it.findings.map(f=>[f.id,u(f.label.hu,f.label.sv)])).map(([id,l])=>`<button type="button" data-f="${id}" aria-pressed="${(cur||'')===id}"${res&&res===id?' class="truth"':''}>${esc(l)}</button>`).join('')}</div>
+      ${!opt.truth&&PS_F[cur]?psDetail(PS_F[cur].f):''}
+      ${res&&res!=='ok'?`<p class="small ps-ans">${u('Helyes','Rätt')}: <b>${esc(u(PS_F[res].f.label.hu,PS_F[res].f.label.sv))}</b> · ${bi(PS_F[res].f.meaning.hu,PS_F[res].f.meaning.sv)}</p>`:res&&mark===' wrong'?`<p class="small ps-ans">${u('Itt nincs eltérés.','Ingen avvikelse här.')}</p>`:''}</div>`}).join('');
+}
+function psModel(ids){const c={};ids.forEach(id=>{const m=MODEL_OF[id];if(m)c[m.id]=(c[m.id]||0)+1});const best=Object.entries(c).sort((a,b)=>b[1]-a[1])[0];
+  if(!best)return null;const m=MODELS3D.find(x=>x.id===best[0]);return {m,sel:ids.filter(id=>MODEL_OF[id]===m)}}
+function psTally(found,k){const t={};found.forEach(f=>f[k].forEach(x=>t[x]=(t[x]||0)+1));return Object.entries(t).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]))}
+function psReport(){
+  const found=psFound(psState.sel);
+  if(!found.length)return `<p class="muted">${u('Még nincs eltérés megjelölve. Válassz egy listát, és jelöld, amit látsz; itt jelenik meg az összegzés, a felismert mintázatok és az izmok 3D-ben.','Inga avvikelser markerade än. Välj en lista och markera vad du ser; här visas sammanfattningen, igenkända mönster och musklerna i 3D.')}</p>`;
+  const pats=psPatterns(found.map(f=>f.id)),sh=psTally(found,'short'),wk=psTally(found,'weak');
+  const tl=(l,cls)=>l.length?`<div class="row rm-chips">${l.map(([id,n])=>`<span class="ps-mchip ${cls}">${rmChip(id)}${n>1?`<span class="ps-n tnum">×${n}</span>`:''}</span>`).join('')}</div>`:`<p class="small muted">–</p>`;
+  const nexts=found.filter(f=>f.next),exs=[...new Set(found.flatMap(f=>f.exercises))];
+  return `<div class="ps-rep">
+    <div><h3 class="eyebrow">${u('Megjelölt eltérések','Markerade avvikelser')} · ${found.length}</h3>
+      <ul class="ps-flist">${PS.checklists.map(cl=>{const fs=found.filter(f=>PS_F[f.id].cl===cl);return fs.length?`<li><b>${esc(u(cl.name.hu,cl.name.sv))}:</b> ${fs.map(f=>esc(u(f.label.hu,f.label.sv))).join(' · ')}</li>`:''}).join('')}</ul></div>
+    ${pats.length?`<div class="ps-pats">${pats.map(p=>`<div class="ps-pat-card"><b>${lang==='la'?`<span class="la">${esc(p.name.la)}</span>`:bi(p.name.hu,p.name.sv)}</b><p class="small">${bi(p.text.hu,p.text.sv)}</p><div class="row rm-chips">${p.links.map(rmChip).join('')}</div></div>`).join('')}</div>`
+      :`<p class="small muted">${u('Nincs felismert mintázat (Janda, Kendall).','Inget igenkänt mönster (Janda, Kendall).')}</p>`}
+    <div class="ps-two"><div><span class="ps-tag short">${u('Lehet rövid / túlműködő','Kan vara kort / överaktiv')}</span>${tl(sh,'short')}</div><div><span class="ps-tag weak">${u('Lehet gyenge','Kan vara svag')}</span>${tl(wk,'weak')}</div></div>
+    ${nexts.length?`<div><h3 class="eyebrow">${u('Következő vizsgálatok','Nästa tester')}</h3><ul class="ps-flist">${nexts.map(f=>`<li><b>${esc(u(f.label.hu,f.label.sv))}:</b> ${bi(f.next.hu,f.next.sv)}</li>`).join('')}</ul></div>`:''}
+    ${exs.length?`<div><h3 class="eyebrow">${u('Gyakorlatok a könyvtárból','Övningar från biblioteket')}</h3><div class="row rm-chips">${exs.map(rmChip).join('')}</div></div>`:''}
+    <p class="small muted">${bi('A megfigyelés hipotézist ad, nem diagnózist: az izmok hosszát és erejét tesztekkel kell igazolni, és a testtartás eltérései önmagukban gyengén jósolják a fájdalmat.','Observationen ger en hypotes, inte en diagnos: musklernas längd och styrka ska prövas med tester, och hållningsavvikelser förutsäger i sig smärta dåligt.')}</p>
+    <div class="row" style="gap:8px;flex-wrap:wrap"><button class="btn" type="button" id="psCopy">${u('Összegzés másolása','Kopiera sammanfattning')}</button><button class="btn ghost" type="button" id="psClear">${u('Minden jelölés törlése','Rensa alla markeringar')}</button></div>
+  </div>`;
+}
+function psText(){
+  const found=psFound(psState.sel),L=o=>u(o.hu,o.sv),lines=[u('Testtartás- és mozgáselemzés','Hållnings- och rörelseanalys')+' · '+new Date().toLocaleDateString(lang==='sv'?'sv-SE':'hu-HU'),''];
+  PS.checklists.forEach(cl=>{const fs=found.filter(f=>PS_F[f.id].cl===cl);if(fs.length){lines.push(L(cl.name)+':');fs.forEach(f=>lines.push('  – '+L(f.label)))}});
+  const pats=psPatterns(found.map(f=>f.id));if(pats.length){lines.push('',u('Mintázatok','Mönster')+': '+pats.map(p=>L(p.name)).join('; '))}
+  const nm=([id])=>SHEETS[id]?SHEETS[id].la:id;
+  lines.push('',u('Lehet rövid / túlműködő','Kan vara kort / överaktiv')+': '+psTally(found,'short').map(nm).join(', '));
+  lines.push(u('Lehet gyenge','Kan vara svag')+': '+psTally(found,'weak').map(nm).join(', '));
+  const nx=found.filter(f=>f.next);if(nx.length){lines.push('',u('Következő vizsgálatok','Nästa tester')+':');nx.forEach(f=>lines.push('  – '+L(f.next)))}
+  return lines.join('\n');
+}
+function psNewCase(){
+  const cl=PS.checklists[0],items=cl.views.flatMap(v=>v.items.map(it=>[v,it])),pick=shuffle(items.slice()).slice(0,2+Math.floor(Math.random()*2)),truth={};
+  pick.forEach(([v,it])=>{truth[psKey(cl,it)]=it.findings[Math.floor(Math.random()*it.findings.length)].id});
+  psState.prac={truth,ans:{},checked:false};
+}
+function psPractice(){
+  if(!psState.prac)psNewCase();
+  const p=psState.prac,cl=PS.checklists[0],F=new Set(Object.values(p.truth).map(id=>PS_F[id].f.fig));
+  let res='';
+  if(p.checked){const keys=cl.views.flatMap(v=>v.items.map(it=>psKey(cl,it))),hit=keys.filter(k=>p.truth[k]&&p.ans[k]===p.truth[k]).length,fp=keys.filter(k=>!p.truth[k]&&p.ans[k]&&p.ans[k]!=='ok').length,n=Object.keys(p.truth).length;
+    res=`<div class="ms-res ${hit===n&&!fp?'good':hit?'warn':'bad'}"><span class="eyebrow">${u('Eredmény','Resultat')}</span><b class="tnum">${hit} / ${n}</b><span class="small">${u('felismert eltérés','igenkända avvikelser')}${fp?` · ${fp} ${u('téves jelölés','felaktiga markeringar')}`:''}</span></div>`}
+  return `<p class="muted">${u('Az alakon 2–3 eltérés látszik. Nézd meg mindhárom nézetet, és jelöld a listában, amit látsz; a meg nem jelölt sorok „rendben” számítanak.','Figuren har 2–3 avvikelser. Titta på alla tre vyerna och markera i listan vad du ser; omarkerade rader räknas som normala.')}</p>
+    <div class="ps-figs3">${['side','back','front'].map(v=>`<figure class="card ps-fig"><figcaption class="eyebrow">${esc(u(cl.views.find(x=>x.id===v).name.hu,cl.views.find(x=>x.id===v).name.sv).replace(/ \(.*\)$/,''))}</figcaption>${psFigure(F,v)}</figure>`).join('')}</div>
+    <div class="ps-grid"><section class="card" id="psPrac">${cl.views.map(v=>`<h3 class="eyebrow ps-vh">${esc(u(v.name.hu,v.name.sv))}</h3>${psItems(cl,v,p.ans,{truth:p.checked?p.truth:null})}`).join('')}</section>
+      <aside class="stack ps-side" style="gap:10px">${res}<div class="row" style="gap:8px;flex-wrap:wrap">${p.checked?'':`<button class="btn primary" type="button" id="psCheck">${u('Ellenőrzés','Rätta')}</button>`}<button class="btn" type="button" id="psNew">${u('Új eset','Nytt fall')}</button></div></aside></div>`;
+}
+function viewPosture(){
+  psInit();const st=psState,cl=PS.checklists.find(c=>c.id===st.list)||PS.checklists[0];
+  if(!cl.views.some(v=>v.id===st.view))st.view=cl.views[0].id;
+  const v=cl.views.find(x=>x.id===st.view),F=psFigs(st.sel),cnt=c=>c.views.reduce((a,v)=>a+v.items.filter(it=>st.sel[psKey(c,it)]).length,0),tot=c=>c.views.reduce((a,v)=>a+v.items.length,0);
+  const head=`${crumbs([[esc(u('Tananyag','Kursinnehåll')),'tananyag'],[esc(u('Mozgás és gyakorlatok','Rörelse och övningar')),'tananyag'],[esc(u('Testtartás és mozgáselemzés','Hållning och rörelseanalys')),null]])}
+  <header class="page-head mod-hero" style="--c:var(--accent)"><span class="mod-ic">${REGION_IC.movement}</span><div class="stack" style="gap:4px">${H1('Testtartás- és mozgáselemzés','Hållnings- och rörelseanalys','analysis posturae et motus')}
+    <p class="muted">${u('Vezetett ellenőrzőlista álló testtartáshoz (oldalról, hátulról, elölről) és négy mozgásfeladathoz. Amit megjelölsz, az alakon is látszik; az összegzés mintázatokat, lehetséges rövid és gyenge izmokat, következő teszteket és gyakorlatokat ad.','Guidad checklista för stående hållning (från sidan, bakifrån, framifrån) och fyra rörelseuppgifter. Det du markerar syns på figuren; sammanfattningen ger mönster, möjliga korta och svaga muskler, nästa tester och övningar.')}</p></div></header>
+  <div class="seg" id="psMode" style="margin:4px 0 10px">${[['check',u('Ellenőrzőlista','Checklista')],['practice',u('Gyakorlás: mit látsz?','Övning: vad ser du?')]].map(([k,l])=>`<button type="button" data-m="${k}" aria-pressed="${st.mode===k}">${l}</button>`).join('')}</div>`;
+  if(st.mode==='practice')return head+psPractice();
+  const isP=cl.kind==='posture';
+  return head+`<div class="tabs" role="tablist" id="psLists">${PS.checklists.map(c=>`<button role="tab" data-l="${c.id}" aria-selected="${c===cl}">${esc(lang==='la'?c.name.la:u(c.name.hu,c.name.sv))} <span class="ps-cnt tnum">${cnt(c)}/${tot(c)}</span></button>`).join('')}</div>
+  <div class="ps-grid">
+    <aside class="stack ps-side" style="gap:10px">
+      ${isP?`<div class="seg" id="psViews">${cl.views.map(x=>`<button type="button" data-v="${x.id}" aria-pressed="${x===v}">${esc(u(x.name.hu,x.name.sv).replace(/ \(.*\)$/,''))}</button>`).join('')}</div>
+      <figure class="card ps-fig" id="psFig">${psFigure(F,v.id)}</figure>`:''}
+      <div class="card"><p class="small">${bi(cl.intro.hu,cl.intro.sv)}</p>${cl.id==='jarasmegf'?`<p class="small" style="margin-top:6px"><a href="#jaras">${u('A járásciklus animációja','Animation av gångcykeln')} →</a></p>`:''}</div>
+    </aside>
+    <section class="card"><h2>${bi(v.name.hu,v.name.sv)}</h2><div id="psItems">${psItems(cl,v,st.sel)}</div>
+      ${isP?`<div class="row" style="gap:8px;margin-top:10px">${cl.views.map((x,i)=>x===v&&cl.views[i+1]?`<button class="btn" type="button" data-v="${cl.views[i+1].id}">${esc(u(cl.views[i+1].name.hu,cl.views[i+1].name.sv).replace(/ \(.*\)$/,''))} →</button>`:'').join('')}</div>`:''}</section>
+  </div>
+  <section class="card ps-repbox"><div class="ps-repgrid"><div><h2>${lb('Összegzés','Sammanfattning')}</h2><div id="psRep">${psReport()}</div></div>
+    <aside id="ps3d">${psSetSeg()}<div id="ps3dBox">${v3dPanel(MODELS3D.find(m=>m.id==='trunk-head')||MODELS3D[0],lb('Érintett izmok 3D-ben','Berörda muskler i 3D'))}</div></aside></div>
+    <p class="small muted">${bi(PS.source.hu,PS.source.sv)}</p>
+    <div class="row rm-chips">${['ph.analysis-posturae','ph.centrum-gravitatis','ph.gressus-pathologicus'].map(rmChip).join('')}<a class="chip rm-chip" href="#modul-biomechanika">${u('Modul: Biomechanika és járás','Modul: Biomekanik och gång')} →</a></div></section>`;
+}
+const psSetSeg=()=>`<div class="seg" id="psSet">${[['short',u('Rövid / túlműködő','Korta / överaktiva')],['weak',u('Gyenge','Svaga')]].map(([k,l])=>`<button type="button" data-s="${k}" aria-pressed="${psState.set===k}">${l}</button>`).join('')}</div>`;
+function ps3d(){
+  const box=$('#ps3dBox');if(!box)return;const found=psFound(psState.sel),ids=psTally(found,psState.set).map(([id])=>id),pm=psModel(ids);
+  if(!pm){psState.m3=null;if(viewer){viewer.dispose();viewer=null}box.querySelector('.v3d').innerHTML=`<p class="small muted v3d-intro">${found.length?u('Ehhez a csoporthoz nincs izom a 3D-modellekben.','Ingen muskel i den här gruppen finns i 3D-modellerna.'):u('Jelölj eltérést: az érintett izmok itt világítanak.','Markera en avvikelse: de berörda musklerna lyser här.')}</p>`;return}
+  const label=pm.sel.slice(0,3).map(id=>SHEETS[id].la).join(', ')+(pm.sel.length>3?` +${pm.sel.length-3}`:'');
+  if(viewer&&psState.m3===pm.m.id){viewer.highlight(pm.sel,false);const l=box.querySelector('.v3d-label');if(l)l.textContent=label;return}
+  psState.m3=pm.m.id;box.innerHTML=v3dPanel(pm.m,lb('Érintett izmok 3D-ben','Berörda muskler i 3D'));mount3d(box,null,{model:pm.m,sel:pm.sel,label});
+}
+function bindPosture(){
+  psInit();const st=psState;
+  $('#psMode').onclick=e=>{const b=e.target.closest('[data-m]');if(!b)return;st.mode=b.dataset.m;st.m3=null;render()};
+  if(st.mode==='practice'){
+    const pr=$('#psPrac');pr.onclick=e=>{const b=e.target.closest('[data-f]');if(!b||st.prac.checked)return;const k=b.closest('[data-k]').dataset.k;st.prac.ans[k]=b.dataset.f;b.parentElement.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b))};
+    const c=$('#psCheck');if(c)c.onclick=()=>{st.prac.checked=true;const y=scrollY;render();scrollTo(0,y)};
+    $('#psNew').onclick=()=>{psNewCase();render()};
+    return;
+  }
+  $('#psLists').onclick=e=>{const b=e.target.closest('[data-l]');if(!b)return;st.list=b.dataset.l;st.view=null;const y=scrollY;render();scrollTo(0,y)};
+  const act=$('#psLists [aria-selected="true"]');if(act&&act.scrollIntoView)act.scrollIntoView({block:'nearest',inline:'nearest'});
+  document.querySelectorAll('#psViews [data-v], .ps-grid .btn[data-v]').forEach(b=>b.onclick=()=>{st.view=b.dataset.v;const y=scrollY;render();scrollTo(0,y)});
+  const refresh=()=>{store.set('posture',st.sel);const cl=PS.checklists.find(c=>c.id===st.list),v=cl.views.find(x=>x.id===st.view);
+    $('#psItems').innerHTML=psItems(cl,v,st.sel);const fig=$('#psFig');if(fig)fig.innerHTML=psFigure(psFigs(st.sel),v.id);
+    $('#psRep').innerHTML=psReport();bindRep();ps3d();
+    document.querySelectorAll('#psLists [data-l]').forEach(b=>{const c=PS.checklists.find(x=>x.id===b.dataset.l);b.querySelector('.ps-cnt').textContent=`${c.views.reduce((a,v)=>a+v.items.filter(it=>st.sel[psKey(c,it)]).length,0)}/${c.views.reduce((a,v)=>a+v.items.length,0)}`})};
+  $('#psItems').onclick=e=>{const b=e.target.closest('[data-f]');if(!b)return;const k=b.closest('[data-k]').dataset.k;
+    if(st.sel[k]===b.dataset.f)delete st.sel[k];else st.sel[k]=b.dataset.f;refresh()};
+  const bindRep=()=>{const cp=$('#psCopy');if(cp)cp.onclick=async()=>{try{await navigator.clipboard.writeText(psText());cp.textContent=u('Kimásolva ✓','Kopierat ✓')}catch(e){cp.textContent=u('A másolás nem sikerült','Kunde inte kopiera')}};
+    const cl=$('#psClear');if(cl)cl.onclick=()=>{st.sel={};refresh()}};
+  bindRep();
+  $('#psSet').onclick=e=>{const b=e.target.closest('[data-s]');if(!b)return;st.set=b.dataset.s;document.querySelectorAll('#psSet button').forEach(x=>x.setAttribute('aria-pressed',x===b));ps3d()};
+  st.m3=null;ps3d();
+}
+
 /* ============================== ROUTER ============================== */
-const VIEWS={meres:[()=>viewMeasures(),bindMeasures],esetek:[viewCases],jaras:[viewGait,bindGait],nyomatek:[viewTorque,bindTorque],lezio:[viewLesion,bindLesion],gyokterkep:[viewRootMap,bindRootMap],tananyag:[viewLibrary,bindLibrary],haladas:[viewStats,bindStats],modulok:[viewHub,bindLibrary],attekintes:[viewHome,bindHome],szotar:[viewDict,bindDict],plexus:[viewPlexus,bindPlexus],agyidegek:[viewCN,bindCN],'ki-utvonal':[viewKI],kviz:[viewQuiz,bindQuiz],statisztika:[viewStats,bindStats]};
+const VIEWS={tartas:[viewPosture,bindPosture],meres:[()=>viewMeasures(),bindMeasures],esetek:[viewCases],jaras:[viewGait,bindGait],nyomatek:[viewTorque,bindTorque],lezio:[viewLesion,bindLesion],gyokterkep:[viewRootMap,bindRootMap],tananyag:[viewLibrary,bindLibrary],haladas:[viewStats,bindStats],modulok:[viewHub,bindLibrary],attekintes:[viewHome,bindHome],szotar:[viewDict,bindDict],plexus:[viewPlexus,bindPlexus],agyidegek:[viewCN,bindCN],'ki-utvonal':[viewKI],kviz:[viewQuiz,bindQuiz],statisztika:[viewStats,bindStats]};
 function render(){
   const id=(location.hash||'').slice(1);
   const modId=id.startsWith('modul-')?id.slice(6):(id==='vall'?'vall':null);

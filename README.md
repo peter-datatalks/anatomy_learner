@@ -44,6 +44,8 @@ content/             the learning content — the source of truth
   segments.json      spinal roots C2–S4-5: ISNCSCI key sensory points, key muscles, reflexes (root map)
   lesions.json       lesion simulator presets (texts, side/levels, links); the deficit model is in app.js
   gait.json          gait cycle: Perry phases, hip/knee/ankle angle keyframes, muscle activity windows
+  posture.json       posture and movement-analysis checklists: findings (figure parameter, possibly short/weak muscles,
+                     next test, exercises) and the Janda/Kendall patterns built from them
   measures.json      outcome measures (Berg, TUG, 10MWT, 6MWT, Modified Ashworth): texts and interpretation bands
   cases.json         clinical cases for the case player (steps, findings, decision questions)
   modules.json       modules: body region, order, lessons, grouped datasheets
@@ -87,6 +89,15 @@ curve and the calculation step by step, explains the three lever classes, and ge
 worked solutions. **A járásciklus** (`#jaras`) animates a gait cycle with the eight Perry phases, hip/knee/ankle
 angle curves and muscle-activity bars on a draggable timeline, lights the active muscles up in 3D, and can show a
 foot-drop (steppage) pattern.
+
+**Testtartás- és mozgáselemzés** (`#tartas`) completes Phase 4. It is a guided checklist for standing posture (side view along
+the plumb line, back and front) and four movement tasks (sit-to-stand, two-leg squat, single-leg squat or step-down,
+observational gait). Each finding is drawn on a schematic figure (plumb-line landmarks, spine curves, pelvic tilt, shoulder and
+pelvis levels, knee and heel alignment). It also lists the muscles that may be short or weak, the next test to confirm them, and exercises from the
+library. The summary recognises patterns (Janda upper and lower crossed syndromes, Kendall kyphotic-lordotic, sway-back and flat
+back, scoliosis screen, dynamic knee valgus, hip abductor weakness, hemiparetic gait, fall risk), shows the muscles in 3D and can be
+copied as text. A practice mode draws a figure with 2–3 hidden deviations for the student to find. Figure parameters are
+checked by the build (`POSTURE_FIGS` in `tools/build.py`).
 
 The **Klinika és rehabilitáció** area (Phase 5) has the neurological rehabilitation module (10 conditions from stroke
 to BPPV, neuroplasticity, spasticity and Pető conductive education) and two tools. **Klinikai esetek** (`#esetek`,

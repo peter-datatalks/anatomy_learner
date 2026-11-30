@@ -23,7 +23,7 @@ CONTENT = ROOT / 'content'
 APP = ROOT / 'app'
 DIST = ROOT / 'dist'
 
-VIEWS = {'meres', 'esetek', 'nyomatek', 'jaras', 'lezio', 'gyokterkep', 'attekintes', 'szotar', 'modulok', 'vall', 'plexus', 'agyidegek', 'ki-utvonal', 'kviz', 'statisztika'}
+VIEWS = {'tartas', 'meres', 'esetek', 'nyomatek', 'jaras', 'lezio', 'gyokterkep', 'attekintes', 'szotar', 'modulok', 'vall', 'plexus', 'agyidegek', 'ki-utvonal', 'kviz', 'statisztika'}
 # every module also has a page at 'modul-<module id>'
 REVIEW_STATUSES = {'draft', 'in-review', 'reviewed'}
 STRUCT_FIELDS = {
@@ -57,6 +57,10 @@ STRUCT_FIELDS = {
 ID_PREFIX = {'muscle': 'm.', 'joint': 'art.', 'nerve': 'n.', 'brain': 'br.', 'pathway': 'tr.', 'topic': 'ph.',
              'condition': 'dx.', 'exercise': 'ex.', 'reflex': 'rx.'}
 REFLEX_CLASSES = {'deep-tendon', 'superficial', 'pathological', 'primitive', 'postural', 'autonomic', 'brainstem', 'polysynaptic'}
+# drawing parameters the posture figures in app.js understand
+POSTURE_FIGS = {'headFwd', 'shoulderFwd', 'kyphosis', 'lordosis', 'flatLumbar', 'pelvisAnt', 'pelvisPost', 'hipFwd', 'kneeHyper',
+                'kneeFlex', 'shoulderHigh', 'scapWing', 'scapAbd', 'scoliosis', 'pelvisHigh', 'heelValgus', 'heelVarus', 'headTilt',
+                'valgus', 'varus', 'patSquint', 'flatFoot', 'highArch', 'halluxValgus'}
 EXERCISE_TYPES = {'strengthening', 'stretching', 'mobility', 'motor-control', 'functional', 'pediatric'}
 CN_FIELDS = ['nuclei', 'brainstemOrigin', 'skullExit', 'function', 'innervates', 'examination', 'lesion']
 MODALITIES = {'sensory', 'motor', 'motor+parasympathetic', 'mixed'}
@@ -287,6 +291,65 @@ def validate():
         if m.get('id') not in struct_ids:
             c.err('gait', f'muscle "{m.get("id")}" does not exist')
 
+    # posture and movement-analysis checklists
+    posture = load('posture.json')
+    c.pair('posture', posture.get('source'), 'source')
+    c.review('posture', posture.get('review'))
+    lists = posture.get('checklists', [])
+    c.unique('posture', [x.get('id') for x in lists])
+    finding_ids = []
+    for cl in lists:
+        w = f'posture/{cl.get("id")}'
+        c.name3(w, cl.get('name'))
+        c.pair(w, cl.get('intro'), 'intro')
+        if cl.get('kind') not in ('posture', 'movement'):
+            c.err(w, f'unknown kind "{cl.get("kind")}"')
+        for v in cl.get('views', []):
+            c.pair(f'{w}/{v.get("id")}', v.get('name'), 'name')
+            for it in v.get('items', []):
+                wi = f'{w}/{it.get("id")}'
+                c.pair(wi, it.get('label'), 'label')
+                c.pair(wi, it.get('look'), 'look')
+                if not it.get('findings'):
+                    c.err(wi, 'an item needs at least one finding')
+                for f in it.get('findings', []):
+                    wf = f'{wi}/{f.get("id")}'
+                    finding_ids.append(f.get('id'))
+                    c.pair(wf, f.get('label'), 'label')
+                    c.pair(wf, f.get('meaning'), 'meaning')
+                    if 'next' in f:
+                        c.pair(wf, f.get('next'), 'next')
+                    if 'fig' in f and f['fig'] not in POSTURE_FIGS:
+                        c.err(wf, f'unknown figure parameter "{f["fig"]}"')
+                    if cl.get('kind') == 'posture' and 'fig' not in f:
+                        c.err(wf, 'posture findings need a figure parameter ("fig")')
+                    for k in ('short', 'weak'):
+                        for m in f.get(k, []):
+                            if m not in struct_ids or not m.startswith('m.'):
+                                c.err(wf, f'{k}: muscle "{m}" does not exist')
+                    for x in f.get('links', []):
+                        if x not in struct_ids:
+                            c.err(wf, f'link "{x}" does not exist')
+                    for x in f.get('exercises', []):
+                        if x not in struct_ids or not x.startswith('ex.'):
+                            c.err(wf, f'exercise "{x}" does not exist')
+    c.unique('posture findings', finding_ids)
+    fset = set(finding_ids)
+    for pt in posture.get('patterns', []):
+        w = f'posture/pattern/{pt.get("id")}'
+        c.name3(w, pt.get('name'))
+        c.pair(w, pt.get('text'), 'text')
+        for x in pt.get('all', []) + pt.get('any', []):
+            if x not in fset:
+                c.err(w, f'finding "{x}" does not exist')
+        if not pt.get('all') and not pt.get('min'):
+            c.err(w, 'a pattern needs "all" findings or a "min" count of "any"')
+        if pt.get('min', 0) > len(pt.get('any', [])):
+            c.err(w, '"min" is larger than the number of "any" findings')
+        for x in pt.get('links', []):
+            if x not in struct_ids:
+                c.err(w, f'link "{x}" does not exist')
+
     # outcome measures (the scoring logic is in app.js, keyed by "kind")
     msfile = load('measures.json')
     measures = msfile.get('measures', [])
@@ -514,9 +577,9 @@ def validate():
                          'sourceName': src.get('name'), 'sourceUrl': src.get('url'), 'license': src.get('license'),
                          'licenseUrl': src.get('licenseUrl'), 'attribution': src.get('attribution')})
 
-    bundle = {'terms': terms, 'structures': structures, 'cranialNerves': cranial, 'segments': segfile, 'lesions': lesions, 'gait': gait, 'measures': msfile, 'cases': casefile, 'questions': questions,
+    bundle = {'terms': terms, 'structures': structures, 'cranialNerves': cranial, 'segments': segfile, 'lesions': lesions, 'gait': gait, 'posture': posture, 'measures': msfile, 'cases': casefile, 'questions': questions,
               'ki': ki, 'modules': modules, 'taxonomy': taxonomy, 'models3d': models3d}
-    counts = {'terms': len(terms), 'structures': len(structures), 'cranial nerves': len(cranial), 'spinal roots': len(segments), 'lesion presets': len(lesions), 'outcome measures': len(measures), 'clinical cases': len(cases),
+    counts = {'terms': len(terms), 'structures': len(structures), 'cranial nerves': len(cranial), 'spinal roots': len(segments), 'lesion presets': len(lesions), 'outcome measures': len(measures), 'clinical cases': len(cases), 'posture findings': len(finding_ids),
               'questions': len(questions), 'KI courses': len(ki.get('courses', [])), 'modules': len(modules),
               '3D-mapped structures': sum(len(m['structures']) for m in models3d)}
     records = terms + structures + cranial + segments + lesions + cases + questions + modules

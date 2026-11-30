@@ -232,3 +232,15 @@ bearing with a cemented stem, sciatic fibular division, orthostatic drop ≥20 m
 Short paraphrases, not the manuals. Bands: Berg 0–20 / 21–40 / 41–45 (≤45 fall risk) / 46–56; TUG ≤10 / ≤13.5 / ≤20 / ≤30 /
 >30 s; 10MWT <0.4 / 0.4–0.8 / 0.8–1.2 / >1.2 m/s; 6MWT % of the Enright–Sherrill (1998) predicted value with LLN = predicted
 − 153 m (men) / − 139 m (women), flagged below 80 %; MAS grades 0, 1, 1+, 2, 3, 4 paraphrased.
+
+## Posture and movement analysis (content/posture.json)
+
+Written for this tool (48 findings, 10 patterns), drawing on Kendall, Janda, Magee and Perry. Short/weak muscle lists are the
+classic textbook hypotheses (Janda, Kendall). The evidence linking them, and posture in general, to pain is weak; the tool says so.
+Facts to check: plumb-line landmarks (ear lobe, acromion, greater trochanter, slightly anterior to the knee axis and the lateral
+malleolus); "a few degrees" of anterior pelvic tilt as normal; scapula medial border 5–7.5 cm from the spinous processes;
+scoliometer referral at ≈5–7°; genu valgum physiological at 2–7 years, intermalleolar distance >≈8 cm in adults; genu varum
+physiological under 2 years; squinting patellae ↔ femoral anteversion; pes cavus → screen for hereditary polyneuropathy;
+Trendelenburg vs Duchenne wording; stiff-knee gait ↔ rectus femoris overactivity; the m. tibialis posterior heel-rise test;
+knee-to-wall test without a fixed cut-off; Swedish terms ("sway back-hållning", "squinting patellae", "Colemans blocktest",
+"naviculare drop-test"). The figures are schematic and exaggerate every deviation.

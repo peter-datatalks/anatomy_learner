@@ -1,0 +1,2352 @@
+{
+ "source": {
+  "hu": "Kendall és mtsai: Muscles – Testing and Function with Posture and Pain (5. kiadás); Janda keresztezett szindrómái; Magee: Orthopedic Physical Assessment; Perry & Burnfield: Gait Analysis. A testtartási eltérések és a fájdalom kapcsolata gyenge: a megfigyelés hipotézist ad, amelyet tesztekkel kell igazolni.",
+  "sv": "Kendall m.fl.: Muscles – Testing and Function with Posture and Pain (5:e uppl.); Jandas korsade syndrom; Magee: Orthopedic Physical Assessment; Perry & Burnfield: Gait Analysis. Sambandet mellan hållningsavvikelser och smärta är svagt: observationen ger en hypotes som ska prövas med tester."
+ },
+ "checklists": [
+  {
+   "id": "allo",
+   "kind": "posture",
+   "name": {
+    "la": "analysis posturae stantis",
+    "hu": "Álló testtartás",
+    "sv": "Stående hållning"
+   },
+   "intro": {
+    "hu": "A beteg mezítláb, kevés ruhában, kényelmes terpeszben áll, karjai lógnak, előre néz. Oldalról a függővonalat (filum perpendiculare) a külső boka elé tesszük; hátulról és elölről a két sarok közé.",
+    "sv": "Patienten står barfota och lättklädd med fötterna höftbrett, armarna hänger och blicken framåt. Från sidan placeras lodlinjen strax framför laterala malleolen; bakifrån och framifrån mitt mellan hälarna."
+   },
+   "views": [
+    {
+     "id": "side",
+     "name": {
+      "hu": "Oldalnézet (a függővonal mentén)",
+      "sv": "Från sidan (längs lodlinjen)"
+     },
+     "items": [
+      {
+       "id": "fej",
+       "label": {
+        "hu": "Fej és nyak",
+        "sv": "Huvud och nacke"
+       },
+       "look": {
+        "hu": "A fülcimpa a függővonalon van-e?",
+        "sv": "Ligger örsnibben på lodlinjen?"
+       },
+       "findings": [
+        {
+         "id": "head-fwd",
+         "label": {
+          "hu": "Előretolt fejtartás",
+          "sv": "Framskjuten huvudhållning"
+         },
+         "meaning": {
+          "hu": "A fülcimpa a függővonal előtt van: a felső nyaki szakasz extenzióban, az alsó flexióban áll. Hosszan tartó ülőmunkánál gyakori; a nyaki fájdalommal való kapcsolata gyenge.",
+          "sv": "Örsnibben ligger framför lodlinjen: övre halsryggen står i extension och nedre i flexion. Vanligt vid långvarigt stillasittande; sambandet med nacksmärta är svagt."
+         },
+         "short": [
+          "m.sternocleidomastoideus",
+          "m.levator-scapulae",
+          "m.trapezius",
+          "m.splenius-capitis",
+          "m.rectus-capitis-posterior-major"
+         ],
+         "weak": [
+          "m.longus-colli",
+          "m.longus-capitis"
+         ],
+         "links": [
+          "art.columna-cervicalis"
+         ],
+         "exercises": [
+          "ex.chin-tuck",
+          "ex.upper-trapezius-stretch",
+          "ex.levator-scapulae-stretch"
+         ],
+         "fig": "headFwd",
+         "next": {
+          "hu": "Craniocervicalis flexiós teszt (CCFT), a nyaki gerinc mozgásterjedelme.",
+          "sv": "Kraniocervikalt flexionstest (CCFT), halsryggens rörlighet."
+         }
+        }
+       ]
+      },
+      {
+       "id": "vall",
+       "label": {
+        "hu": "Váll",
+        "sv": "Axel"
+       },
+       "look": {
+        "hu": "Az acromion a függővonalon van-e?",
+        "sv": "Ligger acromion på lodlinjen?"
+       },
+       "findings": [
+        {
+         "id": "shoulder-fwd",
+         "label": {
+          "hu": "Előreesett (protrahált) váll",
+          "sv": "Framåtdragna (protraherade) axlar"
+         },
+         "meaning": {
+          "hu": "Az acromion a függővonal előtt van, a lapocka protrahált és gyakran előre billent.",
+          "sv": "Acromion ligger framför lodlinjen, skulderbladet är protraherat och ofta framåttippat."
+         },
+         "short": [
+          "m.pectoralis-minor",
+          "m.pectoralis-major"
+         ],
+         "weak": [
+          "m.trapezius",
+          "m.rhomboideus-major",
+          "m.rhomboideus-minor",
+          "m.serratus-anterior"
+         ],
+         "links": [
+          "art.humeri"
+         ],
+         "exercises": [
+          "ex.doorway-pec-stretch",
+          "ex.prone-t",
+          "ex.prone-y",
+          "ex.wall-slide"
+         ],
+         "fig": "shoulderFwd",
+         "next": {
+          "hu": "A m. pectoralis minor hossza (az acromion távolsága a vizsgálóasztaltól hanyattfekvésben), lapockadiszkinézis-vizsgálat.",
+          "sv": "Längden på m. pectoralis minor (acromions avstånd till britsen i ryggliggande), test av skapulär dyskinesi."
+         }
+        }
+       ]
+      },
+      {
+       "id": "hat",
+       "label": {
+        "hu": "Háti gerinc",
+        "sv": "Bröstrygg"
+       },
+       "look": {
+        "hu": "Egyenletes, közepes háti görbület?",
+        "sv": "Jämn, måttlig bröstkyfos?"
+       },
+       "findings": [
+        {
+         "id": "kyphosis",
+         "label": {
+          "hu": "Fokozott háti kyphosis",
+          "sv": "Ökad bröstkyfos"
+         },
+         "meaning": {
+          "hu": "A háti görbület fokozott. Serdülőkorban gondolj Scheuermann-betegségre, idősebb korban osteoporoticus csigolyatörésre is.",
+          "sv": "Bröstkyfosen är ökad. Hos tonåringar: tänk på Scheuermanns sjukdom; hos äldre även på osteoporotiska kotfrakturer."
+         },
+         "short": [
+          "m.pectoralis-major",
+          "m.rectus-abdominis"
+         ],
+         "weak": [
+          "m.longissimus",
+          "m.iliocostalis",
+          "m.semispinalis",
+          "m.trapezius"
+         ],
+         "links": [
+          "art.columna-thoracica",
+          "dx.osteoporosis"
+         ],
+         "exercises": [
+          "ex.open-book",
+          "ex.prone-y"
+         ],
+         "fig": "kyphosis",
+         "next": {
+          "hu": "A háti gerinc extenziós mozgékonysága, fal–nyakszirt távolság állásban.",
+          "sv": "Bröstryggens extensionsrörlighet, avståndet vägg–nacke i stående."
+         }
+        }
+       ]
+      },
+      {
+       "id": "agyek",
+       "label": {
+        "hu": "Ágyéki gerinc",
+        "sv": "Ländrygg"
+       },
+       "look": {
+        "hu": "Közepes ágyéki lordosis?",
+        "sv": "Måttlig ländlordos?"
+       },
+       "findings": [
+        {
+         "id": "lordosis",
+         "label": {
+          "hu": "Fokozott ágyéki lordosis",
+          "sv": "Ökad ländlordos"
+         },
+         "meaning": {
+          "hu": "Az ágyéki görbület fokozott, többnyire elülső medencebillenéssel együtt.",
+          "sv": "Ländlordosen är ökad, oftast tillsammans med främre bäckentippning."
+         },
+         "short": [
+          "m.longissimus",
+          "m.iliocostalis",
+          "m.psoas-major",
+          "m.iliacus"
+         ],
+         "weak": [
+          "m.rectus-abdominis",
+          "m.obliquus-externus-abdominis",
+          "m.gluteus-maximus"
+         ],
+         "links": [
+          "art.columna-lumbalis"
+         ],
+         "exercises": [
+          "ex.half-kneeling-hip-flexor-stretch",
+          "ex.dead-bug",
+          "ex.glute-bridge"
+         ],
+         "fig": "lordosis",
+         "next": {
+          "hu": "Thomas-teszt (csípőhajlítók hossza), a hasizmok állóképessége.",
+          "sv": "Thomas test (höftflexorernas längd), bukmusklernas uthållighet."
+         }
+        },
+        {
+         "id": "flat-lumbar",
+         "label": {
+          "hu": "Csökkent lordosis (lapos hát)",
+          "sv": "Minskad ländlordos (platt rygg)"
+         },
+         "meaning": {
+          "hu": "Az ágyéki görbület lapos, a medence többnyire hátrabillent.",
+          "sv": "Ländryggen är platt och bäckenet oftast bakåttippat."
+         },
+         "short": [
+          "m.biceps-femoris",
+          "m.semitendinosus",
+          "m.semimembranosus",
+          "m.rectus-abdominis"
+         ],
+         "weak": [
+          "m.psoas-major",
+          "m.iliacus",
+          "m.multifidus",
+          "m.longissimus"
+         ],
+         "links": [
+          "art.columna-lumbalis"
+         ],
+         "exercises": [
+          "ex.hamstring-stretch",
+          "ex.bird-dog"
+         ],
+         "fig": "flatLumbar",
+         "next": {
+          "hu": "A combhajlítók hossza (90/90 teszt, nyújtott lábemelés), az ágyéki extenzió mozgásterjedelme.",
+          "sv": "Hamstringslängd (90/90-test, raka benlyft), ländryggens extensionsrörlighet."
+         }
+        }
+       ]
+      },
+      {
+       "id": "medence",
+       "label": {
+        "hu": "Medence",
+        "sv": "Bäcken"
+       },
+       "look": {
+        "hu": "A SIAS és a SIPS közel egy szintben (néhány fok elülső dőlés normális)?",
+        "sv": "Ligger SIAS och SIPS ungefär i samma nivå (några graders främre tippning är normalt)?"
+       },
+       "findings": [
+        {
+         "id": "pelvis-ant",
+         "label": {
+          "hu": "Elülső medencebillenés",
+          "sv": "Främre bäckentippning"
+         },
+         "meaning": {
+          "hu": "A SIAS jóval a SIPS alatt van. Gyakran fokozott lordosisszal és rövid csípőhajlítókkal jár.",
+          "sv": "SIAS ligger tydligt lägre än SIPS. Går ofta ihop med ökad ländlordos och korta höftflexorer."
+         },
+         "short": [
+          "m.psoas-major",
+          "m.iliacus",
+          "m.rectus-femoris",
+          "m.tensor-fasciae-latae",
+          "m.longissimus",
+          "m.iliocostalis"
+         ],
+         "weak": [
+          "m.rectus-abdominis",
+          "m.obliquus-externus-abdominis",
+          "m.obliquus-internus-abdominis",
+          "m.gluteus-maximus",
+          "m.biceps-femoris",
+          "m.semitendinosus",
+          "m.semimembranosus"
+         ],
+         "links": [
+          "art.coxae",
+          "ph.analysis-posturae"
+         ],
+         "exercises": [
+          "ex.half-kneeling-hip-flexor-stretch",
+          "ex.quadriceps-stretch",
+          "ex.glute-bridge",
+          "ex.dead-bug"
+         ],
+         "fig": "pelvisAnt",
+         "next": {
+          "hu": "Módosított Thomas-teszt (m. iliopsoas és m. rectus femoris), a csípő extenziós ereje hason fekve.",
+          "sv": "Modifierat Thomas test (m. iliopsoas och m. rectus femoris), höftextensionsstyrka i magliggande."
+         }
+        },
+        {
+         "id": "pelvis-post",
+         "label": {
+          "hu": "Hátsó medencebillenés",
+          "sv": "Bakre bäckentippning"
+         },
+         "meaning": {
+          "hu": "A SIAS a SIPS szintjében vagy fölötte van; az ágyéki gerinc ellaposodik.",
+          "sv": "SIAS ligger i nivå med eller högre än SIPS; ländryggen planas ut."
+         },
+         "short": [
+          "m.biceps-femoris",
+          "m.semitendinosus",
+          "m.semimembranosus",
+          "m.gluteus-maximus",
+          "m.rectus-abdominis"
+         ],
+         "weak": [
+          "m.psoas-major",
+          "m.iliacus",
+          "m.longissimus",
+          "m.multifidus"
+         ],
+         "links": [
+          "art.coxae"
+         ],
+         "exercises": [
+          "ex.hamstring-stretch",
+          "ex.bird-dog"
+         ],
+         "fig": "pelvisPost",
+         "next": {
+          "hu": "A combhajlítók hossza, a csípőhajlítók ereje.",
+          "sv": "Hamstringslängd, höftflexorernas styrka."
+         }
+        }
+       ]
+      },
+      {
+       "id": "csipo",
+       "label": {
+        "hu": "Csípő",
+        "sv": "Höft"
+       },
+       "look": {
+        "hu": "A trochanter major a függővonalon van-e?",
+        "sv": "Ligger trochanter major på lodlinjen?"
+       },
+       "findings": [
+        {
+         "id": "hip-fwd",
+         "label": {
+          "hu": "A medence a függővonal előtt (sway back)",
+          "sv": "Bäckenet framför lodlinjen (sway back)"
+         },
+         "meaning": {
+          "hu": "A medence előre csúszik, a csípő extenzióban áll, a törzs hátradől; a háti görbület hosszú és lefelé is kiterjed. A beteg „a szalagjain lóg”.",
+          "sv": "Bäckenet glider framåt, höften står i extension och bålen lutar bakåt; bröstkyfosen är lång och når långt ner. Patienten ”hänger i ligamenten”."
+         },
+         "short": [
+          "m.biceps-femoris",
+          "m.semitendinosus",
+          "m.semimembranosus",
+          "m.obliquus-internus-abdominis"
+         ],
+         "weak": [
+          "m.psoas-major",
+          "m.iliacus",
+          "m.obliquus-externus-abdominis"
+         ],
+         "links": [
+          "art.coxae",
+          "ph.centrum-gravitatis"
+         ],
+         "exercises": [
+          "ex.dead-bug",
+          "ex.hamstring-stretch"
+         ],
+         "fig": "hipFwd",
+         "next": {
+          "hu": "A csípőhajlítók ereje, a combhajlítók hossza, álló helyzet korrigálása tükör előtt.",
+          "sv": "Höftflexorernas styrka, hamstringslängd, korrigering av stående hållning framför spegel."
+         }
+        }
+       ]
+      },
+      {
+       "id": "terd",
+       "label": {
+        "hu": "Térd",
+        "sv": "Knä"
+       },
+       "look": {
+        "hu": "A függővonal kicsit a térd forgástengelye előtt halad?",
+        "sv": "Går lodlinjen strax framför knäledens axel?"
+       },
+       "findings": [
+        {
+         "id": "knee-hyper",
+         "label": {
+          "hu": "Térdhiperextenzió (genu recurvatum)",
+          "sv": "Knähyperextension (genu recurvatum)"
+         },
+         "meaning": {
+          "hu": "A térd a függővonal mögött, hiperextenzióban áll. Oka lehet szalaglazaság, quadriceps-gyengeség vagy (stroke után) a plantárflexorok spaszticitása.",
+          "sv": "Knät står bakom lodlinjen, i hyperextension. Orsak kan vara ledlaxitet, quadricepssvaghet eller (efter stroke) spasticitet i plantarflexorerna."
+         },
+         "short": [
+          "m.soleus"
+         ],
+         "weak": [
+          "m.biceps-femoris",
+          "m.semitendinosus",
+          "m.semimembranosus",
+          "m.popliteus"
+         ],
+         "links": [
+          "art.genus"
+         ],
+         "exercises": [
+          "ex.terminal-knee-extension",
+          "ex.single-leg-balance"
+         ],
+         "fig": "kneeHyper",
+         "next": {
+          "hu": "Beighton-pontszám (hipermobilitás), a térd mozgásterjedelme, a quadriceps kontrollja enyhén hajlított térddel.",
+          "sv": "Beightons poäng (hypermobilitet), knäns rörlighet, quadricepskontroll med lätt böjt knä."
+         }
+        },
+        {
+         "id": "knee-flex",
+         "label": {
+          "hu": "Hajlított térd állásban",
+          "sv": "Böjda knän i stående"
+         },
+         "meaning": {
+          "hu": "A térd a függővonal előtt, enyhe flexióban marad. Oka lehet flexiós kontraktúra (gonarthrosis), rövid combhajlítók vagy CP-s „crouch” tartás.",
+          "sv": "Knät står framför lodlinjen i lätt flexion. Orsak kan vara flexionskontraktur (gonartros), korta hamstrings eller ”crouch” vid CP."
+         },
+         "short": [
+          "m.biceps-femoris",
+          "m.semitendinosus",
+          "m.semimembranosus",
+          "m.gastrocnemius",
+          "m.popliteus"
+         ],
+         "weak": [
+          "m.rectus-femoris",
+          "m.vastus-lateralis",
+          "m.vastus-medialis",
+          "m.vastus-intermedius",
+          "m.soleus"
+         ],
+         "links": [
+          "art.genus",
+          "dx.gonarthrosis",
+          "dx.paralysis-cerebralis-infantilis"
+         ],
+         "exercises": [
+          "ex.quadriceps-setting",
+          "ex.hamstring-stretch"
+         ],
+         "fig": "kneeFlex",
+         "next": {
+          "hu": "A térd extenziója goniométerrel, popliteális szög.",
+          "sv": "Knäextension med goniometer, popliteavinkel."
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "back",
+     "name": {
+      "hu": "Hátulnézet",
+      "sv": "Bakifrån"
+     },
+     "items": [
+      {
+       "id": "vallmag",
+       "label": {
+        "hu": "Vállmagasság",
+        "sv": "Axelhöjd"
+       },
+       "look": {
+        "hu": "Az acromionok és a lapockacsúcsok egy szintben?",
+        "sv": "Ligger acromion och skulderbladens nedre vinklar i samma nivå?"
+       },
+       "findings": [
+        {
+         "id": "shoulder-high",
+         "label": {
+          "hu": "Az egyik váll magasabban",
+          "sv": "Ena axeln högre"
+         },
+         "meaning": {
+          "hu": "Az egyik váll magasabb. A domináns oldal gyakran kissé alacsonyabb; nagyobb eltérésnél nézd meg a gerincet (scoliosis) és a vállemelők feszességét.",
+          "sv": "Ena axeln står högre. Den dominanta sidan står ofta något lägre; vid större skillnad, undersök ryggen (skolios) och spänningen i skulderlyftarna."
+         },
+         "short": [
+          "m.trapezius",
+          "m.levator-scapulae"
+         ],
+         "weak": [],
+         "links": [
+          "art.humeri"
+         ],
+         "exercises": [
+          "ex.upper-trapezius-stretch",
+          "ex.levator-scapulae-stretch"
+         ],
+         "fig": "shoulderHigh",
+         "next": {
+          "hu": "Mérd meg a két acromion magasságát; nézd meg a gerincet előrehajlásban.",
+          "sv": "Mät acromions höjd på båda sidor; undersök ryggen i framåtböjning."
+         }
+        }
+       ]
+      },
+      {
+       "id": "lapocka",
+       "label": {
+        "hu": "Lapocka",
+        "sv": "Skulderblad"
+       },
+       "look": {
+        "hu": "A lapockák simulnak a mellkasra, kb. 5–7,5 cm-re a tövisnyúlványoktól?",
+        "sv": "Ligger skulderbladen an mot bröstkorgen, cirka 5–7,5 cm från taggutskotten?"
+       },
+       "findings": [
+        {
+         "id": "scap-wing",
+         "label": {
+          "hu": "Elálló lapocka (scapula alata)",
+          "sv": "Vingskulderblad (scapula alata)"
+         },
+         "meaning": {
+          "hu": "A lapocka margo medialisa elemelkedik a mellkasról. Kifejezett formában a m. serratus anterior bénulására (n. thoracicus longus) utal; enyhébben gyengeségre vagy lapockadiszkinézisre.",
+          "sv": "Skulderbladets margo medialis lyfter från bröstkorgen. Uttalat talar det för pares i m. serratus anterior (n. thoracicus longus); lindrigare för svaghet eller skapulär dyskinesi."
+         },
+         "short": [],
+         "weak": [
+          "m.serratus-anterior",
+          "m.trapezius"
+         ],
+         "links": [
+          "art.humeri"
+         ],
+         "exercises": [
+          "ex.push-up-plus",
+          "ex.wall-slide"
+         ],
+         "fig": "scapWing",
+         "next": {
+          "hu": "Falnyomás közben figyeld a lapockát; lapockasegítő teszt (scapular assistance test).",
+          "sv": "Iaktta skulderbladet under armhävning mot vägg; scapular assistance test."
+         }
+        },
+        {
+         "id": "scap-abd",
+         "label": {
+          "hu": "Abdukált lapockák",
+          "sv": "Abducerade skulderblad"
+         },
+         "meaning": {
+          "hu": "A margo medialis 7,5 cm-nél messzebb van a tövisnyúlványoktól, a lapockák a mellkas oldalára csúsznak; többnyire előreesett vállal jár.",
+          "sv": "Margo medialis ligger mer än 7,5 cm från taggutskotten och skulderbladen glider ut på bröstkorgens sidor; följer oftast med framåtdragna axlar."
+         },
+         "short": [
+          "m.pectoralis-minor",
+          "m.serratus-anterior"
+         ],
+         "weak": [
+          "m.rhomboideus-major",
+          "m.rhomboideus-minor",
+          "m.trapezius"
+         ],
+         "links": [
+          "art.humeri"
+         ],
+         "exercises": [
+          "ex.prone-t",
+          "ex.doorway-pec-stretch"
+         ],
+         "fig": "scapAbd",
+         "next": {
+          "hu": "Mérd meg a margo medialis távolságát a gerinctől mindkét oldalon.",
+          "sv": "Mät avståndet från margo medialis till ryggraden på båda sidor."
+         }
+        }
+       ]
+      },
+      {
+       "id": "gerinc",
+       "label": {
+        "hu": "Gerinc",
+        "sv": "Ryggrad"
+       },
+       "look": {
+        "hu": "A tövisnyúlványok egyenes vonalban, a deréktáji háromszögek egyformák?",
+        "sv": "Ligger taggutskotten i en rak linje och är midjetrianglarna lika?"
+       },
+       "findings": [
+        {
+         "id": "scoliosis",
+         "label": {
+          "hu": "Oldalirányú görbület (scoliosis gyanú)",
+          "sv": "Sidokrökning (misstänkt skolios)"
+         },
+         "meaning": {
+          "hu": "A tövisnyúlványok oldalra térnek, a deréktáji háromszögek eltérnek. A scoliosis háromdimenziós (rotációval jár): előrehajláskor bordapúp jelenik meg. Ha a scoliométer kb. 5–7° rotációt mutat, küldd tovább orvoshoz.",
+          "sv": "Taggutskotten avviker åt sidan och midjetrianglarna skiljer sig. Skolios är tredimensionell (med rotation): i framåtböjning syns en revbenspuckel. Visar skoliometern cirka 5–7° rotation, remittera till läkare."
+         },
+         "short": [],
+         "weak": [],
+         "links": [
+          "dx.scoliosis-idiopathica-adolescentium",
+          "art.columna-thoracica"
+         ],
+         "exercises": [
+          "ex.standing-side-stretch"
+         ],
+         "fig": "scoliosis",
+         "next": {
+          "hu": "Adams-féle előrehajlási teszt scoliométerrel; a lábhossz mérése.",
+          "sv": "Adams framåtböjningstest med skoliometer; mät benlängden."
+         }
+        }
+       ]
+      },
+      {
+       "id": "crista",
+       "label": {
+        "hu": "Medence",
+        "sv": "Bäcken"
+       },
+       "look": {
+        "hu": "A cristae iliacae és a SIPS-gödröcskék egy szintben?",
+        "sv": "Ligger cristae iliacae och SIPS-groparna i samma nivå?"
+       },
+       "findings": [
+        {
+         "id": "pelvis-high",
+         "label": {
+          "hu": "Ferde medence",
+          "sv": "Snett bäcken"
+         },
+         "meaning": {
+          "hu": "Az egyik csípőtaraj magasabban áll. Oka lehet lábhossz-különbség (valódi vagy funkcionális), a m. quadratus lumborum feszessége vagy a csípőabduktorok gyengesége; scoliosisszal is járhat.",
+          "sv": "Ena höftkammen står högre. Orsak kan vara benlängdsskillnad (verklig eller funktionell), spänd m. quadratus lumborum eller svaga höftabduktorer; kan följa med skolios."
+         },
+         "short": [
+          "m.quadratus-lumborum"
+         ],
+         "weak": [
+          "m.gluteus-medius",
+          "m.gluteus-minimus"
+         ],
+         "links": [
+          "art.sacroiliaca",
+          "art.coxae"
+         ],
+         "exercises": [
+          "ex.side-plank",
+          "ex.side-lying-abduction"
+         ],
+         "fig": "pelvisHigh",
+         "next": {
+          "hu": "Lábhossz mérése (SIAS–malleolus medialis), alátéttel kiegyenlítve ismételd meg a megfigyelést.",
+          "sv": "Mät benlängden (SIAS–mediala malleolen), upprepa observationen med en kloss under kortare benet."
+         }
+        }
+       ]
+      },
+      {
+       "id": "sarok",
+       "label": {
+        "hu": "Sarok",
+        "sv": "Häl"
+       },
+       "look": {
+        "hu": "A calcaneus a lábszár tengelyében áll (legfeljebb néhány fok valgus)?",
+        "sv": "Står calcaneus i linje med underbenet (högst några graders valgus)?"
+       },
+       "findings": [
+        {
+         "id": "heel-valgus",
+         "label": {
+          "hu": "Sarok valgus (kifelé dől)",
+          "sv": "Hälvalgus (hälen lutar utåt)"
+         },
+         "meaning": {
+          "hu": "A sarok kifelé dől (eversio), a láb pronál; gyakran lúdtalppal és térdvalgussal jár.",
+          "sv": "Hälen lutar utåt (eversion) och foten pronerar; följer ofta med plattfot och knävalgus."
+         },
+         "short": [
+          "m.gastrocnemius",
+          "m.soleus",
+          "m.fibularis-brevis"
+         ],
+         "weak": [
+          "m.tibialis-posterior",
+          "m.flexor-hallucis-longus"
+         ],
+         "links": [
+          "art.subtalaris"
+         ],
+         "exercises": [
+          "ex.short-foot",
+          "ex.calf-raise-straight-knee"
+         ],
+         "fig": "heelValgus",
+         "next": {
+          "hu": "Navicularis-süllyedés teszt, Foot Posture Index (FPI-6), egylábas sarokemelés.",
+          "sv": "Naviculare drop-test, Foot Posture Index (FPI-6), enbens tåhävning."
+         }
+        },
+        {
+         "id": "heel-varus",
+         "label": {
+          "hu": "Sarok varus (befelé dől)",
+          "sv": "Hälvarus (hälen lutar inåt)"
+         },
+         "meaning": {
+          "hu": "A sarok befelé dől (inversio), magas lábboltozattal (pes cavus) járhat; növeli a külső bokaficam kockázatát.",
+          "sv": "Hälen lutar inåt (inversion) och kan följa med högt fotvalv (pes cavus); ökar risken för lateral fotledsdistorsion."
+         },
+         "short": [
+          "m.tibialis-posterior"
+         ],
+         "weak": [
+          "m.fibularis-longus",
+          "m.fibularis-brevis"
+         ],
+         "links": [
+          "art.subtalaris",
+          "dx.distorsio-articulationis-talocruralis"
+         ],
+         "exercises": [
+          "ex.single-leg-balance"
+         ],
+         "fig": "heelVarus",
+         "next": {
+          "hu": "Coleman-féle kocka-teszt (a varus rugalmas-e).",
+          "sv": "Colemans blocktest (är varusställningen flexibel?)."
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "front",
+     "name": {
+      "hu": "Elölnézet",
+      "sv": "Framifrån"
+     },
+     "items": [
+      {
+       "id": "fejel",
+       "label": {
+        "hu": "Fej",
+        "sv": "Huvud"
+       },
+       "look": {
+        "hu": "A fej egyenesen áll, az orr a függővonalon?",
+        "sv": "Står huvudet rakt med näsan på lodlinjen?"
+       },
+       "findings": [
+        {
+         "id": "head-tilt",
+         "label": {
+          "hu": "Oldalra döntött fej",
+          "sv": "Huvudet lutar åt sidan"
+         },
+         "meaning": {
+          "hu": "A fej oldalra dől. Oka lehet a m. sternocleidomastoideus feszessége (torticollis), fájdalom, illetve látási vagy vesztibuláris eltérés.",
+          "sv": "Huvudet lutar åt sidan. Orsak kan vara spänd m. sternocleidomastoideus (torticollis), smärta eller syn- eller vestibulär störning."
+         },
+         "short": [
+          "m.sternocleidomastoideus",
+          "m.trapezius",
+          "m.scalenus-anterior",
+          "m.scalenus-medius"
+         ],
+         "weak": [],
+         "links": [
+          "art.columna-cervicalis"
+         ],
+         "exercises": [
+          "ex.upper-trapezius-stretch"
+         ],
+         "fig": "headTilt",
+         "next": {
+          "hu": "A nyaki gerinc mozgásterjedelme mindkét irányba; csecsemőnél a fejtartás és a fej forgatása.",
+          "sv": "Halsryggens rörlighet åt båda håll; hos spädbarn huvudhållning och rotation."
+         }
+        }
+       ]
+      },
+      {
+       "id": "terdel",
+       "label": {
+        "hu": "Térd tengelye",
+        "sv": "Knäaxel"
+       },
+       "look": {
+        "hu": "Összezárt lábnál a térdek és a belső bokák is összeérnek?",
+        "sv": "Möts både knän och mediala malleoler med fötterna ihop?"
+       },
+       "findings": [
+        {
+         "id": "valgus",
+         "label": {
+          "hu": "Genu valgum (X-láb)",
+          "sv": "Genu valgum (kobent)"
+         },
+         "meaning": {
+          "hu": "A térdek összeérnek, a belső bokák távol maradnak. 2–7 éves korban élettani; felnőttnél kb. 8 cm feletti bokatávolság eltérés. A patellofemorális és a külső térdrész terhelése nő.",
+          "sv": "Knäna möts men de mediala malleolerna inte. Fysiologiskt vid 2–7 års ålder; hos vuxna är ett avstånd över cirka 8 cm avvikande. Belastningen ökar patellofemoralt och lateralt i knät."
+         },
+         "short": [
+          "m.tensor-fasciae-latae"
+         ],
+         "weak": [
+          "m.gluteus-medius",
+          "m.gluteus-maximus"
+         ],
+         "links": [
+          "art.genus",
+          "dx.dolor-patellofemoralis"
+         ],
+         "exercises": [
+          "ex.clamshell",
+          "ex.side-lying-abduction"
+         ],
+         "fig": "valgus",
+         "next": {
+          "hu": "A két belső boka távolsága, a csípő abduktor- és kirotátor-ereje.",
+          "sv": "Avståndet mellan de mediala malleolerna, höftens abduktions- och utåtrotationsstyrka."
+         }
+        },
+        {
+         "id": "varus",
+         "label": {
+          "hu": "Genu varum (O-láb)",
+          "sv": "Genu varum (hjulbent)"
+         },
+         "meaning": {
+          "hu": "A belső bokák összeérnek, a térdek nem. 2 éves kor alatt élettani; felnőttnél a belső térdrész terhelése nő (mediális gonarthrosis).",
+          "sv": "De mediala malleolerna möts men knäna inte. Fysiologiskt före 2 års ålder; hos vuxna ökar belastningen medialt i knät (medial gonartros)."
+         },
+         "short": [],
+         "weak": [],
+         "links": [
+          "art.genus",
+          "dx.gonarthrosis"
+         ],
+         "exercises": [],
+         "fig": "varus",
+         "next": {
+          "hu": "A két belső femurcondylus távolsága; fájdalom és mozgásterjedelem a térdben.",
+          "sv": "Avståndet mellan de mediala femurkondylerna; smärta och rörlighet i knät."
+         }
+        }
+       ]
+      },
+      {
+       "id": "patella",
+       "label": {
+        "hu": "Térdkalács",
+        "sv": "Knäskål"
+       },
+       "look": {
+        "hu": "A térdkalácsok előre néznek?",
+        "sv": "Pekar knäskålarna rakt fram?"
+       },
+       "findings": [
+        {
+         "id": "pat-squint",
+         "label": {
+          "hu": "Befelé néző térdkalácsok",
+          "sv": "Inåtvända knäskålar (\"squinting patellae\")"
+         },
+         "meaning": {
+          "hu": "A patellák befelé fordulnak: fokozott combnyak-anteverzióra vagy a csípő berotációjára utal; patellofemorális fájdalommal járhat.",
+          "sv": "Knäskålarna vänder inåt: talar för ökad anteversion av lårbenshalsen eller inåtrotation i höften; kan följa med patellofemoral smärta."
+         },
+         "short": [
+          "m.tensor-fasciae-latae",
+          "m.gluteus-minimus",
+          "m.adductor-longus"
+         ],
+         "weak": [
+          "m.gluteus-maximus",
+          "m.obturator-internus",
+          "m.quadratus-femoris"
+         ],
+         "links": [
+          "art.coxae",
+          "dx.dolor-patellofemoralis"
+         ],
+         "exercises": [
+          "ex.clamshell"
+         ],
+         "fig": "patSquint",
+         "next": {
+          "hu": "Craig-teszt (anteverzió), a csípő rotációs mozgásterjedelme hason fekve.",
+          "sv": "Craigs test (anteversion), höftens rotationsrörlighet i magliggande."
+         }
+        }
+       ]
+      },
+      {
+       "id": "labbolt",
+       "label": {
+        "hu": "Lábboltozat",
+        "sv": "Fotvalv"
+       },
+       "look": {
+        "hu": "A belső lábboltozat terhelés alatt is megmarad?",
+        "sv": "Finns det mediala fotvalvet kvar under belastning?"
+       },
+       "findings": [
+        {
+         "id": "flat-foot",
+         "label": {
+          "hu": "Lúdtalp (pes planus)",
+          "sv": "Plattfot (pes planus)"
+         },
+         "meaning": {
+          "hu": "A belső boltozat terheléskor lesüllyed, a láb pronál. Ha sarokemeléskor a boltozat visszatér, rugalmas (gyakran tünetmentes) lúdtalp.",
+          "sv": "Det mediala fotvalvet sjunker vid belastning och foten pronerar. Återkommer valvet vid tåhävning är plattfoten flexibel (ofta symtomfri)."
+         },
+         "short": [
+          "m.gastrocnemius",
+          "m.soleus",
+          "m.fibularis-brevis"
+         ],
+         "weak": [
+          "m.tibialis-posterior",
+          "m.flexor-hallucis-longus",
+          "m.abductor-hallucis"
+         ],
+         "links": [
+          "art.subtalaris",
+          "dx.fasciitis-plantaris"
+         ],
+         "exercises": [
+          "ex.short-foot",
+          "ex.towel-curl",
+          "ex.calf-raise-straight-knee"
+         ],
+         "fig": "flatFoot",
+         "next": {
+          "hu": "Navicularis-süllyedés teszt, FPI-6, egylábas sarokemelés (m. tibialis posterior).",
+          "sv": "Naviculare drop-test, FPI-6, enbens tåhävning (m. tibialis posterior)."
+         }
+        },
+        {
+         "id": "high-arch",
+         "label": {
+          "hu": "Vájt láb (pes cavus)",
+          "sv": "Högt fotvalv (pes cavus)"
+         },
+         "meaning": {
+          "hu": "A boltozat kórosan magas, a sarok gyakran varus. Kétoldali, előrehaladó vájt lábnál neurológiai okot (pl. örökletes polyneuropathia) kell keresni.",
+          "sv": "Fotvalvet är onormalt högt, hälen står ofta i varus. Vid bilateral, progredierande pes cavus ska en neurologisk orsak (t.ex. ärftlig polyneuropati) sökas."
+         },
+         "short": [
+          "m.fibularis-longus",
+          "m.tibialis-posterior"
+         ],
+         "weak": [
+          "m.tibialis-anterior",
+          "m.fibularis-brevis"
+         ],
+         "links": [
+          "dx.polyneuropathia",
+          "art.subtalaris"
+         ],
+         "exercises": [
+          "ex.tibialis-anterior-band"
+         ],
+         "fig": "highArch",
+         "next": {
+          "hu": "Neurológiai szűrés (érzés, reflexek, a lábemelők ereje), Coleman-teszt.",
+          "sv": "Neurologisk screening (känsel, reflexer, dorsalflexorernas styrka), Colemans test."
+         }
+        }
+       ]
+      },
+      {
+       "id": "nagylab",
+       "label": {
+        "hu": "Nagylábujj",
+        "sv": "Stortå"
+       },
+       "look": {
+        "hu": "A nagylábujj egyenes?",
+        "sv": "Står stortån rakt?"
+       },
+       "findings": [
+        {
+         "id": "hallux-valgus",
+         "label": {
+          "hu": "Hallux valgus",
+          "sv": "Hallux valgus"
+         },
+         "meaning": {
+          "hu": "A nagylábujj a többi ujj felé tér ki, az I. metatarsus feje mediálisan kiemelkedik. A lépés elrugaszkodási fázisát gyengítheti.",
+          "sv": "Stortån avviker mot de andra tårna och första metatarsalhuvudet sticker ut medialt. Kan försvaga frånskjutet i gången."
+         },
+         "short": [
+          "m.adductor-hallucis"
+         ],
+         "weak": [
+          "m.abductor-hallucis"
+         ],
+         "links": [
+          "art.metatarsophalangeae"
+         ],
+         "exercises": [
+          "ex.short-foot"
+         ],
+         "fig": "halluxValgus",
+         "next": {
+          "hu": "Az I. MTP ízület mozgásterjedelme, fájdalom terheléskor.",
+          "sv": "Rörlighet i första MTP-leden, smärta vid belastning."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "felallas",
+   "kind": "movement",
+   "name": {
+    "la": "surrectio e sella",
+    "hu": "Felállás székből",
+    "sv": "Uppresning från stol"
+   },
+   "intro": {
+    "hu": "Karfa nélküli, kb. 45 cm magas szék; a beteg karját keresztbe teszi a mellkasán, ha tudja. Nézd elölről és oldalról, többször.",
+    "sv": "Stol utan armstöd, cirka 45 cm hög; patienten korsar armarna över bröstet om hen kan. Iaktta framifrån och från sidan, flera gånger."
+   },
+   "views": [
+    {
+     "id": "obs",
+     "name": {
+      "hu": "Megfigyelés",
+      "sv": "Observation"
+     },
+     "items": [
+      {
+       "id": "kar",
+       "label": {
+        "hu": "Karhasználat",
+        "sv": "Armarna"
+       },
+       "look": {
+        "hu": "Kéz nélkül feláll?",
+        "sv": "Reser sig hen utan händerna?"
+       },
+       "findings": [
+        {
+         "id": "sts-arms",
+         "label": {
+          "hu": "Kézzel tolja fel magát",
+          "sv": "Tar hjälp av armarna"
+         },
+         "meaning": {
+          "hu": "A térd- és csípőfeszítők ereje nem elég; gyakori idős korban, térd- vagy csípőprotézis után és neurológiai betegségekben.",
+          "sv": "Knä- och höftextensorerna räcker inte till; vanligt hos äldre, efter knä- eller höftprotes och vid neurologisk sjukdom."
+         },
+         "short": [],
+         "weak": [
+          "m.rectus-femoris",
+          "m.vastus-lateralis",
+          "m.vastus-medialis",
+          "m.gluteus-maximus"
+         ],
+         "links": [
+          "dx.arthroplastica-totalis-genus",
+          "ph.senectus-exercitatio"
+         ],
+         "exercises": [
+          "ex.guggolasbol-felallas",
+          "ex.squat",
+          "ex.glute-bridge"
+         ],
+         "next": {
+          "hu": "30 másodperces felállás-teszt vagy 5× felállás időre.",
+          "sv": "30 sekunders uppresningstest eller 5 uppresningar på tid."
+         }
+        }
+       ]
+      },
+      {
+       "id": "elore",
+       "label": {
+        "hu": "Törzselőredőlés",
+        "sv": "Framåtlutning"
+       },
+       "look": {
+        "hu": "A törzs előredől, amíg a súlypont a láb fölé kerül?",
+        "sv": "Lutar bålen fram tills tyngdpunkten är över fötterna?"
+       },
+       "findings": [
+        {
+         "id": "sts-lean",
+         "label": {
+          "hu": "Kevés előredőlés, visszaesik",
+          "sv": "För lite framåtlutning, faller tillbaka"
+         },
+         "meaning": {
+          "hu": "A súlypont nem jut a lábfej fölé, ezért a beteg visszahuppan. Oka lehet a csípőflexió korlátozottsága, félelem vagy Parkinson-kór.",
+          "sv": "Tyngdpunkten kommer inte över fötterna och patienten faller tillbaka. Orsak kan vara begränsad höftflexion, rädsla eller Parkinsons sjukdom."
+         },
+         "short": [],
+         "weak": [],
+         "links": [
+          "ph.centrum-gravitatis",
+          "dx.morbus-parkinson"
+         ],
+         "exercises": [
+          "ex.guggolasbol-felallas"
+         ],
+         "next": {
+          "hu": "Csípőflexió mozgásterjedelme; tanítsd: „orr a lábujjak fölé”.",
+          "sv": "Höftflexionens rörlighet; instruera: ”näsan över tårna”."
+         }
+        }
+       ]
+      },
+      {
+       "id": "suly",
+       "label": {
+        "hu": "Súlyelosztás",
+        "sv": "Viktfördelning"
+       },
+       "look": {
+        "hu": "Egyformán terheli a két lábát?",
+        "sv": "Belastar hen båda benen lika?"
+       },
+       "findings": [
+        {
+         "id": "sts-shift",
+         "label": {
+          "hu": "Az egyik lábát kíméli",
+          "sv": "Avlastar ena benet"
+         },
+         "meaning": {
+          "hu": "A súly az ép oldalra kerül. Jellemző stroke utáni hemiparézisben, fájdalmas térd- vagy csípőarthrosisban és protézis után.",
+          "sv": "Vikten flyttas till det friska benet. Typiskt vid hemipares efter stroke, smärtsam knä- eller höftartros och efter protes."
+         },
+         "short": [],
+         "weak": [
+          "m.rectus-femoris",
+          "m.vastus-lateralis",
+          "m.vastus-medialis",
+          "m.gluteus-maximus"
+         ],
+         "links": [
+          "dx.apoplexia-cerebri",
+          "dx.coxarthrosis"
+         ],
+         "exercises": [
+          "ex.step-up"
+         ],
+         "next": {
+          "hu": "Mérlegen vagy tükörben mutasd meg; gyakoroltasd a terhelést az érintett oldalon.",
+          "sv": "Visa med våg eller spegel; träna belastning på den påverkade sidan."
+         }
+        }
+       ]
+      },
+      {
+       "id": "terdbe",
+       "label": {
+        "hu": "Térdek",
+        "sv": "Knän"
+       },
+       "look": {
+        "hu": "A térdek a lábujjak irányában maradnak?",
+        "sv": "Håller knäna linjen över tårna?"
+       },
+       "findings": [
+        {
+         "id": "sts-valgus",
+         "label": {
+          "hu": "A térdek befelé mozdulnak",
+          "sv": "Knäna går inåt"
+         },
+         "meaning": {
+          "hu": "Dinamikus valgus felálláskor: gyakran gyenge csípőabduktorokra és -kirotátorokra utal.",
+          "sv": "Dynamisk valgus vid uppresning: talar ofta för svaga höftabduktorer och utåtrotatorer."
+         },
+         "short": [
+          "m.tensor-fasciae-latae",
+          "m.adductor-longus"
+         ],
+         "weak": [
+          "m.gluteus-medius",
+          "m.gluteus-maximus"
+         ],
+         "links": [
+          "art.genus"
+         ],
+         "exercises": [
+          "ex.clamshell",
+          "ex.glute-bridge"
+         ],
+         "next": {
+          "hu": "Egylábas guggolás, a csípőabduktorok ereje.",
+          "sv": "Enbensknäböj, höftabduktorernas styrka."
+         }
+        }
+       ]
+      },
+      {
+       "id": "allas",
+       "label": {
+        "hu": "Az első másodpercek",
+        "sv": "De första sekunderna"
+       },
+       "look": {
+        "hu": "Biztosan áll a felállás után?",
+        "sv": "Står hen stadigt efter uppresningen?"
+       },
+       "findings": [
+        {
+         "id": "sts-unsteady",
+         "label": {
+          "hu": "Bizonytalan, megtántorodik",
+          "sv": "Ostadig, vinglar"
+         },
+         "meaning": {
+          "hu": "Az egyensúly a felállás utáni pillanatokban bizonytalan; ortosztatikus vérnyomásesés is okozhatja. Elesési kockázatra utal.",
+          "sv": "Balansen är osäker direkt efter uppresningen; kan även bero på ortostatiskt blodtrycksfall. Talar för fallrisk."
+         },
+         "short": [],
+         "weak": [],
+         "links": [
+          "ph.aequilibrium",
+          "ph.pressio-sanguinis"
+         ],
+         "exercises": [
+          "ex.single-leg-balance"
+         ],
+         "next": {
+          "hu": "Berg-féle egyensúlyskála, TUG; mérd meg a vérnyomást fekve és állva.",
+          "sv": "Bergs balansskala, TUG; mät blodtrycket liggande och stående."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "guggolas",
+   "kind": "movement",
+   "name": {
+    "la": "flexio genuum bipedalis",
+    "hu": "Kétlábas guggolás",
+    "sv": "Knäböj på två ben"
+   },
+   "intro": {
+    "hu": "Csípőszélességű terpesz, karok előre; a beteg olyan mélyre guggol, amilyen mélyre kényelmesen tud. Nézd elölről és oldalról.",
+    "sv": "Fötterna höftbrett, armarna framåt; patienten går ner så djupt som är bekvämt. Iaktta framifrån och från sidan."
+   },
+   "views": [
+    {
+     "id": "obs",
+     "name": {
+      "hu": "Megfigyelés",
+      "sv": "Observation"
+     },
+     "items": [
+      {
+       "id": "sarokem",
+       "label": {
+        "hu": "Sarok",
+        "sv": "Hälar"
+       },
+       "look": {
+        "hu": "A sarok a talajon marad?",
+        "sv": "Stannar hälarna i golvet?"
+       },
+       "findings": [
+        {
+         "id": "sq-heel",
+         "label": {
+          "hu": "Felemelkedik a sarok",
+          "sv": "Hälarna lyfter"
+         },
+         "meaning": {
+          "hu": "A boka dorsalflexiója kevés (rövid vádliizmok vagy bokamerevség, pl. ficam után).",
+          "sv": "Fotledens dorsalflexion räcker inte (korta vadmuskler eller stel fotled, t.ex. efter distorsion)."
+         },
+         "short": [
+          "m.gastrocnemius",
+          "m.soleus"
+         ],
+         "weak": [],
+         "links": [
+          "art.talocruralis",
+          "dx.distorsio-articulationis-talocruralis"
+         ],
+         "exercises": [
+          "ex.gastrocnemius-stretch",
+          "ex.soleus-stretch"
+         ],
+         "next": {
+          "hu": "Térd–fal teszt (testsúlyos kitörés), oldalkülönbség.",
+          "sv": "Knä-mot-vägg-test (viktbärande utfall), sidoskillnad."
+         }
+        }
+       ]
+      },
+      {
+       "id": "terdsq",
+       "label": {
+        "hu": "Térdek",
+        "sv": "Knän"
+       },
+       "look": {
+        "hu": "A térdek a lábujjak irányában maradnak?",
+        "sv": "Håller knäna linjen över tårna?"
+       },
+       "findings": [
+        {
+         "id": "sq-valgus",
+         "label": {
+          "hu": "Dinamikus térdvalgus",
+          "sv": "Dynamisk knävalgus"
+         },
+         "meaning": {
+          "hu": "A térdek befelé esnek: a csípő addukciója és berotációja, a láb pronációja. Elülső keresztszalag-sérülés és patellofemorális fájdalom kockázati tényezője.",
+          "sv": "Knäna faller inåt: höftadduktion och inåtrotation samt fotpronation. Riskfaktor för främre korsbandsskada och patellofemoral smärta."
+         },
+         "short": [
+          "m.adductor-longus",
+          "m.tensor-fasciae-latae"
+         ],
+         "weak": [
+          "m.gluteus-medius",
+          "m.gluteus-maximus"
+         ],
+         "links": [
+          "dx.ruptura-ligamenti-cruciati-anterioris",
+          "dx.dolor-patellofemoralis"
+         ],
+         "exercises": [
+          "ex.clamshell",
+          "ex.side-lying-abduction",
+          "ex.squat"
+         ],
+         "next": {
+          "hu": "Egylábas guggolás, a csípőabduktorok és -kirotátorok ereje.",
+          "sv": "Enbensknäböj, styrka i höftens abduktorer och utåtrotatorer."
+         }
+        }
+       ]
+      },
+      {
+       "id": "torzs",
+       "label": {
+        "hu": "Törzs",
+        "sv": "Bål"
+       },
+       "look": {
+        "hu": "A törzs nagyjából párhuzamos a lábszárral?",
+        "sv": "Är bålen ungefär parallell med underbenen?"
+       },
+       "findings": [
+        {
+         "id": "sq-lean",
+         "label": {
+          "hu": "Túlzott előredőlés",
+          "sv": "Överdriven framåtlutning"
+         },
+         "meaning": {
+          "hu": "A törzs erősen előredől: a terhelés a csípőre tolódik a térd helyett. Oka lehet quadriceps-gyengeség, térdfájdalom vagy kevés boka-dorsalflexió.",
+          "sv": "Bålen lutar kraftigt framåt: belastningen flyttas från knät till höften. Orsak kan vara quadricepssvaghet, knäsmärta eller för lite dorsalflexion i fotleden."
+         },
+         "short": [
+          "m.gastrocnemius",
+          "m.soleus"
+         ],
+         "weak": [
+          "m.rectus-femoris",
+          "m.vastus-lateralis",
+          "m.vastus-medialis"
+         ],
+         "links": [
+          "ph.momentum-virium",
+          "dx.dolor-patellofemoralis"
+         ],
+         "exercises": [
+          "ex.squat",
+          "ex.gastrocnemius-stretch"
+         ],
+         "next": {
+          "hu": "Nézd meg sarokemelő alátéttel is; a quadriceps ereje.",
+          "sv": "Testa även med en kil under hälarna; quadricepsstyrka."
+         }
+        }
+       ]
+      },
+      {
+       "id": "agyeksq",
+       "label": {
+        "hu": "Ágyéki gerinc",
+        "sv": "Ländrygg"
+       },
+       "look": {
+        "hu": "Az ágyéki gerinc semleges marad a mélyponton?",
+        "sv": "Förblir ländryggen neutral i bottenläget?"
+       },
+       "findings": [
+        {
+         "id": "sq-lumbar",
+         "label": {
+          "hu": "Az ágyék begörbül a mélyponton",
+          "sv": "Ländryggen rundas i bottenläget"
+         },
+         "meaning": {
+          "hu": "A medence hátrabillen és az ágyéki gerinc flexióba megy: kevés csípőflexió vagy rövid combhajlítók.",
+          "sv": "Bäckenet tippar bakåt och ländryggen flekteras: för lite höftflexion eller korta hamstrings."
+         },
+         "short": [
+          "m.biceps-femoris",
+          "m.semitendinosus",
+          "m.semimembranosus"
+         ],
+         "weak": [
+          "m.multifidus"
+         ],
+         "links": [
+          "art.coxae",
+          "art.columna-lumbalis"
+         ],
+         "exercises": [
+          "ex.hamstring-stretch",
+          "ex.bird-dog"
+         ],
+         "next": {
+          "hu": "Csípőflexió hanyatt fekve, a combhajlítók hossza.",
+          "sv": "Höftflexion i ryggliggande, hamstringslängd."
+         }
+        }
+       ]
+      },
+      {
+       "id": "oldalsq",
+       "label": {
+        "hu": "Súlyelosztás",
+        "sv": "Viktfördelning"
+       },
+       "look": {
+        "hu": "Középen marad a test?",
+        "sv": "Stannar kroppen i mitten?"
+       },
+       "findings": [
+        {
+         "id": "sq-shift",
+         "label": {
+          "hu": "Oldalra tolódik",
+          "sv": "Förskjuts åt sidan"
+         },
+         "meaning": {
+          "hu": "A test az egyik oldalra tolódik, a másik lábat kíméli (fájdalom, keresztszalag-műtét után, csípőarthrosis).",
+          "sv": "Kroppen förskjuts åt ena sidan och avlastar andra benet (smärta, efter korsbandsoperation, höftartros)."
+         },
+         "short": [],
+         "weak": [],
+         "links": [
+          "dx.ruptura-ligamenti-cruciati-anterioris",
+          "dx.coxarthrosis"
+         ],
+         "exercises": [
+          "ex.squat"
+         ],
+         "next": {
+          "hu": "Kérdezd a fájdalomról; tükör előtt korrigáltasd.",
+          "sv": "Fråga om smärta; låt patienten korrigera framför spegel."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "egylabas",
+   "kind": "movement",
+   "name": {
+    "la": "flexio genus unipedalis",
+    "hu": "Egylábas guggolás vagy lelépés",
+    "sv": "Enbensknäböj eller step-down"
+   },
+   "intro": {
+    "hu": "Egy lábon állva a beteg kb. 45–60°-os térdhajlításig guggol (vagy lelép egy 20 cm-es lépcsőről), ötször. Nézd elölről; hasonlítsd össze a két oldalt.",
+    "sv": "Stående på ett ben böjer patienten knät till cirka 45–60° (eller kliver ner från ett 20 cm högt steg), fem gånger. Iaktta framifrån och jämför sidorna."
+   },
+   "views": [
+    {
+     "id": "obs",
+     "name": {
+      "hu": "Megfigyelés",
+      "sv": "Observation"
+     },
+     "items": [
+      {
+       "id": "medes",
+       "label": {
+        "hu": "Medence",
+        "sv": "Bäcken"
+       },
+       "look": {
+        "hu": "A medence vízszintes marad?",
+        "sv": "Förblir bäckenet vågrätt?"
+       },
+       "findings": [
+        {
+         "id": "sl-drop",
+         "label": {
+          "hu": "A szabad oldali medence lesüllyed",
+          "sv": "Bäckenet sjunker på den fria sidan"
+         },
+         "meaning": {
+          "hu": "Kontralaterális medencesüllyedés: a támaszláb csípőabduktorai (m. gluteus medius és minimus) gyengék.",
+          "sv": "Kontralateralt bäckenfall: höftabduktorerna (m. gluteus medius och minimus) på stödbenet är svaga."
+         },
+         "short": [],
+         "weak": [
+          "m.gluteus-medius",
+          "m.gluteus-minimus"
+         ],
+         "links": [
+          "n.gluteus-superior",
+          "dx.coxarthrosis"
+         ],
+         "exercises": [
+          "ex.side-lying-abduction",
+          "ex.side-plank",
+          "ex.clamshell"
+         ],
+         "next": {
+          "hu": "Trendelenburg-teszt, a csípőabdukció ereje oldalt fekve.",
+          "sv": "Trendelenburgs test, höftabduktionsstyrka i sidliggande."
+         }
+        }
+       ]
+      },
+      {
+       "id": "torzsel",
+       "label": {
+        "hu": "Törzs",
+        "sv": "Bål"
+       },
+       "look": {
+        "hu": "A törzs egyenes marad?",
+        "sv": "Förblir bålen rak?"
+       },
+       "findings": [
+        {
+         "id": "sl-trunk",
+         "label": {
+          "hu": "A törzs a támaszláb felé dől",
+          "sv": "Bålen lutar mot stödbenet"
+         },
+         "meaning": {
+          "hu": "A beteg a súlypontot a csípő fölé viszi, hogy kíméljék a gyenge vagy fájdalmas abduktorokat (Duchenne-típusú kompenzáció).",
+          "sv": "Patienten flyttar tyngdpunkten över höften för att avlasta svaga eller smärtande abduktorer (Duchenne-kompensation)."
+         },
+         "short": [],
+         "weak": [
+          "m.gluteus-medius",
+          "m.gluteus-minimus"
+         ],
+         "links": [
+          "dx.coxarthrosis"
+         ],
+         "exercises": [
+          "ex.side-lying-abduction"
+         ],
+         "next": {
+          "hu": "Trendelenburg-teszt; kérdezd a csípőfájdalomról.",
+          "sv": "Trendelenburgs test; fråga om höftsmärta."
+         }
+        }
+       ]
+      },
+      {
+       "id": "terdsl",
+       "label": {
+        "hu": "Térd",
+        "sv": "Knä"
+       },
+       "look": {
+        "hu": "A térd a második lábujj fölött marad?",
+        "sv": "Håller knät linjen över andra tån?"
+       },
+       "findings": [
+        {
+         "id": "sl-valgus",
+         "label": {
+          "hu": "A térd befelé esik",
+          "sv": "Knät faller inåt"
+         },
+         "meaning": {
+          "hu": "Dinamikus valgus egy lábon: a csípőabduktorok és -kirotátorok gyengék vagy a láb pronál. Keresztszalag-sérülés és patellofemorális fájdalom kockázati tényezője.",
+          "sv": "Dynamisk valgus på ett ben: svaga höftabduktorer och utåtrotatorer eller en pronerande fot. Riskfaktor för korsbandsskada och patellofemoral smärta."
+         },
+         "short": [
+          "m.adductor-longus"
+         ],
+         "weak": [
+          "m.gluteus-medius",
+          "m.gluteus-maximus"
+         ],
+         "links": [
+          "dx.dolor-patellofemoralis",
+          "dx.ruptura-ligamenti-cruciati-anterioris"
+         ],
+         "exercises": [
+          "ex.clamshell",
+          "ex.step-up"
+         ],
+         "next": {
+          "hu": "A csípő kirotációs ereje; nézd meg a lábat is.",
+          "sv": "Höftens utåtrotationsstyrka; titta även på foten."
+         }
+        }
+       ]
+      },
+      {
+       "id": "labsl",
+       "label": {
+        "hu": "Láb",
+        "sv": "Fot"
+       },
+       "look": {
+        "hu": "A lábboltozat megmarad?",
+        "sv": "Behålls fotvalvet?"
+       },
+       "findings": [
+        {
+         "id": "sl-foot",
+         "label": {
+          "hu": "A boltozat összeesik (pronáció)",
+          "sv": "Fotvalvet sjunker ihop (pronation)"
+         },
+         "meaning": {
+          "hu": "A láb a terhelés alatt pronál, a térd vele együtt befelé fordul.",
+          "sv": "Foten pronerar under belastningen och knät vrids inåt med den."
+         },
+         "short": [],
+         "weak": [
+          "m.tibialis-posterior",
+          "m.abductor-hallucis"
+         ],
+         "links": [
+          "art.subtalaris"
+         ],
+         "exercises": [
+          "ex.short-foot",
+          "ex.calf-raise-straight-knee"
+         ],
+         "next": {
+          "hu": "Navicularis-süllyedés teszt, egylábas sarokemelés.",
+          "sv": "Naviculare drop-test, enbens tåhävning."
+         }
+        }
+       ]
+      },
+      {
+       "id": "egysl",
+       "label": {
+        "hu": "Egyensúly",
+        "sv": "Balans"
+       },
+       "look": {
+        "hu": "Kapaszkodás nélkül végzi?",
+        "sv": "Klarar hen det utan att hålla i sig?"
+       },
+       "findings": [
+        {
+         "id": "sl-balance",
+         "label": {
+          "hu": "Elveszti az egyensúlyát",
+          "sv": "Tappar balansen"
+         },
+         "meaning": {
+          "hu": "Kevés propriocepció vagy erő; bokaficam után és idős korban gyakori.",
+          "sv": "Bristande proprioception eller styrka; vanligt efter fotledsdistorsion och hos äldre."
+         },
+         "short": [],
+         "weak": [],
+         "links": [
+          "ph.aequilibrium",
+          "dx.distorsio-articulationis-talocruralis"
+         ],
+         "exercises": [
+          "ex.single-leg-balance",
+          "ex.egy-labon-allas"
+         ],
+         "next": {
+          "hu": "Egylábas állás időre nyitott és csukott szemmel.",
+          "sv": "Enbensstående på tid med öppna och slutna ögon."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jarasmegf",
+   "kind": "movement",
+   "name": {
+    "la": "observatio gressus",
+    "hu": "Járás megfigyelése",
+    "sv": "Gångobservation"
+   },
+   "intro": {
+    "hu": "Legalább 10 m-es szakaszon, megszokott tempóban; nézd oldalról, elölről és hátulról. Egyszerre egy ízületre figyelj, a támasz- és a lendítőfázisban külön. Mintázatok: lásd A járásciklus eszközt.",
+    "sv": "På minst 10 m i vanlig takt; iaktta från sidan, framifrån och bakifrån. Titta på en led i taget, separat i stöd- och svingfas. Mönster: se verktyget Gångcykeln."
+   },
+   "views": [
+    {
+     "id": "obs",
+     "name": {
+      "hu": "Megfigyelés",
+      "sv": "Observation"
+     },
+     "items": [
+      {
+       "id": "sarokg",
+       "label": {
+        "hu": "Talajfogás",
+        "sv": "Isättning"
+       },
+       "look": {
+        "hu": "Sarokkal érkezik?",
+        "sv": "Tar hälen mark först?"
+       },
+       "findings": [
+        {
+         "id": "g-slap",
+         "label": {
+          "hu": "Lábfejcsattanás vagy talpra érkezés",
+          "sv": "Fotklapp eller isättning med hela foten"
+         },
+         "meaning": {
+          "hu": "A lábemelők (m. tibialis anterior) gyengék; súlyosabb esetben lendítéskor a lábujjak lelógnak (steppage-járás). Pl. n. fibularis communis-sérülés, L5-radiculopathia, stroke.",
+          "sv": "Dorsalflexorerna (m. tibialis anterior) är svaga; i svårare fall hänger tårna i svingfas (steppagegång). T.ex. skada på n. fibularis communis, L5-radikulopati, stroke."
+         },
+         "short": [],
+         "weak": [
+          "m.tibialis-anterior",
+          "m.extensor-hallucis-longus"
+         ],
+         "links": [
+          "n.fibularis-communis",
+          "ph.gressus-pathologicus"
+         ],
+         "exercises": [
+          "ex.tibialis-anterior-band"
+         ],
+         "next": {
+          "hu": "A lábemelők ereje, L4–L5 dermatóma; mérlegeld a bokaortézist.",
+          "sv": "Dorsalflexorernas styrka, dermatom L4–L5; överväg fotledsortos."
+         }
+        }
+       ]
+      },
+      {
+       "id": "medg",
+       "label": {
+        "hu": "Medence",
+        "sv": "Bäcken"
+       },
+       "look": {
+        "hu": "A medence vízszintes marad a támaszfázisban?",
+        "sv": "Förblir bäckenet vågrätt i stödfasen?"
+       },
+       "findings": [
+        {
+         "id": "g-trend",
+         "label": {
+          "hu": "Trendelenburg- vagy Duchenne-járás",
+          "sv": "Trendelenburg- eller Duchennegång"
+         },
+         "meaning": {
+          "hu": "A medence a lendítő oldalon lesüllyed (Trendelenburg), vagy a törzs a támaszláb felé dől (Duchenne): a csípőabduktorok gyengék vagy fájdalmasak.",
+          "sv": "Bäckenet sjunker på svingsidan (Trendelenburg) eller bålen lutar mot stödbenet (Duchenne): höftabduktorerna är svaga eller smärtande."
+         },
+         "short": [],
+         "weak": [
+          "m.gluteus-medius",
+          "m.gluteus-minimus"
+         ],
+         "links": [
+          "n.gluteus-superior",
+          "dx.coxarthrosis",
+          "ph.gressus-pathologicus"
+         ],
+         "exercises": [
+          "ex.side-lying-abduction",
+          "ex.side-plank"
+         ],
+         "next": {
+          "hu": "Trendelenburg-teszt, a n. gluteus superior vizsgálata, csípőfájdalom.",
+          "sv": "Trendelenburgs test, undersök n. gluteus superior, höftsmärta."
+         }
+        }
+       ]
+      },
+      {
+       "id": "terdg",
+       "label": {
+        "hu": "Térd a támaszfázisban",
+        "sv": "Knä i stödfasen"
+       },
+       "look": {
+        "hu": "A térd enyhén hajlik a terhelés átvételekor?",
+        "sv": "Böjs knät lätt vid belastningsmottagandet?"
+       },
+       "findings": [
+        {
+         "id": "g-hyper",
+         "label": {
+          "hu": "Térdhiperextenzió a támaszfázisban",
+          "sv": "Knähyperextension i stödfasen"
+         },
+         "meaning": {
+          "hu": "A térd hátrafelé „csap”: quadriceps-gyengeség (a beteg a térdet a szalagokon zárja), vagy stroke után a plantárflexorok spaszticitása.",
+          "sv": "Knät ”slår” bakåt: quadricepssvaghet (patienten låser knät på ligamenten) eller, efter stroke, spasticitet i plantarflexorerna."
+         },
+         "short": [
+          "m.soleus",
+          "m.gastrocnemius"
+         ],
+         "weak": [
+          "m.rectus-femoris",
+          "m.vastus-lateralis",
+          "m.vastus-medialis"
+         ],
+         "links": [
+          "dx.apoplexia-cerebri",
+          "art.genus"
+         ],
+         "exercises": [
+          "ex.terminal-knee-extension",
+          "ex.quadriceps-setting"
+         ],
+         "next": {
+          "hu": "Quadriceps-erő, a vádliizmok tónusa (Modified Ashworth).",
+          "sv": "Quadricepsstyrka, vadmuskeltonus (Modified Ashworth)."
+         }
+        }
+       ]
+      },
+      {
+       "id": "lendg",
+       "label": {
+        "hu": "Lendítőfázis",
+        "sv": "Svingfas"
+       },
+       "look": {
+        "hu": "A térd kb. 60°-ig hajlik, a láb szabadon lendül?",
+        "sv": "Böjs knät till cirka 60° och svingar foten fritt?"
+       },
+       "findings": [
+        {
+         "id": "g-stiff",
+         "label": {
+          "hu": "Merev térd lendítéskor",
+          "sv": "Stelt knä i svingfas"
+         },
+         "meaning": {
+          "hu": "A térd alig hajlik a lendítőfázisban, gyakran a m. rectus femoris túlműködése vagy spaszticitása miatt (stroke, SM).",
+          "sv": "Knät böjs knappt i svingfasen, ofta på grund av överaktivitet eller spasticitet i m. rectus femoris (stroke, MS)."
+         },
+         "short": [
+          "m.rectus-femoris"
+         ],
+         "weak": [],
+         "links": [
+          "dx.apoplexia-cerebri",
+          "dx.sclerosis-multiplex"
+         ],
+         "exercises": [
+          "ex.quadriceps-stretch"
+         ],
+         "next": {
+          "hu": "Ely-teszt, Modified Ashworth a térdfeszítőkre.",
+          "sv": "Elys test, Modified Ashworth för knäextensorerna."
+         }
+        }
+       ]
+      },
+      {
+       "id": "circ",
+       "label": {
+        "hu": "A láb előrevitele",
+        "sv": "Benets framförande"
+       },
+       "look": {
+        "hu": "Egyenesen viszi előre a lábát?",
+        "sv": "För hen benet rakt fram?"
+       },
+       "findings": [
+        {
+         "id": "g-circ",
+         "label": {
+          "hu": "Körzés vagy csípőemelés",
+          "sv": "Cirkumduktion eller höfthöjning"
+         },
+         "meaning": {
+          "hu": "A lábat ívben viszi előre, vagy megemeli a medencét: a láb nem fér el a talaj fölött (lábemelő-gyengeség, merev térd, lábhossz-különbség). Hemiparézisben jellemző.",
+          "sv": "Benet förs fram i en båge eller bäckenet lyfts: foten får inte plats ovanför golvet (svaga dorsalflexorer, stelt knä, benlängdsskillnad). Typiskt vid hemipares."
+         },
+         "short": [],
+         "weak": [
+          "m.tibialis-anterior"
+         ],
+         "links": [
+          "dx.apoplexia-cerebri",
+          "ph.gressus-pathologicus"
+         ],
+         "exercises": [
+          "ex.tibialis-anterior-band"
+         ],
+         "next": {
+          "hu": "Lábhossz, a térd- és bokaflexió lendítőfázisban.",
+          "sv": "Benlängd, knä- och fotledsflexion i svingfasen."
+         }
+        }
+       ]
+      },
+      {
+       "id": "elrug",
+       "label": {
+        "hu": "Elrugaszkodás",
+        "sv": "Frånskjut"
+       },
+       "look": {
+        "hu": "Erőteljesen rugaszkodik el a lábujjakról?",
+        "sv": "Skjuter hen ifrån kraftfullt med tårna?"
+       },
+       "findings": [
+        {
+         "id": "g-push",
+         "label": {
+          "hu": "Gyenge elrugaszkodás",
+          "sv": "Svagt frånskjut"
+         },
+         "meaning": {
+          "hu": "A sarok korán vagy alig emelkedik, a másik oldali lépés rövid: gyenge vádliizmok (Achilles-ín-tendinopathia, idős kor, S1-radiculopathia).",
+          "sv": "Hälen lyfter sent eller knappt och steget med andra benet blir kort: svaga vadmuskler (hälseneproblem, hög ålder, S1-radikulopati)."
+         },
+         "short": [],
+         "weak": [
+          "m.gastrocnemius",
+          "m.soleus"
+         ],
+         "links": [
+          "dx.tendinopathia-tendinis-calcanei",
+          "ph.gressus-pathologicus"
+         ],
+         "exercises": [
+          "ex.calf-raise-straight-knee",
+          "ex.calf-raise-bent-knee"
+         ],
+         "next": {
+          "hu": "Egylábas sarokemelés (ismétlésszám), Achilles-reflex.",
+          "sv": "Enbens tåhävning (antal repetitioner), akillesreflex."
+         }
+        }
+       ]
+      },
+      {
+       "id": "lepes",
+       "label": {
+        "hu": "Lépéshossz és ritmus",
+        "sv": "Steglängd och rytm"
+       },
+       "look": {
+        "hu": "Egyforma, elég hosszú lépések, ringó karok?",
+        "sv": "Lika och tillräckligt långa steg, armpendling?"
+       },
+       "findings": [
+        {
+         "id": "g-shuffle",
+         "label": {
+          "hu": "Csoszogó, rövid lépések, kevés karlendítés",
+          "sv": "Hasande korta steg, liten armpendling"
+         },
+         "meaning": {
+          "hu": "Kis lépések, előredőlt törzs, csökkent karlendítés, nehéz indulás és fordulás, esetleg gyorsuló járás (festinatio): Parkinson-kórra jellemző.",
+          "sv": "Små steg, framåtlutad bål, minskad armpendling, svårt att starta och vända, ibland accelererande gång (festination): typiskt för Parkinsons sjukdom."
+         },
+         "short": [],
+         "weak": [],
+         "links": [
+          "dx.morbus-parkinson"
+         ],
+         "exercises": [],
+         "next": {
+          "hu": "TUG, 10 m-es járásteszt; külső jelek (ritmus, vonalak) hatása.",
+          "sv": "TUG, 10 m gångtest; effekten av yttre signaler (rytm, linjer)."
+         }
+        }
+       ]
+      },
+      {
+       "id": "tamaszl",
+       "label": {
+        "hu": "Támasztáv",
+        "sv": "Stödyta"
+       },
+       "look": {
+        "hu": "Normál szélességű a támasztáv?",
+        "sv": "Är stödytan normalt bred?"
+       },
+       "findings": [
+        {
+         "id": "g-wide",
+         "label": {
+          "hu": "Széles alapú, bizonytalan járás",
+          "sv": "Bredspårig, ostadig gång"
+         },
+         "meaning": {
+          "hu": "Széles terpesz, egyenetlen lépések, tántorgás: kisagyi (cerebellaris) vagy érzőpálya-eredetű (szenzoros) ataxia. Szenzoros ataxiánál csukott szemmel romlik (Romberg).",
+          "sv": "Bred bas, ojämna steg och vinglande: cerebellär eller sensorisk ataxi. Vid sensorisk ataxi försämras gången med slutna ögon (Romberg)."
+         },
+         "short": [],
+         "weak": [],
+         "links": [
+          "br.cerebellum",
+          "dx.sclerosis-multiplex",
+          "dx.polyneuropathia"
+         ],
+         "exercises": [],
+         "next": {
+          "hu": "Romberg-próba, sarok–térd próba, vibrációérzés.",
+          "sv": "Rombergs test, häl–knä-test, vibrationssinne."
+         }
+        }
+       ]
+      },
+      {
+       "id": "fajd",
+       "label": {
+        "hu": "Támaszidő",
+        "sv": "Stödtid"
+       },
+       "look": {
+        "hu": "Egyforma ideig áll a két lábán?",
+        "sv": "Står hen lika länge på båda benen?"
+       },
+       "findings": [
+        {
+         "id": "g-antalgic",
+         "label": {
+          "hu": "Fájdalomkímélő (antalgiás) járás",
+          "sv": "Smärtundvikande (antalgisk) gång"
+         },
+         "meaning": {
+          "hu": "A fájdalmas lábon rövid a támaszfázis, a másik oldali lépés rövid és gyors. Csípő- vagy térdarthrosisban, sérülés után.",
+          "sv": "Stödfasen på det smärtande benet är kort och steget med andra benet kort och snabbt. Vid höft- eller knäartros och efter skada."
+         },
+         "short": [],
+         "weak": [],
+         "links": [
+          "dx.coxarthrosis",
+          "dx.gonarthrosis"
+         ],
+         "exercises": [],
+         "next": {
+          "hu": "Fájdalom helye és erőssége (NRS), az ízületek vizsgálata.",
+          "sv": "Smärtans läge och styrka (NRS), undersök lederna."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "patterns": [
+  {
+   "id": "upper-crossed",
+   "name": {
+    "la": "syndroma cruciatum superius",
+    "hu": "Felső keresztezett szindróma (Janda)",
+    "sv": "Övre korsat syndrom (Janda)"
+   },
+   "text": {
+    "hu": "Előretolt fej, előreesett váll és fokozott háti kyphosis együtt. Janda szerint a rövid és túlműködő mellizmok és felső trapéz átlósan „keresztezi” a gyenge mély nyakhajlítókat és alsó lapockarögzítőket. Hipotézis, amelyet izomhossz- és erővizsgálattal kell igazolni.",
+    "sv": "Framskjutet huvud, framåtdragna axlar och ökad bröstkyfos tillsammans. Enligt Janda ”korsar” korta, överaktiva bröstmuskler och övre trapezius diagonalt de svaga djupa nackflexorerna och nedre skulderbladsfixatorerna. En hypotes som ska prövas med muskellängd- och styrketester."
+   },
+   "all": [],
+   "any": [
+    "head-fwd",
+    "shoulder-fwd",
+    "kyphosis",
+    "scap-abd"
+   ],
+   "min": 2,
+   "links": [
+    "ph.analysis-posturae"
+   ]
+  },
+  {
+   "id": "lower-crossed",
+   "name": {
+    "la": "syndroma cruciatum inferius",
+    "hu": "Alsó keresztezett szindróma (Janda)",
+    "sv": "Nedre korsat syndrom (Janda)"
+   },
+   "text": {
+    "hu": "Elülső medencebillenés és fokozott lordosis: a rövid csípőhajlítók és ágyéki gerincfeszítők átlósan „keresztezik” a gyenge hasizmokat és farizmokat.",
+    "sv": "Främre bäckentippning och ökad ländlordos: korta höftflexorer och ländryggsextensorer ”korsar” diagonalt de svaga buk- och sätesmusklerna."
+   },
+   "all": [
+    "pelvis-ant"
+   ],
+   "any": [
+    "lordosis",
+    "knee-hyper"
+   ],
+   "min": 1,
+   "links": [
+    "ph.analysis-posturae",
+    "art.columna-lumbalis"
+   ]
+  },
+  {
+   "id": "kypholordotic",
+   "name": {
+    "la": "habitus kyphotico-lordoticus",
+    "hu": "Kyphoticus-lordoticus tartás (Kendall)",
+    "sv": "Kyfotisk-lordotisk hållning (Kendall)"
+   },
+   "text": {
+    "hu": "Fokozott háti kyphosis, fokozott lordosis és elülső medencebillenés együtt; gyakran előretolt fejjel.",
+    "sv": "Ökad bröstkyfos, ökad ländlordos och främre bäckentippning tillsammans; ofta med framskjutet huvud."
+   },
+   "all": [
+    "kyphosis",
+    "lordosis"
+   ],
+   "any": [
+    "pelvis-ant"
+   ],
+   "min": 1,
+   "links": [
+    "ph.analysis-posturae"
+   ]
+  },
+  {
+   "id": "sway-back",
+   "name": {
+    "la": "habitus sway-back",
+    "hu": "Sway-back tartás (Kendall)",
+    "sv": "Sway back-hållning (Kendall)"
+   },
+   "text": {
+    "hu": "A medence a függővonal előtt van és hátrabillen, a törzs hátradől, a háti görbület hosszú. A beteg a csípő elülső szalagjain „lóg”; a csípőhajlítók gyengék, a combhajlítók rövidek.",
+    "sv": "Bäckenet ligger framför lodlinjen och tippar bakåt, bålen lutar bakåt och bröstkyfosen är lång. Patienten ”hänger” i höftens främre ligament; höftflexorerna är svaga och hamstrings korta."
+   },
+   "all": [
+    "hip-fwd"
+   ],
+   "any": [
+    "pelvis-post",
+    "kyphosis",
+    "flat-lumbar",
+    "head-fwd"
+   ],
+   "min": 1,
+   "links": [
+    "ph.analysis-posturae",
+    "ph.centrum-gravitatis"
+   ]
+  },
+  {
+   "id": "flat-back",
+   "name": {
+    "la": "dorsum planum",
+    "hu": "Lapos hát (Kendall)",
+    "sv": "Platt rygg (Kendall)"
+   },
+   "text": {
+    "hu": "Csökkent lordosis hátsó medencebillenéssel: a gerinc rugózó görbületei ellaposodnak, a combhajlítók rövidek.",
+    "sv": "Minskad ländlordos med bakre bäckentippning: ryggradens fjädrande kurvor planas ut och hamstrings är korta."
+   },
+   "all": [
+    "flat-lumbar",
+    "pelvis-post"
+   ],
+   "any": [],
+   "min": 0,
+   "links": [
+    "ph.analysis-posturae"
+   ]
+  },
+  {
+   "id": "scoliosis-screen",
+   "name": {
+    "la": "scoliosis suspecta",
+    "hu": "Scoliosis gyanú: Adams-teszt",
+    "sv": "Misstänkt skolios: Adams test"
+   },
+   "text": {
+    "hu": "A vállak, a lapockák vagy a medence aszimmetriája oldalirányú görbülettel. Végezz Adams-féle előrehajlási tesztet; bordapúp vagy kb. 5–7° rotáció esetén küldd orvoshoz (különösen növekedésben lévő gyermeknél).",
+    "sv": "Asymmetri i axlar, skulderblad eller bäcken med sidokrökning. Gör Adams framåtböjningstest; vid revbenspuckel eller cirka 5–7° rotation, remittera till läkare (särskilt barn som fortfarande växer)."
+   },
+   "all": [
+    "scoliosis"
+   ],
+   "any": [],
+   "min": 0,
+   "links": [
+    "dx.scoliosis-idiopathica-adolescentium"
+   ]
+  },
+  {
+   "id": "dyn-valgus",
+   "name": {
+    "la": "valgus genus dynamicus",
+    "hu": "Dinamikus térdvalgus-mintázat",
+    "sv": "Mönster med dynamisk knävalgus"
+   },
+   "text": {
+    "hu": "Terheléskor a térd többször is befelé esik: a csípő abduktor- és kirotátor-kontrollja gyenge. Keresztszalag-sérülés és patellofemorális fájdalom kockázati tényezője; edzhető.",
+    "sv": "Knät faller inåt vid flera belastningar: bristande kontroll av höftens abduktorer och utåtrotatorer. Riskfaktor för korsbandsskada och patellofemoral smärta; går att träna."
+   },
+   "all": [],
+   "any": [
+    "sts-valgus",
+    "sq-valgus",
+    "sl-valgus",
+    "sl-foot",
+    "sl-drop",
+    "valgus"
+   ],
+   "min": 2,
+   "links": [
+    "dx.ruptura-ligamenti-cruciati-anterioris",
+    "dx.dolor-patellofemoralis"
+   ]
+  },
+  {
+   "id": "abductor",
+   "name": {
+    "la": "insufficientia abductorum coxae",
+    "hu": "Csípőabduktor-gyengeség",
+    "sv": "Svaga höftabduktorer"
+   },
+   "text": {
+    "hu": "Medencesüllyedés vagy törzsdőlés egy lábon és járás közben: a m. gluteus medius és minimus nem stabilizálja a medencét (gyengeség, fájdalom, n. gluteus superior sérülése).",
+    "sv": "Bäckenfall eller bållutning på ett ben och under gång: m. gluteus medius och minimus stabiliserar inte bäckenet (svaghet, smärta, skada på n. gluteus superior)."
+   },
+   "all": [],
+   "any": [
+    "sl-drop",
+    "sl-trunk",
+    "g-trend",
+    "pelvis-high"
+   ],
+   "min": 2,
+   "links": [
+    "n.gluteus-superior",
+    "dx.coxarthrosis"
+   ]
+  },
+  {
+   "id": "hemiparetic",
+   "name": {
+    "la": "gressus hemipareticus",
+    "hu": "Hemiparetikus járásmintázat",
+    "sv": "Hemiparetiskt gångmönster"
+   },
+   "text": {
+    "hu": "Az érintett oldalon kíméli a lábát, a térd a támaszfázisban hátracsap vagy lendítéskor merev, a láb körzéssel vagy lábemelő-gyengeséggel jut előre. Stroke után jellemző.",
+    "sv": "Det påverkade benet avlastas, knät slår bakåt i stödfas eller är stelt i svingfas och benet förs fram med cirkumduktion eller droppfot. Typiskt efter stroke."
+   },
+   "all": [],
+   "any": [
+    "g-hyper",
+    "g-stiff",
+    "g-circ",
+    "g-slap",
+    "sts-shift"
+   ],
+   "min": 2,
+   "links": [
+    "dx.apoplexia-cerebri",
+    "ph.spasticitas"
+   ]
+  },
+  {
+   "id": "fall-risk",
+   "name": {
+    "la": "periculum casus",
+    "hu": "Elesési kockázat",
+    "sv": "Fallrisk"
+   },
+   "text": {
+    "hu": "Bizonytalan felállás, egyensúlyvesztés és járászavar együtt: mérj Berg-skálát és TUG-ot, és kérdezz az elesésekről.",
+    "sv": "Ostadig uppresning, balansförlust och gångstörning tillsammans: mät Bergs balansskala och TUG, och fråga om fall."
+   },
+   "all": [],
+   "any": [
+    "sts-unsteady",
+    "sl-balance",
+    "g-shuffle",
+    "g-wide",
+    "sts-arms"
+   ],
+   "min": 2,
+   "links": [
+    "ph.aequilibrium",
+    "ph.senectus-exercitatio"
+   ]
+  }
+ ],
+ "review": {
+  "status": "draft"
+ }
+}
