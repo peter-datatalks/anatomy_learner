@@ -195,6 +195,7 @@ function routeContext(key){
   if(key==='esetek'||key.startsWith('eset-'))return {section:'tananyag',area:AREAS[3],module:'esetek'};
   if(key==='nyomatek'||key==='jaras'||key==='tartas')return {section:'tananyag',area:AREAS[4],module:key};
   if(key==='lezio')return {section:'tananyag',area:AREAS[1],module:'lezio'};
+  if(key==='vizsga'||key.startsWith('vizsga-'))return {section:'kviz'};
   if(key==='tananyag'||key==='ki-utvonal')return {section:'tananyag'};
   if(key==='statisztika'||key==='haladas')return {section:'haladas'};
   return {section:key};
@@ -806,7 +807,7 @@ function viewKI(){
     <div class="stack">${cs.map(c=>`<div class="course"><div class="top"><div style="min-width:0"><span class="code">${c.code||u('kód később','kod senare')}</span><h3>${esc(c.name)}</h3></div><span class="tnum" style="font-weight:700">${String(c.hp).replace('.',',')} hp</span></div>
       <div class="row"><span class="chip ${c.src==='ki'?'official':'suggest'}">${c.src==='ki'?u('KI kursplan alapján','Enligt KI:s kursplan'):u('App-javaslat','Appens förslag')}</span></div>
       <ul>${c.topics.map((t,j)=>`<li>${bi(t,(SV.ki[KI.indexOf(c)]||[])[j])}</li>`).join('')}</ul>
-      ${c.links?`<div class="row">${c.links.map(([h,l])=>`<a href="${h}">${esc(u(l,LINK_SV[l]))} →</a>`).join('')}</div>`:''}</div>`).join('')}</div></div>`}).join('')}</div>
+      ${c.links||(c.code&&exCourseTopics(c.code).length)?`<div class="row">${(c.links||[]).map(([h,l])=>`<a href="${h}">${esc(u(l,LINK_SV[l]))} →</a>`).join('')}${c.code&&exCourseTopics(c.code).length?`<a href="#vizsga-${c.code}"><b>${u('Próbavizsga','Övningstenta')} →</b></a>`:''}</div>`:''}</div>`).join('')}</div></div>`}).join('')}</div>
   <p class="small muted">${u('Hivatalos kiindulópont:','Officiell utgångspunkt:')} <a href="https://utbildning.ki.se/bli-student/program-och-kurser/fysioterapeutprogrammet" style="color:var(--accent)">utbildning.ki.se – Fysioterapeutprogrammet</a>. ${u('A KI a kurzusterveket fokozatosan teszi közzé; megjelenésükkor a javasolt témákat frissíteni kell.','KI publicerar kursplanerna successivt; när de kommer ska de föreslagna ämnena uppdateras.')}</p>`;
 }
 
@@ -837,7 +838,7 @@ function quizStart(){
    <div class="home-grid">
     <div class="card stack"><span class="eyebrow">${u('Ismétlés','Repetition')}</span><span class="big-num">${due.length}</span><p class="small muted">${u('kérdés esedékes ma (hibázott és lejárt kérdések).','frågor att repetera idag (felbesvarade och förfallna).')}</p><button class="btn primary" data-start="ism" ${due.length?'':'disabled'}>${u('Ismétlés indítása','Starta repetition')}</button></div>
     <div class="card stack"><span class="eyebrow">3D</span><h3>${u('Mi világít?','Vad lyser?')}</h3><p class="small muted">${u('10 kérdés: nevezd meg a 3D-modellen kiemelt struktúrát.','10 frågor: namnge strukturen som är markerad i 3D-modellen.')}</p><button class="btn" data-start="v3d">${u('3D-kvíz indítása','Starta 3D-quiz')}</button></div>
-    <div class="card stack"><span class="eyebrow">${u('Vizsgaszimuláció','Tentasimulering')}</span><h3>${u('10 kérdés, időre','10 frågor på tid')}</h3><p class="small muted">${u('45 másodperc kérdésenként; a magyarázatokat a végén látod.','45 sekunder per fråga; förklaringarna visas i slutet.')}</p><button class="btn" data-start="vizsga">${u('Vizsga indítása','Starta tentan')}</button></div>
+    <div class="card stack"><span class="eyebrow">${u('Vizsgaszimuláció','Tentasimulering')}</span><h3>${u('KI-kurzusonként, időre','Per KI-kurs, på tid')}</h3><p class="small muted">${u('10–40 kérdés a kurzus moduljaiból, visszalépéssel és megjelöléssel; eredmény modulonként.','10–40 frågor från kursens moduler, med bakåtnavigering och flaggor; resultat per modul.')}</p><a class="btn" href="#vizsga">${u('Vizsga beállítása','Ställ in tentan')}</a></div>
    </div>
    <section class="card stack"><h2>${lb('Gyakorlás területenként','Övning per område')}</h2>${areaBlocks}</section>`;
 }
@@ -969,13 +970,173 @@ function quizDone(){
 }
 function bindDone(){$('#again').onclick=()=>{quizState=null;render()}}
 
+/* --- Exam simulation per KI course (Phase 7) ---
+   A course's questions come from the modules whose kiCourses include it (plus a few non-module quiz topics).
+   Questions are drawn in proportion to each module's share of the pool, answered without feedback, can be revisited
+   and flagged, and are scored when the student submits or the time runs out. The running exam survives a reload. */
+const EX_TOPIC_COURSES={agyideg:['1FY053','1FY056'],neuro:['1FY053','1FY056'],term:['1FY053']};
+const exTopicCourses=t=>MODS[t]?(MODS[t].kiCourses||[]):(EX_TOPIC_COURSES[t]||[]);
+const exPool=topics=>Q.filter(q=>topics.includes(q.topic));
+function exCourseTopics(code){return [...new Set(Q.map(q=>q.topic))].filter(t=>exTopicCourses(t).includes(code))}
+const exCourses=()=>KI.filter(c=>c.code&&exCourseTopics(c.code).length);
+let exState=store.get('examRun',null)||{phase:'setup',course:null,topics:null,n:20,sec:60,pass:60};
+const exSave=()=>store.set('examRun',exState.phase==='run'?exState:{phase:'setup',course:exState.course,topics:exState.topics,n:exState.n,sec:exState.sec,pass:exState.pass});
+function exDraw(topics,n){ // stratified: each topic gets its share of n (at least one when n allows)
+  const by={};exPool(topics).forEach(q=>(by[q.topic]=by[q.topic]||[]).push(q.id));
+  const ts=Object.keys(by),tot=ts.reduce((a,t)=>a+by[t].length,0);n=Math.min(n,tot);
+  const want={};let left=n;
+  ts.forEach(t=>{want[t]=Math.min(by[t].length,Math.floor(n*by[t].length/tot));left-=want[t]});
+  shuffle(ts).forEach(t=>{if(left>0&&want[t]===0&&by[t].length){want[t]++;left--}});
+  while(left>0){const t=ts.filter(t=>want[t]<by[t].length).sort((a,b)=>(want[a]/by[a].length)-(want[b]/by[b].length))[0];if(!t)break;want[t]++;left--}
+  return shuffle(ts.flatMap(t=>shuffle(by[t]).slice(0,want[t])));
+}
+function exStart(){
+  const st=exState,ids=exDraw(st.topics,st.n),view={};
+  ids.forEach(id=>{const q=getQ(id);if(q.type==='mc')view[id]=shuffle(q.opts.map((_,k)=>k));
+    if(q.type==='order'){let o;do{o=shuffle(q.items.map((_,k)=>k))}while(o.every((v,k)=>v===k));view[id]=o}
+    if(q.type==='match')view[id]=[shuffle([...new Set(q.rows.map(r=>r[1]))]),shuffle([...new Set(q.rows.map(r=>r[2]))])]});
+  Object.assign(st,{phase:'run',ids,view,ans:{},flag:[],cur:0,start:Date.now(),limit:st.sec?ids.length*st.sec:0,graded:false});exSave();
+}
+function exAnswered(id){const a=exState.ans[id];if(a==null)return false;const q=getQ(id);
+  if(q.type==='match')return q.rows.every((_,ri)=>a[ri]&&a[ri][0]&&a[ri][1]);return true}
+function exCorrect(id){const q=getQ(id),a=exState.ans[id];if(a==null)return false;
+  if(q.type==='mc'||q.type==='tf')return String(a)===String(q.a);
+  if(q.type==='match')return q.rows.every((r,ri)=>a[ri]&&a[ri][0]===r[1]&&a[ri][1]===r[2]);
+  if(q.type==='order')return a.every((v,k)=>v===k);return false}
+function exSubmit(){
+  const st=exState;if(st.phase!=='run')return;clearInterval(timerInt);
+  const res=st.ids.map(exCorrect),ok=res.filter(Boolean).length,pct=Math.round(ok/st.ids.length*100);
+  st.ids.forEach((id,k)=>grade(id,res[k]));
+  const used=Math.round((Date.now()-st.start)/1000);
+  Object.assign(st,{phase:'done',res,ok,pct,used});
+  const h=store.get('exams',[]);h.unshift({d:Date.now(),c:st.course||'',n:st.ids.length,ok,pct,pass:st.pass,t:used});store.set('exams',h.slice(0,50));
+  store.set('examRun',{phase:'setup',course:st.course,topics:st.topics,n:st.n,sec:st.sec,pass:st.pass});
+}
+const exFmt=s=>`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;
+const exCourseName=code=>{const c=KI.find(x=>x.code===code);return c?`${c.code} ${c.name}`:u('Saját válogatás','Eget urval')};
+function exSetup(){
+  const st=exState,cs=exCourses();
+  if(!st.course&&!st.topics){const pc=plan&&plan.course&&cs.find(c=>c.code===plan.course);st.course=(pc||cs[0]).code}
+  if(!st.topics)st.topics=exCourseTopics(st.course);
+  const pool=exPool(st.topics).length,hist=store.get('exams',[]);
+  const allTopics=[...new Set(Q.map(q=>q.topic))].filter(t=>exTopicCourses(t).length);
+  const opt=(id,vals,cur,lab)=>`<div class="seg" data-opt="${id}">${vals.map(([v,l])=>`<button type="button" data-v="${v}" aria-pressed="${cur===v}">${l}</button>`).join('')}</div>`;
+  const total=Math.min(st.n,pool)*st.sec;
+  return `<header class="page-head">${H1('Vizsgaszimuláció','Tentasimulering','examen simulatum')}
+    <p class="muted">${u('Válassz KI-kurzust: a kérdések a kurzushoz tartozó modulokból jönnek, arányosan. Időre dolgozol, visszaléphetsz és megjelölhetsz kérdéseket; a megoldásokat és a modulonkénti eredményt a beadás után látod.','Välj en KI-kurs: frågorna kommer proportionellt från kursens moduler. Du skriver på tid, kan gå tillbaka och flagga frågor; lösningarna och resultatet per modul visas efter inlämning.')}</p></header>
+  <section class="card stack"><h2>${lb('1. Kurzus','1. Kurs')}</h2>
+    <div class="ex-courses">${cs.map(c=>{const n=exPool(exCourseTopics(c.code)).length;return `<button type="button" class="ex-course" data-c="${c.code}" aria-pressed="${st.course===c.code}">
+      <span class="code">${c.code}</span><b>${esc(c.name)}</b><span class="small muted tnum">${u('Félév','Termin')} ${c.s} · ${String(c.hp).replace('.',',')} hp · ${n} ${u('kérdés','frågor')}</span></button>`}).join('')}
+      <button type="button" class="ex-course" data-c="" aria-pressed="${!st.course}"><span class="code">+</span><b>${u('Saját válogatás','Eget urval')}</b><span class="small muted">${u('Modulok szabadon','Valfria moduler')}</span></button></div>
+    <details class="ex-topics" ${st.course?'':'open'}><summary>${u('Modulok','Moduler')} · <span class="tnum">${st.topics.length}</span> ${u('kiválasztva','valda')} · <span class="tnum">${pool}</span> ${u('kérdés','frågor')}</summary>
+      <div class="ex-tgrid">${allTopics.map(t=>`<label class="row small"><input type="checkbox" data-t="${t}" ${st.topics.includes(t)?'checked':''}> ${esc(topicName(t))} <span class="muted tnum">${Q.filter(q=>q.topic===t).length}</span></label>`).join('')}</div></details></section>
+  <section class="card stack"><h2>${lb('2. Beállítások','2. Inställningar')}</h2>
+    <div class="ex-opts"><div><span class="eyebrow">${u('Kérdések száma','Antal frågor')}</span>${opt('n',[[10,'10'],[20,'20'],[30,'30'],[40,'40']],st.n)}</div>
+      <div><span class="eyebrow">${u('Idő kérdésenként','Tid per fråga')}</span>${opt('sec',[[45,'45 s'],[60,'60 s'],[90,'90 s'],[0,u('nincs limit','ingen gräns')]],st.sec)}</div>
+      <div><span class="eyebrow">${u('Megfelelt határ','Gräns för godkänt')}</span>${opt('pass',[[50,'50 %'],[60,'60 %'],[70,'70 %']],st.pass)}</div></div>
+    <p class="small muted">${u('A határ gyakorlási cél; a valódi vizsga követelményeit a kurzus értékelési kritériumai (betygskriterier) adják meg.','Gränsen är ett övningsmål; den riktiga tentans krav står i kursens betygskriterier.')}</p>
+    <div class="row" style="gap:12px;align-items:center;flex-wrap:wrap"><button class="btn primary" id="exGo" ${pool?'':'disabled'}>${u('Vizsga indítása','Starta tentan')}</button>
+      <span class="small muted tnum">${Math.min(st.n,pool)} ${u('kérdés','frågor')}${st.sec?` · ${exFmt(total)} ${u('perc','min')}`:''}</span></div></section>
+  ${hist.length?`<section class="card stack"><h2>${lb('Korábbi vizsgák','Tidigare tentor')}</h2>${exTrend(hist)}<div class="tbl"><table class="ex-hist"><thead><tr><th>${u('Dátum','Datum')}</th><th>${u('Kurzus','Kurs')}</th><th>${u('Eredmény','Resultat')}</th><th>${u('Idő','Tid')}</th></tr></thead><tbody>
+    ${hist.slice(0,10).map(h=>`<tr><td class="tnum">${new Date(h.d).toLocaleDateString(lang==='sv'?'sv-SE':'hu-HU')}</td><td>${esc(h.c||u('Saját','Eget'))}</td><td class="tnum"><span class="ex-pf ${h.pct>=h.pass?'ok':'no'}">${h.pct} %</span> ${h.ok}/${h.n}</td><td class="tnum">${exFmt(h.t)}</td></tr>`).join('')}</tbody></table></div></section>`:''}`;
+}
+function exTrend(hist){
+  const h=hist.slice(0,12).reverse();if(h.length<2)return '';
+  const W=320,H=70,x=i=>10+i*(W-20)/(h.length-1),y=p=>H-8-p/100*(H-16);
+  return `<svg class="ex-trend" viewBox="0 0 ${W} ${H}" role="img" aria-label="${u('Eredmények időrendben','Resultat över tid')}"><line class="ex-pass" x1="10" x2="${W-10}" y1="${y(h[h.length-1].pass)}" y2="${y(h[h.length-1].pass)}"/>
+    <polyline points="${h.map((e,i)=>`${x(i)},${y(e.pct)}`).join(' ')}"/>${h.map((e,i)=>`<circle class="${e.pct>=e.pass?'ok':'no'}" cx="${x(i)}" cy="${y(e.pct)}" r="3.5"><title>${e.pct} %</title></circle>`).join('')}</svg>`;
+}
+function exQHtml(q,review){
+  const st=exState,a=st.ans[q.id],svq=SV.q[q.id]||{},v=st.view[q.id];
+  if(q.type==='mc')return `<div class="opts">${v.map((k,n)=>{const pick=String(a)===String(k),right=k===q.a,w=q.opts[k][1];
+    return `<button class="opt${review?(right?' right':pick?' wrong':''):pick?' picked':''}" data-a="${k}" ${review?'disabled':''} aria-pressed="${pick}"><span class="k">${'ABCD'[n]}</span><span>${bi(q.opts[k][0],((svq.opts||[])[k]||[])[0])}${review&&pick&&!right&&w?`<span class="why">${lb('Miért nem:','Varför inte:')} ${bi(w,((svq.opts||[])[k]||[])[1])}</span>`:''}</span></button>`}).join('')}</div>`;
+  if(q.type==='tf')return `<div class="opts">${[['true','I',bi('Igaz','Sant')],['false','H',bi('Hamis','Falskt')]].map(([k,l,t])=>{const pick=String(a)===k,right=String(q.a)===k;
+    return `<button class="opt${review?(right?' right':pick?' wrong':''):pick?' picked':''}" data-a="${k}" ${review?'disabled':''} aria-pressed="${pick}"><span class="k">${l}</span><span>${t}</span></button>`}).join('')}</div>`;
+  if(q.type==='match'){const heads=lang==='sv'?(svq.heads||(q.topic==='agyideg'?['NUMMER','UNGERSKA','SVENSKA']:['UNGERSKA','SVENSKA','LATIN'])):(q.heads||(q.topic==='agyideg'?['SORSZÁM','MAGYAR','SVENSKA']:['MAGYAR','SVENSKA','LATINA']));
+    const sel=(ri,c,opts)=>{const cur=(a&&a[ri]&&a[ri][c])||'',good=cur===q.rows[ri][c+1];
+      return review?`<span class="ex-mcell ${good?'right':'wrong'}">${esc(cur||'–')}${good?'':` <b>→ ${esc(q.rows[ri][c+1])}</b>`}</span>`
+        :`<select data-r="${ri}" data-c="${c}" aria-label="${esc(q.rows[ri][0])} – ${heads[c+1]}"><option value="">${u('Válassz…','Välj…')}</option>${opts.map(o=>`<option ${o===cur?'selected':''}>${esc(o)}</option>`).join('')}</select>`};
+    return `<div class="match"><span class="head">${heads[0]}</span><span class="head">${heads[1]}</span><span class="head c3">${heads[2]}</span>
+      ${q.rows.map((r,ri)=>`<div class="fixed">${esc(r[0])}</div>${sel(ri,0,v[0])}<span class="c3">${sel(ri,1,v[1])}</span>`).join('')}</div>`}
+  if(q.type==='order'){const o=a||v;
+    return `<div class="order"><ol>${o.map((k,n)=>`<li data-k="${k}" class="${review?(k===n?'right':'wrong'):''}"><span class="lab">${bi(q.items[k],(svq.items||[])[k])}</span>${review?'':`<button class="icon-btn" data-mv="-1" data-i="${n}" aria-label="${u('Fel','Upp')}" ${n===0?'disabled':''}>${IC.up}</button><button class="icon-btn" data-mv="1" data-i="${n}" aria-label="${u('Le','Ned')}" ${n===o.length-1?'disabled':''}>${IC.down}</button>`}</li>`).join('')}</ol></div>
+      ${review&&!o.every((v,k)=>v===k)?`<p class="small">${u('Helyes sorrend','Rätt ordning')}: ${q.items.map(x=>esc(x.split(' (')[0])).join(' → ')}</p>`:''}`}
+  return '';
+}
+function exRun(){
+  const st=exState,q=getQ(st.ids[st.cur]),svq=SV.q[q.id]||{},nA=st.ids.filter(exAnswered).length;
+  return `<div class="mod-head"><span class="eyebrow">${u('Vizsgaszimuláció','Tentasimulering')} · ${esc(exCourseName(st.course))}</span>
+    <div class="row" style="justify-content:space-between;gap:10px"><h1>${u('Kérdés','Fråga')} ${st.cur+1} / ${st.ids.length}</h1>${st.limit?`<span class="timer" id="exTimer"></span>`:''}</div>
+    <div class="ex-nav" id="exNav">${st.ids.map((id,k)=>`<button type="button" data-go="${k}" class="${exAnswered(id)?'done':''}${st.flag.includes(id)?' flag':''}" aria-current="${k===st.cur}" aria-label="${u('Kérdés','Fråga')} ${k+1}">${k+1}</button>`).join('')}</div></div>
+  <div class="card q-card" id="exCard"><div class="q-meta"><span class="chip">${topicName(q.topic)}</span><button class="btn ghost ex-flag" type="button" id="exFlag" aria-pressed="${st.flag.includes(q.id)}">${st.flag.includes(q.id)?u('Megjelölve ⚑','Flaggad ⚑'):u('Megjelölés későbbre','Flagga för senare')}</button></div>
+    <div class="q-text">${bi(q.q,svq.q)}</div>${exQHtml(q,false)}</div>
+  <div class="row ex-bar"><button class="btn" id="exPrev" ${st.cur?'':'disabled'}>← ${u('Előző','Föregående')}</button>
+    ${st.cur<st.ids.length-1?`<button class="btn primary" id="exNext">${u('Következő','Nästa')} →</button>`:''}
+    <span class="small muted tnum" style="margin-left:auto">${nA} / ${st.ids.length} ${u('megválaszolva','besvarade')}</span><button class="btn${st.cur===st.ids.length-1?' primary':''}" id="exSubmit">${u('Beadás','Lämna in')}</button></div>`;
+}
+function exDone(){
+  const st=exState,passed=st.pct>=st.pass,by={};
+  st.ids.forEach((id,k)=>{const t=getQ(id).topic;(by[t]=by[t]||[0,0])[1]++;if(st.res[k])by[t][0]++});
+  const rows=Object.entries(by).sort((a,b)=>a[1][0]/a[1][1]-b[1][0]/b[1][1]);
+  const wrong=st.ids.filter((_,k)=>!st.res[k]);
+  return `<div class="mod-head"><span class="eyebrow">${u('Vizsgaszimuláció','Tentasimulering')} · ${esc(exCourseName(st.course))}</span>
+    <div class="ex-score ${passed?'ok':'no'}"><b class="tnum">${st.pct} %</b><span>${passed?u('Megfelelt','Godkänt'):u('Nem felelt meg','Inte godkänt')} · ${st.ok} / ${st.ids.length} ${u('helyes','rätt')} · ${u('határ','gräns')} ${st.pass} % · ${u('idő','tid')} ${exFmt(st.used)}</span></div></div>
+  <section class="card stack"><h2>${lb('Eredmény modulonként','Resultat per modul')}</h2><p class="small muted">${u('A leggyengébb modul van felül.','Den svagaste modulen står överst.')}</p>
+    <div class="ex-bars">${rows.map(([t,[o,n]])=>`<div class="ex-brow"><a href="${MODS[t]?'#'+moduleRoute(t):'#kviz'}">${esc(topicName(t))}</a><span class="ex-bar-t"><i class="${o/n>=st.pass/100?'ok':'no'}" style="width:${Math.round(o/n*100)}%"></i></span><span class="tnum small">${o}/${n}</span></div>`).join('')}</div>
+    <div class="row" style="gap:8px;flex-wrap:wrap">${wrong.length?`<button class="btn primary" id="exPractice">${u('Hibázott kérdések gyakorlása','Öva på felbesvarade frågor')} (${wrong.length})</button>`:''}<button class="btn" id="exNew">${u('Új vizsga','Ny tenta')}</button><a class="btn ghost" href="#haladas">${u('Haladás','Framsteg')}</a></div></section>
+  <section class="stack"><h2>${lb('Megoldások','Lösningar')}</h2>${st.ids.map((id,k)=>{const q=getQ(id),svq=SV.q[id]||{},ok=st.res[k];
+    return `<details class="card ex-rev ${ok?'ok':'no'}" ${ok?'':'open'}><summary><span class="ex-mark">${ok?'✓':'✗'}</span><span class="tnum muted">${k+1}.</span> <span>${bi(q.q,svq.q)}</span></summary>
+      <div class="stack" style="margin-top:10px"><span class="chip">${topicName(q.topic)}</span>${exQHtml(q,true)}<div class="small ex-exp">${bi(q.exp,svq.exp)}</div>
+      ${q.link&&q.link[1]&&SHEETS[q.link[1]]?`<a class="small" href="#a-${esc(q.link[1])}">${u('Adatlap','Faktablad')}: <span class="la">${esc(SHEETS[q.link[1]].la)}</span> →</a>`:''}</div></details>`}).join('')}</section>`;
+}
+function exStatsCard(){
+  const h=store.get('exams',[]),last=h[0];
+  return `<section class="card stack ex-stat"><div class="row" style="justify-content:space-between;gap:10px;flex-wrap:wrap"><h2>${lb('Vizsgaszimulációk','Tentasimuleringar')}</h2><a class="btn" href="#vizsga">${h.length?u('Új vizsga','Ny tenta'):u('Első vizsga','Första tentan')} →</a></div>
+    ${last?`<p class="small">${u('Utolsó','Senaste')}: <b>${esc(last.c||u('Saját válogatás','Eget urval'))}</b> · <span class="ex-pf ${last.pct>=last.pass?'ok':'no'}">${last.pct} %</span> · ${new Date(last.d).toLocaleDateString(lang==='sv'?'sv-SE':'hu-HU')} · ${h.length} ${u('vizsga összesen','tentor totalt')}</p>${exTrend(h)}`
+      :`<p class="small muted">${u('Próbálj ki egy időre szóló vizsgát a KI-kurzusod kérdéseiből; az eredmények itt jelennek meg.','Prova en tenta på tid med frågor från din KI-kurs; resultaten visas här.')}</p>`}</section>`;
+}
+function viewExam(){
+  const id=(location.hash||'').slice(1),code=id.startsWith('vizsga-')?id.slice(7):null;
+  if(code&&exState.phase!=='run'){exState.phase='setup';exState.course=code;exState.topics=exCourseTopics(code)}
+  if(exState.phase==='run'&&exState.limit&&Date.now()-exState.start>=exState.limit*1000)exSubmit();
+  return exState.phase==='run'?exRun():exState.phase==='done'?exDone():exSetup();
+}
+function bindExam(){
+  const st=exState;clearInterval(timerInt);
+  if(st.phase==='setup'){
+    document.querySelectorAll('.ex-course').forEach(b=>b.onclick=()=>{st.course=b.dataset.c||null;if(st.course)st.topics=exCourseTopics(st.course);exSave();render()});
+    document.querySelectorAll('.ex-topics [data-t]').forEach(c=>c.onchange=()=>{st.topics=[...document.querySelectorAll('.ex-topics [data-t]:checked')].map(x=>x.dataset.t);st.course=null;exSave();const y=scrollY;render();scrollTo(0,y);const d=$('.ex-topics');if(d)d.open=true});
+    document.querySelectorAll('[data-opt]').forEach(g=>g.onclick=e=>{const b=e.target.closest('[data-v]');if(!b)return;st[g.dataset.opt]=+b.dataset.v;exSave();const y=scrollY;render();scrollTo(0,y)});
+    $('#exGo').onclick=()=>{exStart();if(location.hash!=='#vizsga')location.hash='vizsga';else render();scrollTo(0,0)};
+    return;
+  }
+  if(st.phase==='done'){
+    const p=$('#exPractice');if(p)p.onclick=()=>{quizState=newQuiz(st.ids.filter((_,k)=>!st.res[k]),'gyak');location.hash='kviz'};
+    $('#exNew').onclick=()=>{st.phase='setup';exSave();render();scrollTo(0,0)};
+    return;
+  }
+  const q=getQ(st.ids[st.cur]),card=$('#exCard'),save=()=>{exSave();$('#exNav').querySelectorAll('[data-go]').forEach((b,k)=>b.classList.toggle('done',exAnswered(st.ids[k])))};
+  const go=k=>{st.cur=k;exSave();render();scrollTo(0,0)};
+  card.onclick=e=>{const b=e.target.closest('[data-a]');if(b){st.ans[q.id]=q.type==='mc'?+b.dataset.a:b.dataset.a;card.querySelectorAll('[data-a]').forEach(x=>{x.classList.toggle('picked',x===b);x.setAttribute('aria-pressed',x===b)});save();return}
+    const m=e.target.closest('[data-mv]');if(m){const o=(st.ans[q.id]||st.view[q.id]).slice(),i=+m.dataset.i,j=i+(+m.dataset.mv);[o[i],o[j]]=[o[j],o[i]];st.ans[q.id]=o;save();render()}};
+  card.onchange=e=>{const s=e.target.closest('select[data-r]');if(!s)return;const a=st.ans[q.id]||{};const r=+s.dataset.r;a[r]=a[r]||['',''];a[r][+s.dataset.c]=s.value;st.ans[q.id]=a;save()};
+  $('#exFlag').onclick=()=>{const i=st.flag.indexOf(q.id);if(i<0)st.flag.push(q.id);else st.flag.splice(i,1);exSave();render()};
+  $('#exNav').onclick=e=>{const b=e.target.closest('[data-go]');if(b)go(+b.dataset.go)};
+  $('#exPrev').onclick=()=>go(st.cur-1);const nx=$('#exNext');if(nx)nx.onclick=()=>go(st.cur+1);
+  $('#exSubmit').onclick=()=>{const open=st.ids.length-st.ids.filter(exAnswered).length,fl=st.flag.length;
+    if((open||fl)&&!confirm(u(`${open} kérdés megválaszolatlan, ${fl} megjelölve. Biztosan beadod?`,`${open} frågor obesvarade, ${fl} flaggade. Vill du lämna in?`)))return;exSubmit();render();scrollTo(0,0)};
+  const cur=$('#exNav [aria-current="true"]');if(cur&&cur.scrollIntoView)cur.scrollIntoView({block:'nearest',inline:'nearest'});
+  if(st.limit){const tick=()=>{const el=$('#exTimer');if(!el||st.phase!=='run'){clearInterval(timerInt);return}const left=st.limit-Math.floor((Date.now()-st.start)/1000);
+      if(left<=0){clearInterval(timerInt);exSubmit();render();scrollTo(0,0);return}el.textContent=exFmt(left);el.classList.toggle('low',left<=60)};tick();timerInt=setInterval(tick,1000)}
+}
+
 /* --- Stats --- */
 function viewStats(){
   const rs=Q.map(q=>[q,srs[q.id]]).filter(x=>x[1]);
   const ok=rs.reduce((a,[,r])=>a+r.ok,0),no=rs.reduce((a,[,r])=>a+r.no,0);
   const topic=Object.entries(TOPICS).map(([k,l])=>{const t=rs.filter(([q])=>q.topic===k);const o=t.reduce((a,[,r])=>a+r.ok,0),w=t.reduce((a,[,r])=>a+r.no,0);return [topicName(k),o+w?Math.round(o/(o+w)*100):null,t.length,Q.filter(q=>q.topic===k).length]});
   const ranked=topic.filter(t=>t[1]!=null).sort((a,b)=>a[1]-b[1]);
-  return `<div class="mod-head plate" data-wm="progressus">${H1('Haladás','Framsteg','progressus')}<p class="small"><a href="#ki-utvonal">${u('KI-kurzusútvonal (1FY26) →','KI-studieväg (1FY26) →')}</a></p></div>${planSettingsHtml()}<div>
+  return `<div class="mod-head plate" data-wm="progressus">${H1('Haladás','Framsteg','progressus')}<p class="small"><a href="#ki-utvonal">${u('KI-kurzusútvonal (1FY26) →','KI-studieväg (1FY26) →')}</a></p></div>${planSettingsHtml()}${exStatsCard()}<div>
    ${srs._example?`<p class="note">${u('Példaadatok láthatók. Az első megválaszolt kérdés után a saját eredményeid jelennek meg.','Exempeldata visas. Efter din första besvarade fråga visas dina egna resultat.')}</p>`:''}</div>
    <div class="kpis">
     <div class="kpi"><span class="eyebrow">${u('Pontosság','Träffsäkerhet')}</span><b>${ok+no?Math.round(ok/(ok+no)*100):0}%</b><span class="small muted">${ok} ${u('helyes','rätt')}, ${no} ${u('hibás','fel')}</span></div>
@@ -1939,7 +2100,7 @@ function bindPosture(){
 }
 
 /* ============================== ROUTER ============================== */
-const VIEWS={tartas:[viewPosture,bindPosture],meres:[()=>viewMeasures(),bindMeasures],esetek:[viewCases],jaras:[viewGait,bindGait],nyomatek:[viewTorque,bindTorque],lezio:[viewLesion,bindLesion],gyokterkep:[viewRootMap,bindRootMap],tananyag:[viewLibrary,bindLibrary],haladas:[viewStats,bindStats],modulok:[viewHub,bindLibrary],attekintes:[viewHome,bindHome],szotar:[viewDict,bindDict],plexus:[viewPlexus,bindPlexus],agyidegek:[viewCN,bindCN],'ki-utvonal':[viewKI],kviz:[viewQuiz,bindQuiz],statisztika:[viewStats,bindStats]};
+const VIEWS={vizsga:[viewExam,bindExam],tartas:[viewPosture,bindPosture],meres:[()=>viewMeasures(),bindMeasures],esetek:[viewCases],jaras:[viewGait,bindGait],nyomatek:[viewTorque,bindTorque],lezio:[viewLesion,bindLesion],gyokterkep:[viewRootMap,bindRootMap],tananyag:[viewLibrary,bindLibrary],haladas:[viewStats,bindStats],modulok:[viewHub,bindLibrary],attekintes:[viewHome,bindHome],szotar:[viewDict,bindDict],plexus:[viewPlexus,bindPlexus],agyidegek:[viewCN,bindCN],'ki-utvonal':[viewKI],kviz:[viewQuiz,bindQuiz],statisztika:[viewStats,bindStats]};
 function render(){
   const id=(location.hash||'').slice(1);
   const modId=id.startsWith('modul-')?id.slice(6):(id==='vall'?'vall':null);
@@ -2024,6 +2185,7 @@ function hydrate(b){
     Object.entries(c.fields).forEach(([k,p])=>{o[CN_KEYS[k]]=p.hu;v[CN_KEYS[k]]=p.sv});sv.cn[c.number]=v;rv(c.id,c.review);return o});
   // KI programme
   LINK_SV={};
+  b.ki.courses.forEach(c=>{if(c.code)VIEWS['vizsga-'+c.code]=[viewExam,bindExam]});
   KI=b.ki.courses.map((c,i)=>{sv.ki[i]=c.topics.map(t=>t.sv);
     (c.links||[]).forEach(l=>{LINK_SV[l.label.hu]=l.label.sv});
     return {s:c.semester,code:c.code||'',name:c.name,hp:c.credits,src:c.topicSource==='kursplan'?'ki':'app',topics:c.topics.map(t=>t.hu),

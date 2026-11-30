@@ -150,6 +150,19 @@ On **Haladás** a student can set a study plan: a KI course and/or modules plus 
 then shows *Mai terv*: the due reviews plus enough new questions to see everything about two days before
 the exam (5–40 a day), weakest topics first.
 
+## Exam simulation per KI course
+
+**Vizsgaszimuláció** (`#vizsga`, `#vizsga-<course code>`; also linked from Kvíz, every course on the KI path and Haladás)
+builds a timed exam for one KI course. The questions come from the modules whose `kiCourses` include that course, drawn in
+proportion to each module's share (every module gets at least one question when the count allows). The 12 cranial nerves,
+neuroanatomy and terminology quiz topics count for 1FY053 (and the first two for 1FY056); a student can also pick modules
+freely. Settings: 10–40 questions, 45/60/90 s per question or no limit, and a pass mark of 50/60/70 %, which is a practice
+target only. During the exam there is no feedback. Students can move between questions, flag them for later and change their
+answers, and the exam is kept if the page reloads. It is scored when the student submits or the time runs out. The result
+page shows the score, pass or fail, the result per module (weakest first) and every question with the student's answer, the
+correct one and the explanation. Answers also feed FSRS, and the wrong ones can be practised at once. The last 50 exams are kept in
+the browser and shown as a trend.
+
 ## Moving progress between devices
 
 Progress lives in the browser. Until account-based sync exists, use **Statistics → Save to file** on one
@@ -164,7 +177,8 @@ The service worker only runs over HTTPS or on `localhost`.
 
 - Progress sync between devices is manual (file export/import). Account-based sync needs a backend
   (for example Supabase) and is the next infrastructure step.
-- The AI tutor from the claude.ai prototype is not available in this version (roadmap Phase 7).
+- The AI tutor from the claude.ai prototype is not available in this version (roadmap Phase 7): it needs a server-side
+  proxy for the model API so that no key ships in the public app.
 - `app/js/app.js` still uses the prototype's in-memory data shapes; `hydrate()` maps the content model
   onto them. New views should read `BUNDLE` directly.
 - Swedish texts were machine-translated by Claude and need review by a Swedish-speaking physiotherapist.
